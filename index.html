@@ -20,7 +20,7 @@
   document.documentElement.setAttribute('data-theme', t);
 })();
 </script>
-<link rel="stylesheet" href="style.css?v=20261215a">
+<link rel="stylesheet" href="style.css?v=20261221a">
 </head>
 <body>
 
@@ -30,9 +30,10 @@
   <div class="topbar-inner">
     <button type="button" class="brand" id="brand" aria-label="回到首页">
       <img class="brand-icon" src="icon.svg" alt="" width="34" height="34">
-      <span class="brand-text">六级阅读精练</span>
+      <span class="brand-text" data-i18n="brand">六级阅读精练</span>
     </button>
     <nav class="top-nav" id="top-nav" aria-label="主导航"></nav>
+    <button type="button" id="lang-toggle" class="lang-toggle" aria-label="Switch language / 切换语言" title="Switch language / 切换语言">EN</button>
     <button type="button" id="theme-toggle" class="theme-toggle" aria-label="切换夜间模式" title="切换夜间模式">🌙</button>
   </div>
 </header>
@@ -42,83 +43,83 @@
   <section id="view-archive">
     <div class="hero">
       <div class="hero-inner">
-        <div class="hero-badge">✦ CET-6 · 真题同源外刊精读 ✦</div>
-        <h1>六级阅读精练</h1>
-        <p class="subtitle">每天 6 篇外刊精读 · 词汇表 + 全文译文 · 生词本与打卡复习</p>
+        <div class="hero-badge" data-i18n="heroBadge">✦ CET-6 · 真题同源外刊精读 ✦</div>
+        <h1 data-i18n="heroTitle">六级阅读精练</h1>
+        <p class="subtitle" data-i18n="subtitle">每天 6 篇外刊精读 · 词汇表 + 全文译文 · 生词本与打卡复习</p>
       </div>
       <section class="stats" id="stats" aria-label="统计">
-        <div class="stat"><span class="stat-num" id="stat-editions">–</span><span class="stat-label">期数</span></div>
-        <div class="stat"><span class="stat-num" id="stat-articles">–</span><span class="stat-label">文章总数</span></div>
-        <div class="stat"><span class="stat-num" id="stat-vocab">–</span><span class="stat-label">词汇总量</span></div>
-        <div class="stat"><span class="stat-num" id="stat-streak">–</span><span class="stat-label">连续打卡</span></div>
+        <div class="stat"><span class="stat-num" id="stat-editions">–</span><span class="stat-label" data-i18n="statEditions">期数</span></div>
+        <div class="stat"><span class="stat-num" id="stat-articles">–</span><span class="stat-label" data-i18n="statArticles">文章总数</span></div>
+        <div class="stat"><span class="stat-num" id="stat-vocab">–</span><span class="stat-label" data-i18n="statVocab">词汇总量</span></div>
+        <div class="stat"><span class="stat-num" id="stat-streak">–</span><span class="stat-label" data-i18n="statStreak">连续打卡</span></div>
       </section>
     </div>
 
-    <h2 class="section-title"><span class="section-deco">✦</span> 学习模块 <span class="section-deco">✦</span></h2>
+    <h2 class="section-title"><span class="section-deco">✦</span> <span data-i18n="modulesTitle">学习模块</span> <span class="section-deco">✦</span></h2>
     <!-- 模块入口卡片由 app.js 的 MODULES 配置生成，数字动态填充；
          以后加新模块/学科在 MODULES 里加一项即可。 -->
     <div class="module-grid" id="module-grid"></div>
 
-    <h2 class="section-title"><span class="section-deco">✦</span> 往期档案 <span class="section-deco">✦</span></h2>
+    <h2 class="section-title"><span class="section-deco">✦</span> <span data-i18n="archiveTitle">往期档案</span> <span class="section-deco">✦</span></h2>
     <section class="controls archive-controls">
-      <input type="search" id="search" placeholder="搜索标题、话题或全文内容…" aria-label="搜索文章">
+      <input type="search" id="search" placeholder="搜索标题、话题或全文内容…" data-i18n-ph="searchPh" aria-label="搜索文章">
       <div class="chips" id="chips" role="group" aria-label="话题筛选"></div>
     </section>
 
     <div id="fulltext-results" hidden></div>
     <p class="hint" id="hint"></p>
     <div id="editions"></div>
-    <p class="empty" id="empty" hidden>没有找到匹配的文章，换个关键词试试～</p>
+    <p class="empty" id="empty" hidden data-i18n="empty">没有找到匹配的文章，换个关键词试试～</p>
   </section>
 
   <!-- ============ 词汇汇总 ============ -->
   <section id="view-vocab" hidden>
-    <h2 class="view-title"><span class="section-deco">✦</span> 词汇汇总</h2>
+    <h2 class="view-title"><span class="section-deco">✦</span> <span data-i18n="vocabTitle">词汇汇总</span></h2>
     <section class="controls">
-      <input type="search" id="vocab-search" placeholder="查单词、中文意思或同义词…（如 heritage / 遗产）" aria-label="查单词">
+      <input type="search" id="vocab-search" placeholder="查单词、中文意思或同义词…（如 heritage / 遗产）" data-i18n-ph="vocabSearchPh" aria-label="查单词">
       <div class="chips vocab-chips" id="vocab-chips" role="group" aria-label="词汇来源筛选"></div>
     </section>
     <p class="hint" id="vocab-hint"></p>
     <div id="vocab-list"></div>
-    <p class="empty" id="vocab-empty" hidden>没有找到这个词，换个关键词试试～</p>
-    <div class="more-wrap"><button type="button" id="vocab-more" class="more-btn" hidden>显示更多</button></div>
+    <p class="empty" id="vocab-empty" hidden data-i18n="vocabEmpty">没有找到这个词，换个关键词试试～</p>
+    <div class="more-wrap"><button type="button" id="vocab-more" class="more-btn" hidden data-i18n="vocabMore">显示更多</button></div>
   </section>
 
   <!-- ============ 生词本 ============ -->
   <section id="view-wordbook" hidden>
-    <h2 class="view-title"><span class="section-deco">✦</span> 生词本</h2>
+    <h2 class="view-title"><span class="section-deco">✦</span> <span data-i18n="wordbookTitle">生词本</span></h2>
     <div class="wb-summary" id="wordbook-summary"></div>
     <div class="review-actions">
-      <button type="button" id="review-start" class="review-btn">开始复习</button>
-      <button type="button" id="review-start-all" class="review-btn review-btn-soft">用全部词汇复习</button>
+      <button type="button" id="review-start" class="review-btn" data-i18n="reviewStart">开始复习</button>
+      <button type="button" id="review-start-all" class="review-btn review-btn-soft" data-i18n="reviewAll">用全部词汇复习</button>
     </div>
     <section class="controls">
-      <input type="search" id="wordbook-search" placeholder="在生词本里搜索…" aria-label="搜索生词本">
+      <input type="search" id="wordbook-search" placeholder="在生词本里搜索…" data-i18n-ph="wordbookSearchPh" aria-label="搜索生词本">
       <div class="wb-actions">
-        <button type="button" id="wordbook-export" class="wb-btn">导出 txt</button>
-        <button type="button" id="wordbook-clear" class="wb-btn wb-btn-danger">清空</button>
+        <button type="button" id="wordbook-export" class="wb-btn" data-i18n="exportTxt">导出 txt</button>
+        <button type="button" id="wordbook-clear" class="wb-btn wb-btn-danger" data-i18n="clear">清空</button>
       </div>
     </section>
     <p class="hint" id="wordbook-hint"></p>
     <div id="wordbook-list"></div>
-    <p class="empty" id="wordbook-empty" hidden>生词本还是空的～去阅读器的词汇表或词汇汇总里，点单词旁边的 ☆ 就能收藏到这里。</p>
+    <p class="empty" id="wordbook-empty" hidden data-i18n="wordbookEmpty">生词本还是空的～去阅读器的词汇表或词汇汇总里，点单词旁边的 ☆ 就能收藏到这里。</p>
   </section>
 
   <!-- ============ 单词卡片复习 ============ -->
   <section id="view-review" hidden>
-    <button type="button" id="review-back" class="back-btn">← 回生词本</button>
+    <button type="button" id="review-back" class="back-btn" data-i18n="reviewBack">← 回生词本</button>
     <div id="review-box"></div>
   </section>
 
   <!-- ============ 真题题库 ============ -->
   <section id="view-quiz" hidden>
-    <h2 class="view-title"><span class="section-deco">✦</span> 真题题库</h2>
-    <p class="hint quiz-intro">2023–2026 年六级真题：选词填空、长篇阅读、仔细阅读与听力可在线作答判分；写作与翻译附参考范文/译文。做题记录保存在本机浏览器。</p>
-    <div id="quiz-list"><p class="empty">题库加载中…</p></div>
+    <h2 class="view-title"><span class="section-deco">✦</span> <span data-i18n="quizTitle">真题题库</span></h2>
+    <p class="hint quiz-intro" data-i18n="quizIntro">2023–2026 年六级真题：选词填空、长篇阅读、仔细阅读与听力可在线作答判分；写作与翻译附参考范文/译文。做题记录保存在本机浏览器。</p>
+    <div id="quiz-list"><p class="empty" data-i18n="quizLoading">题库加载中…</p></div>
   </section>
 
   <section id="view-quiz-set" hidden>
-    <button type="button" id="quiz-back" class="back-btn">← 回题库</button>
+    <button type="button" id="quiz-back" class="back-btn" data-i18n="quizBack">← 回题库</button>
     <div id="quiz-set-head"></div>
     <div class="reader-tabs quiz-tabs" id="quiz-tabs" role="tablist" aria-label="真题部分"></div>
     <div id="quiz-body"></div>
@@ -126,7 +127,7 @@
 
   <!-- ============ 内置阅读器 ============ -->
   <section id="view-reader" hidden>
-    <button type="button" id="reader-back" class="back-btn">← 回档案馆</button>
+    <button type="button" id="reader-back" class="back-btn" data-i18n="readerBack">← 回档案馆</button>
     <div id="reader-head"></div>
     <div id="reader-checkin"></div>
     <div class="reader-tabs" id="reader-tabs" role="tablist" aria-label="阅读内容"></div>
@@ -136,8 +137,8 @@
 </main>
 
 <footer>
-  <p>点开每篇文章，在线看原文、词汇表和全文译文；每期日期旁可打开打印版 PDF。</p>
-  <p>联系：<a href="mailto:myloveher@guohs0824.cc.cd">myloveher@guohs0824.cc.cd</a></p>
+  <p data-i18n="footer1">点开每篇文章，在线看原文、词汇表和全文译文；每期日期旁可打开打印版 PDF。</p>
+  <p><span data-i18n="footerContact">联系：</span><a href="mailto:myloveher@guohs0824.cc.cd">myloveher@guohs0824.cc.cd</a></p>
   <p class="credit">✦ Made by Xiaoqi ✦</p>
 </footer>
 
@@ -147,7 +148,7 @@
 <!-- 轻提示（题库/更多学科等占位入口点击时出现） -->
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-<script src="app.js?v=20261213f"></script>
+<script src="app.js?v=20261221a"></script>
 <script>
 /* PWA：注册 service worker（离线缓存） */
 if ('serviceWorker' in navigator) {

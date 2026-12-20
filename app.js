@@ -16,6 +16,55 @@
   var LS_SRS = 'cet6-srs-v1';
   var LS_THEME = 'cet6-theme-v1';
   var LS_ZHENTI = 'cet6-zhenti-v1';
+  var LS_LANG = 'cet6-lang-v1';
+  var lang = 'zh';
+  try { if (localStorage.getItem(LS_LANG) === 'en') lang = 'en'; } catch (e) {}
+  var I18N = {
+    zh: { title:'六级阅读精练 · 小柒', brand:'六级阅读精练',
+      heroBadge:'✦ CET-6 · 真题同源外刊精读 ✦', heroTitle:'六级阅读精练',
+      subtitle:'每天 6 篇外刊精读 · 词汇表 + 全文译文 · 生词本与打卡复习',
+      statEditions:'期数', statArticles:'文章总数', statVocab:'词汇总量', statStreak:'连续打卡',
+      modulesTitle:'学习模块', archiveTitle:'往期档案', searchPh:'搜索标题、话题或全文内容…',
+      empty:'没有找到匹配的文章，换个关键词试试～', vocabTitle:'词汇汇总',
+      vocabSearchPh:'查单词、中文意思或同义词…（如 heritage / 遗产）',
+      vocabEmpty:'没有找到这个词，换个关键词试试～', vocabMore:'显示更多',
+      wordbookTitle:'生词本', reviewStart:'开始复习', reviewAll:'用全部词汇复习',
+      wordbookSearchPh:'在生词本里搜索…', exportTxt:'导出 txt', clear:'清空',
+      wordbookEmpty:'生词本还是空的～去阅读器的词汇表或词汇汇总里，点单词旁边的 ☆ 就能收藏到这里。',
+      reviewBack:'← 回生词本', quizTitle:'真题题库',
+      quizIntro:'2023–2026 年六级真题：选词填空、长篇阅读、仔细阅读与听力可在线作答判分；写作与翻译附参考范文/译文。做题记录保存在本机浏览器。',
+      quizLoading:'题库加载中…', quizBack:'← 回题库', readerBack:'← 回档案馆',
+      footer1:'点开每篇文章，在线看原文、词汇表和全文译文；每期日期旁可打开打印版 PDF。',
+      footerContact:'联系：' },
+    en: { title:'CET-6 Daily Reading · Xiaoqi', brand:'CET-6 Reading',
+      heroBadge:'✦ CET-6 · Intensive reading from real publications ✦', heroTitle:'CET-6 Daily Reading',
+      subtitle:'6 articles a day · vocabulary tables + full translations · wordbook & check-ins',
+      statEditions:'Issues', statArticles:'Articles', statVocab:'Vocabulary', statStreak:'Day streak',
+      modulesTitle:'Study modules', archiveTitle:'Past issues', searchPh:'Search titles, topics or full text…',
+      empty:'No matching articles. Try another keyword.', vocabTitle:'Vocabulary index',
+      vocabSearchPh:'Look up a word, meaning or synonym… (e.g. heritage)',
+      vocabEmpty:'Word not found. Try another keyword.', vocabMore:'Show more',
+      wordbookTitle:'Wordbook', reviewStart:'Start review', reviewAll:'Review all vocabulary',
+      wordbookSearchPh:'Search your wordbook…', exportTxt:'Export txt', clear:'Clear',
+      wordbookEmpty:'Your wordbook is empty. Tap ☆ next to a word in the reader or vocabulary index to save it here.',
+      reviewBack:'← Back to wordbook', quizTitle:'Past papers',
+      quizIntro:'CET-6 past papers 2023–2026: cloze, matching, careful reading and listening with instant scoring; writing and translation with reference answers. Records stay in your browser.',
+      quizLoading:'Loading past papers…', quizBack:'← Back to past papers', readerBack:'← Back to archive',
+      footer1:'Open any article to read the original text, vocabulary table and full translation; print-ready PDFs sit next to each issue date.',
+      footerContact:'Contact: ' }
+  };
+  function t(key) { return (I18N[lang] && I18N[lang][key]) || I18N.zh[key] || key; }
+  function applyLang(save) {
+    document.documentElement.setAttribute('lang', lang === 'en' ? 'en' : 'zh-CN');
+    document.title = t('title');
+    var nodes = document.querySelectorAll('[data-i18n]');
+    for (var i = 0; i < nodes.length; i++) nodes[i].textContent = t(nodes[i].getAttribute('data-i18n'));
+    var phs = document.querySelectorAll('[data-i18n-ph]');
+    for (var j = 0; j < phs.length; j++) phs[j].placeholder = t(phs[j].getAttribute('data-i18n-ph'));
+    var btn = document.getElementById('lang-toggle');
+    if (btn) btn.textContent = lang === 'en' ? '中文' : 'EN';
+    if (save) { try { localStorage.setItem(LS_LANG, lang); } catch (e) {} }
+  }
 
   function lsLoad(key) {
     try {
@@ -93,10 +142,10 @@
      只需在 NAV_ITEMS / MODULES 里加一项，顶栏、底部栏、首页同步出现。
      soon 项为占位入口：显示「即将上线」徽标，点击轻提示，不跳空白页。 */
   var NAV_ITEMS = [
-    { view: 'archive', label: '档案馆', short: '档案馆', icon: '🏠' },
-    { view: 'vocab', label: '词汇汇总', short: '词汇', icon: '🔤' },
-    { view: 'wordbook', label: '生词本', short: '生词本', icon: '⭐', count: true },
-    { view: 'quiz', label: '题库', short: '题库', icon: '📝' }
+    { view: 'archive', label: '档案馆', labelEn: 'Archive', short: '档案馆', shortEn: 'Home', icon: '🏠' },
+    { view: 'vocab', label: '词汇汇总', labelEn: 'Vocabulary', short: '词汇', shortEn: 'Words', icon: '🔤' },
+    { view: 'wordbook', label: '生词本', labelEn: 'Wordbook', short: '生词本', shortEn: 'Saved', icon: '⭐', count: true },
+    { view: 'quiz', label: '题库', labelEn: 'Past papers', short: '题库', shortEn: 'Papers', icon: '📝' }
   ];
 
   var toastTimer = null;
@@ -134,6 +183,8 @@
   function buildNav() {
     var top = document.getElementById('top-nav');
     var bottom = document.getElementById('bottom-nav');
+    if (top) top.innerHTML = '';
+    if (bottom) bottom.innerHTML = '';
     NAV_ITEMS.forEach(function (item) {
       var onClick = function () {
         if (item.soon) { showToast(item.soon); return; }
@@ -143,7 +194,7 @@
         var b = el('button', 'nav-item' + (item.view === 'archive' ? ' active' : ''));
         b.type = 'button';
         b.setAttribute('data-nav-view', item.view);
-        b.appendChild(el('span', null, item.label));
+        b.appendChild(el('span', null, lang === 'en' ? item.labelEn : item.label));
         navBadges(item, b);
         b.addEventListener('click', onClick);
         top.appendChild(b);
@@ -153,7 +204,7 @@
         bb.type = 'button';
         bb.setAttribute('data-nav-view', item.view);
         bb.appendChild(el('span', 'bottom-icon', item.icon));
-        bb.appendChild(el('span', null, item.short));
+        bb.appendChild(el('span', null, lang === 'en' ? item.shortEn : item.short));
         navBadges(item, bb);
         bb.addEventListener('click', onClick);
         bottom.appendChild(bb);
@@ -162,7 +213,7 @@
   }
 
   var MODULES = [
-    { id: 'read', icon: '📖', name: '今日阅读', desc: '最新一期 6 篇外刊精读，点开接着读',
+    { id: 'read', icon: '📖', name: '今日阅读', nameEn: "Today's reading", desc: '最新一期 6 篇外刊精读，点开接着读', descEn: 'Latest issue: 6 articles, pick up where you left off',
       numId: 'mod-read-num', num: '加载中…',
       action: function () {
         var ed = state.data.length ? state.data[0] : null;
@@ -173,37 +224,38 @@
         }
         openReader(ed.date, idx, seriesOf(ed));
       } },
-    { id: 'quiz', icon: '📝', name: '真题题库',
-      desc: '2023–2026 真题：阅读、听力判分，写作翻译附参考', num: '8 场 12 套 · 开始做题 →',
+    { id: 'quiz', icon: '📝', name: '真题题库', nameEn: 'Past papers',
+      desc: '2023–2026 真题：阅读、听力判分，写作翻译附参考', descEn: '2023–2026 papers: reading & listening scored, writing/translation references', num: '8 场 12 套 · 开始做题 →', numEn: '8 exams · 12 sets →',
       action: function () { goView('quiz'); } },
-    { id: 'vocab', icon: '🔤', name: '词汇汇总', desc: '阅读精练、B辑、Roy核心词与我的单词',
+    { id: 'vocab', icon: '🔤', name: '词汇汇总', nameEn: 'Vocabulary index', desc: '阅读精练、B辑、Roy核心词与我的单词', descEn: 'All words from daily issues, B series and core lists',
       numId: 'mod-vocab-num', num: '加载中…',
       action: function () { goView('vocab'); } },
-    { id: 'review', icon: '⭐', name: '生词本复习', desc: '收藏的生词按遗忘曲线翻卡复习',
+    { id: 'review', icon: '⭐', name: '生词本复习', nameEn: 'Wordbook review', desc: '收藏的生词按遗忘曲线翻卡复习', descEn: 'Flashcard review on a spaced-repetition schedule',
       numId: 'mod-review-num', num: '',
       action: function () { goView('wordbook'); } },
-    { id: 'checkin', icon: '🔥', name: '学习打卡', desc: '读完打卡，看看连续坚持了几天',
+    { id: 'checkin', icon: '🔥', name: '学习打卡', nameEn: 'Check-ins', desc: '读完打卡，看看连续坚持了几天', descEn: 'Check in after reading and keep your streak',
       numId: 'mod-checkin-num', num: '',
       action: function () { goView('wordbook'); } },
-    { id: 'more', icon: '✨', name: '更多学科', placeholder: true,
-      desc: '数学、物理等学科正在规划中', num: '敬请期待',
+    { id: 'more', icon: '✨', name: '更多学科', nameEn: 'More subjects', placeholder: true,
+      desc: '数学、物理等学科正在规划中', descEn: 'Maths, physics and more are being planned', num: '敬请期待', numEn: 'Coming soon',
       action: function () { showToast('更多学科正在规划中，以后会在这里出现～'); } }
   ];
 
   function buildModules() {
     var grid = document.getElementById('module-grid');
     if (!grid) return;
+    grid.innerHTML = '';
     MODULES.forEach(function (m) {
       var card = el('button', 'module-card mod-' + m.id +
         (m.soon ? ' is-soon' : '') + (m.placeholder ? ' is-placeholder' : ''));
       card.type = 'button';
       card.appendChild(el('span', 'module-icon', m.icon));
       var name = el('span', 'module-name');
-      name.appendChild(el('span', null, m.name));
+      name.appendChild(el('span', null, lang === 'en' && m.nameEn ? m.nameEn : m.name));
       if (m.badge) name.appendChild(el('span', 'nav-badge', m.badge));
       card.appendChild(name);
-      card.appendChild(el('span', 'module-desc', m.desc));
-      var num = el('span', 'module-num', m.num);
+      card.appendChild(el('span', 'module-desc', lang === 'en' && m.descEn ? m.descEn : m.desc));
+      var num = el('span', 'module-num', lang === 'en' && m.numEn ? m.numEn : m.num);
       if (m.numId) num.id = m.numId;
       card.appendChild(num);
       card.addEventListener('click', m.action);
@@ -215,24 +267,25 @@
   function renderPortal() {
     var streak = streakDays();
     var ss = document.getElementById('stat-streak');
-    if (ss) ss.textContent = streak + ' 天';
+    if (ss) ss.textContent = lang === 'en' ? streak + (streak === 1 ? ' day' : ' days') : streak + ' 天';
     function setNum(id, text) {
       var n = document.getElementById(id);
       if (n) n.textContent = text;
     }
     var ed = state.data.length ? state.data[0] : null;
     if (ed) {
-      setNum('mod-read-num',
-        ed.date.slice(5).replace('-', '/') + ' 最新一期 · 已读 ' +
-        readCountFor(ed.date, seriesOf(ed)) + '/' + ed.n + ' →');
+      setNum('mod-read-num', lang === 'en'
+        ? ed.date.slice(5).replace('-', '/') + ' latest · read ' + readCountFor(ed.date, seriesOf(ed)) + '/' + ed.n + ' →'
+        : ed.date.slice(5).replace('-', '/') + ' 最新一期 · 已读 ' + readCountFor(ed.date, seriesOf(ed)) + '/' + ed.n + ' →');
     }
-    if (vocabData) setNum('mod-vocab-num', '共 ' + vocabData.length + ' 词 →');
+    if (vocabData) setNum('mod-vocab-num', lang === 'en' ? vocabData.length + ' words →' : '共 ' + vocabData.length + ' 词 →');
     var due = dueCountIn(wordbook);
-    setNum('mod-review-num', wordbook.length
-      ? ('收藏 ' + wordbook.length + ' 词' + (due ? ' · 今日到期 ' + due : '') + ' →')
-      : '收藏生词后在这里复习 →');
-    setNum('mod-checkin-num',
-      '连续 ' + streak + ' 天 · 累计已读 ' + readSet.length + ' 篇 →');
+    setNum('mod-review-num', lang === 'en'
+      ? (wordbook.length ? (wordbook.length + ' saved' + (due ? ' · ' + due + ' due today' : '') + ' →') : 'Save words to review them here →')
+      : (wordbook.length ? ('收藏 ' + wordbook.length + ' 词' + (due ? ' · 今日到期 ' + due : '') + ' →') : '收藏生词后在这里复习 →'));
+    setNum('mod-checkin-num', lang === 'en'
+      ? streak + '-day streak · ' + readSet.length + ' articles read →'
+      : '连续 ' + streak + ' 天 · 累计已读 ' + readSet.length + ' 篇 →');
   }
 
   /* ---------- 单词发音（Web Speech API） ---------- */
@@ -1894,6 +1947,18 @@
 
   buildNav();
   buildModules();
+  applyLang(false);
+  var langBtn = document.getElementById('lang-toggle');
+  if (langBtn) {
+    langBtn.addEventListener('click', function () {
+      lang = lang === 'en' ? 'zh' : 'en';
+      applyLang(true);
+      buildNav();
+      buildModules();
+      renderPortal();
+      updateWordbookTab();
+    });
+  }
   document.getElementById('brand').addEventListener('click', function () { showView('archive'); });
   document.getElementById('wordbook-search').addEventListener('input', function (e) {
     wordbookQuery = e.target.value;

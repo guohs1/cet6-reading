@@ -140,6 +140,16 @@ body {
   transition: transform .15s, border-color .15s;
 }
 .theme-toggle:hover { border-color: var(--accent); transform: scale(1.06); }
+.lang-toggle {
+  flex-shrink: 0; min-width: 44px; height: 44px; padding: 0 10px;
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--lav-deep); background: var(--badge-bg);
+  font-size: 14px; font-weight: 800; line-height: 1; cursor: pointer;
+  font-family: inherit; color: var(--heading);
+  display: flex; align-items: center; justify-content: center;
+  transition: transform .15s, border-color .15s;
+}
+.lang-toggle:hover { border-color: var(--accent); transform: scale(1.06); }
 
 /* ---------- Hero（首页门户区） ---------- */
 .hero {
