@@ -1,5 +1,64 @@
 [
  {
+  "date": "2026-12-20",
+  "n": 6,
+  "total_vocab": 132,
+  "pages": 11,
+  "pdf": "2026-12-20.pdf",
+  "trial": false,
+  "articles": [
+   {
+    "topic": "环境",
+    "title": "The Bog That Breathes Back",
+    "wc": 439,
+    "source": "Nature",
+    "sdate": "2025-12-18",
+    "vocab": 22
+   },
+   {
+    "topic": "社会文化",
+    "title": "More Than Books: The Library as a Civic Room",
+    "wc": 429,
+    "source": "BBC News",
+    "sdate": "2025-07-10",
+    "vocab": 22
+   },
+   {
+    "topic": "教育",
+    "title": "A Hint Is Not an Answer",
+    "wc": 408,
+    "source": "Nature",
+    "sdate": "2026-12-06",
+    "vocab": 22
+   },
+   {
+    "topic": "心理健康",
+    "title": "Looking Up: How Awe Quiets the Self",
+    "wc": 423,
+    "source": "BBC",
+    "sdate": "2025-06-01",
+    "vocab": 22
+   },
+   {
+    "topic": "经济",
+    "title": "The Wardrobe Changes Hands",
+    "wc": 421,
+    "source": "BBC News",
+    "sdate": "2025-03-18",
+    "vocab": 22
+   },
+   {
+    "topic": "传统文化",
+    "title": "A Lesson Steeped in Tradition",
+    "wc": 1001,
+    "source": "China Daily",
+    "sdate": "2025-12-27",
+    "vocab": 22
+   }
+  ],
+  "series": "A"
+ },
+ {
   "date": "2026-12-19",
   "n": 6,
   "total_vocab": 132,

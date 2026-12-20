@@ -1938,6 +1938,22 @@
   ]
  },
  {
+  "word": "anaerobic",
+  "ipa": "ˌæneəˈrəʊbɪk",
+  "tag": "超纲词",
+  "main": "缺氧的；厌氧的",
+  "syn": "oxygen-free",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Bog That Breathes Back"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "analyse",
   "ipa": "ˈænəlaɪz",
   "tag": "六级高频",
@@ -2760,6 +2776,22 @@
   ]
  },
  {
+  "word": "arable",
+  "ipa": "ˈærəbl",
+  "tag": "六级词汇",
+  "main": "可耕作的；耕地",
+  "syn": "cultivable",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Bog That Breathes Back"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "architect",
   "ipa": "ˈɑːkɪtˌekt",
   "tag": "",
@@ -3299,6 +3331,22 @@
   ]
  },
  {
+  "word": "astringency",
+  "ipa": "əˈstrɪndʒənsi",
+  "tag": "超纲词",
+  "main": "涩味；收敛性",
+  "syn": "dryness",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Lesson Steeped in Tradition"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "astronaut",
   "ipa": "ˈæstrənˌɔːt",
   "tag": "",
@@ -3598,6 +3646,22 @@
    {
     "date": "2026-12-12",
     "title": "Second-Hand Is the New First Choice"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "authentication",
+  "ipa": "ɔːˌθentɪˈkeɪʃn",
+  "tag": "超纲词",
+  "main": "鉴定；认证",
+  "syn": "verification",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Wardrobe Changes Hands"
    }
   ],
   "source": [
@@ -4504,6 +4568,22 @@
   ]
  },
  {
+  "word": "bearable",
+  "ipa": "ˈbeərəbl",
+  "tag": "六级词汇",
+  "main": "可承受的",
+  "syn": "tolerable",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "Looking Up: How Awe Quiets the Self"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "beat",
   "ipa": "bˈiːt",
   "tag": "",
@@ -5026,6 +5106,22 @@
   ]
  },
  {
+  "word": "binoculars",
+  "ipa": "bɪˈnɒkjələz",
+  "tag": "超纲词",
+  "main": "双筒望远镜",
+  "syn": "field glasses",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "Looking Up: How Awe Quiets the Self"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "biodiversity",
   "ipa": "ˌbaɪəʊdaɪˈvɜːsəti",
   "tag": "",
@@ -5122,6 +5218,22 @@
    {
     "date": "2026-12-01",
     "title": "Prices Rise Again — and Energy Bills Are Next"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "bitterness",
+  "ipa": "ˈbɪtənəs",
+  "tag": "超纲词",
+  "main": "苦味；痛苦",
+  "syn": "bitter taste",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Lesson Steeped in Tradition"
    }
   ],
   "source": [
@@ -5329,6 +5441,22 @@
   ]
  },
  {
+  "word": "blur",
+  "ipa": "blɜː",
+  "tag": "六级词汇",
+  "main": "变得模糊；n. 模糊不清的事物",
+  "syn": "become unclear",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Hint Is Not an Answer"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "blurry",
   "ipa": "ˈblɜːri",
   "tag": "",
@@ -5355,6 +5483,22 @@
    {
     "date": "2026-12-11",
     "title": "When AI Writes the Essay, Who Gets the Degree?"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "bog",
+  "ipa": "bɒɡ",
+  "tag": "超纲词",
+  "main": "沼泽；泥炭地；v. 使陷入困境",
+  "syn": "mire",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Bog That Breathes Back"
    }
   ],
   "source": [
@@ -5402,6 +5546,22 @@
   "from": [],
   "source": [
    "Roy核心词"
+  ]
+ },
+ {
+  "word": "bookshop",
+  "ipa": "ˈbʊkʃɒp",
+  "tag": "超纲词",
+  "main": "书店",
+  "syn": "bookstore",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "More Than Books: The Library as a Civic Room"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -5675,6 +5835,22 @@
   ]
  },
  {
+  "word": "brand",
+  "ipa": "brænd",
+  "tag": "六级词汇",
+  "main": "品牌；商标",
+  "syn": "label",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Wardrobe Changes Hands"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "Brazilian",
   "ipa": "",
   "tag": "",
@@ -5760,6 +5936,22 @@
   ]
  },
  {
+  "word": "breathing",
+  "ipa": "ˈbriːðɪŋ",
+  "tag": "六级词汇",
+  "main": "呼吸",
+  "syn": "respiration",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "Looking Up: How Awe Quiets the Self"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "breathtaking",
   "ipa": "ˈbreθteɪkɪŋ",
   "tag": "",
@@ -5791,6 +5983,22 @@
   "source": [
    "阅读精练",
    "Roy核心词"
+  ]
+ },
+ {
+  "word": "breeze",
+  "ipa": "briːz",
+  "tag": "六级词汇",
+  "main": "微风",
+  "syn": "light wind",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "Looking Up: How Awe Quiets the Self"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -5997,6 +6205,22 @@
    {
     "date": "2026-12-14",
     "title": "World's Largest Wildlife Bridge Opens Near Los Angeles"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "bud",
+  "ipa": "bʌd",
+  "tag": "六级词汇",
+  "main": "芽；花蕾",
+  "syn": "shoot",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Lesson Steeped in Tradition"
    }
   ],
   "source": [
@@ -7450,6 +7674,22 @@
   ]
  },
  {
+  "word": "charcoal",
+  "ipa": "ˈtʃɑːkəʊl",
+  "tag": "六级词汇",
+  "main": "木炭；炭",
+  "syn": "carbon",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Lesson Steeped in Tradition"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "charge",
   "ipa": "tʃɑːdʒ",
   "tag": "熟词僻义",
@@ -7743,6 +7983,22 @@
   ]
  },
  {
+  "word": "circulating",
+  "ipa": "ˈsɜːkjəleɪtɪŋ",
+  "tag": "六级词汇",
+  "main": "流通的；循环的",
+  "syn": "moving around",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Wardrobe Changes Hands"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "circumstance",
   "ipa": "ˈsɜːkəmstəns",
   "tag": "",
@@ -7827,6 +8083,22 @@
    {
     "date": "2026-12-15",
     "title": "England Widens the Road Through School"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "civic",
+  "ipa": "ˈsɪvɪk",
+  "tag": "六级词汇",
+  "main": "公民的；市政的",
+  "syn": "public",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "More Than Books: The Library as a Civic Room"
    }
   ],
   "source": [
@@ -8162,6 +8434,22 @@
   ]
  },
  {
+  "word": "closure",
+  "ipa": "ˈkləʊʒə",
+  "tag": "六级词汇",
+  "main": "关闭；停业；n. 结束",
+  "syn": "shutdown",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "More Than Books: The Library as a Civic Room"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "clue",
   "ipa": "klˈuː",
   "tag": "",
@@ -8362,6 +8650,38 @@
    {
     "date": "2026-11-26",
     "title": "Pregnancy Rewires the Brain - Scientists Are Finally Mapping It"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "cognitive",
+  "ipa": "ˈkɒɡnətɪv",
+  "tag": "六级词汇",
+  "main": "认知的",
+  "syn": "mental",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Hint Is Not an Answer"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "cohesion",
+  "ipa": "kəʊˈhiːʒn",
+  "tag": "六级词汇",
+  "main": "凝聚力；团结",
+  "syn": "unity",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "More Than Books: The Library as a Civic Room"
    }
   ],
   "source": [
@@ -9086,6 +9406,22 @@
   ]
  },
  {
+  "word": "compassion",
+  "ipa": "kəmˈpæʃn",
+  "tag": "六级词汇",
+  "main": "同情；怜悯",
+  "syn": "sympathy",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "Looking Up: How Awe Quiets the Self"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "compel",
   "ipa": "kəmpˈel",
   "tag": "",
@@ -9158,6 +9494,22 @@
    {
     "date": "2026-12-19",
     "title": "Learning the Job After the Easy Tasks Vanish"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "competing",
+  "ipa": "kəmˈpiːtɪŋ",
+  "tag": "六级词汇",
+  "main": "相互竞争的；相冲突的",
+  "syn": "rival",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "More Than Books: The Library as a Civic Room"
    }
   ],
   "source": [
@@ -10131,6 +10483,22 @@
   ]
  },
  {
+  "word": "conscience",
+  "ipa": "ˈkɒnʃəns",
+  "tag": "六级词汇",
+  "main": "良心；良知",
+  "syn": "moral sense",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Wardrobe Changes Hands"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "consecutive",
   "ipa": "kənˈsekjətɪv",
   "tag": "六级高频",
@@ -10324,6 +10692,22 @@
   ]
  },
  {
+  "word": "consignment",
+  "ipa": "kənˈsaɪnmənt",
+  "tag": "超纲词",
+  "main": "寄售；托售",
+  "syn": "sale on commission",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Wardrobe Changes Hands"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "consist",
   "ipa": "kənˈsɪst",
   "tag": "六级高频",
@@ -10510,6 +10894,22 @@
    {
     "date": "2026-12-02",
     "title": "Phone-Free Schools: Small Gains, Honest Limits"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "constellation",
+  "ipa": "ˌkɒnstəˈleɪʃn",
+  "tag": "超纲词",
+  "main": "星座；星群",
+  "syn": "star pattern",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "Looking Up: How Awe Quiets the Self"
    }
   ],
   "source": [
@@ -11367,6 +11767,22 @@
   ]
  },
  {
+  "word": "correction",
+  "ipa": "kəˈrekʃn",
+  "tag": "六级词汇",
+  "main": "订正；纠正",
+  "syn": "amendment",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Hint Is Not an Answer"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "correlation",
   "ipa": "ˌkɒrəˈleɪʃn",
   "tag": "六级高频",
@@ -11492,6 +11908,22 @@
   ]
  },
  {
+  "word": "council",
+  "ipa": "ˈkaʊnsl",
+  "tag": "六级词汇",
+  "main": "市政委员会；理事会",
+  "syn": "local authority",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "More Than Books: The Library as a Civic Room"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "counseling",
   "ipa": "ˈkaʊnsəlɪŋ",
   "tag": "",
@@ -11550,6 +11982,22 @@
   "from": [],
   "source": [
    "Roy核心词"
+  ]
+ },
+ {
+  "word": "counterfeit",
+  "ipa": "ˈkaʊntəfɪt",
+  "tag": "超纲词",
+  "main": "假冒的；n. 赝品",
+  "syn": "fake",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Wardrobe Changes Hands"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -12360,6 +12808,22 @@
   ]
  },
  {
+  "word": "cultivar",
+  "ipa": "ˈkʌltɪvɑː",
+  "tag": "超纲词",
+  "main": "栽培品种",
+  "syn": "variety",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Lesson Steeped in Tradition"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "cultivate",
   "ipa": "ˈkʌltɪveɪt",
   "tag": "六级高频",
@@ -12653,6 +13117,22 @@
    "阅读精练",
    "Roy核心词",
    "B辑"
+  ]
+ },
+ {
+  "word": "cutback",
+  "ipa": "ˈkʌtbæk",
+  "tag": "超纲词",
+  "main": "削减；缩减",
+  "syn": "reduction",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "More Than Books: The Library as a Civic Room"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -12951,6 +13431,22 @@
   ]
  },
  {
+  "word": "debugging",
+  "ipa": "ˌdiːˈbʌɡɪŋ",
+  "tag": "超纲词",
+  "main": "调试（程序）；排错",
+  "syn": "troubleshooting",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Hint Is Not an Answer"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "debunk",
   "ipa": "diːˈbʌŋk",
   "tag": "超纲词",
@@ -13152,6 +13648,22 @@
    {
     "date": "2026-12-19",
     "title": "The Pen Is Not Dead: Schools Rediscover Handwriting"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "decomposition",
+  "ipa": "ˌdiːkɒmpəˈzɪʃn",
+  "tag": "超纲词",
+  "main": "分解；腐烂",
+  "syn": "decay",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Bog That Breathes Back"
    }
   ],
   "source": [
@@ -14067,6 +14579,22 @@
   ]
  },
  {
+  "word": "depreciation",
+  "ipa": "dɪˌpriːʃiˈeɪʃn",
+  "tag": "超纲词",
+  "main": "贬值；折旧",
+  "syn": "loss of value",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Wardrobe Changes Hands"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "depression",
   "ipa": "dɪˈpreʃn",
   "tag": "",
@@ -14147,6 +14675,22 @@
   "from": [],
   "source": [
    "Roy核心词"
+  ]
+ },
+ {
+  "word": "deprived",
+  "ipa": "dɪˈpraɪvd",
+  "tag": "六级词汇",
+  "main": "贫困的；被剥夺的",
+  "syn": "disadvantaged",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "More Than Books: The Library as a Civic Room"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -15253,6 +15797,22 @@
   ]
  },
  {
+  "word": "discount",
+  "ipa": "ˈdɪskaʊnt",
+  "tag": "六级词汇",
+  "main": "折扣；v. 打折",
+  "syn": "price cut",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Wardrobe Changes Hands"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "discounted",
   "ipa": "dɪˈskaʊntɪd",
   "tag": "",
@@ -15927,6 +16487,22 @@
   ]
  },
  {
+  "word": "distributor",
+  "ipa": "dɪˈstrɪbjuːtə",
+  "tag": "六级词汇",
+  "main": "经销商；分销商",
+  "syn": "supplier",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Wardrobe Changes Hands"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "district",
   "ipa": "ˈdɪstrɪkt",
   "tag": "",
@@ -15973,6 +16549,22 @@
   "source": [
    "阅读精练",
    "B辑"
+  ]
+ },
+ {
+  "word": "ditch",
+  "ipa": "dɪtʃ",
+  "tag": "超纲词",
+  "main": "沟渠；v. 抛弃；摆脱",
+  "syn": "trench",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Bog That Breathes Back"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -16256,6 +16848,38 @@
    "阅读精练",
    "Roy核心词",
    "B辑"
+  ]
+ },
+ {
+  "word": "donation",
+  "ipa": "dəʊˈneɪʃn",
+  "tag": "六级词汇",
+  "main": "捐赠；捐款",
+  "syn": "gift",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Wardrobe Changes Hands"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "doorway",
+  "ipa": "ˈdɔːweɪ",
+  "tag": "超纲词",
+  "main": "门口；门道",
+  "syn": "entrance",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "More Than Books: The Library as a Civic Room"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -17681,6 +18305,22 @@
   ]
  },
  {
+  "word": "embarrassment",
+  "ipa": "ɪmˈbærəsmənt",
+  "tag": "六级词汇",
+  "main": "尴尬；难堪",
+  "syn": "awkwardness",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "More Than Books: The Library as a Civic Room"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "ember",
   "ipa": "ˈembə",
   "tag": "",
@@ -18929,6 +19569,22 @@
   ]
  },
  {
+  "word": "enzyme",
+  "ipa": "ˈenzaɪm",
+  "tag": "超纲词",
+  "main": "酶",
+  "syn": "catalyst",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Bog That Breathes Back"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "episode",
   "ipa": "ˈepɪsəʊd",
   "tag": "",
@@ -19765,6 +20421,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "exemplar",
+  "ipa": "ɪɡˈzemplɑː",
+  "tag": "超纲词",
+  "main": "范例；典范",
+  "syn": "model example",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Hint Is Not an Answer"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -20969,6 +21641,22 @@
   "from": [],
   "source": [
    "Roy核心词"
+  ]
+ },
+ {
+  "word": "fascination",
+  "ipa": "ˌfæsɪˈneɪʃn",
+  "tag": "六级词汇",
+  "main": "着迷；魅力",
+  "syn": "captivation",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "Looking Up: How Awe Quiets the Self"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -22366,6 +23054,22 @@
   ]
  },
  {
+  "word": "footfall",
+  "ipa": "ˈfʊtfɔːl",
+  "tag": "超纲词",
+  "main": "人流量；客流量",
+  "syn": "visitor numbers",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "More Than Books: The Library as a Civic Room"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "footnote",
   "ipa": "ˈfʊtnəʊt",
   "tag": "",
@@ -22833,6 +23537,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "fragrance",
+  "ipa": "ˈfreɪɡrəns",
+  "tag": "六级词汇",
+  "main": "香气；芬芳",
+  "syn": "aroma",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Lesson Steeped in Tradition"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -23484,6 +24204,22 @@
   ]
  },
  {
+  "word": "garment",
+  "ipa": "ˈɡɑːmənt",
+  "tag": "六级词汇",
+  "main": "衣服；服装",
+  "syn": "item of clothing",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Wardrobe Changes Hands"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "garnish",
   "ipa": "ˈɡɑːnɪʃ",
   "tag": "",
@@ -23987,6 +24723,22 @@
   ]
  },
  {
+  "word": "gongfu",
+  "ipa": "ˌɡɒŋˈfuː",
+  "tag": "超纲词",
+  "main": "工夫（茶）；功夫",
+  "syn": "skill and effort",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Lesson Steeped in Tradition"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "goosebumps",
   "ipa": "ˈguːsbʌmps",
   "tag": "超纲词",
@@ -24072,6 +24824,22 @@
    {
     "date": "2026-12-02",
     "title": "The Four-Day Week: Less Time, Same Output?"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "grading",
+  "ipa": "ˈɡreɪdɪŋ",
+  "tag": "超纲词",
+  "main": "评分；分级",
+  "syn": "marking",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Hint Is Not an Answer"
    }
   ],
   "source": [
@@ -24211,6 +24979,22 @@
   ]
  },
  {
+  "word": "granularity",
+  "ipa": "ˌɡrænjəˈlærəti",
+  "tag": "超纲词",
+  "main": "粒度（细致程度）",
+  "syn": "level of detail",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Hint Is Not an Answer"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "grasp",
   "ipa": "grɑːsp",
   "tag": "六级高频",
@@ -24236,6 +25020,22 @@
    {
     "date": "2026-12-06",
     "title": "China's Living Traditions Find New Life"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "gratitude",
+  "ipa": "ˈɡrætɪtjuːd",
+  "tag": "六级词汇",
+  "main": "感恩；感谢",
+  "syn": "thankfulness",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "Looking Up: How Awe Quiets the Self"
    }
   ],
   "source": [
@@ -24612,6 +25412,22 @@
   ]
  },
  {
+  "word": "guild",
+  "ipa": "ɡɪld",
+  "tag": "超纲词",
+  "main": "行会；协会",
+  "syn": "association",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Lesson Steeped in Tradition"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "habit",
   "ipa": "ˈhæbɪt",
   "tag": "六级高频",
@@ -24660,6 +25476,22 @@
    {
     "date": "2026-12-01",
     "title": "California Sues OpenAI Over Runaway AI Agents"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "haggle",
+  "ipa": "ˈhæɡl",
+  "tag": "超纲词",
+  "main": "讨价还价",
+  "syn": "bargain",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Wardrobe Changes Hands"
    }
   ],
   "source": [
@@ -25200,6 +26032,22 @@
   ]
  },
  {
+  "word": "heartbeat",
+  "ipa": "ˈhɑːtbiːt",
+  "tag": "超纲词",
+  "main": "心跳",
+  "syn": "pulse",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "Looking Up: How Awe Quiets the Self"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "heat",
   "ipa": "hiːt",
   "tag": "熟词僻义",
@@ -25225,6 +26073,22 @@
    {
     "date": "2026-12-18",
     "title": "Protected, but No Longer Safe from Fire"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "heating",
+  "ipa": "ˈhiːtɪŋ",
+  "tag": "六级词汇",
+  "main": "供暖；取暖",
+  "syn": "warming",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "More Than Books: The Library as a Civic Room"
    }
   ],
   "source": [
@@ -25605,6 +26469,22 @@
   ]
  },
  {
+  "word": "hint",
+  "ipa": "hɪnt",
+  "tag": "六级词汇",
+  "main": "提示；暗示；v. 暗示",
+  "syn": "clue",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Hint Is Not an Answer"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "hippocampus",
   "ipa": "ˌhɪpəˈkæmpəs",
   "tag": "超纲词",
@@ -25792,6 +26672,22 @@
    {
     "date": "2026-12-02",
     "title": "Phone-Free Schools: Small Gains, Honest Limits"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "horizon",
+  "ipa": "həˈraɪzn",
+  "tag": "六级词汇",
+  "main": "地平线；视野",
+  "syn": "skyline",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "Looking Up: How Awe Quiets the Self"
    }
   ],
   "source": [
@@ -26964,6 +27860,22 @@
   ]
  },
  {
+  "word": "inclusion",
+  "ipa": "ɪnˈkluːʒn",
+  "tag": "六级词汇",
+  "main": "包容；纳入",
+  "syn": "inclusiveness",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "More Than Books: The Library as a Civic Room"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "inclusive",
   "ipa": "ɪnˈkluːsɪv",
   "tag": "",
@@ -27492,6 +28404,22 @@
    "阅读精练",
    "Roy核心词",
    "B辑"
+  ]
+ },
+ {
+  "word": "infusion",
+  "ipa": "ɪnˈfjuːʒn",
+  "tag": "超纲词",
+  "main": "浸泡；泡出的茶汤",
+  "syn": "brew",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Lesson Steeped in Tradition"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -29153,6 +30081,22 @@
   ]
  },
  {
+  "word": "iterate",
+  "ipa": "ˈɪtəreɪt",
+  "tag": "超纲词",
+  "main": "迭代；反复改进",
+  "syn": "repeat and refine",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Hint Is Not an Answer"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "jargon",
   "ipa": "ˈdʒɑːɡən",
   "tag": "",
@@ -29402,6 +30346,22 @@
   ]
  },
  {
+  "word": "kettle",
+  "ipa": "ˈketl",
+  "tag": "六级词汇",
+  "main": "水壶；烧水壶",
+  "syn": "boiler",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Lesson Steeped in Tradition"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "kick",
   "ipa": "kˈɪk",
   "tag": "",
@@ -29624,6 +30584,22 @@
    {
     "date": "2026-12-08",
     "title": "Australia's Social-Media Ban, One Year On"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "landfill",
+  "ipa": "ˈlændfɪl",
+  "tag": "六级词汇",
+  "main": "填埋；垃圾填埋场",
+  "syn": "waste disposal",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Wardrobe Changes Hands"
    }
   ],
   "source": [
@@ -29884,6 +30860,22 @@
   ]
  },
  {
+  "word": "leach",
+  "ipa": "liːtʃ",
+  "tag": "超纲词",
+  "main": "淋溶；渗漏流失",
+  "syn": "seep out",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Bog That Breathes Back"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "lead",
   "ipa": "liːd",
   "tag": "",
@@ -29909,6 +30901,22 @@
    {
     "date": "2026-12-10",
     "title": "AI Forecasts Are Now Beating the Supercomputers"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "leaf",
+  "ipa": "liːf",
+  "tag": "六级词汇",
+  "main": "叶子；页",
+  "syn": "foliage",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Lesson Steeped in Tradition"
    }
   ],
   "source": [
@@ -30536,6 +31544,22 @@
    {
     "date": "2026-12-04",
     "title": "Fusion Power's Record Year — Still No Electricity on the Grid"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "listing",
+  "ipa": "ˈlɪstɪŋ",
+  "tag": "超纲词",
+  "main": "上架商品；清单",
+  "syn": "item for sale",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Wardrobe Changes Hands"
    }
   ],
   "source": [
@@ -31761,6 +32785,38 @@
   ]
  },
  {
+  "word": "marking",
+  "ipa": "ˈmɑːkɪŋ",
+  "tag": "超纲词",
+  "main": "批改；评分",
+  "syn": "grading",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Hint Is Not an Answer"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "markup",
+  "ipa": "ˈmɑːkʌp",
+  "tag": "超纲词",
+  "main": "加价；利润加成",
+  "syn": "price increase",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Wardrobe Changes Hands"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "marsh",
   "ipa": "mɑːʃ",
   "tag": "",
@@ -31947,6 +33003,22 @@
   "from": [],
   "source": [
    "Roy核心词"
+  ]
+ },
+ {
+  "word": "meadow",
+  "ipa": "ˈmedəʊ",
+  "tag": "六级词汇",
+  "main": "草甸；牧场",
+  "syn": "grassland",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "Looking Up: How Awe Quiets the Self"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -32173,6 +33245,22 @@
   ]
  },
  {
+  "word": "mediator",
+  "ipa": "ˈmiːdieɪtə",
+  "tag": "超纲词",
+  "main": "中介因素；调解者",
+  "syn": "go-between",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "Looking Up: How Awe Quiets the Self"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "medical",
   "ipa": "ˈmedɪkl",
   "tag": "六级高频",
@@ -32296,6 +33384,22 @@
    {
     "date": "2026-12-13",
     "title": "2027 Is Almost Certain to Be the Warmest Year on Record"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "membership",
+  "ipa": "ˈmembəʃɪp",
+  "tag": "六级词汇",
+  "main": "会员资格；成员身份",
+  "syn": "belonging",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "More Than Books: The Library as a Civic Room"
    }
   ],
   "source": [
@@ -32582,6 +33686,22 @@
   ]
  },
  {
+  "word": "microbial",
+  "ipa": "maɪˈkrəʊbiəl",
+  "tag": "超纲词",
+  "main": "微生物的",
+  "syn": "bacterial",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Bog That Breathes Back"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "microscopic",
   "ipa": "ˌmaɪkrəˈskɒpɪk",
   "tag": "六级高频",
@@ -32825,6 +33945,38 @@
   ]
  },
  {
+  "word": "mindfulness",
+  "ipa": "ˈmaɪndflnəs",
+  "tag": "超纲词",
+  "main": "正念；专注当下",
+  "syn": "awareness",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "Looking Up: How Awe Quiets the Self"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "mineralisation",
+  "ipa": "ˌmɪnərəlɪˈzeɪʃn",
+  "tag": "超纲词",
+  "main": "矿化作用（有机物转化为无机物）",
+  "syn": "mineralization",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Bog That Breathes Back"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "minimal",
   "ipa": "ˈmɪnɪml",
   "tag": "六级高频",
@@ -32899,6 +34051,22 @@
    {
     "date": "2026-12-13",
     "title": "A Regular Bedtime May Protect the Mind"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "misconception",
+  "ipa": "ˌmɪskənˈsepʃn",
+  "tag": "超纲词",
+  "main": "误解；错误观念",
+  "syn": "false belief",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Hint Is Not an Answer"
    }
   ],
   "source": [
@@ -33477,6 +34645,22 @@
   ]
  },
  {
+  "word": "moonlight",
+  "ipa": "ˈmuːnlaɪt",
+  "tag": "超纲词",
+  "main": "月光",
+  "syn": "lunar light",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "Looking Up: How Awe Quiets the Self"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "moral",
   "ipa": "mˈɒrəl",
   "tag": "",
@@ -33533,6 +34717,22 @@
    {
     "date": "2026-11-30",
     "title": "England Rewrites Its School Curriculum"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "moss",
+  "ipa": "mɒs",
+  "tag": "超纲词",
+  "main": "苔藓",
+  "syn": "lichen-like plant",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Bog That Breathes Back"
    }
   ],
   "source": [
@@ -34393,6 +35593,22 @@
   ]
  },
  {
+  "word": "noise",
+  "ipa": "nɔɪz",
+  "tag": "六级词汇",
+  "main": "噪声；杂音",
+  "syn": "distraction",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Hint Is Not an Answer"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "nomination",
   "ipa": "ˌnɒmɪˈneɪʃn",
   "tag": "",
@@ -34583,6 +35799,22 @@
   ]
  },
  {
+  "word": "nudge",
+  "ipa": "nʌdʒ",
+  "tag": "超纲词",
+  "main": "轻推；推动；n. 轻推",
+  "syn": "prompt gently",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Hint Is Not an Answer"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "numeracy",
   "ipa": "ˈnjuːmərəsi",
   "tag": "超纲词",
@@ -34689,6 +35921,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "obliged",
+  "ipa": "əˈblaɪdʒd",
+  "tag": "六级词汇",
+  "main": "有义务的；被迫的",
+  "syn": "required",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "More Than Books: The Library as a Civic Room"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -35092,6 +36340,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "oolong",
+  "ipa": "ˈuːlɒŋ",
+  "tag": "超纲词",
+  "main": "乌龙茶",
+  "syn": "semi-fermented tea",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Lesson Steeped in Tradition"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -36297,6 +37561,38 @@
   ]
  },
  {
+  "word": "oxidation",
+  "ipa": "ˌɒksɪˈdeɪʃn",
+  "tag": "超纲词",
+  "main": "氧化作用",
+  "syn": "oxidisation",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Bog That Breathes Back"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "oxidise",
+  "ipa": "ˈɒksɪdaɪz",
+  "tag": "超纲词",
+  "main": "（使）氧化",
+  "syn": "oxidize",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Bog That Breathes Back"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "pace",
   "ipa": "peɪs",
   "tag": "",
@@ -36419,6 +37715,22 @@
    {
     "date": "2026-12-19",
     "title": "The Care Bill Arrives Slowly, Then All at Once"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "paludiculture",
+  "ipa": "ˌpæljuːdɪˈkʌltʃə",
+  "tag": "超纲词",
+  "main": "湿地农业（在湿润泥炭地上耕作）",
+  "syn": "wetland farming",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Bog That Breathes Back"
    }
   ],
   "source": [
@@ -36580,6 +37892,22 @@
    {
     "date": "2026-12-19",
     "title": "Smaller Models, Closer to Home"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "parasympathetic",
+  "ipa": "ˌpærəˌsɪmpəˈθetɪk",
+  "tag": "超纲词",
+  "main": "副交感神经的",
+  "syn": "rest-and-digest",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "Looking Up: How Awe Quiets the Self"
    }
   ],
   "source": [
@@ -37357,6 +38685,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "pensioner",
+  "ipa": "ˈpenʃənə",
+  "tag": "超纲词",
+  "main": "领取养老金者；退休老人",
+  "syn": "retiree",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "More Than Books: The Library as a Civic Room"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -38224,6 +39568,22 @@
   ]
  },
  {
+  "word": "pinpoint",
+  "ipa": "ˈpɪnpɔɪnt",
+  "tag": "超纲词",
+  "main": "准确指出；定位",
+  "syn": "identify precisely",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Hint Is Not an Answer"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "pipeline",
   "ipa": "ˈpaɪplaɪn",
   "tag": "熟词僻义",
@@ -38329,6 +39689,22 @@
    {
     "date": "2026-12-12",
     "title": "Solid-State Batteries Finally Reach the Factory Floor"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "plantation",
+  "ipa": "plænˈteɪʃn",
+  "tag": "六级词汇",
+  "main": "种植园；茶园",
+  "syn": "estate",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Lesson Steeped in Tradition"
    }
   ],
   "source": [
@@ -39206,6 +40582,22 @@
   ]
  },
  {
+  "word": "pre-owned",
+  "ipa": "ˌpriːˈəʊnd",
+  "tag": "超纲词",
+  "main": "二手的；曾被拥有的",
+  "syn": "secondhand",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Wardrobe Changes Hands"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "precious",
   "ipa": "prˈeʃəs",
   "tag": "",
@@ -39897,6 +41289,22 @@
    "阅读精练",
    "我的单词",
    "B辑"
+  ]
+ },
+ {
+  "word": "printing",
+  "ipa": "ˈprɪntɪŋ",
+  "tag": "六级词汇",
+  "main": "打印；印刷",
+  "syn": "printout",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "More Than Books: The Library as a Civic Room"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -40939,6 +42347,22 @@
   ]
  },
  {
+  "word": "pulse",
+  "ipa": "pʌls",
+  "tag": "六级词汇",
+  "main": "脉搏；脉冲",
+  "syn": "heartbeat",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "Looking Up: How Awe Quiets the Self"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "pungent",
   "ipa": "ˈpʌndʒənt",
   "tag": "",
@@ -41126,6 +42550,22 @@
    {
     "date": "2026-12-04",
     "title": "A Four-Day Week for Teachers — But Pupils Stay for Five"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "puzzled",
+  "ipa": "ˈpʌzld",
+  "tag": "六级词汇",
+  "main": "困惑的",
+  "syn": "confused",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Hint Is Not an Answer"
    }
   ],
   "source": [
@@ -42457,6 +43897,22 @@
   ]
  },
  {
+  "word": "reedbed",
+  "ipa": "ˈriːdbed",
+  "tag": "超纲词",
+  "main": "芦苇床；芦苇丛",
+  "syn": "reed marsh",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Bog That Breathes Back"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "reef",
   "ipa": "riːf",
   "tag": "",
@@ -42585,6 +44041,22 @@
   ]
  },
  {
+  "word": "reflection",
+  "ipa": "rɪˈflekʃn",
+  "tag": "六级词汇",
+  "main": "反思；反射；倒影",
+  "syn": "contemplation",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Hint Is Not an Answer"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "reforestation",
   "ipa": "ˌriːfɒrɪˈsteɪʃn",
   "tag": "",
@@ -42660,6 +44132,38 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "refuge",
+  "ipa": "ˈrefjuːdʒ",
+  "tag": "六级词汇",
+  "main": "避难所；庇护",
+  "syn": "shelter",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "More Than Books: The Library as a Civic Room"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "refund",
+  "ipa": "ˈriːfʌnd",
+  "tag": "六级词汇",
+  "main": "退款；v. 退还",
+  "syn": "repayment",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Wardrobe Changes Hands"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -44016,6 +45520,22 @@
   ]
  },
  {
+  "word": "reservation",
+  "ipa": "ˌrezəˈveɪʃn",
+  "tag": "六级词汇",
+  "main": "预订；预约；n. 保留意见",
+  "syn": "booking",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "More Than Books: The Library as a Civic Room"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "reserve",
   "ipa": "rɪˈzɜːv",
   "tag": "",
@@ -45225,6 +46745,22 @@
   ]
  },
  {
+  "word": "rewetting",
+  "ipa": "ˌriːˈwetɪŋ",
+  "tag": "超纲词",
+  "main": "复湿（重新抬高水位）",
+  "syn": "re-wetting",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Bog That Breathes Back"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "rewilding",
   "ipa": "riːˈwaɪldɪŋ",
   "tag": "超纲词",
@@ -45576,6 +47112,22 @@
   ]
  },
  {
+  "word": "roasting",
+  "ipa": "ˈrəʊstɪŋ",
+  "tag": "超纲词",
+  "main": "烘焙；焙火",
+  "syn": "baking",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Lesson Steeped in Tradition"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "robust",
   "ipa": "rəʊˈbʌst",
   "tag": "",
@@ -45831,6 +47383,22 @@
    {
     "date": "2026-12-17",
     "title": "Adopting a Stage, Reviving a Village"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "rubric",
+  "ipa": "ˈruːbrɪk",
+  "tag": "超纲词",
+  "main": "评分量规；评价标准",
+  "syn": "scoring guide",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Hint Is Not an Answer"
    }
   ],
   "source": [
@@ -46363,6 +47931,22 @@
   ]
  },
  {
+  "word": "saucer",
+  "ipa": "ˈsɔːsə",
+  "tag": "超纲词",
+  "main": "茶托；碟子",
+  "syn": "small plate",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Lesson Steeped in Tradition"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "savannah",
   "ipa": "səˈvænə",
   "tag": "超纲词",
@@ -46431,6 +48015,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "scaffolding",
+  "ipa": "ˈskæfəldɪŋ",
+  "tag": "超纲词",
+  "main": "脚手架式支持；支架教学",
+  "syn": "temporary support",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Hint Is Not an Answer"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -47057,6 +48657,22 @@
   ]
  },
  {
+  "word": "secondhand",
+  "ipa": "ˌsekəndˈhænd",
+  "tag": "六级词汇",
+  "main": "二手的；旧的",
+  "syn": "pre-owned",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Wardrobe Changes Hands"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "secrecy",
   "ipa": "ˈsiːkrəsi",
   "tag": "",
@@ -47197,6 +48813,22 @@
   ]
  },
  {
+  "word": "sedge",
+  "ipa": "sedʒ",
+  "tag": "超纲词",
+  "main": "莎草（湿地草本植物）",
+  "syn": "marsh grass",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Bog That Breathes Back"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "sediment",
   "ipa": "ˈsedɪmənt",
   "tag": "",
@@ -47288,6 +48920,22 @@
   "source": [
    "阅读精练",
    "Roy核心词"
+  ]
+ },
+ {
+  "word": "self-regulation",
+  "ipa": "ˌself ˌreɡjəˈleɪʃn",
+  "tag": "超纲词",
+  "main": "自我调节（学习）",
+  "syn": "self-control",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Hint Is Not an Answer"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -47406,6 +49054,22 @@
   ]
  },
  {
+  "word": "seminar",
+  "ipa": "ˈsemɪnɑː",
+  "tag": "六级词汇",
+  "main": "研讨课；研讨会",
+  "syn": "discussion class",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Hint Is Not an Answer"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "senior",
   "ipa": "ˈsiːniə(r)",
   "tag": "",
@@ -47510,6 +49174,22 @@
   ]
  },
  {
+  "word": "sentiment",
+  "ipa": "ˈsentɪmənt",
+  "tag": "六级词汇",
+  "main": "情怀；情感；看法",
+  "syn": "feeling",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "More Than Books: The Library as a Civic Room"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "separate",
   "ipa": "ˈseprət",
   "tag": "六级高频",
@@ -47529,6 +49209,22 @@
   "source": [
    "阅读精练",
    "B辑"
+  ]
+ },
+ {
+  "word": "sequestration",
+  "ipa": "ˌsiːkwəˈstreɪʃn",
+  "tag": "超纲词",
+  "main": "（碳）封存；隔绝",
+  "syn": "carbon storage",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Bog That Breathes Back"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -48123,6 +49819,22 @@
   ]
  },
  {
+  "word": "shoreline",
+  "ipa": "ˈʃɔːlaɪn",
+  "tag": "超纲词",
+  "main": "海岸线；湖岸线",
+  "syn": "coastline",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "Looking Up: How Awe Quiets the Self"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "shortage",
   "ipa": "ˈʃɔːtɪdʒ",
   "tag": "六级高频",
@@ -48696,6 +50408,22 @@
   ]
  },
  {
+  "word": "skyline",
+  "ipa": "ˈskaɪlaɪn",
+  "tag": "超纲词",
+  "main": "天际线；轮廓线",
+  "syn": "horizon",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "Looking Up: How Awe Quiets the Self"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "slash",
   "ipa": "slæʃ",
   "tag": "",
@@ -48822,6 +50550,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "sluice",
+  "ipa": "sluːs",
+  "tag": "超纲词",
+  "main": "水闸；泄水道",
+  "syn": "floodgate",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Bog That Breathes Back"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -49115,6 +50859,22 @@
    {
     "date": "2026-12-12",
     "title": "Vitamin S: The Case for Talking to Strangers"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "sommelier",
+  "ipa": "səˈmelieɪ",
+  "tag": "超纲词",
+  "main": "品酒师；品茶师",
+  "syn": "tea specialist",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Lesson Steeped in Tradition"
    }
   ],
   "source": [
@@ -49563,6 +51323,22 @@
   ]
  },
  {
+  "word": "sphagnum",
+  "ipa": "ˈsfæɡnəm",
+  "tag": "超纲词",
+  "main": "泥炭藓",
+  "syn": "peat moss",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Bog That Breathes Back"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "spice",
   "ipa": "spaɪs",
   "tag": "",
@@ -49786,6 +51562,22 @@
   "source": [
    "阅读精练",
    "B辑"
+  ]
+ },
+ {
+  "word": "spreadsheet",
+  "ipa": "ˈspredʃiːt",
+  "tag": "超纲词",
+  "main": "电子表格",
+  "syn": "worksheet",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "More Than Books: The Library as a Civic Room"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -50227,6 +52019,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "stargazing",
+  "ipa": "ˈstɑːɡeɪzɪŋ",
+  "tag": "超纲词",
+  "main": "观星",
+  "syn": "star-watching",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "Looking Up: How Awe Quiets the Self"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -51382,6 +53190,22 @@
    {
     "date": "2026-12-05",
     "title": "Later School Bells, Longer Sleep: The Case for Letting Teenagers Sleep In"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "subsidence",
+  "ipa": "səbˈsaɪdns",
+  "tag": "超纲词",
+  "main": "（地面）沉降；下陷",
+  "syn": "sinking",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Bog That Breathes Back"
    }
   ],
   "source": [
@@ -53022,6 +54846,38 @@
   ]
  },
  {
+  "word": "teacup",
+  "ipa": "ˈtiːkʌp",
+  "tag": "超纲词",
+  "main": "茶杯",
+  "syn": "cup",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Lesson Steeped in Tradition"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "teahouse",
+  "ipa": "ˈtiːhaʊs",
+  "tag": "超纲词",
+  "main": "茶馆；茶楼",
+  "syn": "tea shop",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Lesson Steeped in Tradition"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "team",
   "ipa": "tiːm",
   "tag": "",
@@ -53047,6 +54903,22 @@
    {
     "date": "2026-12-01",
     "title": "Workers Now Rank Flexibility Above Pay"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "teapot",
+  "ipa": "ˈtiːpɒt",
+  "tag": "超纲词",
+  "main": "茶壶",
+  "syn": "tea kettle",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Lesson Steeped in Tradition"
    }
   ],
   "source": [
@@ -53493,6 +55365,22 @@
   ]
  },
  {
+  "word": "terroir",
+  "ipa": "terˈwɑː",
+  "tag": "超纲词",
+  "main": "风土（土壤气候赋予的风味）",
+  "syn": "taste of place",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Lesson Steeped in Tradition"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "test",
   "ipa": "test",
   "tag": "六级高频",
@@ -53891,6 +55779,22 @@
   ]
  },
  {
+  "word": "thrift",
+  "ipa": "θrɪft",
+  "tag": "超纲词",
+  "main": "节俭；旧货店（thrift shop）",
+  "syn": "frugality",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Wardrobe Changes Hands"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "thrive",
   "ipa": "θraɪv",
   "tag": "六级高频",
@@ -54181,6 +56085,22 @@
   ]
  },
  {
+  "word": "toddler",
+  "ipa": "ˈtɒdlə",
+  "tag": "超纲词",
+  "main": "学步幼儿",
+  "syn": "young child",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "More Than Books: The Library as a Civic Room"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "tolerable",
   "ipa": "ˈtɒlərəbl",
   "tag": "",
@@ -54240,6 +56160,22 @@
    {
     "date": "2026-12-10",
     "title": "Why Is Chocolate Still So Expensive?"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "topsoil",
+  "ipa": "ˈtɒpsɔɪl",
+  "tag": "超纲词",
+  "main": "表土",
+  "syn": "surface soil",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Bog That Breathes Back"
    }
   ],
   "source": [
@@ -54789,6 +56725,22 @@
    {
     "date": "2026-12-04",
     "title": "A Thousand Hands Keep the Old Crafts Alive"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "tray",
+  "ipa": "treɪ",
+  "tag": "六级词汇",
+  "main": "托盘；茶盘",
+  "syn": "platter",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Lesson Steeped in Tradition"
    }
   ],
   "source": [
@@ -55404,6 +57356,22 @@
   "source": [
    "阅读精练",
    "B辑"
+  ]
+ },
+ {
+  "word": "tutorial",
+  "ipa": "tjuːˈtɔːriəl",
+  "tag": "六级词汇",
+  "main": "辅导课；教程",
+  "syn": "small-group lesson",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Hint Is Not an Answer"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -56829,6 +58797,22 @@
   ]
  },
  {
+  "word": "vastness",
+  "ipa": "ˈvɑːstnəs",
+  "tag": "超纲词",
+  "main": "浩瀚；广阔",
+  "syn": "immensity",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "Looking Up: How Awe Quiets the Self"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "vault",
   "ipa": "vɔːlt",
   "tag": "",
@@ -57082,6 +59066,22 @@
   ]
  },
  {
+  "word": "vigilance",
+  "ipa": "ˈvɪdʒɪləns",
+  "tag": "超纲词",
+  "main": "警觉；警惕",
+  "syn": "alertness",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "Looking Up: How Awe Quiets the Self"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "vigorous",
   "ipa": "ˈvɪgərəs",
   "tag": "",
@@ -57101,6 +59101,22 @@
   "source": [
    "阅读精练",
    "B辑"
+  ]
+ },
+ {
+  "word": "vintage",
+  "ipa": "ˈvɪntɪdʒ",
+  "tag": "超纲词",
+  "main": "复古的；经典旧款的；n. 年份",
+  "syn": "retro",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Wardrobe Changes Hands"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -57808,6 +59824,22 @@
   ]
  },
  {
+  "word": "warranty",
+  "ipa": "ˈwɒrənti",
+  "tag": "超纲词",
+  "main": "保修；保证",
+  "syn": "guarantee",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Wardrobe Changes Hands"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "waste",
   "ipa": "weɪst",
   "tag": "六级高频",
@@ -57865,6 +59897,22 @@
    {
     "date": "2026-12-11",
     "title": "When AI Writes the Essay, Who Gets the Degree?"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "waterlogged",
+  "ipa": "ˈwɔːtəlɒɡd",
+  "tag": "超纲词",
+  "main": "积水的；水浸的",
+  "syn": "saturated",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Bog That Breathes Back"
    }
   ],
   "source": [
@@ -58285,6 +60333,22 @@
   ]
  },
  {
+  "word": "wholesaler",
+  "ipa": "ˈhəʊlseɪlə",
+  "tag": "超纲词",
+  "main": "批发商",
+  "syn": "bulk seller",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "The Wardrobe Changes Hands"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "wide",
   "ipa": "waɪd",
   "tag": "",
@@ -58523,6 +60587,22 @@
   ]
  },
  {
+  "word": "withering",
+  "ipa": "ˈwɪðərɪŋ",
+  "tag": "超纲词",
+  "main": "萎凋（制茶工序）",
+  "syn": "wilting",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Lesson Steeped in Tradition"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "withhold",
   "ipa": "wɪðˈhəʊld",
   "tag": "",
@@ -58634,6 +60714,22 @@
   ]
  },
  {
+  "word": "woodland",
+  "ipa": "ˈwʊdlənd",
+  "tag": "六级词汇",
+  "main": "林地；树林",
+  "syn": "forest",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "Looking Up: How Awe Quiets the Self"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "workaholic",
   "ipa": "ˌwɜːkəˈhɒlɪk",
   "tag": "超纲词",
@@ -58726,6 +60822,22 @@
    {
     "date": "2026-12-02",
     "title": "The Four-Day Week: Less Time, Same Output?"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "worksheet",
+  "ipa": "ˈwɜːkʃiːt",
+  "tag": "超纲词",
+  "main": "练习纸；工作表",
+  "syn": "exercise sheet",
+  "from": [
+   {
+    "date": "2026-12-20",
+    "title": "A Hint Is Not an Answer"
    }
   ],
   "source": [

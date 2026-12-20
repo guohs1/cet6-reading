@@ -1,0 +1,1080 @@
+{
+ "date": "2026-12-20",
+ "n": 6,
+ "total_vocab": 132,
+ "pages": 11,
+ "pdf": "2026-12-20.pdf",
+ "trial": false,
+ "articles": [
+  {
+   "topic": "环境",
+   "title": "The Bog That Breathes Back",
+   "source": "Nature",
+   "sdate": "2025-12-18",
+   "en": [
+    "A bog looks like wasted land: dark water, a skin of moss, and plants that seem to grow in slow motion. Yet beneath that quiet surface lies one of the planet's most patient carbon stores. In a waterlogged bog, dead sphagnum and sedge do not fully rot. The anaerobic conditions slow decomposition so much that plant material accumulates layer upon layer, locking carbon away for centuries. Drain the bog for arable farming, however, and air rushes in. Microbial activity quickens, enzymes break the peat down, and oxidation turns a store into a source of emissions.",
+    "That reversal is now measurable. Researchers who tracked drained peatlands in Britain and Ireland found that raising the water level by just ten centimetres could cut the net warming impact by several tonnes of carbon dioxide per hectare each year. The reason is not mysterious. Wet peat cannot oxidise as fast, and mineralisation—the conversion of organic matter into gases and soluble nutrients—slows when oxygen is scarce. Even partial rewetting, short of restoring a full wetland, therefore buys time. Each ditch blocked and each sluice adjusted keeps more carbon in the ground.",
+    "Full restoration is not always possible where farms and villages already depend on drained land. This is where paludiculture enters: farming wet peat rather than fighting it. Reedbed crops, wet meadows and certain berries can grow with a high water table, giving landowners an income while the soil stays damp. Such systems also reduce subsidence, the slow sinking of drained peat as it dries and compacts, which otherwise forces farmers to dig ever deeper drains. A landscape that stops sinking is cheaper to defend against floods.",
+    "There are trade-offs. Rewetted ground can release methane, especially in the first years, and nutrients may leach into streams if topsoil has been heavily fertilised. Nor does every bog recover its former community of species; sphagnum returns slowly, and some sites have lost too much peat to rebuild quickly. Scientists therefore argue for sequencing: stop the deepest drainage first, raise water where the benefit is largest, and monitor gases rather than assuming that wet automatically means clean.",
+    "The larger lesson is about time. A forest can be planted in a season, but peat is built by centuries of incomplete decay. Protecting what remains is thus different from creating something new. When a bog breathes out after drainage, it exhales carbon gathered long before the farm, the road or the town existed. Keeping it wet is not nostalgia for a swamp. It is a way of leaving an old, slow machine switched on, doing quietly what expensive technology still struggles to imitate: sequestration without a factory."
+   ],
+   "trans": [
+    "沼泽看起来像是被浪费的土地：黑沉沉的水、一层苔藓，以及仿佛以慢动作生长的植物。然而，在这片安静的表面之下，藏着地球上最有耐心的碳储存库之一。在积水的沼泽中，死去的泥炭藓和莎草不会完全腐烂。缺氧条件使分解变得极慢，植物物质层层堆积，把碳封存数百年。然而，一旦排干沼泽用于耕作，空气便涌入。微生物活动加快，酶分解泥炭，氧化作用把储存库变成了排放源。",
+    "这种逆转如今可以测量。追踪英国和爱尔兰已排水泥炭地的研究人员发现，仅把水位抬高十厘米，每年每公顷就能减少数吨二氧化碳当量的净变暖影响。原因并不神秘。湿润的泥炭氧化速度较慢，而当氧气稀缺时，矿化作用——有机物转化为气体和可溶性养分的过程——也会放缓。因此，即使是未完全恢复湿地的部分复湿，也能争取时间。每堵住一条沟渠、每调节一座水闸，都能让更多碳留在地下。",
+    "在农场和村庄已经依赖已排水土地的地方，完全恢复并不总是可能。这正是湿地农业登场之处：耕作湿润的泥炭，而不是与之对抗。芦苇床作物、湿草甸和某些浆果可以在高水位下生长，让土地所有者在土壤保持潮湿的同时获得收入。这类系统还能减少地面沉降——已排水泥炭在干燥和压实过程中缓慢下沉，否则农民不得不挖越来越深的排水沟。不再下沉的景观，防洪成本也更低。",
+    "其中也有权衡。复湿的土地可能释放甲烷，尤其是在最初几年；如果表土曾大量施肥，养分还可能淋溶进溪流。也不是每片沼泽都能恢复昔日的物种群落；泥炭藓回归缓慢，有些地点已流失太多泥炭，难以迅速重建。因此科学家主张分步推进：先停止最深的排水，在收益最大的地方抬高水位，并监测气体，而不是假设湿润就自动意味着清洁。",
+    "更大的启示关乎时间。森林可以在一个季节里种下，但泥炭是由数百年不完全的腐烂建成的。因此，保护现存之物不同于创造新物。当沼泽在排水后呼气时，它呼出的是农场、道路或城镇存在之前很久就聚集起来的碳。保持它湿润，不是对沼泽的怀旧。这是让一台古老而缓慢的机器继续运转，安静地做昂贵技术仍难以模仿的事：无需工厂的碳封存。"
+   ],
+   "vocab": [
+    {
+     "word": "paludiculture",
+     "ipa": "ˌpæljuːdɪˈkʌltʃə",
+     "tag": "超纲词",
+     "main": "湿地农业（在湿润泥炭地上耕作）",
+     "syn": "wetland farming"
+    },
+    {
+     "word": "sphagnum",
+     "ipa": "ˈsfæɡnəm",
+     "tag": "超纲词",
+     "main": "泥炭藓",
+     "syn": "peat moss"
+    },
+    {
+     "word": "mineralisation",
+     "ipa": "ˌmɪnərəlɪˈzeɪʃn",
+     "tag": "超纲词",
+     "main": "矿化作用（有机物转化为无机物）",
+     "syn": "mineralization"
+    },
+    {
+     "word": "anaerobic",
+     "ipa": "ˌæneəˈrəʊbɪk",
+     "tag": "超纲词",
+     "main": "缺氧的；厌氧的",
+     "syn": "oxygen-free"
+    },
+    {
+     "word": "sequestration",
+     "ipa": "ˌsiːkwəˈstreɪʃn",
+     "tag": "超纲词",
+     "main": "（碳）封存；隔绝",
+     "syn": "carbon storage"
+    },
+    {
+     "word": "rewetting",
+     "ipa": "ˌriːˈwetɪŋ",
+     "tag": "超纲词",
+     "main": "复湿（重新抬高水位）",
+     "syn": "re-wetting"
+    },
+    {
+     "word": "waterlogged",
+     "ipa": "ˈwɔːtəlɒɡd",
+     "tag": "超纲词",
+     "main": "积水的；水浸的",
+     "syn": "saturated"
+    },
+    {
+     "word": "decomposition",
+     "ipa": "ˌdiːkɒmpəˈzɪʃn",
+     "tag": "超纲词",
+     "main": "分解；腐烂",
+     "syn": "decay"
+    },
+    {
+     "word": "oxidation",
+     "ipa": "ˌɒksɪˈdeɪʃn",
+     "tag": "超纲词",
+     "main": "氧化作用",
+     "syn": "oxidisation"
+    },
+    {
+     "word": "subsidence",
+     "ipa": "səbˈsaɪdns",
+     "tag": "超纲词",
+     "main": "（地面）沉降；下陷",
+     "syn": "sinking"
+    },
+    {
+     "word": "microbial",
+     "ipa": "maɪˈkrəʊbiəl",
+     "tag": "超纲词",
+     "main": "微生物的",
+     "syn": "bacterial"
+    },
+    {
+     "word": "enzyme",
+     "ipa": "ˈenzaɪm",
+     "tag": "超纲词",
+     "main": "酶",
+     "syn": "catalyst"
+    },
+    {
+     "word": "oxidise",
+     "ipa": "ˈɒksɪdaɪz",
+     "tag": "超纲词",
+     "main": "（使）氧化",
+     "syn": "oxidize"
+    },
+    {
+     "word": "bog",
+     "ipa": "bɒɡ",
+     "tag": "超纲词",
+     "main": "沼泽；泥炭地；v. 使陷入困境",
+     "syn": "mire"
+    },
+    {
+     "word": "moss",
+     "ipa": "mɒs",
+     "tag": "超纲词",
+     "main": "苔藓",
+     "syn": "lichen-like plant"
+    },
+    {
+     "word": "sedge",
+     "ipa": "sedʒ",
+     "tag": "超纲词",
+     "main": "莎草（湿地草本植物）",
+     "syn": "marsh grass"
+    },
+    {
+     "word": "reedbed",
+     "ipa": "ˈriːdbed",
+     "tag": "超纲词",
+     "main": "芦苇床；芦苇丛",
+     "syn": "reed marsh"
+    },
+    {
+     "word": "ditch",
+     "ipa": "dɪtʃ",
+     "tag": "超纲词",
+     "main": "沟渠；v. 抛弃；摆脱",
+     "syn": "trench"
+    },
+    {
+     "word": "sluice",
+     "ipa": "sluːs",
+     "tag": "超纲词",
+     "main": "水闸；泄水道",
+     "syn": "floodgate"
+    },
+    {
+     "word": "topsoil",
+     "ipa": "ˈtɒpsɔɪl",
+     "tag": "超纲词",
+     "main": "表土",
+     "syn": "surface soil"
+    },
+    {
+     "word": "leach",
+     "ipa": "liːtʃ",
+     "tag": "超纲词",
+     "main": "淋溶；渗漏流失",
+     "syn": "seep out"
+    },
+    {
+     "word": "arable",
+     "ipa": "ˈærəbl",
+     "tag": "六级词汇",
+     "main": "可耕作的；耕地",
+     "syn": "cultivable"
+    }
+   ],
+   "wc": 439
+  },
+  {
+   "topic": "社会文化",
+   "title": "More Than Books: The Library as a Civic Room",
+   "source": "BBC News",
+   "sdate": "2025-07-10",
+   "en": [
+    "On a rainy weekday, a public library fills with people who have not come primarily to borrow. A toddler sings at a story session while a pensioner reads the newspaper beside a student revising for an exam. A newcomer asks how to print a form; someone else reserves a computer to apply for work. The footfall is easy to count. What is harder to capture in a spreadsheet is the library's role as a civic room: warm, free, and open to people who are not expected to buy anything.",
+    "That role matters most where money is scarce. In deprived neighbourhoods, closures and shorter opening hours remove more than shelves. They take away a refuge for teenagers after school, a place where older residents can ask for help without embarrassment, and one of the few indoor spaces where different generations still mix. Council cutbacks are often justified by falling loans, yet loans are a poor proxy for use. Printing, Wi-Fi, study desks, advice sessions and children's activities may keep a branch busy even when borrowing declines.",
+    "Supporters therefore argue for measuring cohesion and inclusion, not only transactions. A library that hosts language classes, health checks or homework clubs becomes part of the local infrastructure, like a bus route or a park. Its catalogue still matters, but so does the volunteer who shows a first-time visitor how to make a reservation, or the librarian who notices that a regular has not appeared for a week. These small acts build trust in a way that a purely digital service rarely does.",
+    "Sceptics reply that sentiment cannot pay heating bills. Buildings need repairs, staff need wages, and councils must choose between competing needs. Some libraries have responded by sharing space with cafés, advice centres or council services, so that one roof supports several functions. Others lend tools, seeds or musical instruments alongside books. The risk is that a library becomes so many things that its core—quiet reading and free access to knowledge—gets squeezed. Inclusion should widen the doorway, not remove the room behind it.",
+    "The strongest case for libraries is not nostalgia. It is that a town needs places where people can be together without a ticket, a membership or a reason that must be explained. A bookshop can sell stories and a café can sell warmth, but neither is obliged to welcome everyone. When a library closes, the loss is recorded as a saving. The cost appears elsewhere: in isolation, in missed forms, in children with nowhere quiet to read. Counting only books misses the point of the building."
+   ],
+   "trans": [
+    "在一个下雨的工作日，公共图书馆里挤满了并非主要来借书的人。一个幼儿在故事会上唱歌，一位退休老人在备考学生旁边读报。一位新来者询问如何打印表格；另一个人预订电脑找工作。人流量很容易统计。难以装进电子表格的，是图书馆作为公民公共空间的角色：温暖、免费，并向不被期待购买任何东西的人开放。",
+    "这种角色在资金匮乏的地方最重要。在贫困社区，关闭和缩短开放时间带走的不只是书架。它们带走了青少年放学后的避风港、老年居民可以不尴尬地求助的地方，以及不同世代仍能相处的少数室内空间之一。市政削减常以借阅量下降为理由，但借阅量是使用情况的拙劣代理指标。即使借书减少，打印、无线网络、自习桌、咨询活动和儿童活动也可能让一个分馆保持忙碌。",
+    "因此，支持者主张衡量凝聚力和包容性，而不只是交易量。一家举办语言课、健康检查或作业俱乐部的图书馆，成为地方基础设施的一部分，就像公交线路或公园。它的目录仍然重要，但向初次访客展示如何预约的志愿者，或注意到常客一周没出现的图书管理员，也同样重要。这些小小的举动以纯数字服务很少能做到的方式建立信任。",
+    "怀疑者回应说，情怀付不了取暖费。建筑需要维修，员工需要工资，市政必须在相互竞争的需求之间选择。一些图书馆通过与咖啡馆、咨询中心或市政服务共享空间来应对，使一个屋顶支撑多种功能。另一些则在图书之外出借工具、种子或乐器。风险在于，图书馆变成太多东西，以至于其核心——安静阅读和免费获取知识——被挤压。包容应该拓宽门口，而不是拆掉门后的房间。",
+    "支持图书馆的最有力理由不是怀旧。而是一个城镇需要人们可以聚在一起的地方，无需门票、会员资格，也无需解释理由。书店可以卖故事，咖啡馆可以卖温暖，但两者都没有义务欢迎所有人。当一家图书馆关闭时，损失被记为节省。成本出现在别处：在孤立中、在错过的表格里、在无处安静读书的孩子身上。只数书，就会错过这栋建筑的意义。"
+   ],
+   "vocab": [
+    {
+     "word": "footfall",
+     "ipa": "ˈfʊtfɔːl",
+     "tag": "超纲词",
+     "main": "人流量；客流量",
+     "syn": "visitor numbers"
+    },
+    {
+     "word": "cohesion",
+     "ipa": "kəʊˈhiːʒn",
+     "tag": "六级词汇",
+     "main": "凝聚力；团结",
+     "syn": "unity"
+    },
+    {
+     "word": "deprived",
+     "ipa": "dɪˈpraɪvd",
+     "tag": "六级词汇",
+     "main": "贫困的；被剥夺的",
+     "syn": "disadvantaged"
+    },
+    {
+     "word": "closure",
+     "ipa": "ˈkləʊʒə",
+     "tag": "六级词汇",
+     "main": "关闭；停业；n. 结束",
+     "syn": "shutdown"
+    },
+    {
+     "word": "inclusion",
+     "ipa": "ɪnˈkluːʒn",
+     "tag": "六级词汇",
+     "main": "包容；纳入",
+     "syn": "inclusiveness"
+    },
+    {
+     "word": "council",
+     "ipa": "ˈkaʊnsl",
+     "tag": "六级词汇",
+     "main": "市政委员会；理事会",
+     "syn": "local authority"
+    },
+    {
+     "word": "refuge",
+     "ipa": "ˈrefjuːdʒ",
+     "tag": "六级词汇",
+     "main": "避难所；庇护",
+     "syn": "shelter"
+    },
+    {
+     "word": "civic",
+     "ipa": "ˈsɪvɪk",
+     "tag": "六级词汇",
+     "main": "公民的；市政的",
+     "syn": "public"
+    },
+    {
+     "word": "cutback",
+     "ipa": "ˈkʌtbæk",
+     "tag": "超纲词",
+     "main": "削减；缩减",
+     "syn": "reduction"
+    },
+    {
+     "word": "pensioner",
+     "ipa": "ˈpenʃənə",
+     "tag": "超纲词",
+     "main": "领取养老金者；退休老人",
+     "syn": "retiree"
+    },
+    {
+     "word": "toddler",
+     "ipa": "ˈtɒdlə",
+     "tag": "超纲词",
+     "main": "学步幼儿",
+     "syn": "young child"
+    },
+    {
+     "word": "reservation",
+     "ipa": "ˌrezəˈveɪʃn",
+     "tag": "六级词汇",
+     "main": "预订；预约；n. 保留意见",
+     "syn": "booking"
+    },
+    {
+     "word": "printing",
+     "ipa": "ˈprɪntɪŋ",
+     "tag": "六级词汇",
+     "main": "打印；印刷",
+     "syn": "printout"
+    },
+    {
+     "word": "spreadsheet",
+     "ipa": "ˈspredʃiːt",
+     "tag": "超纲词",
+     "main": "电子表格",
+     "syn": "worksheet"
+    },
+    {
+     "word": "embarrassment",
+     "ipa": "ɪmˈbærəsmənt",
+     "tag": "六级词汇",
+     "main": "尴尬；难堪",
+     "syn": "awkwardness"
+    },
+    {
+     "word": "membership",
+     "ipa": "ˈmembəʃɪp",
+     "tag": "六级词汇",
+     "main": "会员资格；成员身份",
+     "syn": "belonging"
+    },
+    {
+     "word": "bookshop",
+     "ipa": "ˈbʊkʃɒp",
+     "tag": "超纲词",
+     "main": "书店",
+     "syn": "bookstore"
+    },
+    {
+     "word": "doorway",
+     "ipa": "ˈdɔːweɪ",
+     "tag": "超纲词",
+     "main": "门口；门道",
+     "syn": "entrance"
+    },
+    {
+     "word": "obliged",
+     "ipa": "əˈblaɪdʒd",
+     "tag": "六级词汇",
+     "main": "有义务的；被迫的",
+     "syn": "required"
+    },
+    {
+     "word": "heating",
+     "ipa": "ˈhiːtɪŋ",
+     "tag": "六级词汇",
+     "main": "供暖；取暖",
+     "syn": "warming"
+    },
+    {
+     "word": "sentiment",
+     "ipa": "ˈsentɪmənt",
+     "tag": "六级词汇",
+     "main": "情怀；情感；看法",
+     "syn": "feeling"
+    },
+    {
+     "word": "competing",
+     "ipa": "kəmˈpiːtɪŋ",
+     "tag": "六级词汇",
+     "main": "相互竞争的；相冲突的",
+     "syn": "rival"
+    }
+   ],
+   "wc": 429
+  },
+  {
+   "topic": "教育",
+   "title": "A Hint Is Not an Answer",
+   "source": "Nature",
+   "sdate": "2026-12-06",
+   "en": [
+    "When a student is stuck, the quickest kindness can be the least useful. Give the full solution and the worksheet is finished, but the thinking may not have happened. Give nothing, and frustration replaces learning. Between those extremes lies the craft of feedback: a hint that pinpoints the misconception, a question that nudges the next step, or an exemplar shown only after the student has tried. The difference is granularity—how much help, of what kind, and at exactly which moment.",
+    "New classroom tools have made that choice more urgent. Automated systems can do the marking of open-ended answers in seconds and produce fluent comments, but fluency is not the same as usefulness. In studies of programming and mathematics feedback, detailed explanations sometimes raised immediate scores while leaving transfer—the ability to solve a new problem alone—unchanged. A rubric helps here: it forces feedback to name what was right, what was missing, and what to do next, rather than merely praising effort or repeating the correct answer in friendlier words.",
+    "Good scaffolding is temporary by design. In a tutorial, a teacher might first model debugging a piece of code, then ask students to find a similar error themselves, then withdraw support altogether. The same pattern works in writing: a seminar discusses one strong paragraph, students revise their own drafts, and grading rewards the revision rather than the first attempt. Self-regulation grows when learners can judge their work against clear criteria instead of waiting for a verdict from above.",
+    "Cognitive load explains why more feedback is not always better. A page covered in corrections can overwhelm working memory, especially for beginners. Three precise comments that a student can act on today beat thirty accurate ones that blur into noise. Timing matters too. Feedback during a task can prevent a misconception from hardening; feedback after a task can support reflection. Either way, the learner needs a chance to iterate. A comment that cannot be used is only a label.",
+    "The aim, then, is not to make help scarce. It is to make help instructive. A hint preserves the productive struggle that builds memory; an answer removes it. Teachers have always known this in conversation, adjusting their words to a puzzled face. The challenge now is to build that judgement into systems that respond at scale, without letting speed decide what learning is. The best feedback leaves the student more capable when the helper—human or machine—has gone quiet."
+   ],
+   "trans": [
+    "当学生卡住时，最快的善意可能最没用。给出完整解法，练习纸完成了，但思考可能并未发生。什么都不给，挫败就会取代学习。在这两个极端之间，是反馈的技艺：一个指出误解的提示、一个推动下一步的问题，或一个在学生尝试之后才展示的范例。区别在于粒度——给多少帮助、给什么类型的帮助、以及在确切的哪个时刻给。",
+    "新的课堂工具使这一选择更加紧迫。自动化系统可以在几秒内批改开放式答案并产生流畅的评语，但流畅不等于有用。在编程和数学反馈的研究中，详细的解释有时提高了即时分数，却没有改变迁移能力——独立解决新问题的能力。评分量规在这里有帮助：它迫使反馈指出什么是对的、缺了什么、下一步做什么，而不是仅仅表扬努力，或用更友好的话重复正确答案。",
+    "好的脚手架式支持在设计上是暂时的。在辅导课上，老师可能先示范如何调试一段代码，然后让学生自己找出类似错误，再完全撤除支持。同样的模式适用于写作：研讨课讨论一个优秀段落，学生修改自己的草稿，评分奖励修改而非第一次尝试。当学习者能根据明确标准判断自己的作品，而不是等待上方的裁决时，自我调节能力就会增长。",
+    "认知负荷解释了为什么更多反馈并不总是更好。一页布满订正的内容可能压垮工作记忆，对初学者尤其如此。三个学生今天就能付诸行动的精确评论，胜过三十个准确却模糊成噪声的评论。时机也很重要。任务中的反馈可以防止误解固化；任务后的反馈可以支持反思。无论哪种，学习者都需要迭代的机会。一个无法被使用的评论只是一个标签。",
+    "因此，目标不是让帮助变得稀缺，而是让帮助具有教学性。提示保留了构建记忆的生产性挣扎；答案则将其移除。教师在对话中一直懂得这一点，会根据困惑的表情调整言辞。现在的挑战是把这种判断力建入大规模响应的系统，同时不让速度决定什么是学习。最好的反馈，能让学生在帮助者——无论是人还是机器——安静下来之后，变得更有能力。"
+   ],
+   "vocab": [
+    {
+     "word": "granularity",
+     "ipa": "ˌɡrænjəˈlærəti",
+     "tag": "超纲词",
+     "main": "粒度（细致程度）",
+     "syn": "level of detail"
+    },
+    {
+     "word": "scaffolding",
+     "ipa": "ˈskæfəldɪŋ",
+     "tag": "超纲词",
+     "main": "脚手架式支持；支架教学",
+     "syn": "temporary support"
+    },
+    {
+     "word": "misconception",
+     "ipa": "ˌmɪskənˈsepʃn",
+     "tag": "超纲词",
+     "main": "误解；错误观念",
+     "syn": "false belief"
+    },
+    {
+     "word": "rubric",
+     "ipa": "ˈruːbrɪk",
+     "tag": "超纲词",
+     "main": "评分量规；评价标准",
+     "syn": "scoring guide"
+    },
+    {
+     "word": "self-regulation",
+     "ipa": "ˌself ˌreɡjəˈleɪʃn",
+     "tag": "超纲词",
+     "main": "自我调节（学习）",
+     "syn": "self-control"
+    },
+    {
+     "word": "debugging",
+     "ipa": "ˌdiːˈbʌɡɪŋ",
+     "tag": "超纲词",
+     "main": "调试（程序）；排错",
+     "syn": "troubleshooting"
+    },
+    {
+     "word": "exemplar",
+     "ipa": "ɪɡˈzemplɑː",
+     "tag": "超纲词",
+     "main": "范例；典范",
+     "syn": "model example"
+    },
+    {
+     "word": "cognitive",
+     "ipa": "ˈkɒɡnətɪv",
+     "tag": "六级词汇",
+     "main": "认知的",
+     "syn": "mental"
+    },
+    {
+     "word": "pinpoint",
+     "ipa": "ˈpɪnpɔɪnt",
+     "tag": "超纲词",
+     "main": "准确指出；定位",
+     "syn": "identify precisely"
+    },
+    {
+     "word": "nudge",
+     "ipa": "nʌdʒ",
+     "tag": "超纲词",
+     "main": "轻推；推动；n. 轻推",
+     "syn": "prompt gently"
+    },
+    {
+     "word": "hint",
+     "ipa": "hɪnt",
+     "tag": "六级词汇",
+     "main": "提示；暗示；v. 暗示",
+     "syn": "clue"
+    },
+    {
+     "word": "worksheet",
+     "ipa": "ˈwɜːkʃiːt",
+     "tag": "超纲词",
+     "main": "练习纸；工作表",
+     "syn": "exercise sheet"
+    },
+    {
+     "word": "tutorial",
+     "ipa": "tjuːˈtɔːriəl",
+     "tag": "六级词汇",
+     "main": "辅导课；教程",
+     "syn": "small-group lesson"
+    },
+    {
+     "word": "seminar",
+     "ipa": "ˈsemɪnɑː",
+     "tag": "六级词汇",
+     "main": "研讨课；研讨会",
+     "syn": "discussion class"
+    },
+    {
+     "word": "grading",
+     "ipa": "ˈɡreɪdɪŋ",
+     "tag": "超纲词",
+     "main": "评分；分级",
+     "syn": "marking"
+    },
+    {
+     "word": "marking",
+     "ipa": "ˈmɑːkɪŋ",
+     "tag": "超纲词",
+     "main": "批改；评分",
+     "syn": "grading"
+    },
+    {
+     "word": "iterate",
+     "ipa": "ˈɪtəreɪt",
+     "tag": "超纲词",
+     "main": "迭代；反复改进",
+     "syn": "repeat and refine"
+    },
+    {
+     "word": "puzzled",
+     "ipa": "ˈpʌzld",
+     "tag": "六级词汇",
+     "main": "困惑的",
+     "syn": "confused"
+    },
+    {
+     "word": "reflection",
+     "ipa": "rɪˈflekʃn",
+     "tag": "六级词汇",
+     "main": "反思；反射；倒影",
+     "syn": "contemplation"
+    },
+    {
+     "word": "blur",
+     "ipa": "blɜː",
+     "tag": "六级词汇",
+     "main": "变得模糊；n. 模糊不清的事物",
+     "syn": "become unclear"
+    },
+    {
+     "word": "correction",
+     "ipa": "kəˈrekʃn",
+     "tag": "六级词汇",
+     "main": "订正；纠正",
+     "syn": "amendment"
+    },
+    {
+     "word": "noise",
+     "ipa": "nɔɪz",
+     "tag": "六级词汇",
+     "main": "噪声；杂音",
+     "syn": "distraction"
+    }
+   ],
+   "wc": 408
+  },
+  {
+   "topic": "心理健康",
+   "title": "Looking Up: How Awe Quiets the Self",
+   "source": "BBC",
+   "sdate": "2025-06-01",
+   "en": [
+    "On a clear night away from city lights, the sky does something that a screen rarely manages: it makes the viewer feel small without making them feel worthless. Psychologists call that feeling awe—a response to vastness that does not fit neatly into our usual frame of reference. Stargazing is one route to it, but so are a towering woodland canopy, a wide shoreline at dawn, or music that seems larger than the room containing it. The common thread is fascination: attention is pulled outward, away from rumination.",
+    "That outward pull may be why awe is linked to wellbeing. In a 2025 survey of 491 adults, experience of nature was associated with wellbeing mainly through awe and gratitude; simply being outdoors mattered less than being moved by it. The mediator, in other words, was not the meadow itself but the pause inside it. Earlier studies of older adults who took weekly awe walks found more joy and compassion and less daily distress, even though standard measures of anxiety and depression did not change. Awe is not a treatment. It is a shift in perspective.",
+    "The body seems to register the shift. Slow breathing, a steadier pulse and the parasympathetic 'rest and digest' response are the opposite of the fight-or-flight state that keeps heartbeat and vigilance high. Mindfulness practices aim at a similar quieting, but awe adds something mindfulness alone may not: a sense of belonging to a larger whole. Under a constellation, personal worries do not vanish. They are resized. The self becomes one point in a pattern rather than the centre of every pattern.",
+    "None of this requires a mountain. A skyline at twilight, moonlight on a river, or binoculars turned toward a familiar constellation from a rooftop can be enough, provided the looking is deliberate. Researchers suggest brief practices: notice three things that feel vast, name what they make you grateful for, and let the horizon hold your attention a little longer than the phone would. The breeze, the shoreline, the woodland edge—ordinary places become effective when perception slows down.",
+    "There are limits. Awe mixed with fear, as in a storm or a dangerous height, can raise distress rather than relieve it. Access to dark skies and green space is also unequal; telling an exhausted shift worker to find wonder can sound like another demand. Still, the research points to a modest, usable idea. Mental health is not only about reducing symptoms. It is also about restoring proportion—the feeling that one's life is small, connected, and for that reason, bearable."
+   ],
+   "trans": [
+    "在远离城市灯光的晴朗夜晚，天空做了一件屏幕很少能做到的事：它让观看者感到渺小，却不让他们感到无价值。心理学家称这种感觉为敬畏——对无法整齐装入我们通常参照框架的浩瀚的回应。观星是通往它的一条路径，高耸的林地树冠、黎明时宽阔的海岸线，或似乎比容纳它的房间更大的音乐，也是如此。共同线索是着迷：注意力被向外拉，远离反复思虑。",
+    "这种向外的拉力可能是敬畏与幸福感相关的原因。在一项 2025 年对 491 名成年人的调查中，自然体验主要通过敬畏和感恩与幸福感相关；仅仅身处户外，不如被它打动重要。换句话说，中介因素不是草甸本身，而是身处其中的停顿。早期对每周进行敬畏散步的老年人的研究发现，他们有更多喜悦和同情、更少日常痛苦，尽管焦虑和抑郁的标准测量没有变化。敬畏不是治疗。它是视角的转变。",
+    "身体似乎能记录这种转变。缓慢的呼吸、更平稳的脉搏和副交感神经的“休息与消化”反应，与让心跳和警觉保持高位的战或逃状态相反。正念练习旨在类似的安静，但敬畏增加了正念本身可能没有的东西：归属于更大整体的感觉。在星座之下，个人忧虑不会消失。它们被重新调整大小。自我成为图案中的一个点，而不是每个图案的中心。",
+    "这一切都不需要一座山。黄昏时的天际线、河面上的月光，或从屋顶用双筒望远镜望向熟悉的星座，都可能足够，前提是观看是有意的。研究人员建议简短的练习：注意三件感觉浩瀚的事物，说出它们让你感恩什么，并让地平线比手机更久地 保持 你的注意力。微风、海岸线、林地边缘——当感知慢下来时，普通地方变得有效。",
+    "其中也有限制。与恐惧混合的敬畏，如在暴风雨或危险高度中，可能增加痛苦而非缓解痛苦。接触黑暗天空和绿地也不平等；告诉一位疲惫的轮班工人去寻找奇迹，听起来可能像又一个要求。尽管如此，研究指向一个适度而可用的想法。心理健康不仅关乎减少症状，也关乎恢复比例感——感到自己的生命渺小、相连，并因此可以承受。"
+   ],
+   "vocab": [
+    {
+     "word": "parasympathetic",
+     "ipa": "ˌpærəˌsɪmpəˈθetɪk",
+     "tag": "超纲词",
+     "main": "副交感神经的",
+     "syn": "rest-and-digest"
+    },
+    {
+     "word": "vastness",
+     "ipa": "ˈvɑːstnəs",
+     "tag": "超纲词",
+     "main": "浩瀚；广阔",
+     "syn": "immensity"
+    },
+    {
+     "word": "stargazing",
+     "ipa": "ˈstɑːɡeɪzɪŋ",
+     "tag": "超纲词",
+     "main": "观星",
+     "syn": "star-watching"
+    },
+    {
+     "word": "constellation",
+     "ipa": "ˌkɒnstəˈleɪʃn",
+     "tag": "超纲词",
+     "main": "星座；星群",
+     "syn": "star pattern"
+    },
+    {
+     "word": "mediator",
+     "ipa": "ˈmiːdieɪtə",
+     "tag": "超纲词",
+     "main": "中介因素；调解者",
+     "syn": "go-between"
+    },
+    {
+     "word": "gratitude",
+     "ipa": "ˈɡrætɪtjuːd",
+     "tag": "六级词汇",
+     "main": "感恩；感谢",
+     "syn": "thankfulness"
+    },
+    {
+     "word": "compassion",
+     "ipa": "kəmˈpæʃn",
+     "tag": "六级词汇",
+     "main": "同情；怜悯",
+     "syn": "sympathy"
+    },
+    {
+     "word": "mindfulness",
+     "ipa": "ˈmaɪndflnəs",
+     "tag": "超纲词",
+     "main": "正念；专注当下",
+     "syn": "awareness"
+    },
+    {
+     "word": "fascination",
+     "ipa": "ˌfæsɪˈneɪʃn",
+     "tag": "六级词汇",
+     "main": "着迷；魅力",
+     "syn": "captivation"
+    },
+    {
+     "word": "horizon",
+     "ipa": "həˈraɪzn",
+     "tag": "六级词汇",
+     "main": "地平线；视野",
+     "syn": "skyline"
+    },
+    {
+     "word": "binoculars",
+     "ipa": "bɪˈnɒkjələz",
+     "tag": "超纲词",
+     "main": "双筒望远镜",
+     "syn": "field glasses"
+    },
+    {
+     "word": "moonlight",
+     "ipa": "ˈmuːnlaɪt",
+     "tag": "超纲词",
+     "main": "月光",
+     "syn": "lunar light"
+    },
+    {
+     "word": "skyline",
+     "ipa": "ˈskaɪlaɪn",
+     "tag": "超纲词",
+     "main": "天际线；轮廓线",
+     "syn": "horizon"
+    },
+    {
+     "word": "meadow",
+     "ipa": "ˈmedəʊ",
+     "tag": "六级词汇",
+     "main": "草甸；牧场",
+     "syn": "grassland"
+    },
+    {
+     "word": "shoreline",
+     "ipa": "ˈʃɔːlaɪn",
+     "tag": "超纲词",
+     "main": "海岸线；湖岸线",
+     "syn": "coastline"
+    },
+    {
+     "word": "woodland",
+     "ipa": "ˈwʊdlənd",
+     "tag": "六级词汇",
+     "main": "林地；树林",
+     "syn": "forest"
+    },
+    {
+     "word": "breeze",
+     "ipa": "briːz",
+     "tag": "六级词汇",
+     "main": "微风",
+     "syn": "light wind"
+    },
+    {
+     "word": "breathing",
+     "ipa": "ˈbriːðɪŋ",
+     "tag": "六级词汇",
+     "main": "呼吸",
+     "syn": "respiration"
+    },
+    {
+     "word": "pulse",
+     "ipa": "pʌls",
+     "tag": "六级词汇",
+     "main": "脉搏；脉冲",
+     "syn": "heartbeat"
+    },
+    {
+     "word": "heartbeat",
+     "ipa": "ˈhɑːtbiːt",
+     "tag": "超纲词",
+     "main": "心跳",
+     "syn": "pulse"
+    },
+    {
+     "word": "vigilance",
+     "ipa": "ˈvɪdʒɪləns",
+     "tag": "超纲词",
+     "main": "警觉；警惕",
+     "syn": "alertness"
+    },
+    {
+     "word": "bearable",
+     "ipa": "ˈbeərəbl",
+     "tag": "六级词汇",
+     "main": "可承受的",
+     "syn": "tolerable"
+    }
+   ],
+   "wc": 423
+  },
+  {
+   "topic": "经济",
+   "title": "The Wardrobe Changes Hands",
+   "source": "BBC News",
+   "sdate": "2025-03-18",
+   "en": [
+    "A coat bought for one winter, worn twice and then forgotten used to be a private embarrassment. Now it is inventory. Secondhand clothing has moved from the charity-shop rail to the centre of fashion economics, with resale growing several times faster than the market for new clothes in some countries. The thrift shop has not disappeared, but it has been joined by apps that turn every wardrobe into a small shopfront, complete with photographs, ratings and a haggle button.",
+    "The economics are straightforward. A garment loses value the moment it leaves the store—depreciation is steepest for items worn once—yet its usefulness may barely have changed. Platforms profit by narrowing the gap between what a seller will accept and what a buyer will pay, taking commission on each listing. Consignment stores add authentication for vintage and luxury pieces, checking stitching, labels and serial numbers so that a counterfeit bag does not poison trust in the whole market. Where authentication works, prices rise; where it fails, refunds and disputes follow.",
+    "Brands have noticed. Some now run their own pre-owned channels, offering a discount on a new purchase when customers trade in an old one. The move looks green, and sometimes is: extending a garment's life usually beats recycling it. But it also keeps the customer inside the brand's ecosystem and gathers data on what people actually wear. A wholesaler or distributor once stood between factory and shop; now the brand can stand between one owner and the next, collecting a markup twice on the same coat.",
+    "Critics warn that easy resale can license more buying. If shoppers assume they can sell a dress later, they may purchase more new dresses today, and the environmental saving evaporates. Donation, too, has become complicated: charity shops receive more low-quality clothing than they can sell, and unsold items may be shipped abroad or landfilled. A warranty or repair service, by contrast, keeps value in use rather than in circulation. The most sustainable garment is still the one already owned and worn often.",
+    "Even so, the shift in status is real. Vintage once meant dusty; now it can mean scarce, well made and cleverly bought. Young shoppers who would never describe themselves as thrifty happily hunt for a secondhand jacket with a story. The wardrobe is becoming less a warehouse of private purchases and more a circulating library of clothes. Whether that library reduces the total number of garments made depends on what happens next: fewer new purchases, or simply faster turnover with a cleaner conscience."
+   ],
+   "trans": [
+    "一件为一个冬天买下、穿了两次就被遗忘的外套，曾经是私人的尴尬。现在它成了库存。二手服装已从慈善商店的货架走向时尚经济的中心，在一些国家，转售增长速度是新衣服市场的数倍。旧货店并未消失，但它多了应用程序的陪伴，这些应用把每个衣柜变成小店面，配有照片、评分和讨价还价按钮。",
+    "其经济学原理很直截了当。一件衣服离开商店的那一刻就贬值——只穿一次的物品贬值最陡——但它的实用性可能几乎没有改变。平台通过缩小卖家愿意接受的价格与买家愿意支付的价格之间的差距获利，对每个上架商品收取佣金。寄售商店为复古和奢侈品增加鉴定，检查缝线、标签和序列号，以免假包毒害整个市场的信任。鉴定有效的地方，价格上涨；鉴定失败的地方，退款和纠纷随之而来。",
+    "品牌已经注意到这一点。一些品牌现在经营自己的二手渠道，当顾客以旧换新时提供新购折扣。这一举措看起来环保，有时确实如此：延长一件衣服的寿命通常胜过回收它。但它也把顾客留在品牌的生态系统内，并收集人们实际穿什么的数据。批发商或经销商曾经站在工厂和商店之间；现在品牌可以站在一个主人和下一个主人之间，在同一件外套上两次收取加价。",
+    "批评者警告说，容易的转售可能纵容更多购买。如果购物者假设以后能卖掉一条裙子，他们今天可能买更多新裙子，环境节省随之蒸发。捐赠也变得复杂：慈善商店收到的低质量衣服超过其能卖出的数量，未售出的物品可能被运往国外或填埋。相比之下，保修或维修服务让价值保留在使用中，而不是流通中。最可持续的衣服，仍然是已经拥有并经常穿的那件。",
+    "即便如此，地位的转变是真实的。复古曾经意味着积灰；现在它可以意味着稀缺、做工精良和买得聪明。永远不会自称节俭的年轻购物者，乐意寻找一件有故事的二手夹克。衣柜正变得不那么像私人购买的仓库，而更像衣服的流通图书馆。这个图书馆是否减少制作的衣服总数，取决于接下来发生什么：更少的新购买，还是仅仅以更干净的良心更快地周转。"
+   ],
+   "vocab": [
+    {
+     "word": "depreciation",
+     "ipa": "dɪˌpriːʃiˈeɪʃn",
+     "tag": "超纲词",
+     "main": "贬值；折旧",
+     "syn": "loss of value"
+    },
+    {
+     "word": "authentication",
+     "ipa": "ɔːˌθentɪˈkeɪʃn",
+     "tag": "超纲词",
+     "main": "鉴定；认证",
+     "syn": "verification"
+    },
+    {
+     "word": "consignment",
+     "ipa": "kənˈsaɪnmənt",
+     "tag": "超纲词",
+     "main": "寄售；托售",
+     "syn": "sale on commission"
+    },
+    {
+     "word": "counterfeit",
+     "ipa": "ˈkaʊntəfɪt",
+     "tag": "超纲词",
+     "main": "假冒的；n. 赝品",
+     "syn": "fake"
+    },
+    {
+     "word": "secondhand",
+     "ipa": "ˌsekəndˈhænd",
+     "tag": "六级词汇",
+     "main": "二手的；旧的",
+     "syn": "pre-owned"
+    },
+    {
+     "word": "pre-owned",
+     "ipa": "ˌpriːˈəʊnd",
+     "tag": "超纲词",
+     "main": "二手的；曾被拥有的",
+     "syn": "secondhand"
+    },
+    {
+     "word": "thrift",
+     "ipa": "θrɪft",
+     "tag": "超纲词",
+     "main": "节俭；旧货店（thrift shop）",
+     "syn": "frugality"
+    },
+    {
+     "word": "vintage",
+     "ipa": "ˈvɪntɪdʒ",
+     "tag": "超纲词",
+     "main": "复古的；经典旧款的；n. 年份",
+     "syn": "retro"
+    },
+    {
+     "word": "markup",
+     "ipa": "ˈmɑːkʌp",
+     "tag": "超纲词",
+     "main": "加价；利润加成",
+     "syn": "price increase"
+    },
+    {
+     "word": "listing",
+     "ipa": "ˈlɪstɪŋ",
+     "tag": "超纲词",
+     "main": "上架商品；清单",
+     "syn": "item for sale"
+    },
+    {
+     "word": "haggle",
+     "ipa": "ˈhæɡl",
+     "tag": "超纲词",
+     "main": "讨价还价",
+     "syn": "bargain"
+    },
+    {
+     "word": "donation",
+     "ipa": "dəʊˈneɪʃn",
+     "tag": "六级词汇",
+     "main": "捐赠；捐款",
+     "syn": "gift"
+    },
+    {
+     "word": "wholesaler",
+     "ipa": "ˈhəʊlseɪlə",
+     "tag": "超纲词",
+     "main": "批发商",
+     "syn": "bulk seller"
+    },
+    {
+     "word": "distributor",
+     "ipa": "dɪˈstrɪbjuːtə",
+     "tag": "六级词汇",
+     "main": "经销商；分销商",
+     "syn": "supplier"
+    },
+    {
+     "word": "refund",
+     "ipa": "ˈriːfʌnd",
+     "tag": "六级词汇",
+     "main": "退款；v. 退还",
+     "syn": "repayment"
+    },
+    {
+     "word": "warranty",
+     "ipa": "ˈwɒrənti",
+     "tag": "超纲词",
+     "main": "保修；保证",
+     "syn": "guarantee"
+    },
+    {
+     "word": "discount",
+     "ipa": "ˈdɪskaʊnt",
+     "tag": "六级词汇",
+     "main": "折扣；v. 打折",
+     "syn": "price cut"
+    },
+    {
+     "word": "brand",
+     "ipa": "brænd",
+     "tag": "六级词汇",
+     "main": "品牌；商标",
+     "syn": "label"
+    },
+    {
+     "word": "garment",
+     "ipa": "ˈɡɑːmənt",
+     "tag": "六级词汇",
+     "main": "衣服；服装",
+     "syn": "item of clothing"
+    },
+    {
+     "word": "circulating",
+     "ipa": "ˈsɜːkjəleɪtɪŋ",
+     "tag": "六级词汇",
+     "main": "流通的；循环的",
+     "syn": "moving around"
+    },
+    {
+     "word": "landfill",
+     "ipa": "ˈlændfɪl",
+     "tag": "六级词汇",
+     "main": "填埋；垃圾填埋场",
+     "syn": "waste disposal"
+    },
+    {
+     "word": "conscience",
+     "ipa": "ˈkɒnʃəns",
+     "tag": "六级词汇",
+     "main": "良心；良知",
+     "syn": "moral sense"
+    }
+   ],
+   "wc": 421
+  },
+  {
+   "topic": "传统文化",
+   "title": "A Lesson Steeped in Tradition",
+   "source": "China Daily",
+   "sdate": "2025-12-27",
+   "en": [
+    "On a quiet morning in Chaozhou, in southern China's Guangdong province, the scent of tea drifts across a school campus before the first bell. In a classroom rearranged as a tea space, an inheritor of gongfu cha—the local art of brewing tea with skill and patience—guides students, teachers and parents through a sequence of movements refined over generations. Water is heated in a kettle, poured over a small teapot, and discarded; then the leaves are steeped again, briefly, and the first true infusion is shared in teacups no larger than a thumb. Nothing is hurried, yet nothing is idle. Every gesture has a reason that can be explained, practised and, eventually, felt.",
+    "Gongfu cha is often translated as 'tea with effort', and the effort is visible in details that a casual drinker might miss. The teapot is warmed so the leaves do not meet cold porcelain. The tray catches overflow, keeping the table clean and the host composed. A saucer is offered with both hands, a small courtesy that turns serving into respect. Even the choice of leaf matters: a cultivar grown on a particular slope, picked as bud and young leaf together, carries a fragrance that older, coarser leaves cannot imitate. Terroir—the taste of place, soil and climate—arrives in the cup before any philosophy is spoken.",
+    "Behind the cup lies a longer chain of work. On plantations and family plots, pickers judge by touch which buds are ready. Withering softens the leaf and begins to release aroma; rolling bruises its edges so that oxidation can proceed evenly; roasting fixes the flavour and adds depth. For oolong teas, the timing of each stage is a judgement call, learned by watching, smelling and tasting rather than by reading a timer. A master may shake bamboo trays through the night, listening for a change in sound as moisture leaves the leaf. The knowledge is stored in hands and noses as much as in notebooks.",
+    "That is why classrooms have become an unlikely but important frontier for tea culture. In 2022, traditional tea processing techniques and associated social practices in China were inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity. Inscription brings honour, but honour alone does not teach a teenager why water temperature changes bitterness, or why astringency—the dry, gripping sensation on the tongue—can be a virtue in one tea and a fault in another. A lesson that lets students brew, taste and compare turns abstract heritage into sensory memory. They may forget a date; they rarely forget the first cup they made well.",
+    "Young people are also meeting tea in places their grandparents would not recognise. New-style tea drinks, with fruit, milk and cheese foam, fill shopping streets and social media feeds. Purists sometimes dismiss them as not really tea. Yet teachers of gongfu cha often take a more generous view: a sweet drink may be a doorway, not a destination. The student who begins with a flavoured cup may later ask why a plain oolong tastes of orchid, or why a teahouse arranges its seats for conversation rather than speed. A sommelier in a modern tea space, pouring for young visitors in traditional dress, is not betraying the past. She is translating it.",
+    "Translation, however, carries risk. When a ritual becomes a performance, the movements can be copied while the meaning thins. A guild hall, a festival stage or a livestream can display the twenty-one classic movements of Chaozhou tea, but display is not the same as hospitality. In the home, gongfu cha has long been a way of receiving a guest: the host brews, the guest drinks, and conversation finds its pace between infusions. If that social practice disappears, what remains is technique without welcome—accurate, photogenic and strangely lonely. Heritage survives best when it is used, not only watched.",
+    "There is also an economic question beneath the cultural one. Tea supports families, villages and whole counties, from mountain plantations to city teahouses. Tourism brings income, but it can also raise prices, crowd old streets and tempt producers to favour volume over care. Charcoal roasting, hand picking and slow withering cost time; a market that rewards only speed will quietly punish them. The challenge is to let young inheritors earn a living without forcing them to simplify the very craft they inherited. A fair price for a careful cup is not a luxury. It is how a tradition pays its teachers.",
+    "Season also shapes the lesson. Spring leaves are tender and fragrant, summer leaves stronger, and autumn leaves often rounder in flavour; a brewer who ignores the calendar will blame the kettle for what the hillside decided. Water, too, is an ingredient rather than a background. Hard water can flatten aroma, while water boiled too long loses its liveliness and makes the infusion dull. Old manuals praise mountain springs, but the practical point is simpler: taste the water, watch the steam, and adjust. Even the charcoal fire beneath a traditional stove teaches patience, because heat that surges and fades will scorch one infusion and under-extract the next. Students who learn to manage fire, water and leaf together discover that gongfu cha is not a list of rules. It is a small system of relationships, and attention is what keeps the whole small system in balance for the guest.",
+    "By the end of the Chaozhou lesson, the classroom smells of warm leaves and the students are comparing cups with surprising seriousness. One finds the second infusion sweeter; another prefers the first for its fragrance. Their teacher does not declare a winner. He asks what changed: the water, the waiting, or the taster? That question contains the whole philosophy of gongfu cha in miniature. Precision matters, harmony matters, and hospitality matters most of all. A tradition that can still teach a child to pay attention—to a leaf, to a guest, to the brief life of a cup of tea—has not become a relic. It has found its next pair of hands."
+   ],
+   "trans": [
+    "在中国南方广东省潮州的一个安静早晨，第一声铃响之前，茶香飘过校园。在一间布置成茶空间的教室里，一位工夫茶——当地以技巧和耐心泡茶的艺术——的传承人，引导学生、老师和家长完成一套历经几代人提炼的动作。水在水壶中加热，浇在小茶壶上，然后倒掉；接着茶叶再次短暂浸泡，第一泡真正的茶汤被分享在不大于拇指的杯子里。没有什么匆忙，却也没有什么闲置。每个手势都有一个可以解释、练习，并最终感受到的理由。",
+    "工夫茶常被译为“用功夫的茶”，功夫体现在随意饮茶者可能错过的细节中。茶壶被温热，以免茶叶遇到冷瓷器。茶盘接住溢出的水，保持桌面清洁、主人从容。茶托用双手递上，这一小小的礼貌把服务变成尊重。就连茶叶的选择也重要：在特定山坡种植、芽和嫩叶一起采摘的品种，带有老而粗糙的叶子无法模仿的香气。风土——地方、土壤和气候的味道——在任何哲学被说出之前，就已抵达杯中。",
+    "杯子背后是一条更长的工作链。在茶园和家庭地块上，采茶者凭触摸判断哪些芽已成熟。萎凋使叶子柔软并开始释放香气；揉捻使叶片边缘破损，使氧化均匀进行；烘焙固定风味并增加深度。对于乌龙茶，每个阶段的时机都是一种判断，通过观看、闻和品尝学习，而不是读计时器。师傅可能整夜摇动竹盘，听水分离开叶子时声音的变化。知识储存在手和鼻子中，如同储存在笔记本中一样。",
+    "这就是为什么教室成为茶文化一个意想不到却重要的前沿。2022 年，中国传统制茶技艺及相关习俗被列入联合国教科文组织人类非物质文化遗产代表作名录。列入带来荣誉，但仅凭荣誉并不能教青少年为什么水温改变苦味，或为什么涩味——舌头上干燥、抓握的感觉——在一种茶中是优点，在另一种茶中是缺点。一堂让学生冲泡、品尝和比较的课，把抽象的遗产变成感官记忆。他们可能忘记一个日期；却很少忘记自己泡好的第一杯茶。",
+    "年轻人也在祖辈不会认出的地方遇见茶。配有水果、牛奶和芝士奶盖的新式茶饮，填满商业街和社交媒体动态。纯粹主义者有时不屑地认为它们不是真正的茶。然而工夫茶老师常采取更宽容的看法：一杯甜饮可能是一扇门，而不是目的地。从调味杯开始的学生，后来可能问为什么一杯纯乌龙有兰花味，或为什么茶馆把座位安排成便于交谈而非速度。一位现代茶空间的品茶师，身着传统服装为年轻访客倒茶，并不是背叛过去。她是在翻译它。",
+    "然而，翻译带有风险。当仪式变成表演时，动作可以被复制，而意义变薄。会馆、节庆舞台或直播可以展示潮州茶的二十一个经典动作，但展示不同于待客之道。在家中，工夫茶长期以来是接待客人的方式：主人冲泡，客人饮用，交谈在泡与泡之间找到节奏。如果这种社会实践消失，剩下的就是没有欢迎的技艺——准确、上镜，却奇怪地孤独。遗产在使用中、而不仅是观看中，存活得最好。",
+    "文化问题之下还有经济问题。茶支撑着家庭、村庄和整个县，从山地茶园到城市茶馆。旅游带来收入，但也可能抬高价格、挤满老街，并诱使生产者偏爱数量而非用心。炭火烘焙、手工采摘和缓慢萎凋耗费时间；一个只奖励速度的市场会悄悄惩罚它们。挑战在于让年轻传承人谋生，而不迫使他们简化自己继承的技艺。一杯用心之茶的公平价格不是奢侈。这是传统支付其老师的方式。",
+    "季节也塑造着这堂课。春叶嫩而香，夏叶更强，秋叶味道常更圆润；忽视日历的泡茶者，会把山坡决定的事怪到水壶头上。水也是原料，而不是背景。硬水会压平香气，而煮太久的水失去活力，使茶汤沉闷。古籍赞美山泉，但实际要点更简单：尝水、看蒸汽、调整。就连传统炉灶下的炭火也教人耐心，因为忽强忽弱的热力会烫坏一泡、又萃取不足下一泡。学会同时管理火、水和叶的学生发现，工夫茶不是规则清单。它是一个小小的关系系统，而注意力使整个小系统为客人保持平衡。",
+    "潮州课程结束时，教室里弥漫着温热茶叶的香气，学生们以令人惊讶的认真比较杯子。一个觉得第二泡更甜；另一个因香气偏爱第一泡。他们的老师没有宣布胜者。他问什么改变了：水、等待，还是品茶者？这个问题微缩地包含了工夫茶的全部哲学。精确重要，和谐重要，待客之道最重要。一个仍能教孩子注意——注意一片叶子、一位客人、一杯茶的短暂生命——的传统，并没有成为遗物。它找到了下一双手。"
+   ],
+   "vocab": [
+    {
+     "word": "astringency",
+     "ipa": "əˈstrɪndʒənsi",
+     "tag": "超纲词",
+     "main": "涩味；收敛性",
+     "syn": "dryness"
+    },
+    {
+     "word": "terroir",
+     "ipa": "terˈwɑː",
+     "tag": "超纲词",
+     "main": "风土（土壤气候赋予的风味）",
+     "syn": "taste of place"
+    },
+    {
+     "word": "cultivar",
+     "ipa": "ˈkʌltɪvɑː",
+     "tag": "超纲词",
+     "main": "栽培品种",
+     "syn": "variety"
+    },
+    {
+     "word": "withering",
+     "ipa": "ˈwɪðərɪŋ",
+     "tag": "超纲词",
+     "main": "萎凋（制茶工序）",
+     "syn": "wilting"
+    },
+    {
+     "word": "infusion",
+     "ipa": "ɪnˈfjuːʒn",
+     "tag": "超纲词",
+     "main": "浸泡；泡出的茶汤",
+     "syn": "brew"
+    },
+    {
+     "word": "oolong",
+     "ipa": "ˈuːlɒŋ",
+     "tag": "超纲词",
+     "main": "乌龙茶",
+     "syn": "semi-fermented tea"
+    },
+    {
+     "word": "gongfu",
+     "ipa": "ˌɡɒŋˈfuː",
+     "tag": "超纲词",
+     "main": "工夫（茶）；功夫",
+     "syn": "skill and effort"
+    },
+    {
+     "word": "sommelier",
+     "ipa": "səˈmelieɪ",
+     "tag": "超纲词",
+     "main": "品酒师；品茶师",
+     "syn": "tea specialist"
+    },
+    {
+     "word": "teahouse",
+     "ipa": "ˈtiːhaʊs",
+     "tag": "超纲词",
+     "main": "茶馆；茶楼",
+     "syn": "tea shop"
+    },
+    {
+     "word": "guild",
+     "ipa": "ɡɪld",
+     "tag": "超纲词",
+     "main": "行会；协会",
+     "syn": "association"
+    },
+    {
+     "word": "teapot",
+     "ipa": "ˈtiːpɒt",
+     "tag": "超纲词",
+     "main": "茶壶",
+     "syn": "tea kettle"
+    },
+    {
+     "word": "kettle",
+     "ipa": "ˈketl",
+     "tag": "六级词汇",
+     "main": "水壶；烧水壶",
+     "syn": "boiler"
+    },
+    {
+     "word": "fragrance",
+     "ipa": "ˈfreɪɡrəns",
+     "tag": "六级词汇",
+     "main": "香气；芬芳",
+     "syn": "aroma"
+    },
+    {
+     "word": "bitterness",
+     "ipa": "ˈbɪtənəs",
+     "tag": "超纲词",
+     "main": "苦味；痛苦",
+     "syn": "bitter taste"
+    },
+    {
+     "word": "roasting",
+     "ipa": "ˈrəʊstɪŋ",
+     "tag": "超纲词",
+     "main": "烘焙；焙火",
+     "syn": "baking"
+    },
+    {
+     "word": "plantation",
+     "ipa": "plænˈteɪʃn",
+     "tag": "六级词汇",
+     "main": "种植园；茶园",
+     "syn": "estate"
+    },
+    {
+     "word": "bud",
+     "ipa": "bʌd",
+     "tag": "六级词汇",
+     "main": "芽；花蕾",
+     "syn": "shoot"
+    },
+    {
+     "word": "leaf",
+     "ipa": "liːf",
+     "tag": "六级词汇",
+     "main": "叶子；页",
+     "syn": "foliage"
+    },
+    {
+     "word": "teacup",
+     "ipa": "ˈtiːkʌp",
+     "tag": "超纲词",
+     "main": "茶杯",
+     "syn": "cup"
+    },
+    {
+     "word": "saucer",
+     "ipa": "ˈsɔːsə",
+     "tag": "超纲词",
+     "main": "茶托；碟子",
+     "syn": "small plate"
+    },
+    {
+     "word": "tray",
+     "ipa": "treɪ",
+     "tag": "六级词汇",
+     "main": "托盘；茶盘",
+     "syn": "platter"
+    },
+    {
+     "word": "charcoal",
+     "ipa": "ˈtʃɑːkəʊl",
+     "tag": "六级词汇",
+     "main": "木炭；炭",
+     "syn": "carbon"
+    }
+   ],
+   "wc": 1001
+  }
+ ]
+}
