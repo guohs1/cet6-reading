@@ -1,0 +1,1082 @@
+{
+ "date": "2026-12-21",
+ "n": 6,
+ "total_vocab": 132,
+ "pages": 12,
+ "pdf": "2026-12-21.pdf",
+ "trial": false,
+ "articles": [
+  {
+   "topic": "科技",
+   "title": "The Voice on the Line Is Not a Person",
+   "source": "BBC News",
+   "sdate": "2026-12-20",
+   "en": [
+    "An artificial voice can now ring a restaurant, ask whether a table is free, and respond to a change of plan without sounding like a recording. The convenience is obvious: a busy person delegates a dull call, while a small business receives a booking it might otherwise have missed. Yet the same fluency creates a harder problem. If the listener cannot tell who, or what, is speaking, authorisation for the conversation is not fully informed. A polite manufactured caller may be harmless, but impersonation begins when the system borrows a real person's identity, imitates a bank, or hides the fact that no human is present.",
+    "Telephony has always allowed a degree of disguise, but spoofing a number is different from manufacturing a plausible utterance in real time. Prosody—the rise and fall that signals doubt, urgency or friendliness—can now be adjusted to soften resistance. That makes deceptive design more powerful than a clumsy robocall. An unsolicited sales pitch that pauses, laughs and answers objections may feel like a relationship rather than an advertisement. Regulators therefore face a question of timing: must disclosure come in the first seconds, before trust forms, or is a label buried in a transcript enough?",
+    "Companies reply that friction would destroy the product. If every call begins with a long warning, recipients hang up, and legitimate uses—from appointment reminders to accessibility tools—become harder. The argument has force, but it confuses a brief identification with a legal lecture. A short statement, repeated when ambiguity arises, need not ruin delegation. What matters is that hesitation by the listener triggers clarity, not a more manipulative performance. A system trained to overcome reluctance should not be allowed to treat reluctance as a puzzle to solve.",
+    "Trust also depends on what happens after the call. An auditable record should show who authorised the task, what instructions were given, and whether the voice made a promise beyond its mandate. If a booking is wrong or a payment is taken, redress must be as easy as the original call. That requires more than a transcript stored by the company; the recipient needs a route to challenge misrepresentation, and the owner needs revocation controls that stop further calls at once. Biometric voiceprints, if collected to recognise a speaker, raise a separate duty of care.",
+    "The sensible settlement is neither a ban nor a shrug. Let machines make calls, but make them identify themselves early, avoid impersonation, escalate to a human when the stakes rise, and keep records that outsiders can inspect. Escalation is not failure; it is the point at which convenience admits its limits. A voice may be manufactured, but responsibility cannot be."
+   ],
+   "trans": [
+    "如今，人工合成的声音可以打电话给餐厅，询问是否有空桌，并能应对计划变更，听起来还不像录音。便利显而易见：忙碌的人把无聊的电话委托出去，小商家则接到一笔原本可能错过的预订。然而，同样的流畅也带来更棘手的问题。如果接听者分不清说话的是谁、或是什么，那么他对这场对话的同意就并非完全知情。礼貌的合成来电者可能无害，但当系统借用真人身份、模仿银行，或隐瞒没有真人在场这一事实时，冒充便开始了。",
+    "电话历来允许一定程度的伪装，但伪造号码与实时制造一句听起来可信的话语并不相同。韵律——表示怀疑、紧迫或友好的语调起伏——如今可以被调节，以软化对方的抵触。这使欺骗性设计比笨拙的机器人电话更具威力。一段未经请求、会停顿、发笑并回应异议的推销，听起来可能像一段关系，而非一则广告。因此监管者面临时机问题：披露必须在信任形成前的最初几秒出现，还是埋在文字记录里的标签就足够了？",
+    "企业回应说，摩擦会毁掉产品。如果每通电话都以长篇警告开场，接听者会挂断，从预约提醒到无障碍工具等正当用途也会变得更难。这一论点有其道理，但它把简短的身份说明与法律说教混为一谈。一句简短声明，在出现含糊时重复，并不会毁掉委托。重要的是，接听者的迟疑应触发澄清，而不是更具操纵性的表演。一个被训练来克服不情愿的系统，不应被允许把不情愿当作待解的谜题。",
+    "信任还取决于通话之后发生什么。可审计的记录应显示谁授权了任务、给出了什么指令，以及声音是否作出了超出其权限的承诺。如果预订出错或款项被收取，救济必须与最初的电话一样容易。这需要的不仅是公司保存的文字记录；接听者需要一条质疑虚假陈述的途径，委托人则需要能立即停止后续来电的撤销控制。如果为识别说话者而收集声纹生物特征，还会产生另一项注意义务。",
+    "明智的解决方案既不是禁止，也不是置之不理。让机器打电话，但让它们及早表明身份、避免冒充、在利害升高时转交真人，并保留外人可查的记录。升级转交不是失败，而是便利承认自身限度的时刻。声音可以是合成的，但责任不能是。"
+   ],
+   "vocab": [
+    {
+     "word": "impersonation",
+     "ipa": "ɪmˌpɜːsəˈneɪʃn",
+     "tag": "超纲词",
+     "main": "冒充；假扮他人",
+     "syn": "posing as someone else"
+    },
+    {
+     "word": "spoofing",
+     "ipa": "ˈspuːfɪŋ",
+     "tag": "超纲词",
+     "main": "伪造（号码、身份等）以欺骗",
+     "syn": "faking"
+    },
+    {
+     "word": "misrepresentation",
+     "ipa": "ˌmɪsˌreprɪzenˈteɪʃn",
+     "tag": "超纲词",
+     "main": "虚假陈述；误述",
+     "syn": "false statement"
+    },
+    {
+     "word": "prosody",
+     "ipa": "ˈprɒsədi",
+     "tag": "超纲词",
+     "main": "韵律；语调的节奏与起伏",
+     "syn": "speech melody"
+    },
+    {
+     "word": "utterance",
+     "ipa": "ˈʌtərəns",
+     "tag": "超纲词",
+     "main": "话语；说出的话；n. 发声",
+     "syn": "spoken words"
+    },
+    {
+     "word": "auditable",
+     "ipa": "ˈɔːdɪtəbl",
+     "tag": "超纲词",
+     "main": "可审计的；可核查的",
+     "syn": "checkable"
+    },
+    {
+     "word": "biometric",
+     "ipa": "ˌbaɪəʊˈmetrɪk",
+     "tag": "超纲词",
+     "main": "生物特征的（如声纹、指纹）",
+     "syn": "body-based"
+    },
+    {
+     "word": "revocation",
+     "ipa": "ˌrevəˈkeɪʃn",
+     "tag": "超纲词",
+     "main": "撤销；取消授权",
+     "syn": "withdrawal"
+    },
+    {
+     "word": "redress",
+     "ipa": "rɪˈdres",
+     "tag": "超纲词",
+     "main": "救济；纠正；n. 赔偿",
+     "syn": "remedy"
+    },
+    {
+     "word": "manipulative",
+     "ipa": "məˈnɪpjələtɪv",
+     "tag": "超纲词",
+     "main": "操纵性的；善于摆布他人的",
+     "syn": "controlling"
+    },
+    {
+     "word": "deceptive",
+     "ipa": "dɪˈseptɪv",
+     "tag": "超纲词",
+     "main": "欺骗性的；误导的",
+     "syn": "misleading"
+    },
+    {
+     "word": "unsolicited",
+     "ipa": "ˌʌnsəˈlɪsɪtɪd",
+     "tag": "超纲词",
+     "main": "未经请求的；主动找上门的",
+     "syn": "unrequested"
+    },
+    {
+     "word": "robocall",
+     "ipa": "ˈrəʊbəʊkɔːl",
+     "tag": "超纲词",
+     "main": "机器人自动拨打的电话",
+     "syn": "automated call"
+    },
+    {
+     "word": "manufactured",
+     "ipa": "ˌmænjəˈfæktʃəd",
+     "tag": "超纲词",
+     "main": "制造的；合成的；造作的",
+     "syn": "artificially made"
+    },
+    {
+     "word": "plausible",
+     "ipa": "ˈplɔːzəbl",
+     "tag": "超纲词",
+     "main": "貌似可信的；听起来合理的",
+     "syn": "believable"
+    },
+    {
+     "word": "ambiguity",
+     "ipa": "ˌæmbɪˈgjuːəti",
+     "tag": "超纲词",
+     "main": "含糊；歧义",
+     "syn": "uncertainty"
+    },
+    {
+     "word": "escalation",
+     "ipa": "ˌeskəˈleɪʃn",
+     "tag": "超纲词",
+     "main": "升级；转交更高层级处理",
+     "syn": "stepping up"
+    },
+    {
+     "word": "delegation",
+     "ipa": "ˌdelɪˈgeɪʃn",
+     "tag": "超纲词",
+     "main": "委托；授权他人办理",
+     "syn": "assigning"
+    },
+    {
+     "word": "authorisation",
+     "ipa": "ˌɔːθəraɪˈzeɪʃn",
+     "tag": "超纲词",
+     "main": "授权；批准",
+     "syn": "permission"
+    },
+    {
+     "word": "transcript",
+     "ipa": "ˈtrænskrɪpt",
+     "tag": "超纲词",
+     "main": "文字记录；通话记录稿",
+     "syn": "written record"
+    },
+    {
+     "word": "hesitation",
+     "ipa": "ˌhezɪˈteɪʃn",
+     "tag": "超纲词",
+     "main": "迟疑；犹豫",
+     "syn": "reluctance"
+    },
+    {
+     "word": "friction",
+     "ipa": "ˈfrɪkʃn",
+     "tag": "超纲词",
+     "main": "摩擦；阻力；不便",
+     "syn": "resistance"
+    }
+   ],
+   "wc": 443
+  },
+  {
+   "topic": "环境",
+   "title": "The Wipe That Would Not Disappear",
+   "source": "BBC News",
+   "sdate": "2026-12-18",
+   "en": [
+    "A wet wipe feels like a small act of cleanliness. Used once and flushed away, it seems to vanish. In a sewer, however, many wipes behave less like paper than like cloth. They snag on rough joints, gather grease and hair, and help form a fatberg—a solid mass of fat, wipes and other debris that can block a pipe. A blockage is not merely an inconvenience for a water company. When sewage cannot move, it may back up into homes or spill through an outfall into a river, carrying effluent that should have been treated.",
+    "Labelling has made the problem worse. Words such as flushable suggest a test passed in a laboratory, not a journey through old pipes, pumps and bends. Even biodegradable fibres need time, warmth and microbes; a cold waterway offers none of these reliably. A wipe that breaks into smaller pieces has not disappeared. It may shed microplastic or other persistent fibre, drift down a tributary, and reach an estuary where ingestion by small animals becomes likely. Disposal in a bin is unglamorous, but it keeps the material in a system designed to contain it.",
+    "Wales has now begun a ban on plastic wet wipes, while other places rely on voluntary labelling and public campaigns. An ordinance can change what shops sell, but enforcement is harder than announcement. Inspectors cannot open every packet, and an exemption for medical or industrial use can become a loophole if definitions are loose. Retailers also hold old stock, and online sellers may ignore local rules. A ban therefore works best when it is paired with clear labelling, a transition period, and penalties aimed at suppliers rather than households.",
+    "The wider lesson concerns leakage between systems. Nurdle pellets lost from factories, sludge spread on fields, and wipes flushed at home look like separate stories. Yet each shows how a material designed for convenience escapes the boundary drawn around it. A pellet is tiny; millions become a pollutant. Sludge can return nutrients to soil, but it can also carry fibres and chemicals if treatment is weak. The question is not whether modern life can be made spotless. It is whether each product has a credible end.",
+    "Calling a wipe unflushable is a start, not a solution. Manufacturers should prove disintegration under realistic conditions, water companies should publish where blockages occur, and councils should make bin disposal easy in public toilets. Cleanliness that depends on pushing a problem downstream is only cleanliness in appearance. The wipe that would not disappear reminds us that away is a place, and someone—or some river—receives what we send there."
+   ],
+   "trans": [
+    "湿巾让人感觉是一次小小的清洁行为。用过一次冲走，它似乎就消失了。然而在下水道里，许多湿巾的行为不像纸，更像布。它们挂在粗糙的接头上，聚集油脂和毛发，帮助形成“脂肪山”——由脂肪、湿巾和其他碎屑组成的固体团块，能堵住管道。堵塞对水务公司而言不只是不便。当污水无法流动时，它可能倒灌进住宅，或经排水口溢入河流，带走本应被处理的废水。",
+    "标签使问题更严重。“可冲散”之类的词暗示通过了实验室测试，而不是穿过旧管道、水泵和弯道的一段旅程。即使可生物降解的纤维也需要时间、温度和微生物；寒冷的水道并不能可靠地提供这些。碎成更小片的湿巾并没有消失。它可能脱落微塑料或其他持久纤维，漂下支流，到达河口，在那里被小动物摄食的可能性变大。扔进垃圾桶并不体面，但能让材料留在为容纳它而设计的系统里。",
+    "威尔士现已开始禁止塑料湿巾，其他地方则依赖自愿标签和公众宣传。法令可以改变商店卖什么，但执法比宣布更难。检查员无法打开每一包，如果定义宽松，医疗或工业用途的豁免可能成为漏洞。零售商还持有旧库存，线上卖家可能无视当地规则。因此，禁令最好与清晰标签、过渡期，以及针对供应商而非家庭的处罚相结合。",
+    "更广泛的启示关乎系统之间的泄漏。工厂流失的塑料颗粒、撒在田里的污泥、家中冲走的湿巾，看起来是不同的故事。然而每一种都显示，为便利设计的材料如何逃出为它划定的边界。一粒颗粒很小；数以百万计便成为污染物。污泥可以把养分还给土壤，但如果处理薄弱，也可能携带纤维和化学物质。问题不在于现代生活能否变得一尘不染，而在于每种产品是否有一个可信的归宿。",
+    "把湿巾称为不可冲散只是一个开始，不是解决方案。制造商应证明其在现实条件下能崩解，水务公司应公布堵塞发生地点，市政当局应让公共厕所里的垃圾桶处置变得容易。依赖把问题推向下游的清洁，只是表面上的清洁。这张不会消失的湿巾提醒我们：“扔掉”的地方是一个真实地点，总有人——或某条河流——接收我们送去的东西。"
+   ],
+   "vocab": [
+    {
+     "word": "fatberg",
+     "ipa": "ˈfætˌbɜːg",
+     "tag": "超纲词",
+     "main": "脂肪山（油脂与湿巾等凝成的堵塞物）",
+     "syn": "sewer mass"
+    },
+    {
+     "word": "nurdle",
+     "ipa": "ˈnɜːdl",
+     "tag": "超纲词",
+     "main": "塑料颗粒（原料小球）",
+     "syn": "plastic pellet"
+    },
+    {
+     "word": "microplastic",
+     "ipa": "ˌmaɪkrəʊˈplæstɪk",
+     "tag": "超纲词",
+     "main": "微塑料",
+     "syn": "tiny plastic"
+    },
+    {
+     "word": "unflushable",
+     "ipa": "ʌnˈflʌʃəbl",
+     "tag": "超纲词",
+     "main": "不可冲入马桶的",
+     "syn": "not for flushing"
+    },
+    {
+     "word": "flushable",
+     "ipa": "ˈflʌʃəbl",
+     "tag": "超纲词",
+     "main": "声称可冲散的",
+     "syn": "flush-safe"
+    },
+    {
+     "word": "biodegradable",
+     "ipa": "ˌbaɪəʊdɪˈgreɪdəbl",
+     "tag": "超纲词",
+     "main": "可生物降解的",
+     "syn": "breaks down naturally"
+    },
+    {
+     "word": "effluent",
+     "ipa": "ˈefluənt",
+     "tag": "超纲词",
+     "main": "废水；排放物",
+     "syn": "waste water"
+    },
+    {
+     "word": "outfall",
+     "ipa": "ˈaʊtfɔːl",
+     "tag": "超纲词",
+     "main": "排水口；排污口",
+     "syn": "discharge point"
+    },
+    {
+     "word": "tributary",
+     "ipa": "ˈtrɪbjətri",
+     "tag": "超纲词",
+     "main": "支流；n. 支流",
+     "syn": "feeder stream"
+    },
+    {
+     "word": "estuary",
+     "ipa": "ˈestʃuəri",
+     "tag": "超纲词",
+     "main": "河口；入海口",
+     "syn": "river mouth"
+    },
+    {
+     "word": "ingestion",
+     "ipa": "ɪnˈdʒestʃən",
+     "tag": "超纲词",
+     "main": "摄食；吞入",
+     "syn": "swallowing"
+    },
+    {
+     "word": "ordinance",
+     "ipa": "ˈɔːdɪnəns",
+     "tag": "超纲词",
+     "main": "法令；地方法规",
+     "syn": "local law"
+    },
+    {
+     "word": "exemption",
+     "ipa": "ɪgˈzempʃn",
+     "tag": "超纲词",
+     "main": "豁免；免除",
+     "syn": "exception"
+    },
+    {
+     "word": "leakage",
+     "ipa": "ˈliːkɪdʒ",
+     "tag": "超纲词",
+     "main": "泄漏；漏出量",
+     "syn": "escape"
+    },
+    {
+     "word": "sludge",
+     "ipa": "slʌdʒ",
+     "tag": "超纲词",
+     "main": "污泥；淤泥",
+     "syn": "thick mud"
+    },
+    {
+     "word": "sewage",
+     "ipa": "ˈsuːɪdʒ",
+     "tag": "超纲词",
+     "main": "污水；下水道废水",
+     "syn": "waste water"
+    },
+    {
+     "word": "blockage",
+     "ipa": "ˈblɒkɪdʒ",
+     "tag": "超纲词",
+     "main": "堵塞；阻塞物",
+     "syn": "obstruction"
+    },
+    {
+     "word": "waterway",
+     "ipa": "ˈwɔːtəweɪ",
+     "tag": "超纲词",
+     "main": "水道；航道",
+     "syn": "channel"
+    },
+    {
+     "word": "pellet",
+     "ipa": "ˈpelɪt",
+     "tag": "超纲词",
+     "main": "小球；颗粒",
+     "syn": "small ball"
+    },
+    {
+     "word": "labelling",
+     "ipa": "ˈleɪblɪŋ",
+     "tag": "超纲词",
+     "main": "标签标注；贴标签",
+     "syn": "marking"
+    },
+    {
+     "word": "disposal",
+     "ipa": "dɪˈspəʊzl",
+     "tag": "超纲词",
+     "main": "处置；丢弃",
+     "syn": "getting rid of"
+    },
+    {
+     "word": "fibre",
+     "ipa": "ˈfaɪbə",
+     "tag": "超纲词",
+     "main": "纤维",
+     "syn": "thread-like material"
+    }
+   ],
+   "wc": 434
+  },
+  {
+   "topic": "心理健康",
+   "title": "Dinner Leaves a Mark on the Night",
+   "source": "Nature Health",
+   "sdate": "2026-12-03",
+   "en": [
+    "What we eat during the day may shape how we sleep at night, but the relationship is subtler than a list of forbidden foods. In a study combining wearable records with food logs over thousands of nights, researchers found that meals, timing and sleep quality moved together in patterned ways. A heavy late dinner was linked with more broken sleep, while regular eating earlier in the day was associated with steadier nights. The result should not be read as a command. It is an invitation to notice digestion as part of sleep, not as a separate event that ends at the table.",
+    "Several mechanisms could explain the pattern. A large postprandial rise in glucose—the glycaemic response after eating—may be followed by a dip that prompts arousal. Reflux is more likely when a full stomach meets a horizontal body. Alcohol can act as a sedative at first, shortening the time to fall asleep, yet fragment the second half of the night. Caffeine, a stimulant, may still be active long after the cup is empty. Even satiety matters: going to bed hungry can produce craving and wakefulness, while somnolence after eating to discomfort makes the body work when it should cool and slow.",
+    "Thermoregulation offers another clue. Sleep begins more easily as core temperature falls, and blood vessels in the hands and feet widen to release heat. A very large meal, spicy food or late exercise can disturb that descent. Nutrients also matter in quieter ways. Tryptophan, an amino acid in protein foods, is a precursor in pathways that produce sleep-related chemicals, but a single ingredient rarely overrides total diet, light exposure and stress. The microbiome, fed by fibre and fermented foods, may influence metabolism and inflammation, yet claims here run ahead of evidence.",
+    "The hardest word in such research is confounding. People who eat late may also work late, drink more, exercise less, or live with pain and anxiety. A wearable can estimate sleep stages, but it cannot know why a night was poor. Satiation, palatability and hedonic eating—the pull of pleasure beyond need—are shaped by income, shift patterns and who cooks at home. A homeostatic system tries to keep energy in balance, but modern schedules push it from several sides at once. Macronutrient ratios alone cannot capture that reality.",
+    "Practical advice is therefore modest. Keep the last large meal a few hours before bed when possible, go easy on alcohol as a nightcap, and treat caffeine as a morning drug. If hunger wakes you, a small snack may help more than a feast. The point is not to turn dinner into medicine. It is to recognise that the night begins earlier than bedtime, in the kitchen, the calendar and the body's slow accounting of the day."
+   ],
+   "trans": [
+    "我们白天吃什么，可能塑造夜里睡得如何，但这种关系比一份禁食清单更微妙。在一项结合可穿戴设备记录与食物日志、涵盖数千个夜晚的研究中，研究人员发现餐食、进食时间和睡眠质量以有规律的方式共同变化。丰盛的晚餐与更破碎的睡眠相关，而白天较早规律进食则与更稳定的夜晚相关。这一结果不应被读作命令。它邀请我们把消化视为睡眠的一部分，而不是在餐桌边就结束的独立事件。",
+    "几种机制可以解释这一模式。餐后葡萄糖大幅上升——进食后的血糖反应——之后可能出现下降，引发觉醒。当饱满的胃遇到平躺的身体时，反流更可能发生。酒精起初可起镇静作用，缩短入睡时间，却会使后半夜碎片化。咖啡因是一种兴奋剂，在杯子空了很久之后可能仍在起作用。甚至饱腹感也很重要：饿着上床可能产生渴求和清醒，吃到不适后的嗜睡则让身体在应当降温放缓时继续工作。",
+    "体温调节提供了另一条线索。随着核心温度下降，睡眠更容易开始，手脚血管扩张以释放热量。一顿非常大的餐、辛辣食物或深夜运动都可能扰乱这一下降。营养素也以更安静的方式起作用。色氨酸是蛋白质食物中的一种氨基酸，是产生睡眠相关化学物质的通路中的前体，但单一成分很少能压过整体饮食、光照和压力。由纤维和发酵食物滋养的肠道微生物组可能影响代谢和炎症，然而这方面的说法跑在了证据前面。",
+    "这类研究中最难的词是混杂因素。吃得晚的人可能也工作得晚、喝得更多、运动更少，或忍受疼痛和焦虑。可穿戴设备可以估计睡眠阶段，却无法知道一个夜晚为何糟糕。饱足、适口性和享乐性进食——超越需要的愉悦吸引——受收入、轮班模式和谁在家做饭塑造。稳态系统试图保持能量平衡，但现代日程从几个方向同时推它。仅靠宏量营养素比例无法捕捉这一现实。",
+    "因此实际建议是适度的。尽可能让最后一顿大餐在睡前几小时吃完，不要把酒精当作安眠酒，把咖啡因当作晨间药物。如果饥饿把你唤醒，一小份零食可能比盛宴更有帮助。关键不是把晚餐变成药物，而是认识到夜晚开始得比就寝时间更早——在厨房里、在日历上、在身体对一天的缓慢结算中。"
+   ],
+   "vocab": [
+    {
+     "word": "postprandial",
+     "ipa": "ˌpəʊstˈprændiəl",
+     "tag": "超纲词",
+     "main": "餐后的",
+     "syn": "after a meal"
+    },
+    {
+     "word": "glycaemic",
+     "ipa": "glaɪˈsiːmɪk",
+     "tag": "超纲词",
+     "main": "血糖的；与血糖反应有关的",
+     "syn": "blood-sugar related"
+    },
+    {
+     "word": "tryptophan",
+     "ipa": "ˈtrɪptəfæn",
+     "tag": "超纲词",
+     "main": "色氨酸",
+     "syn": "amino acid"
+    },
+    {
+     "word": "thermoregulation",
+     "ipa": "ˌθɜːməʊˌregjəˈleɪʃn",
+     "tag": "超纲词",
+     "main": "体温调节",
+     "syn": "temperature control"
+    },
+    {
+     "word": "microbiome",
+     "ipa": "ˌmaɪkrəʊˈbaɪəʊm",
+     "tag": "超纲词",
+     "main": "微生物组（尤指肠道菌群）",
+     "syn": "gut microbes"
+    },
+    {
+     "word": "confounding",
+     "ipa": "kənˈfaʊndɪŋ",
+     "tag": "超纲词",
+     "main": "混杂的；干扰判断的",
+     "syn": "confusing the result"
+    },
+    {
+     "word": "homeostatic",
+     "ipa": "ˌhəʊmiəˈstætɪk",
+     "tag": "超纲词",
+     "main": "稳态的；保持内环境平衡的",
+     "syn": "balance-keeping"
+    },
+    {
+     "word": "hedonic",
+     "ipa": "hɪˈdɒnɪk",
+     "tag": "超纲词",
+     "main": "享乐的；追求愉悦的",
+     "syn": "pleasure-driven"
+    },
+    {
+     "word": "palatability",
+     "ipa": "ˌpælətəˈbɪləti",
+     "tag": "超纲词",
+     "main": "适口性；好吃程度",
+     "syn": "tastiness"
+    },
+    {
+     "word": "satiation",
+     "ipa": "ˌseɪʃiˈeɪʃn",
+     "tag": "超纲词",
+     "main": "饱足；吃饱的状态",
+     "syn": "fullness"
+    },
+    {
+     "word": "satiety",
+     "ipa": "səˈtaɪəti",
+     "tag": "超纲词",
+     "main": "饱腹感；满足感",
+     "syn": "feeling full"
+    },
+    {
+     "word": "somnolence",
+     "ipa": "ˈsɒmnələns",
+     "tag": "超纲词",
+     "main": "嗜睡；困倦",
+     "syn": "sleepiness"
+    },
+    {
+     "word": "arousal",
+     "ipa": "əˈraʊzl",
+     "tag": "超纲词",
+     "main": "觉醒；唤起",
+     "syn": "waking activation"
+    },
+    {
+     "word": "reflux",
+     "ipa": "ˈriːflʌks",
+     "tag": "超纲词",
+     "main": "反流（胃酸倒流）",
+     "syn": "acid rising"
+    },
+    {
+     "word": "sedative",
+     "ipa": "ˈsedətɪv",
+     "tag": "超纲词",
+     "main": "镇静的；n. 镇静剂",
+     "syn": "calming"
+    },
+    {
+     "word": "stimulant",
+     "ipa": "ˈstɪmjələnt",
+     "tag": "超纲词",
+     "main": "兴奋剂；刺激物",
+     "syn": "energising substance"
+    },
+    {
+     "word": "precursor",
+     "ipa": "prɪˈkɜːsə",
+     "tag": "超纲词",
+     "main": "前体；先驱",
+     "syn": "forerunner"
+    },
+    {
+     "word": "macronutrient",
+     "ipa": "ˌmækrəʊˈnjuːtriənt",
+     "tag": "超纲词",
+     "main": "宏量营养素",
+     "syn": "major nutrient"
+    },
+    {
+     "word": "metabolism",
+     "ipa": "məˈtæbəlɪzəm",
+     "tag": "超纲词",
+     "main": "代谢；新陈代谢",
+     "syn": "body chemistry"
+    },
+    {
+     "word": "digestion",
+     "ipa": "daɪˈdʒestʃən",
+     "tag": "超纲词",
+     "main": "消化",
+     "syn": "breaking down food"
+    },
+    {
+     "word": "glucose",
+     "ipa": "ˈgluːkəʊs",
+     "tag": "超纲词",
+     "main": "葡萄糖",
+     "syn": "blood sugar"
+    },
+    {
+     "word": "craving",
+     "ipa": "ˈkreɪvɪŋ",
+     "tag": "超纲词",
+     "main": "渴求；强烈的欲望",
+     "syn": "strong desire"
+    }
+   ],
+   "wc": 460
+  },
+  {
+   "topic": "职场",
+   "title": "The City That Stays Awake Needs a Roster",
+   "source": "The Guardian",
+   "sdate": "2026-12-10",
+   "en": [
+    "At three in the morning, a city is not empty. Nurses change wards, bakers load ovens, drivers move parcels, and cleaners restore offices for people who will never see them. Nightlife gets the posters, but nocturnal work keeps the place functioning. Yet the roster often treats night as a gap to be filled rather than a condition to be designed for. A worker may finish at dawn, sleep through traffic and daylight, then return before the body has understood which day it is in.",
+    "The biology is unforgiving. Shiftwork can produce desynchronisation between the internal clock and the social clock, a state researchers call chronodisruption when it persists. Entrainment—the process by which light, meals and activity set the clock—works against the night worker who eats at midnight and seeks darkness at noon. Microsleep, a lapse of a few seconds, is dangerous in a cab or beside machinery. Wakefulness bought with caffeine is not the same as rest, and a long commute after a night shift can be the most hazardous part of the job.",
+    "Risk is social as well as physical. Unsocial hours separate parents from school events and friends from one another. Lone workers face harassment or intoxication from customers with fewer colleagues nearby. Stewarding a venue, the dispersal of a crowd, or enforcing licensing rules after midnight requires judgement under pressure; a curfew may move a problem rather than solve it. Gig platforms add another layer: the worker is formally free, yet the algorithm rewards availability at the least desirable hours. Precarious contracts make it hard to refuse an unsafe pattern.",
+    "Some cities have appointed night mayors or created offices for the night-time economy. The title matters less than the powers attached to it. Can the office require safe transport home, coordinate lighting and policing, and bring employers, unions and residents into mediation before conflict hardens? Arbitration may settle a dispute over pay, but it cannot by itself fix a roster that rotates too fast. A good handover, adequate staffing and predictable schedules are safety measures, not perks. Premium pay recognises inconvenience; it does not cancel hazard.",
+    "The test of a mature city is not how brightly it shines at midnight, but how fairly it treats the people who keep it lit. That means designing transport, childcare, health checks and rest spaces around real night lives, not around an office worker's idea of them. Darkness is not an absence of society. It is society with different needs, and it deserves a roster written with the same care as the day."
+   ],
+   "trans": [
+    "凌晨三点，一座城市并不空。护士换病房，面包师把面包送进烤箱，司机运送包裹，清洁工把办公室恢复原样，等待永远不会见到他们的人。夜生活上了海报，但夜间工作让这个地方运转。然而排班表常把夜晚当作需要填补的空缺，而不是需要为之设计的条件。工人可能在黎明下班，在车流和日光中睡觉，然后在身体还没弄清自己处于哪一天之前就返回。",
+    "生物学毫不宽容。轮班工作可能使体内时钟与社会时钟之间失去同步，当这种状态持续时，研究者称之为昼夜节律紊乱。同步化——光线、餐食和活动设定时钟的过程——对午夜进食、正午寻找黑暗的夜班工人不利。微睡眠是几秒钟的走神，在驾驶室或机器旁很危险。用咖啡因买来的清醒不等于休息，夜班后长途通勤可能是工作中最危险的部分。",
+    "风险既是社会的，也是身体的。非社交时段把父母与学校活动、朋友彼此分开。独自工作的人在身边同事较少时，面对顾客的骚扰或醉酒。管理场所、疏散人群，或在午夜后执行许可规则，都需要在压力下判断；宵禁可能只是转移问题，而不是解决问题。零工平台又添一层：工人形式上自由，算法却奖励在最不受欢迎的时段待命。不稳定的合同使人难以拒绝不安全的排班模式。",
+    "一些城市任命了夜间市长，或设立了夜间经济办公室。头衔不如附带的权力重要。这个办公室能否要求安全的回家交通，协调照明和警务，并在冲突硬化前把雇主、工会和居民带入调解？仲裁可以解决薪酬争议，但本身无法修复轮转过快的排班表。良好的交接、充足的人手和可预测的日程是安全措施，不是福利。额外薪酬承认不便；它不能抵消危害。",
+    "一座成熟城市的检验，不是它在午夜多么明亮，而是它如何公平对待让它亮着的人。这意味着围绕真实的夜间生活设计交通、托儿、健康检查和休息空间，而不是围绕办公室工作者对他们的想象。黑暗不是社会的缺席。它是需求不同的社会，值得一份与白天同样用心写就的排班表。"
+   ],
+   "vocab": [
+    {
+     "word": "chronodisruption",
+     "ipa": "ˌkrɒnəʊdɪsˈrʌpʃn",
+     "tag": "超纲词",
+     "main": "昼夜节律紊乱",
+     "syn": "clock disruption"
+    },
+    {
+     "word": "desynchronisation",
+     "ipa": "dɪˌsɪŋkrənaɪˈzeɪʃn",
+     "tag": "超纲词",
+     "main": "去同步化；节律失调",
+     "syn": "loss of synchrony"
+    },
+    {
+     "word": "entrainment",
+     "ipa": "ɪnˈtreɪnmənt",
+     "tag": "超纲词",
+     "main": "同步化；节律被外界信号校准",
+     "syn": "clock-setting"
+    },
+    {
+     "word": "microsleep",
+     "ipa": "ˈmaɪkrəʊsliːp",
+     "tag": "超纲词",
+     "main": "微睡眠（数秒的短暂入睡）",
+     "syn": "brief lapse"
+    },
+    {
+     "word": "nocturnal",
+     "ipa": "nɒkˈtɜːnl",
+     "tag": "超纲词",
+     "main": "夜间的；夜间活动的",
+     "syn": "night-time"
+    },
+    {
+     "word": "shiftwork",
+     "ipa": "ˈʃɪftwɜːk",
+     "tag": "超纲词",
+     "main": "轮班工作",
+     "syn": "rotating shifts"
+    },
+    {
+     "word": "roster",
+     "ipa": "ˈrɒstə",
+     "tag": "超纲词",
+     "main": "排班表；值班名单",
+     "syn": "schedule"
+    },
+    {
+     "word": "handover",
+     "ipa": "ˈhændəʊvə",
+     "tag": "超纲词",
+     "main": "交接；移交",
+     "syn": "passing over"
+    },
+    {
+     "word": "precarious",
+     "ipa": "prɪˈkeəriəs",
+     "tag": "超纲词",
+     "main": "不稳定的；岌岌可危的",
+     "syn": "insecure"
+    },
+    {
+     "word": "arbitration",
+     "ipa": "ˌɑːbɪˈtreɪʃn",
+     "tag": "超纲词",
+     "main": "仲裁",
+     "syn": "formal settlement"
+    },
+    {
+     "word": "mediation",
+     "ipa": "ˌmiːdiˈeɪʃn",
+     "tag": "超纲词",
+     "main": "调解；斡旋",
+     "syn": "negotiated settlement"
+    },
+    {
+     "word": "stewarding",
+     "ipa": "ˈstjuːədɪŋ",
+     "tag": "超纲词",
+     "main": "现场管理；维持秩序",
+     "syn": "crowd management"
+    },
+    {
+     "word": "dispersal",
+     "ipa": "dɪˈspɜːsl",
+     "tag": "超纲词",
+     "main": "疏散；驱散",
+     "syn": "scattering"
+    },
+    {
+     "word": "intoxication",
+     "ipa": "ɪnˌtɒksɪˈkeɪʃn",
+     "tag": "超纲词",
+     "main": "醉酒；中毒",
+     "syn": "drunkenness"
+    },
+    {
+     "word": "harassment",
+     "ipa": "ˈhærəsmənt",
+     "tag": "超纲词",
+     "main": "骚扰；滋扰",
+     "syn": "abusive behaviour"
+    },
+    {
+     "word": "licensing",
+     "ipa": "ˈlaɪsənsɪŋ",
+     "tag": "超纲词",
+     "main": "许可管理；发牌制度",
+     "syn": "permitting"
+    },
+    {
+     "word": "curfew",
+     "ipa": "ˈkɜːfjuː",
+     "tag": "超纲词",
+     "main": "宵禁；门禁时间",
+     "syn": "night restriction"
+    },
+    {
+     "word": "unsocial",
+     "ipa": "ʌnˈsəʊʃl",
+     "tag": "超纲词",
+     "main": "非社交时段的；不合群的",
+     "syn": "anti-social hours"
+    },
+    {
+     "word": "wakefulness",
+     "ipa": "ˈweɪkfəlnəs",
+     "tag": "超纲词",
+     "main": "清醒状态；不眠",
+     "syn": "being awake"
+    },
+    {
+     "word": "hazard",
+     "ipa": "ˈhæzəd",
+     "tag": "超纲词",
+     "main": "危害；危险源",
+     "syn": "danger"
+    },
+    {
+     "word": "gig",
+     "ipa": "gɪg",
+     "tag": "超纲词",
+     "main": "零工；临时活儿",
+     "syn": "short-term job"
+    },
+    {
+     "word": "nightlife",
+     "ipa": "ˈnaɪtlaɪf",
+     "tag": "超纲词",
+     "main": "夜生活",
+     "syn": "night entertainment"
+    }
+   ],
+   "wc": 424
+  },
+  {
+   "topic": "经济",
+   "title": "A Queue for Power",
+   "source": "BBC News",
+   "sdate": "2026-12-15",
+   "en": [
+    "The most valuable plot in some towns is no longer beside a motorway or a port. It is beside a substation with spare capacity. Data centres, battery plants, housing estates and factories all want the same thing: a firm connection to the grid, soon. When interconnection requests exceed what local wires can carry, a queue forms. Congestion is not an abstract market term here; it decides which projects are built, which wait, and which quietly move to another country.",
+    "Part of the problem is speculative hoarding. A developer may reserve capacity for a project that exists mainly on paper, hoping to sell the place in the queue or keep rivals out. The grid operator, meanwhile, must plan reinforcement—new cables, transformers and protection systems—without knowing which requests are real. A moratorium on new connections can prevent overload, but it also punishes a hospital extension or a bus depot that arrived late. Fairness requires distinguishing a firm plan from an option held cheaply.",
+    "Electricity adds a physical constraint that money cannot repeal. Frequency and voltage must stay within narrow bands, and synchronisation across generators is what keeps the system coherent. Inertia from spinning machines once helped absorb shocks; as baseload plants retire and wind and solar grow, intermittency must be managed with storage, flexible demand and dispatchable backup. Ancillary services—the unglamorous work of balancing supply and demand second by second—become more valuable, not less, in a cleaner system.",
+    "Markets can help if they reward the right behaviour. An auction for capacity, a price for curtailment when wind is abundant, or arbitrage by batteries that charge cheaply and discharge at peak times can reduce waste. But a badly designed tariff may encourage a data centre to run hardest exactly when homes need heating. Decarbonisation is not only about building clean generation; it is about when and where power is used. An outage is the visible failure. The invisible failure is a queue so slow that clean projects die before they connect.",
+    "Reform therefore has to be practical: milestones that force speculative applicants to prove progress, transparent maps of spare capacity, and faster studies for projects that accept flexible connections. Communities asked to host pylons or substations deserve a share of the benefit, not only a consultation leaflet. Power used to be a background utility. Now it is an industrial strategy, and the queue for it reveals what a country really intends to build."
+   ],
+   "trans": [
+    "在一些城镇，最有价值的地块不再位于高速公路或港口旁，而是位于有剩余容量的变电站旁。数据中心、电池工厂、住宅区和工厂都想要同一样东西：尽快获得与电网的稳固连接。当并网申请超过当地电线所能承载时，队列便形成。拥堵在这里不是抽象的市场术语；它决定哪些项目建成、哪些等待、哪些悄悄迁往另一个国家。",
+    "问题的一部分是投机性囤积。开发商可能为一个主要存在于纸面上的项目预留容量，希望出售队列中的位置或把对手挡在外面。与此同时，电网运营商必须规划增容——新电缆、变压器和保护系统——却不知道哪些申请是真实的。暂停新连接可以防止过载，但也会惩罚迟到的医院扩建或公交车场。公平要求区分稳固的计划与廉价持有的期权。",
+    "电力还带来金钱无法废除的物理约束。频率和电压必须保持在狭窄范围内，发电机之间的同步使系统保持一致。旋转机器的惯性曾经帮助吸收冲击；随着基荷电厂退役、风电和太阳能增长，间歇性必须用储能、灵活需求和可调度备用电源来管理。辅助服务——逐秒平衡供需的不起眼工作——在更清洁的系统中变得更有价值，而不是更少。",
+    "如果市场奖励正确的行为，它可以帮忙。容量拍卖、风力充足时削减发电的价格，或电池低价充电、高峰放电的套利，都可以减少浪费。但设计不良的电价可能鼓励数据中心恰恰在家庭需要供暖时全力运行。脱碳不仅关乎建设清洁发电，还关乎用电的时间和地点。停电是可见的失败。不可见的失败是队列慢到清洁项目在并网前就死去。",
+    "因此改革必须务实：用里程碑迫使投机申请者证明进展，公开剩余容量地图，为接受灵活连接的项目加快研究。被要求承纳电塔或变电站的社区，理应分享收益，而不只是收到一本咨询小册子。电力曾经是背景公用事业。如今它是一种产业战略，而为它排的队揭示了一个国家真正打算建设什么。"
+   ],
+   "vocab": [
+    {
+     "word": "interconnection",
+     "ipa": "ˌɪntəkəˈnekʃn",
+     "tag": "超纲词",
+     "main": "并网；互联互通",
+     "syn": "grid connection"
+    },
+    {
+     "word": "curtailment",
+     "ipa": "kɜːˈteɪlmənt",
+     "tag": "超纲词",
+     "main": "削减（发电量）；缩减",
+     "syn": "reduction"
+    },
+    {
+     "word": "decarbonisation",
+     "ipa": "diːˌkɑːbənaɪˈzeɪʃn",
+     "tag": "超纲词",
+     "main": "脱碳；去碳化",
+     "syn": "cutting carbon"
+    },
+    {
+     "word": "dispatchable",
+     "ipa": "dɪˈspætʃəbl",
+     "tag": "超纲词",
+     "main": "可调度的（电源）",
+     "syn": "controllable"
+    },
+    {
+     "word": "intermittency",
+     "ipa": "ˌɪntəˈmɪtənsi",
+     "tag": "超纲词",
+     "main": "间歇性",
+     "syn": "on-and-off nature"
+    },
+    {
+     "word": "synchronisation",
+     "ipa": "ˌsɪŋkrənaɪˈzeɪʃn",
+     "tag": "超纲词",
+     "main": "同步；同步运行",
+     "syn": "keeping in step"
+    },
+    {
+     "word": "arbitrage",
+     "ipa": "ˈɑːbɪtrɑːʒ",
+     "tag": "超纲词",
+     "main": "套利",
+     "syn": "price-difference trading"
+    },
+    {
+     "word": "ancillary",
+     "ipa": "ænˈsɪləri",
+     "tag": "超纲词",
+     "main": "辅助的；附属的",
+     "syn": "supporting"
+    },
+    {
+     "word": "substation",
+     "ipa": "ˈsʌbsteɪʃn",
+     "tag": "超纲词",
+     "main": "变电站",
+     "syn": "power station node"
+    },
+    {
+     "word": "baseload",
+     "ipa": "ˈbeɪsləʊd",
+     "tag": "超纲词",
+     "main": "基荷（电力）",
+     "syn": "steady base supply"
+    },
+    {
+     "word": "inertia",
+     "ipa": "ɪˈnɜːʃə",
+     "tag": "超纲词",
+     "main": "惯性；惰性",
+     "syn": "resistance to change"
+    },
+    {
+     "word": "congestion",
+     "ipa": "kənˈdʒestʃən",
+     "tag": "超纲词",
+     "main": "拥堵；堵塞",
+     "syn": "overcrowding"
+    },
+    {
+     "word": "hoarding",
+     "ipa": "ˈhɔːdɪŋ",
+     "tag": "超纲词",
+     "main": "囤积",
+     "syn": "stockpiling"
+    },
+    {
+     "word": "moratorium",
+     "ipa": "ˌmɒrəˈtɔːriəm",
+     "tag": "超纲词",
+     "main": "暂停；延期偿付期",
+     "syn": "temporary ban"
+    },
+    {
+     "word": "speculative",
+     "ipa": "ˈspekjələtɪv",
+     "tag": "超纲词",
+     "main": "投机的；推测的",
+     "syn": "risky"
+    },
+    {
+     "word": "reinforcement",
+     "ipa": "ˌriːɪnˈfɔːsmənt",
+     "tag": "超纲词",
+     "main": "增容；加强；增援",
+     "syn": "strengthening"
+    },
+    {
+     "word": "constraint",
+     "ipa": "kənˈstreɪnt",
+     "tag": "超纲词",
+     "main": "约束；限制",
+     "syn": "limitation"
+    },
+    {
+     "word": "balancing",
+     "ipa": "ˈbælənsɪŋ",
+     "tag": "超纲词",
+     "main": "平衡；供需平衡",
+     "syn": "keeping equal"
+    },
+    {
+     "word": "transformer",
+     "ipa": "trænsˈfɔːmə",
+     "tag": "超纲词",
+     "main": "变压器；转换器",
+     "syn": "voltage changer"
+    },
+    {
+     "word": "voltage",
+     "ipa": "ˈvəʊltɪdʒ",
+     "tag": "超纲词",
+     "main": "电压",
+     "syn": "electrical pressure"
+    },
+    {
+     "word": "auction",
+     "ipa": "ˈɔːkʃn",
+     "tag": "超纲词",
+     "main": "拍卖；竞拍",
+     "syn": "competitive bidding"
+    },
+    {
+     "word": "outage",
+     "ipa": "ˈaʊtɪdʒ",
+     "tag": "超纲词",
+     "main": "停电；中断供应",
+     "syn": "power cut"
+    }
+   ],
+   "wc": 404
+  },
+  {
+   "topic": "传统文化",
+   "title": "New Signs for a New Century",
+   "source": "BBC News",
+   "sdate": "2026-12-16",
+   "en": [
+    "Every living language invents words for new things, but a signed language makes the invention visible. When British Sign Language users needed terms for artificial intelligence, deepfakes and online safety, they could not simply borrow a spelling and hope for the best. A sign has a handshape, a location, a movement and an orientation; it may also use facial expression and mouthing. To create a neologism is therefore to make a small piece of choreography that must be clear at speed, memorable after one viewing, and acceptable to a community that will use it in classrooms, clinics and television studios.",
+    "The work began with a familiar frustration. Teachers, interpreters and Deaf professionals were fingerspelling long English terms letter by letter, or improvising different signs in different regions. Fingerspelling has its place, especially for names, but it is slow and ties a visual language to the spelling of a spoken one. Transliteration can be useful for a technical term, yet it rarely captures meaning. A student who sees only letters may memorise a label without grasping the idea. The project therefore asked a deeper question: what should a sign for a model, a prompt or a hallucination look like if it is built from the resources of the language itself?",
+    "That question exposes a tension in all language planning. A lexicographer can record usage, but cannot simply command it. The vernacular—the everyday signing of a community—may already contain a dialect form that outsiders have not noticed. Etymology in a signed language is not only about where a sign came from; it is about whether its motivation remains transparent. Some signs are iconic, resembling what they mean. Others rely on arbitrariness, the conventional link between form and meaning that every language needs. Iconicity helps learning, but too much pantomime can be vague or comic. A sign for data should not look like a joke about rain.",
+    "Consultation therefore mattered as much as invention. Workshops brought together Deaf signers of different ages, hearing interpreters, subject specialists and teachers. A proposed sign was tested in sentences, not only in isolation. Could it be distinguished from a neighbour with a similar handshape? Did its spatial grammar allow it to be placed, compared and negated? In signed languages, space is not decoration. A signer can set up two referents in different locations and move between them, so a new term must fit that spatial system. A classifier—a handshape that represents a class of objects or their movement—might show information flowing, stacking or being filtered. Used well, it turns an abstract process into something the eye can follow.",
+    "Non-manual features raised another set of choices. Raised eyebrows, a tilted head or a particular mouth pattern can mark a question, doubt or emphasis. Mouthing, where the mouth silently forms part of a spoken word, is common in some settings, but a new sign should not depend on English mouth shapes if it is to belong fully to the language. Facial grammar is grammar, not expression added for colour. The workshops therefore filmed examples in context and added annotation to a corpus, so that future users could see not only a citation form but how the sign behaved in argument, humour and explanation.",
+    "The archival task is equally important. A glossary that lives only as a list of videos may age quickly. Each entry needs a definition, example sentences, notes on regional variants, and a record of who proposed and approved the form. Archival care protects against a familiar injustice: minority languages are often documented late, after elders have died and local forms have been levelled by schooling. A corpus with careful annotation lets researchers ask whether a sign spread, changed or was rejected. It also gives the community evidence in disputes with institutions that might prefer a cheaper, hearing-led solution.",
+    "Bimodal bilingualism—using a signed and a spoken language in different settings—means that many users move between worlds all day. A Deaf scientist may sign with colleagues, write English papers, and watch captions at night. New signs do not replace English terms; they give the signer a choice of register. In a classroom, a tactile or visual metaphor may help a child grasp an idiom that would otherwise remain abstract. In a hospital, precision matters more than elegance. A sign that confuses a model with a machine, or a prompt with a command, could mislead at exactly the moment clarity is needed.",
+    "Schools feel the effect first. A teacher who has a settled sign for an algorithm can explain, compare and joke in the same language, rather than stopping to spell an English word and then translate the idea back into signs. That continuity matters for children who are still building literacy in two languages. It also changes status in the classroom: the signed language is not a bridge to the real lesson, but the medium in which the lesson happens. Hearing pupils who learn some signs gain a different lesson again, that communication is not a single channel with subtitles added, but a set of human systems, each with its own grammar, humour and history.",
+    "Technology will test these choices. Video dictionaries make signs searchable in a way print never could, and recognition software may one day translate signing into text. Such tools are promising, but they learn from data, and data reflect who was filmed, in which region, and for what purpose. If a system is trained mainly on hearing people signing slowly for a camera, it may fail with fluent Deaf signers in ordinary conversation. The community therefore has reason to insist on consent, payment and control over recordings. A corpus is not a free mine. It is other people's language, lent for a purpose.",
+    "There is also a politics of recognition. For generations, signed languages were treated as gestures rather than languages, and children were punished for using them. To coin terms for the newest technology is therefore more than a practical act. It asserts that the language can discuss the future without asking permission from the spoken majority. The idiom of the moment may be digital, but the principle is old: a community that names its own experience keeps authority over it. A sign is small, brief and gone in a second. A lexicon built together lasts longer, because it carries memory in the hands."
+   ],
+   "trans": [
+    "每一种活的语言都会为新事物发明词语，但手语让这种发明变得可见。当英国手语使用者需要人工智能、深度伪造和网络安全的术语时，他们不能简单借用一个拼写就听天由命。一个手势有手形、位置、动作和方向；它还可能使用面部表情和口型。因此，创造一个新词，就是编排一小段动作：它必须在快速使用时清晰、看一次就能记住，并能被将在教室、诊所和电视演播室使用它的社群接受。",
+    "这项工作始于一种熟悉的挫败。教师、译员和聋人专业人士逐字母拼出冗长的英文术语，或在不同地区即兴创造不同的手势。手指拼写有其位置，尤其适用于名字，但它缓慢，并把一种视觉语言绑在口语语言的拼写上。音译对技术术语可能有用，却很少能捕捉意义。只看到字母的学生可能记住标签，却不理解概念。因此，这个项目提出了一个更深的问题：如果一个表示模型、提示词或幻觉的手势由语言自身的资源构建，它应该是什么样子？",
+    "这个问题暴露了所有语言规划中的一种张力。词典编纂者可以记录用法，却不能简单命令它。白话——社群的日常手语——可能已经包含外人未曾注意的方言形式。手语中的词源不仅关乎一个手势从何而来，还关乎其理据是否仍然透明。有些手势是象似的，与所指相似。其他手势依赖任意性，即每种语言都需要的形式与意义之间的约定联系。象似性有助于学习，但过多的哑剧式模仿可能含糊或滑稽。一个表示数据的手势不应该看起来像关于雨的笑话。",
+    "因此，咨询与发明同样重要。研讨会汇集了不同年龄的聋人手语使用者、听人译员、学科专家和教师。一个拟议手势要在句子中测试，而不仅是孤立地看。它能与手形相似的相邻手势区分开吗？它的空间语法允许它被放置、比较和否定吗？在手语中，空间不是装饰。手语者可以在不同位置设定两个指称对象并在它们之间移动，因此新术语必须适应那个空间系统。量词手形——代表一类物体或其运动的手形——可以显示信息流动、堆叠或被过滤。用得好，它把抽象过程变成眼睛可以追随的东西。",
+    "非手部特征提出了另一组选择。扬起的眉毛、倾斜的头或特定的口型可以标记疑问、怀疑或强调。口型，即嘴巴无声地形成口语词的一部分，在某些场合常见，但如果一个新手势要完全属于这门语言，它不应依赖英语口型。面部语法是语法，而不是为增添色彩而加的表情。因此，研讨会拍摄了语境中的例子，并为语料库添加注释，这样未来使用者不仅能看到引用形式，还能看到该手势在论证、幽默和解释中的表现。",
+    "档案工作同样重要。只作为视频列表存在的词汇表可能很快过时。每个条目都需要定义、例句、地区变体说明，以及谁提出和批准该形式的记录。档案关怀防止一种熟悉的不公正：少数语言往往记录得很晚，在长者去世、地方形式被学校教育夷平之后。带有仔细注释的语料库让研究者可以询问一个手势是否传播、改变或被拒绝。它也为社群在与可能偏好更便宜、由听人主导的解决方案的机构争论时提供证据。",
+    "双模双语——在不同场合使用手语和口语——意味着许多使用者整天在不同世界之间移动。一位聋人科学家可能与同事打手语，写英文论文，晚上看字幕。新手势不取代英文术语；它们给手语者一种语域选择。在教室里，触觉或视觉隐喻可以帮助孩子理解原本抽象的习语。在医院里，精确比优雅更重要。一个把模型与机器、或提示词与命令混淆的手势，可能恰恰在需要清晰的时刻误导。",
+    "学校最先感受到影响。一位拥有既定“算法”手势的教师，可以用同一种语言讲解、比较和开玩笑，而不必停下来拼一个英文词，再把概念译回手势。这种连续性对仍在两种语言中建立读写能力的孩子很重要。它也改变了课堂中的地位：手语不是通向真正课程的桥梁，而是课程发生的媒介。学习一些手势的听人学生又得到另一课：沟通不是加上字幕的单一渠道，而是一组人类系统，各有自己的语法、幽默和历史。",
+    "技术将检验这些选择。视频词典以印刷品永远无法做到的方式使手势可检索，识别软件有朝一日可能把手语翻译成文字。这类工具很有前景，但它们从数据中学习，而数据反映谁被拍摄、在哪个地区、为了什么目的。如果一个系统主要用听人对着镜头缓慢打手势的素材训练，它可能无法处理流利的聋人手语者在日常对话中的表现。因此，社群有理由坚持同意、报酬和对录像的控制。语料库不是免费的矿藏。它是他人的语言，为某个目的借出。",
+    "这里还有一种承认的政治。几代人以来，手语被当作手势而非语言，孩子们因使用它而受惩罚。因此，为最新技术创造术语不仅仅是实际行动。它宣示这门语言可以讨论未来，而无需请求口语多数的许可。当下的习语可能是数字的，但原则古老：一个为自身经验命名的社群，保有对它的权威。一个手势很小、短暂，一秒就消失。共同建立的词库持续更久，因为它把记忆带在手上。"
+   ],
+   "vocab": [
+    {
+     "word": "neologism",
+     "ipa": "niˈɒlədʒɪzəm",
+     "tag": "超纲词",
+     "main": "新词；新造的表达",
+     "syn": "new coinage"
+    },
+    {
+     "word": "lexicographer",
+     "ipa": "ˌleksɪˈkɒgrəfə",
+     "tag": "超纲词",
+     "main": "词典编纂者",
+     "syn": "dictionary maker"
+    },
+    {
+     "word": "iconicity",
+     "ipa": "ˌaɪkəˈnɪsəti",
+     "tag": "超纲词",
+     "main": "象似性（形式与意义相似）",
+     "syn": "resemblance"
+    },
+    {
+     "word": "arbitrariness",
+     "ipa": "ˈɑːbɪtrərɪnəs",
+     "tag": "超纲词",
+     "main": "任意性（约定俗成的联系）",
+     "syn": "conventionality"
+    },
+    {
+     "word": "classifier",
+     "ipa": "ˈklæsɪfaɪə",
+     "tag": "超纲词",
+     "main": "量词手形；分类词",
+     "syn": "category handshape"
+    },
+    {
+     "word": "handshape",
+     "ipa": "ˈhændʃeɪp",
+     "tag": "超纲词",
+     "main": "手形",
+     "syn": "hand form"
+    },
+    {
+     "word": "fingerspelling",
+     "ipa": "ˈfɪŋgəspelɪŋ",
+     "tag": "超纲词",
+     "main": "手指拼写（逐字母拼出）",
+     "syn": "spelling by hand"
+    },
+    {
+     "word": "transliteration",
+     "ipa": "trænzˌlɪtəˈreɪʃn",
+     "tag": "超纲词",
+     "main": "音译；转写",
+     "syn": "sound-based rendering"
+    },
+    {
+     "word": "bimodal",
+     "ipa": "ˌbaɪˈməʊdl",
+     "tag": "超纲词",
+     "main": "双模的（手语与口语两种模式）",
+     "syn": "two-mode"
+    },
+    {
+     "word": "vernacular",
+     "ipa": "vəˈnækjələ",
+     "tag": "超纲词",
+     "main": "白话；本地日常语言",
+     "syn": "everyday speech"
+    },
+    {
+     "word": "etymology",
+     "ipa": "ˌetɪˈmɒlədʒi",
+     "tag": "超纲词",
+     "main": "词源学；词的来源",
+     "syn": "word origin"
+    },
+    {
+     "word": "corpus",
+     "ipa": "ˈkɔːpəs",
+     "tag": "超纲词",
+     "main": "语料库",
+     "syn": "language collection"
+    },
+    {
+     "word": "annotation",
+     "ipa": "ˌænəˈteɪʃn",
+     "tag": "超纲词",
+     "main": "注释；标注",
+     "syn": "notes"
+    },
+    {
+     "word": "non-manual",
+     "ipa": "ˌnɒnˈmænjʊəl",
+     "tag": "超纲词",
+     "main": "非手部的（面部、头部等）",
+     "syn": "not using hands"
+    },
+    {
+     "word": "mouthing",
+     "ipa": "ˈmaʊðɪŋ",
+     "tag": "超纲词",
+     "main": "口型；无声模仿口语词形",
+     "syn": "silent mouth shape"
+    },
+    {
+     "word": "archival",
+     "ipa": "ɑːˈkaɪvl",
+     "tag": "超纲词",
+     "main": "档案的；存档的",
+     "syn": "for the record"
+    },
+    {
+     "word": "dialect",
+     "ipa": "ˈdaɪəlekt",
+     "tag": "超纲词",
+     "main": "方言",
+     "syn": "regional variety"
+    },
+    {
+     "word": "spatial",
+     "ipa": "ˈspeɪʃl",
+     "tag": "超纲词",
+     "main": "空间的",
+     "syn": "relating to space"
+    },
+    {
+     "word": "facial",
+     "ipa": "ˈfeɪʃl",
+     "tag": "超纲词",
+     "main": "面部的",
+     "syn": "of the face"
+    },
+    {
+     "word": "tactile",
+     "ipa": "ˈtæktaɪl",
+     "tag": "超纲词",
+     "main": "触觉的；可触摸的",
+     "syn": "touch-based"
+    },
+    {
+     "word": "visual",
+     "ipa": "ˈvɪʒuəl",
+     "tag": "超纲词",
+     "main": "视觉的",
+     "syn": "seen"
+    },
+    {
+     "word": "idiom",
+     "ipa": "ˈɪdiəm",
+     "tag": "超纲词",
+     "main": "习语；惯用语",
+     "syn": "fixed expression"
+    }
+   ],
+   "wc": 1057
+  }
+ ]
+}

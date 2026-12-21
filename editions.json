@@ -1,5 +1,64 @@
 [
  {
+  "date": "2026-12-21",
+  "n": 6,
+  "total_vocab": 132,
+  "pages": 12,
+  "pdf": "2026-12-21.pdf",
+  "trial": false,
+  "articles": [
+   {
+    "topic": "科技",
+    "title": "The Voice on the Line Is Not a Person",
+    "wc": 443,
+    "source": "BBC News",
+    "sdate": "2026-12-20",
+    "vocab": 22
+   },
+   {
+    "topic": "环境",
+    "title": "The Wipe That Would Not Disappear",
+    "wc": 434,
+    "source": "BBC News",
+    "sdate": "2026-12-18",
+    "vocab": 22
+   },
+   {
+    "topic": "心理健康",
+    "title": "Dinner Leaves a Mark on the Night",
+    "wc": 460,
+    "source": "Nature Health",
+    "sdate": "2026-12-03",
+    "vocab": 22
+   },
+   {
+    "topic": "职场",
+    "title": "The City That Stays Awake Needs a Roster",
+    "wc": 424,
+    "source": "The Guardian",
+    "sdate": "2026-12-10",
+    "vocab": 22
+   },
+   {
+    "topic": "经济",
+    "title": "A Queue for Power",
+    "wc": 404,
+    "source": "BBC News",
+    "sdate": "2026-12-15",
+    "vocab": 22
+   },
+   {
+    "topic": "传统文化",
+    "title": "New Signs for a New Century",
+    "wc": 1057,
+    "source": "BBC News",
+    "sdate": "2026-12-16",
+    "vocab": 22
+   }
+  ],
+  "series": "A"
+ },
+ {
   "date": "2026-12-20",
   "n": 6,
   "total_vocab": 132,
