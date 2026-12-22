@@ -1,0 +1,1084 @@
+{
+ "date": "2026-12-22",
+ "n": 6,
+ "total_vocab": 132,
+ "pages": 12,
+ "pdf": "2026-12-22.pdf",
+ "trial": false,
+ "articles": [
+  {
+   "topic": "科技",
+   "title": "A Quiet Shower at the Edge of the Year",
+   "source": "BBC News",
+   "sdate": "2026-12-21",
+   "en": [
+    "Not every meteor shower arrives with a crowd. The Ursids, which peak around the winter solstice, are modest beside the famous August Perseids: under a dark sky an observer might see only a handful of meteors in an hour. Yet that modesty is part of their appeal. Their radiant—the point in the sky from which the streaks appear to spread—lies near Ursa Minor, the Little Bear, which stays above the horizon all night for many northern observers. You do not need a telescope, a ticket or an app. You need darkness, patience and warm clothes.",
+    "A meteor is not a star falling. It is a speck of dust, often no larger than a grain of sand, burning as it strikes the upper atmosphere at tens of kilometres per second. The Ursid debris comes from comet 8P/Tuttle, whose orbit Earth crosses each December. Most grains vaporise completely, leaving a brief incandescent trail. Occasionally a brighter fireball outshines the planets, but such outbursts are unpredictable. Astronomers therefore speak in probabilities: a zenithal hourly rate describes the number an ideal observer might count if the radiant were overhead and the sky perfectly clear.",
+    "Reality is rarely ideal. Moonlight can wash out faint streaks, cloud can close the window, and light pollution turns the sky a milky grey in which only the brightest meteors survive. The remedy is not a bigger instrument but a darker place. A hill, a beach or a park away from streetlights lets the eyes adapt; after twenty minutes, sensitivity rises and fainter stars emerge. Looking slightly away from the radiant often helps, because peripheral vision is better at catching movement. A phone screen, by contrast, can undo that adjustment in seconds. An ephemeris can tell a stargazer the azimuth of the radiant, but on a moonless night after the afterglow has faded, even thin cloud may obscure the faintest trails.",
+    "There is also a quieter scientific value in watching. Amateur observers who record counts, brightness and timing contribute data that help refine models of comet debris. A single evening proves little, but comparable records over many years reveal whether a stream is thickening, thinning or drifting. The same patience serves a personal purpose. In a season of notifications, a meteor shower rewards those who wait without refreshing anything. The sky does not perform on demand; it offers intervals.",
+    "So the Ursids ask for a different kind of preparation. Check the forecast, choose a safe dark spot, dress for standing still rather than walking, and let your eyes settle. If clouds win, the night is not wasted: you have still marked the turning of the year. The longest night is a fitting stage for a small shower. It reminds us that wonder does not always arrive in abundance. Sometimes it comes as a brief line of light, gone before you can point, and shared only with whoever happened to be looking up."
+   ],
+   "trans": [
+    "并非每场流星雨都人潮涌动。在冬至前后达到极大值的熊座流星雨，与著名的八月英仙座流星雨相比显得低调：在黑暗的天空下，观测者一小时可能只看到几颗流星。然而这种低调正是其魅力的一部分。它的辐射点——流星轨迹看似从中散开的那个天区点——位于小熊座附近，对许多北方观测者来说整夜都在地平线之上。你不需要望远镜、门票或应用程序。你需要黑暗、耐心和保暖的衣服。",
+    "流星不是星星坠落。它是一粒尘埃，往往不大于一粒沙子，以每秒数十公里的速度撞入高层大气时燃烧。熊座流星雨的碎屑来自 8P/Tuttle 彗星，地球每年十二月都会穿过它的轨道。大多数颗粒完全汽化，留下一道短暂的炽热轨迹。偶尔一颗更亮的火流星会盖过行星的光芒，但这种爆发不可预测。因此天文学家用概率说话：天顶每小时出现率描述的是辐射点位于头顶、天空完全晴朗时，理想观测者可能数到的数量。",
+    "现实很少理想。月光会冲淡微弱的轨迹，云层会关上窗口，光污染把天空变成乳灰色，只有最亮的流星能显现。补救办法不是更大的仪器，而是更暗的地方。远离路灯的山丘、海滩或公园能让眼睛适应；二十分钟后，灵敏度上升，更暗的星星浮现。视线稍偏离辐射点往往有帮助，因为周边视觉更善于捕捉运动。相比之下，手机屏幕几秒就能毁掉这种调整。星历表可以告诉观星者辐射点的方位角，但在无月的夜晚、余晖消退后，即使薄云也可能遮蔽最微弱的轨迹。",
+    "观看还有一种更安静的科学价值。记录数量、亮度和时间的业余观测者提供数据，帮助完善彗星碎屑模型。单个夜晚证明不了什么，但多年可比的记录能揭示流星群是在变密、变稀还是漂移。同样的耐心也有个人意义。在一个通知不断的季节，流星雨奖赏那些不刷新任何东西而等待的人。天空不按需表演；它提供的是间隔。",
+    "因此熊座流星雨要求另一种准备。查看预报，选一个安全黑暗的地点，穿适合静站而非行走的衣服，让眼睛安顿下来。如果云层获胜，这个夜晚也没有浪费：你仍然标记了年份的转折。最长的夜晚是小型流星雨的合适舞台。它提醒我们，惊奇并不总是丰盛地到来。有时它是一道短暂的光线，在你来得及指之前就消失了，只与恰好抬头的人共享。"
+   ],
+   "vocab": [
+    {
+     "word": "radiant",
+     "ipa": "ˈreɪdiənt",
+     "tag": "超纲词",
+     "main": "辐射点（流星看似散开的点）；adj. 容光焕发的",
+     "syn": "apparent origin point"
+    },
+    {
+     "word": "vaporise",
+     "ipa": "ˈveɪpəraɪz",
+     "tag": "超纲词",
+     "main": "汽化；蒸发",
+     "syn": "turn to vapour"
+    },
+    {
+     "word": "incandescent",
+     "ipa": "ˌɪnkænˈdesnt",
+     "tag": "超纲词",
+     "main": "炽热发光的；白热的",
+     "syn": "glowing with heat"
+    },
+    {
+     "word": "zenithal",
+     "ipa": "ˈzenɪθl",
+     "tag": "超纲词",
+     "main": "天顶的",
+     "syn": "overhead"
+    },
+    {
+     "word": "peripheral",
+     "ipa": "pəˈrɪfərəl",
+     "tag": "超纲词",
+     "main": "周边的；外围的（视觉）",
+     "syn": "side; outer"
+    },
+    {
+     "word": "astronomer",
+     "ipa": "əˈstrɒnəmə",
+     "tag": "超纲词",
+     "main": "天文学家",
+     "syn": "star scientist"
+    },
+    {
+     "word": "ephemeris",
+     "ipa": "ɪˈfemərɪs",
+     "tag": "超纲词",
+     "main": "星历表（天体位置表）",
+     "syn": "sky almanac"
+    },
+    {
+     "word": "azimuth",
+     "ipa": "ˈæzɪməθ",
+     "tag": "超纲词",
+     "main": "方位角",
+     "syn": "compass bearing"
+    },
+    {
+     "word": "meteor",
+     "ipa": "ˈmiːtiə",
+     "tag": "超纲词",
+     "main": "流星；陨星",
+     "syn": "shooting star"
+    },
+    {
+     "word": "modesty",
+     "ipa": "ˈmɒdəsti",
+     "tag": "超纲词",
+     "main": "低调；谦逊；适度",
+     "syn": "unassuming quality"
+    },
+    {
+     "word": "outburst",
+     "ipa": "ˈaʊtbɜːst",
+     "tag": "超纲词",
+     "main": "爆发；迸发",
+     "syn": "sudden flare-up"
+    },
+    {
+     "word": "fireball",
+     "ipa": "ˈfaɪəbɔːl",
+     "tag": "超纲词",
+     "main": "火流星；火球",
+     "syn": "bright meteor"
+    },
+    {
+     "word": "speck",
+     "ipa": "spek",
+     "tag": "超纲词",
+     "main": "小斑点；微粒",
+     "syn": "tiny spot"
+    },
+    {
+     "word": "handful",
+     "ipa": "ˈhændfʊl",
+     "tag": "超纲词",
+     "main": "一小把；少数",
+     "syn": "small number"
+    },
+    {
+     "word": "probability",
+     "ipa": "ˌprɒbəˈbɪləti",
+     "tag": "超纲词",
+     "main": "概率；可能性",
+     "syn": "likelihood"
+    },
+    {
+     "word": "brightness",
+     "ipa": "ˈbraɪtnəs",
+     "tag": "超纲词",
+     "main": "亮度；明亮",
+     "syn": "luminosity"
+    },
+    {
+     "word": "amateur",
+     "ipa": "ˈæmətə",
+     "tag": "超纲词",
+     "main": "业余爱好者；adj. 业余的",
+     "syn": "non-professional"
+    },
+    {
+     "word": "interval",
+     "ipa": "ˈɪntəvl",
+     "tag": "超纲词",
+     "main": "间隔；间歇",
+     "syn": "gap"
+    },
+    {
+     "word": "outshine",
+     "ipa": "aʊtˈʃaɪn",
+     "tag": "超纲词",
+     "main": "比……更明亮；胜过",
+     "syn": "shine brighter than"
+    },
+    {
+     "word": "obscure",
+     "ipa": "əbˈskjʊə",
+     "tag": "超纲词",
+     "main": "遮蔽；使模糊；adj. 晦涩的",
+     "syn": "hide; unclear"
+    },
+    {
+     "word": "afterglow",
+     "ipa": "ˈɑːftəgləʊ",
+     "tag": "超纲词",
+     "main": "余晖；晚霞",
+     "syn": "lingering glow"
+    },
+    {
+     "word": "moonless",
+     "ipa": "ˈmuːnləs",
+     "tag": "超纲词",
+     "main": "无月的",
+     "syn": "without a moon"
+    }
+   ],
+   "wc": 485
+  },
+  {
+   "topic": "环境",
+   "title": "The Engineers Return to the Valley",
+   "source": "BBC News",
+   "sdate": "2026-12-21",
+   "en": [
+    "For centuries the beaver was treated as a resource to be trapped or a pest to be removed. Now, in parts of Britain, it is being invited back as an engineer. Released into fenced enclosures and, in a few places, into the wild under licence, beavers do what no committee can quite imitate: they fell small trees, drag branches into streams and build dams that slow the water. A dam is not a wall. It is a leaky, living structure, constantly repaired, that spreads a stream into ponds and marshy ground.",
+    "The benefits begin with hydrology. By holding water back after heavy rain, beaver ponds can shave the peak of a flood downstream. In dry spells, the same ponds release moisture slowly, keeping wetlands wet when fields around them crack. Sediment settles behind dams instead of smothering gravel where fish lay eggs. The mosaic of open water, mud and coppiced trees shelters insects, amphibians and birds. A valley that once drained quickly becomes a sponge, and a sponge is a useful thing in a climate of extremes.",
+    "None of this makes beavers universally welcome. A dam can waterlog a field, block a culvert or flood a footpath. Felled trees may be cherished specimens rather than scrub. Farmers who bear the cost reasonably ask who pays for fencing, tree guards and lost grazing. Conservationists reply that the public gains—flood protection, cleaner water, richer wildlife—should not be financed by a few landowners alone. The argument is therefore less about an animal than about compensation, monitoring and trust.",
+    "That is why reintroduction is usually gradual. A licence sets conditions; ecologists survey the site, fit flow devices that cap the water level, and agree in advance what will happen if a dam causes damage. Some dams are notched or removed. Some beavers are moved. The honest word is management, not miracle. Ancient woodland nearby adds another layer: old trees, deadwood and undisturbed soil hold species that cannot be recreated quickly, so new wetlands must complement rather than drown what already survives.",
+    "The beaver's return tests a broader habit. Modern land management likes straight lines: drained fields, canalised rivers, water hurried away. Beavers prefer mess. Their ponds look untidy to eyes trained on tidiness, yet the untidiness is precisely the service. If Britain wants rivers that cope with both deluge and drought, it may need to tolerate a little disorder—and to pay fairly for it. The engineer has come back to the valley. The question is whether we can learn to work with a colleague who never attends meetings."
+   ],
+   "trans": [
+    "几个世纪以来，河狸被当作可猎取的资源或应清除的害兽。如今在英国部分地区，它正作为工程师被请回来。被放进围栏区域、在少数地方经许可放归野外后，河狸做着任何委员会都难以模仿的事：它们砍倒小树，把树枝拖进溪流，筑起减缓水流的水坝。水坝不是墙。它是一个漏水、活生生的结构，不断被修补，把溪流摊成池塘和沼泽地。",
+    "好处始于水文。在暴雨后拦住水，河狸池塘可以削减下游洪峰。在干旱期，同样的池塘缓慢释放水分，让湿地在周围田地干裂时保持湿润。沉积物在坝后沉降，而不是闷住鱼产卵的砾石。开阔水面、泥地和被啃伐的树木组成的镶嵌体庇护昆虫、两栖动物和鸟类。曾经快速排水的山谷变成海绵，而在极端气候中，海绵是很有用的东西。",
+    "这一切并不使河狸普遍受欢迎。水坝可能使田地积水、堵塞涵洞或淹没小径。被砍倒的树可能是珍贵标本而非灌木。承担成本的农民合理地问：围栏、护树装置和失去的放牧地由谁付钱？自然保护者回应说，公众收益——防洪、更清洁的水、更丰富的野生生物——不应由少数土地所有者独自承担。因此争论与其说是关于一种动物，不如说是关于补偿、监测和信任。",
+    "这就是为什么重新引入通常是渐进的。许可证设定条件；生态学家勘查场地，安装限制水位的流量装置，并事先约定水坝造成损害时怎么办。有些水坝被开缺口或拆除。有些河狸被移走。诚实的词是管理，不是奇迹。附近的古老林地增加了另一层：老树、枯木和未受扰动的土壤保存着无法迅速重建的物种，因此新湿地必须补充而非淹没已经存续的东西。",
+    "河狸的回归考验一种更广泛的习惯。现代土地管理喜欢直线：排干的田地、渠化的河流、被匆匆送走的水。河狸偏爱混乱。它们的池塘在习惯整洁的眼睛看来不整齐，然而不整齐正是其服务所在。如果英国想要能应对洪水与干旱的河流，它可能需要容忍一点无序——并为此公平付费。工程师回到了山谷。问题是我们能否学会与一位从不参加会议的同事合作。"
+   ],
+   "vocab": [
+    {
+     "word": "beaver",
+     "ipa": "ˈbiːvə",
+     "tag": "超纲词",
+     "main": "河狸；海狸",
+     "syn": "dam-building rodent"
+    },
+    {
+     "word": "enclosure",
+     "ipa": "ɪnˈkləʊʒə",
+     "tag": "超纲词",
+     "main": "围栏区域；附件",
+     "syn": "fenced area"
+    },
+    {
+     "word": "reintroduction",
+     "ipa": "ˌriːɪntrəˈdʌkʃn",
+     "tag": "超纲词",
+     "main": "重新引入（物种）",
+     "syn": "bringing back"
+    },
+    {
+     "word": "amphibian",
+     "ipa": "æmˈfɪbiən",
+     "tag": "超纲词",
+     "main": "两栖动物；adj. 两栖的",
+     "syn": "frog-like animal"
+    },
+    {
+     "word": "landowner",
+     "ipa": "ˈlændəʊnə",
+     "tag": "超纲词",
+     "main": "土地所有者",
+     "syn": "property owner"
+    },
+    {
+     "word": "waterlog",
+     "ipa": "ˈwɔːtəlɒg",
+     "tag": "超纲词",
+     "main": "使积水；使浸透水",
+     "syn": "soak; flood"
+    },
+    {
+     "word": "coppice",
+     "ipa": "ˈkɒpɪs",
+     "tag": "超纲词",
+     "main": "矮林；萌生林；v. 伐木萌生",
+     "syn": "cut-back woodland"
+    },
+    {
+     "word": "marshy",
+     "ipa": "ˈmɑːʃi",
+     "tag": "超纲词",
+     "main": "沼泽的；湿软的",
+     "syn": "boggy"
+    },
+    {
+     "word": "untidiness",
+     "ipa": "ʌnˈtaɪdinəs",
+     "tag": "超纲词",
+     "main": "不整齐；凌乱",
+     "syn": "messiness"
+    },
+    {
+     "word": "disorder",
+     "ipa": "dɪsˈɔːdə",
+     "tag": "超纲词",
+     "main": "无序；混乱；紊乱",
+     "syn": "lack of order"
+    },
+    {
+     "word": "licence",
+     "ipa": "ˈlaɪsns",
+     "tag": "超纲词",
+     "main": "许可证；执照",
+     "syn": "official permit"
+    },
+    {
+     "word": "ecologist",
+     "ipa": "ɪˈkɒlədʒɪst",
+     "tag": "超纲词",
+     "main": "生态学家",
+     "syn": "ecology scientist"
+    },
+    {
+     "word": "deadwood",
+     "ipa": "ˈdedwʊd",
+     "tag": "超纲词",
+     "main": "枯木；无用之物",
+     "syn": "dead timber"
+    },
+    {
+     "word": "canalise",
+     "ipa": "ˈkænəlaɪz",
+     "tag": "超纲词",
+     "main": "使渠化；把（河流）改成运河",
+     "syn": "channel"
+    },
+    {
+     "word": "smother",
+     "ipa": "ˈsmʌðə",
+     "tag": "超纲词",
+     "main": "闷住；覆盖；使窒息",
+     "syn": "cover thickly"
+    },
+    {
+     "word": "footpath",
+     "ipa": "ˈfʊtpɑːθ",
+     "tag": "超纲词",
+     "main": "小径；人行道",
+     "syn": "walking path"
+    },
+    {
+     "word": "mosaic",
+     "ipa": "məʊˈzeɪɪk",
+     "tag": "超纲词",
+     "main": "镶嵌体；马赛克",
+     "syn": "patchwork"
+    },
+    {
+     "word": "gravel",
+     "ipa": "ˈgrævl",
+     "tag": "超纲词",
+     "main": "砾石；沙砾",
+     "syn": "small stones"
+    },
+    {
+     "word": "specimen",
+     "ipa": "ˈspesɪmən",
+     "tag": "超纲词",
+     "main": "标本；样本",
+     "syn": "example; sample"
+    },
+    {
+     "word": "cherish",
+     "ipa": "ˈtʃerɪʃ",
+     "tag": "超纲词",
+     "main": "珍爱；珍视",
+     "syn": "treasure"
+    },
+    {
+     "word": "tolerate",
+     "ipa": "ˈtɒləreɪt",
+     "tag": "超纲词",
+     "main": "容忍；忍受",
+     "syn": "put up with"
+    },
+    {
+     "word": "undisturbed",
+     "ipa": "ˌʌndɪˈstɜːbd",
+     "tag": "超纲词",
+     "main": "未受扰动的；安静的",
+     "syn": "left alone"
+    }
+   ],
+   "wc": 427
+  },
+  {
+   "topic": "教育",
+   "title": "Learning by Making, Slowly",
+   "source": "The Guardian",
+   "sdate": "2026-12-19",
+   "en": [
+    "In a classroom smelling faintly of sawdust and glue, a pupil is trying to make a wooden box whose lid will not sit flat. The measurements were right; the wood, unhelpfully, has warped. A screen would have offered an undo button. The timber offers something else: a chance to diagnose, adjust and try again. Schools that have restored making—woodwork, textiles, cooking, repair—to the timetable argue that this resistance is educational. Materials push back, and in pushing back they teach judgement.",
+    "The case is not nostalgia. Digital fluency matters, and no serious teacher wants pupils to choose between a keyboard and a chisel. The claim is that embodied skill complements abstract learning. Measuring, estimating and scaling a drawing are mathematics with consequences. Following a recipe is chemistry, timing and reading comprehension at once. Sewing a seam that puckers shows, faster than any lecture, that precision is not pedantry but the difference between a garment that fits and one that does not.",
+    "Making also changes who shines. A pupil who struggles with essays may have an exact eye for colour, a steady hand, or a gift for explaining how a joint should fit. Assessment that only rewards speed on paper can misread such pupils as weak. A finished object, by contrast, is public evidence of competence. It can be held, used and given away. For adolescents negotiating identity, that tangibility matters: I made this is a sentence with a different weight from I scored this.",
+    "Obstacles are real. Workshops are expensive, specialist teachers are scarce, and safety rules rightly demand small classes and maintained tools. Timetables crowded with examined subjects squeeze out anything that looks like enrichment. Yet the alternative—treating craft as a treat for after the real work—misunderstands how people learn trades, engineering and design. Apprenticeships begin with supervised practice, not with theory alone. Even surgeons and programmers learn by handling materials, whether tissue or code, under a mentor's eye.",
+    "A handmade object is rarely perfect, and that is its lesson. The warped lid can be planed, hinged differently, or accepted as character. Pupils learn that revision is normal, that waste has a cost, and that care shows. In an age when so much arrives finished and frictionless, school may be one of the few places where a young person can still experience the slow conversion of raw material into something useful. The box may wobble. The learning does not."
+   ],
+   "trans": [
+    "在一间隐隐有锯末和胶水气味的教室里，一名学生正试图做一个盖子放不平的木盒。尺寸是对的；木头却不配合地翘曲了。屏幕会提供撤销按钮。木材提供的是别的东西：诊断、调整、再试一次的机会。把制作——木工、纺织、烹饪、修理——恢复到课表中的学校认为，这种阻力具有教育意义。材料会反推，而在反推中它们教会判断力。",
+    "这一主张不是怀旧。数字流利度很重要，没有认真的教师想让学生在键盘和凿子之间二选一。主张是具身技能补充抽象学习。测量、估算和按比例缩放图纸，是有后果的数学。照食谱做菜同时是化学、时机把握和阅读理解。缝一条起皱的接缝，比任何讲座都更快地表明，精确不是迂腐，而是衣服合身与否的区别。",
+    "制作也改变谁能发光。一个写文章吃力的学生可能对颜色有准确的眼光、稳定的手，或解释接头应如何契合的天赋。只奖赏纸面速度的评估可能把这样的学生误读为弱。相比之下，成品是能力的公开证据。它可以被拿着、使用和送人。对正在协商身份的青少年来说，这种可触摸性很重要：“我做了这个”这句话与“我得了这个分”分量不同。",
+    "障碍是真实的。工作坊昂贵，专业教师稀缺，安全规则合理地要求小班和维护良好的工具。被考试科目挤满的课表挤掉了任何看起来像拓展活动的东西。然而替代方案——把手艺当作真正工作之后的奖励——误解了人们如何学习行业、工程和设计。学徒制始于有监督的实践，而非仅靠理论。即使外科医生和程序员也是在导师注视下处理材料——无论组织还是代码——来学习。",
+    "手工制品很少完美，而这正是它的教训。翘曲的盖子可以刨平、换一种铰链方式，或被接受为个性。学生学到修改是正常的、浪费有成本、用心看得见。在一个如此多东西以成品、无摩擦方式到来的时代，学校可能是年轻人仍能体验原材料缓慢转化为有用之物的少数场所之一。盒子可能摇晃。学习不会。"
+   ],
+   "vocab": [
+    {
+     "word": "sawdust",
+     "ipa": "ˈsɔːdʌst",
+     "tag": "超纲词",
+     "main": "锯末；木屑",
+     "syn": "wood powder"
+    },
+    {
+     "word": "warp",
+     "ipa": "wɔːp",
+     "tag": "超纲词",
+     "main": "翘曲；变形；v. 使弯曲",
+     "syn": "bend out of shape"
+    },
+    {
+     "word": "woodwork",
+     "ipa": "ˈwʊdwɜːk",
+     "tag": "超纲词",
+     "main": "木工；木制品",
+     "syn": "carpentry"
+    },
+    {
+     "word": "chisel",
+     "ipa": "ˈtʃɪzl",
+     "tag": "超纲词",
+     "main": "凿子；v. 凿刻",
+     "syn": "carving tool"
+    },
+    {
+     "word": "keyboard",
+     "ipa": "ˈkiːbɔːd",
+     "tag": "超纲词",
+     "main": "键盘",
+     "syn": "typing board"
+    },
+    {
+     "word": "pucker",
+     "ipa": "ˈpʌkə",
+     "tag": "超纲词",
+     "main": "起皱；使皱缩",
+     "syn": "wrinkle up"
+    },
+    {
+     "word": "pedantry",
+     "ipa": "ˈpedntri",
+     "tag": "超纲词",
+     "main": "迂腐；学究气",
+     "syn": "fussy correctness"
+    },
+    {
+     "word": "scaling",
+     "ipa": "ˈskeɪlɪŋ",
+     "tag": "超纲词",
+     "main": "按比例缩放；攀登",
+     "syn": "resizing proportionally"
+    },
+    {
+     "word": "tangibility",
+     "ipa": "ˌtændʒəˈbɪləti",
+     "tag": "超纲词",
+     "main": "可触摸性；实在性",
+     "syn": "touchable quality"
+    },
+    {
+     "word": "precision",
+     "ipa": "prɪˈsɪʒn",
+     "tag": "超纲词",
+     "main": "精确；精密",
+     "syn": "exactness"
+    },
+    {
+     "word": "conversion",
+     "ipa": "kənˈvɜːʃn",
+     "tag": "超纲词",
+     "main": "转化；转换",
+     "syn": "transformation"
+    },
+    {
+     "word": "fit",
+     "ipa": "fɪt",
+     "tag": "超纲词",
+     "main": "合身；契合；adj. 适合的",
+     "syn": "match in size"
+    },
+    {
+     "word": "misread",
+     "ipa": "ˌmɪsˈriːd",
+     "tag": "超纲词",
+     "main": "误读；误解",
+     "syn": "read wrongly"
+    },
+    {
+     "word": "seam",
+     "ipa": "siːm",
+     "tag": "超纲词",
+     "main": "接缝；缝线",
+     "syn": "stitched join"
+    },
+    {
+     "word": "surgeon",
+     "ipa": "ˈsɜːdʒən",
+     "tag": "超纲词",
+     "main": "外科医生",
+     "syn": "operating doctor"
+    },
+    {
+     "word": "programmer",
+     "ipa": "ˈprəʊgræmə",
+     "tag": "超纲词",
+     "main": "程序员",
+     "syn": "coder"
+    },
+    {
+     "word": "handmade",
+     "ipa": "ˌhændˈmeɪd",
+     "tag": "超纲词",
+     "main": "手工制作的",
+     "syn": "made by hand"
+    },
+    {
+     "word": "exact",
+     "ipa": "ɪgˈzækt",
+     "tag": "超纲词",
+     "main": "准确的；确切的",
+     "syn": "precise"
+    },
+    {
+     "word": "competence",
+     "ipa": "ˈkɒmpɪtəns",
+     "tag": "超纲词",
+     "main": "能力；胜任",
+     "syn": "ability"
+    },
+    {
+     "word": "plane",
+     "ipa": "pleɪn",
+     "tag": "超纲词",
+     "main": "刨子；平面；v. 刨平",
+     "syn": "smoothing tool"
+    },
+    {
+     "word": "enrichment",
+     "ipa": "ɪnˈrɪtʃmənt",
+     "tag": "超纲词",
+     "main": "拓展活动；丰富",
+     "syn": "added learning"
+    },
+    {
+     "word": "frictionless",
+     "ipa": "ˈfrɪkʃnləs",
+     "tag": "超纲词",
+     "main": "无摩擦的；顺畅无阻的",
+     "syn": "smooth; effortless"
+    }
+   ],
+   "wc": 403
+  },
+  {
+   "topic": "心理健康",
+   "title": "What Birdsong Does to a Tired Mind",
+   "source": "BBC News",
+   "sdate": "2026-12-20",
+   "en": [
+    "On a difficult morning, a blackbird singing from a fence can feel like an interruption from another world. Researchers who study sound and health are beginning to explain why. Birdsong is not merely pleasant; it is information. For most of human history, birds singing meant that no predator was near and the day was proceeding normally. Silence, or a sudden alarm call, meant attend. Our nervous systems may still read that ancient signal, relaxing a little when the soundscape says the environment is safe.",
+    "Experiments support the intuition. People exposed to recordings of birdsong often report lower anxiety and better mood than those hearing traffic or neutral noise, and some studies find small improvements in attention afterwards. The effect is not magic, and it is not identical for everyone. A dawn chorus outside a bedroom window can irritate a night-shift worker. Familiarity matters too: a known song may comfort, while an unidentified screech startles. Context—whether we chose the sound or had it imposed—shapes the response.",
+    "Attention restoration offers one mechanism. Natural sounds hold what psychologists call soft fascination: they engage the mind gently without demanding effort, allowing directed attention to recover. A screen, by contrast, repeatedly captures attention and bills us for it. Birdsong is patterned but unpredictable, complex without being urgent. Listening to it, the brain can practise noticing without bracing. That may be why a short walk among trees can feel more restorative than the same minutes spent scrolling on a bench.",
+    "There are limits to what recordings can do. An app that plays woodland sounds in a windowless office may help, but it cannot supply daylight, movement or the social ease of a park. Nor should birdsong become another wellness product to optimise. The deeper point is ecological: where birds thrive, air, water and vegetation are usually in better shape. Protecting habitat protects a public-health resource that no subscription can manufacture. A city that silences its birds has lost more than music.",
+    "None of this requires expertise. Learning to distinguish a robin's phrase from a wren's outburst turns a walk into a practice of attention. Even without names, pausing to locate a singer—high or low, near or far—interrupts rumination. The mind, given something gentle to follow, loosens its grip on the loop it was rehearsing. Birdsong will not cure grief or anxiety. But on a tired morning it can do something modest and real: remind the nervous system that the world, for the moment, is not under threat."
+   ],
+   "trans": [
+    "在一个艰难的早晨，一只站在栅栏上的乌鸫唱歌，可能感觉像来自另一个世界的打断。研究声音与健康的研究者开始解释原因。鸟鸣不仅仅是悦耳；它是信息。在人类历史的大部分时间里，鸟儿歌唱意味着附近没有捕食者，一天正常进行。沉默，或突然的警报鸣叫，意味着要留意。我们的神经系统可能仍在读取那个古老信号，当声景说环境安全时稍稍放松。",
+    "实验支持这一直觉。接触鸟鸣录音的人常报告比听交通声或中性噪音的人焦虑更低、情绪更好，一些研究发现之后注意力有小幅改善。这种效应不是魔法，对每个人也不相同。卧室窗外的黎明合唱可能惹恼夜班工人。熟悉程度也重要：已知的歌声可能安慰人，未知的尖叫则令人惊跳。语境——我们是选择了声音还是被强加——塑造反应。",
+    "注意力恢复提供了一种机制。自然声音具有心理学家所说的柔和魅力：它们温和地吸引心智而不要求努力，让定向注意力恢复。相比之下，屏幕反复捕获注意力并向我们收费。鸟鸣有模式但不可预测，复杂而不紧迫。听着它，大脑可以练习不紧绷地注意。这也许就是为什么在树间短走比在长椅上刷同样分钟感觉更恢复。",
+    "录音能做的有限。在无窗办公室播放林地声音的应用程序可能有帮助，但它不能提供日光、运动或公园的社交自在。鸟鸣也不应成为又一个要优化的健康产品。更深的要点是生态的：鸟类繁盛之处，空气、水和植被通常状况更好。保护栖息地就是保护一种任何订阅都无法制造的公共卫生资源。一座让鸟儿沉默的城市，失去的不只是音乐。",
+    "这一切都不需要专业知识。学会区分知更鸟的乐句与鹪鹩的爆发，把散步变成注意力练习。即使没有名字，停下来定位歌手——高或低、近或远——也能打断反刍。心智有了温和的东西可跟随，便松开它正在排练的循环。鸟鸣不会治愈悲伤或焦虑。但在一个疲惫的早晨，它能做一件适度而真实的事：提醒神经系统，世界此刻没有受到威胁。"
+   ],
+   "vocab": [
+    {
+     "word": "blackbird",
+     "ipa": "ˈblækbɜːd",
+     "tag": "超纲词",
+     "main": "乌鸫（一种鸣禽）",
+     "syn": "songbird"
+    },
+    {
+     "word": "soundscape",
+     "ipa": "ˈsaʊndskeɪp",
+     "tag": "超纲词",
+     "main": "声景；声音环境",
+     "syn": "sound environment"
+    },
+    {
+     "word": "familiarity",
+     "ipa": "fəˌmɪliˈærəti",
+     "tag": "超纲词",
+     "main": "熟悉；亲近",
+     "syn": "knowing well"
+    },
+    {
+     "word": "chorus",
+     "ipa": "ˈkɔːrəs",
+     "tag": "超纲词",
+     "main": "合唱；齐鸣",
+     "syn": "group singing"
+    },
+    {
+     "word": "screech",
+     "ipa": "skriːtʃ",
+     "tag": "超纲词",
+     "main": "尖叫；刺耳声；v. 尖声叫",
+     "syn": "shrill cry"
+    },
+    {
+     "word": "unidentified",
+     "ipa": "ˌʌnaɪˈdentɪfaɪd",
+     "tag": "超纲词",
+     "main": "未识别的；身份不明的",
+     "syn": "unknown"
+    },
+    {
+     "word": "startle",
+     "ipa": "ˈstɑːtl",
+     "tag": "超纲词",
+     "main": "使惊跳；惊吓",
+     "syn": "surprise suddenly"
+    },
+    {
+     "word": "brace",
+     "ipa": "breɪs",
+     "tag": "超纲词",
+     "main": "使紧绷；做好准备；n. 支架",
+     "syn": "tense up"
+    },
+    {
+     "word": "irritate",
+     "ipa": "ˈɪrɪteɪt",
+     "tag": "超纲词",
+     "main": "惹恼；刺激",
+     "syn": "annoy"
+    },
+    {
+     "word": "neutral",
+     "ipa": "ˈnjuːtrəl",
+     "tag": "超纲词",
+     "main": "中性的；中立的",
+     "syn": "neither side"
+    },
+    {
+     "word": "afterwards",
+     "ipa": "ˈɑːftəwədz",
+     "tag": "超纲词",
+     "main": "之后；后来",
+     "syn": "later"
+    },
+    {
+     "word": "optimise",
+     "ipa": "ˈɒptɪmaɪz",
+     "tag": "超纲词",
+     "main": "优化；使最佳化",
+     "syn": "make best use of"
+    },
+    {
+     "word": "psychologist",
+     "ipa": "saɪˈkɒlədʒɪst",
+     "tag": "超纲词",
+     "main": "心理学家",
+     "syn": "mind scientist"
+    },
+    {
+     "word": "robin",
+     "ipa": "ˈrɒbɪn",
+     "tag": "超纲词",
+     "main": "知更鸟；欧亚鸲",
+     "syn": "small songbird"
+    },
+    {
+     "word": "wren",
+     "ipa": "ren",
+     "tag": "超纲词",
+     "main": "鹪鹩",
+     "syn": "tiny songbird"
+    },
+    {
+     "word": "patterned",
+     "ipa": "ˈpætnd",
+     "tag": "超纲词",
+     "main": "有模式的；带图案的",
+     "syn": "regularly structured"
+    },
+    {
+     "word": "grief",
+     "ipa": "griːf",
+     "tag": "超纲词",
+     "main": "悲伤；悲痛",
+     "syn": "deep sorrow"
+    },
+    {
+     "word": "bracing",
+     "ipa": "ˈbreɪsɪŋ",
+     "tag": "超纲词",
+     "main": "使紧绷；令人振奋的",
+     "syn": "tensing; invigorating"
+    },
+    {
+     "word": "intuition",
+     "ipa": "ˌɪntjuˈɪʃn",
+     "tag": "超纲词",
+     "main": "直觉",
+     "syn": "gut feeling"
+    },
+    {
+     "word": "impose",
+     "ipa": "ɪmˈpəʊz",
+     "tag": "超纲词",
+     "main": "强加；征收",
+     "syn": "force upon"
+    },
+    {
+     "word": "scrolling",
+     "ipa": "ˈskrəʊlɪŋ",
+     "tag": "超纲词",
+     "main": "刷屏；滚动浏览",
+     "syn": "swiping through"
+    },
+    {
+     "word": "windowless",
+     "ipa": "ˈwɪndəʊləs",
+     "tag": "超纲词",
+     "main": "无窗的",
+     "syn": "without windows"
+    }
+   ],
+   "wc": 415
+  },
+  {
+   "topic": "经济",
+   "title": "When the Bill for Loss Arrives",
+   "source": "BBC News",
+   "sdate": "2026-12-17",
+   "en": [
+    "Climate negotiations are rich in promises and poor in receipts. That is why a modest announcement—that five countries will be the first to receive cash from a United Nations loss and damage fund—matters beyond its size. The fund exists for a category of harm that adaptation cannot prevent: homes washed away, farmland salted by the sea, a coastline redrawn. For years, vulnerable states argued that those who emitted least should not bear the full cost of disasters they did little to cause. The argument has now, at last, produced a payment mechanism.",
+    "The economics are uncomfortable. Loss and damage is not aid in the old sense, nor is it insurance, though it borrows from both. Aid is discretionary; insurance requires a premium and a defined trigger. A fund financed by voluntary contributions sits awkwardly between moral obligation and charity. Contributors resist language of liability, fearing open-ended claims. Recipients resist conditions that turn compensation into another loan. Between those fears, money moves slowly, and each disbursement becomes a precedent.",
+    "Design details decide whether the fund helps. Grants, not loans, matter to a country whose debt already eats its budget. Speed matters: cash that arrives after families have sold livestock or left school has missed its moment. Local access matters too, because a ministry in a capital may not reach a fishing village whose harbour is gone. Safeguards against corruption are necessary, but paperwork designed for large infrastructure can strangle small, urgent projects. The test is not whether the fund is pure, but whether it is usable.",
+    "Sceptics note the scale. A single hurricane can inflict damage many times the fund's resources, and private insurers are already withdrawing from risky coasts, leaving governments as insurers of last resort. That gap will not be closed by one fund. It may require levies on shipping or fossil fuels, debt pauses after disasters, and building rules that stop new exposure. Without such measures, loss and damage finance risks becoming a small apology attached to a large, continuing harm.",
+    "Still, first payments change a negotiation from theory to practice. They show that eligibility can be defined, that money can move, and that the principle—polluters and wealthy states share the cost—has survived contact with budgets. The five recipients will be watched closely, fairly and unfairly. If the cash rebuilds a school or restores a water supply, the fund gains credibility. The bill for loss has arrived. The question is whether the world intends to keep paying it, or merely to acknowledge it once."
+   ],
+   "trans": [
+    "气候谈判承诺丰富、收据贫乏。这就是为什么一个适度的宣布——五个国家将率先从联合国损失与损害基金收到现金——其重要性超出其规模。该基金为适应无法防止的一类损害而存在：房屋被冲走、农田被海水盐渍化、海岸线被重绘。多年来，脆弱国家争辩说，排放最少者不应承担他们几乎没有造成的灾难的全部成本。这一论点现在终于产生了一个支付机制。",
+    "经济学令人不适。损失与损害不是旧意义上的援助，也不是保险，尽管它借鉴两者。援助是自由裁量的；保险需要保费和明确触发条件。一个由自愿捐款资助的基金尴尬地位于道德义务与慈善之间。捐助者抵制责任语言，害怕无上限索赔。受援者抵制把补偿变成另一笔贷款的条件。在这些恐惧之间，资金移动缓慢，每一次拨付都成为先例。",
+    "设计细节决定基金是否有帮助。赠款而非贷款，对一个债务已吞噬预算的国家很重要。速度很重要：在家庭卖掉牲畜或离开学校后到达的现金错过了时机。地方可及性也重要，因为首都的部委可能到不了港口已消失的渔村。防腐败保障是必要的，但为大型基础设施设计的文书工作可能扼杀小型紧急项目。检验标准不是基金是否纯洁，而是它是否可用。",
+    "怀疑者指出规模。一场飓风造成的损害可达基金资源的许多倍，私人保险公司已经在退出高风险海岸，让政府成为最后保险人。这一缺口不会被一个基金弥合。它可能需要对航运或化石燃料征费、灾后债务暂停，以及阻止新暴露的建筑规则。没有这些措施，损失与损害融资有变成附在巨大持续损害上的一小句道歉的风险。",
+    "尽管如此，首批支付把谈判从理论变为实践。它们表明资格可以定义、资金可以流动、原则——污染者和富裕国家分担成本——在与预算接触后存活下来。五个受援者将被密切注视，公平地和不公平地。如果现金重建学校或恢复供水，基金就获得信誉。损失的账单已经到来。问题是世界打算继续支付它，还是仅仅承认一次。"
+   ],
+   "vocab": [
+    {
+     "word": "disbursement",
+     "ipa": "dɪsˈbɜːsmənt",
+     "tag": "超纲词",
+     "main": "拨付；支出款项",
+     "syn": "payment out"
+    },
+    {
+     "word": "precedent",
+     "ipa": "ˈpresɪdənt",
+     "tag": "超纲词",
+     "main": "先例；前例",
+     "syn": "earlier example"
+    },
+    {
+     "word": "recipient",
+     "ipa": "rɪˈsɪpiənt",
+     "tag": "超纲词",
+     "main": "受援者；接受者",
+     "syn": "receiver"
+    },
+    {
+     "word": "discretionary",
+     "ipa": "dɪˈskreʃənri",
+     "tag": "超纲词",
+     "main": "自由裁量的；酌情的",
+     "syn": "optional; at choice"
+    },
+    {
+     "word": "ministry",
+     "ipa": "ˈmɪnɪstri",
+     "tag": "超纲词",
+     "main": "部；部委",
+     "syn": "government department"
+    },
+    {
+     "word": "corruption",
+     "ipa": "kəˈrʌpʃn",
+     "tag": "超纲词",
+     "main": "腐败；贪污",
+     "syn": "dishonest dealing"
+    },
+    {
+     "word": "usable",
+     "ipa": "ˈjuːzəbl",
+     "tag": "超纲词",
+     "main": "可用的；实用的",
+     "syn": "fit to use"
+    },
+    {
+     "word": "inflict",
+     "ipa": "ɪnˈflɪkt",
+     "tag": "超纲词",
+     "main": "造成（损害）；施加",
+     "syn": "impose harm"
+    },
+    {
+     "word": "resort",
+     "ipa": "rɪˈzɔːt",
+     "tag": "超纲词",
+     "main": "求助手段；度假胜地；v. 求助于",
+     "syn": "last option"
+    },
+    {
+     "word": "hurricane",
+     "ipa": "ˈhʌrɪkən",
+     "tag": "超纲词",
+     "main": "飓风",
+     "syn": "tropical storm"
+    },
+    {
+     "word": "insurer",
+     "ipa": "ɪnˈʃʊərə",
+     "tag": "超纲词",
+     "main": "保险公司；承保人",
+     "syn": "insurance provider"
+    },
+    {
+     "word": "shipping",
+     "ipa": "ˈʃɪpɪŋ",
+     "tag": "超纲词",
+     "main": "航运；运输",
+     "syn": "sea transport"
+    },
+    {
+     "word": "strangle",
+     "ipa": "ˈstræŋgl",
+     "tag": "超纲词",
+     "main": "扼杀；勒死；抑制",
+     "syn": "choke off"
+    },
+    {
+     "word": "apology",
+     "ipa": "əˈpɒlədʒi",
+     "tag": "超纲词",
+     "main": "道歉；歉意",
+     "syn": "saying sorry"
+    },
+    {
+     "word": "harbour",
+     "ipa": "ˈhɑːbə",
+     "tag": "超纲词",
+     "main": "港口；港湾",
+     "syn": "port"
+    },
+    {
+     "word": "receipt",
+     "ipa": "rɪˈsiːt",
+     "tag": "超纲词",
+     "main": "收据；收到",
+     "syn": "proof of payment"
+    },
+    {
+     "word": "farmland",
+     "ipa": "ˈfɑːmlænd",
+     "tag": "超纲词",
+     "main": "农田；耕地",
+     "syn": "farming land"
+    },
+    {
+     "word": "polluter",
+     "ipa": "pəˈluːtə",
+     "tag": "超纲词",
+     "main": "污染者",
+     "syn": "one who pollutes"
+    },
+    {
+     "word": "rebuild",
+     "ipa": "ˌriːˈbɪld",
+     "tag": "超纲词",
+     "main": "重建",
+     "syn": "build again"
+    },
+    {
+     "word": "announcement",
+     "ipa": "əˈnaʊnsmənt",
+     "tag": "超纲词",
+     "main": "宣布；公告",
+     "syn": "public statement"
+    },
+    {
+     "word": "acknowledge",
+     "ipa": "əkˈnɒlɪdʒ",
+     "tag": "超纲词",
+     "main": "承认；确认收到",
+     "syn": "admit; recognise"
+    },
+    {
+     "word": "coastline",
+     "ipa": "ˈkəʊstlaɪn",
+     "tag": "超纲词",
+     "main": "海岸线",
+     "syn": "coast"
+    }
+   ],
+   "wc": 420
+  },
+  {
+   "topic": "传统文化",
+   "title": "The Longest Night, and What We Eat to Mark It",
+   "source": "China Daily",
+   "sdate": "2026-12-22",
+   "en": [
+    "At dawn on 22 December 2026, the winter solstice arrives in China: the sun stands over the Tropic of Capricorn, noon shadows stretch longest, and the northern hemisphere endures its shortest day. Dongzhi, the arrival of winter, is the twenty-second of the twenty-four solar terms, the calendar by which farmers once read the year from the sun rather than the moon. After this morning, almost imperceptibly, the days begin to lengthen. In the old language of yin and yang, darkness has peaked and light is being born. It is no accident that the solstice was once treated as a small new year.",
+    "The solar terms are more than folklore. Developed over centuries of observation, they divide the sun's annual path into twenty-four stations, each with a name that joins astronomy to agriculture: Grain Rain, White Dew, Slight Cold. In 2016 the system joined UNESCO's representative list of intangible cultural heritage, recognised not as a relic but as knowledge still used to plan sowing, harvesting and festivals. Dongzhi sits near the hinge of that system. A farmer who knew the term knew what the light would do next, even when the cold still had months to run.",
+    "Imperial China marked the day with solemnity. At the Temple of Heaven in Beijing, emperors of the Ming and Qing dynasties performed the winter solstice rite on the Circular Mound Altar, a marble platform built on nines and odd numbers, which counted as yang. After fasting, the emperor stood at the centre stone, the Heart of Heaven, and reported the year to Heaven with kneelings and prostrations. The rite ended with the dynasty, and no visitor should expect to watch it now. But the architecture still explains the idea: a ruler, a calendar and a cosmos held in alignment.",
+    "Ordinary families mark the day at the table, and here China divides deliciously. In the north, dumplings rule. A popular saying warns that those who skip dumplings at Dongzhi will freeze their ears, a joke attached to the physician Zhang Zhongjing, who is said to have fed ear-shaped dough and mutton broth to frostbitten sufferers in the Eastern Han dynasty. Whether the story is history or legend, the logic is sound: wheat flour, a savoury filling and a hot bowl against the coldest stretch of the year.",
+    "In the south, the emblem is tangyuan, glutinous rice balls in sweet soup, round as the reunion they symbolise. Jiangnan families may eat small plain balls; elsewhere they are filled with sesame, peanut or red bean. In Chaoshan they come in red and white; in Guangdong the solstice dinner, sometimes called doing winter, centres on roast meats and a bubbling pot; in Suzhou, winter-brewed rice wine scented with osmanthus appears for the night, alongside slow-braised dishes prepared for this one evening. To eat tangyuan, a saying goes, is to grow a year older—a reminder that the solstice once began the year.",
+    "Neighbouring cultures keep their own versions. In Korea, Dongji brings patjuk, red bean porridge with rice balls, the red once believed to chase away evil spirits. In Japan, Toji means a yuzu bath, citrus fruit floating in hot water, and kabocha squash on the table for health through winter. The foods differ; the grammar is shared. Eat something warming, gather the family, honour ancestors, and treat the turning of light as an event worth a meal. Ritual, at its best, is attention made edible.",
+    "Modern life has thinned some customs without erasing them. Dongzhi is not a public holiday in mainland China; offices, schools and railways run an ordinary Tuesday. Yet restaurants book out, delivery apps promote dumpling sets, and families who cannot gather send photographs of bowls across time zones. A migrant worker eating tangyuan alone in a dormitory is not performing a museum piece. The custom survives precisely because it can shrink to fit a single bowl, a phone call, a message that says: the longest night is here, eat something warm.",
+    "There is a temptation to treat tradition as the opposite of change, but Dongzhi suggests the opposite. The solar terms were a technology, refined by observation and corrected when the calendar drifted. The foods absorbed new ingredients, new cities and new tastes. Even the counting of the nines—the nine nine-day periods after the solstice, charted in folk songs from hands hidden in sleeves to willows turning green—was a practical forecast dressed as rhyme. Tradition here is not a refusal to move. It is a way of moving together, at the speed of the sun.",
+    "The counting of the nines deserves a closer look, because it shows how observation became memory. Beginning at the solstice, nine periods of nine days carry the winter towards spring: first hands hidden in sleeves, then ice thick enough to walk on, then willows stirring, then swallows returning. Regional versions differ, and a warming climate can make the old rhymes feel early or late. Yet the chart still does its work. It gives households a shared timetable for endurance, turning an abstract season into stages that can be named, joked about and survived one by one.",
+    "Food carries the same timetable in another form. Preserved meats, pickled vegetables and stored grains were once winter insurance, prepared long before the solstice and opened as the cold deepened. A family that eats well at Dongzhi is therefore tasting earlier labour: the autumn slaughter, the jar sealed in time, the rice kept dry. Modern supermarkets have loosened that link, but the pleasure remains intelligible. Abundance at the darkest point of the year is not waste. It is proof, served hot, that planning worked and that spring, however distant, has been provided for.",
+    "That may explain the day's quiet hold on people who claim no belief in yin or yang. The solstice offers a fact everyone can share: after the longest night, light returns, slowly and then noticeably. No resolution is required, no purchase proves sincerity. A bowl of dumplings in the north, tangyuan in the south, red bean porridge in Seoul or a yuzu bath in Kyoto—each says the same thing in a local accent. Winter has reached its turning. We are still here. Eat, gather, and wait for the light to do what it has always done."
+   ],
+   "trans": [
+    "2026年12月22日黎明，冬至在中国到来：太阳位于南回归线之上，正午影子拉得最长，北半球经历最短的一天。冬至，冬天的到来，是二十四节气中的第二十二个；农民曾经用这套历法从太阳而非月亮读取年份。从这个早晨之后，几乎难以察觉地，白昼开始变长。用阴阳的旧语言说，黑暗已达顶峰，光明正在诞生。冬至曾被当作小新年，并非偶然。",
+    "节气不仅仅是民俗。经过几个世纪的观测发展，它们把太阳的年度路径分为二十四个站点，每个名称把天文与农业相连：谷雨、白露、小寒。2016年，该系统列入联合国教科文组织人类非物质文化遗产代表作名录，被承认为不是遗迹，而是仍用于规划播种、收获和节日的知识。冬至位于该系统的枢纽附近。知道节气的农民知道光接下来会做什么，即使寒冷还有几个月。",
+    "帝制中国以庄严标记这一天。在北京天坛，明清皇帝在圜丘坛举行冬至仪式；那是一座以九和奇数建造的大理石台，奇数被视为阳。斋戒后，皇帝站在中心石“天心石”上，以跪拜向天报告一年。仪式随王朝结束，游客现在不应指望观看它。但建筑仍解释了这一理念：君主、历法和宇宙保持对齐。",
+    "普通家庭在餐桌上标记这一天，在这里中国美味地分化。在北方，饺子称王。一句流行谚语警告，冬至不吃饺子的人会冻掉耳朵；这个笑话与医生张仲景相连，据说他在东汉用耳形面团和羊肉汤喂冻伤者。无论故事是历史还是传说，逻辑都成立：小麦粉、咸香馅料和一碗热汤，对抗一年中最冷的一段。",
+    "在南方，象征是汤圆，甜汤中的糯米球，圆如它所象征的团圆。江南家庭可能吃小而无馅的圆子；其他地方则填芝麻、花生或红豆。在潮汕，它们有红有白；在广东，冬至晚餐有时称“做冬”，以烤肉和沸腾的锅为中心；在苏州，带桂花香的冬酿米酒为这一夜出现，伴随为这一晚准备的慢炖菜肴。俗话说，吃汤圆就长一岁——提醒人们冬至曾开启新年。",
+    "邻近文化保留自己的版本。在韩国，冬至带来红豆粥配米球，红色曾被认为能驱赶邪灵。在日本，冬至意味着柚子浴，柑橘果浮在热水里，桌上有南瓜以保冬季健康。食物不同；语法共享。吃些温暖的东西，家人相聚，敬祖先，把光的转折当作值得一餐的事件。仪式在其最佳状态，是变得可食用的注意力。",
+    "现代生活使一些习俗变薄，却没有抹除它们。冬至在中国大陆不是公共假日；办公室、学校和铁路按普通星期二运行。然而餐馆订满，外卖应用推广饺子套餐，不能相聚的家庭跨时区发送碗的照片。一个在宿舍独自吃汤圆的外来务工者不是在表演博物馆展品。习俗存续正是因为它能缩小到适合一碗、一通电话、一条信息：最长的夜晚到了，吃点热的。",
+    "人们容易把传统当作变化的对立面，但冬至表明相反。节气是一种技术，通过观测完善，在历法漂移时修正。食物吸收新原料、新城市和新口味。甚至数九——冬至后九个九天时段，在民歌中从手藏袖中到柳树变绿——也是装扮成韵文的实用预报。这里的传统不是拒绝移动。它是以太阳速度一起移动的方式。",
+    "数九值得细看，因为它显示观测如何变成记忆。从冬至开始，九个九天时段把冬天带向春天：先是手藏袖中，然后冰厚到可以行走，然后柳树萌动，然后燕子归来。地区版本不同，气候变暖可能让旧歌谣显得早或晚。然而这张表仍起作用。它给家庭一个共享的忍耐时间表，把抽象季节变成可以命名、开玩笑、逐一熬过的阶段。",
+    "食物以另一种形式承载同一时间表。腌肉、泡菜和储存的谷物曾是冬季保险，在冬至前很久准备，随着寒冷加深而打开。因此冬至吃得好的家庭，品尝的是更早的劳动：秋天的宰杀、及时封好的坛子、保持干燥的米。现代超市松动了这种联系，但愉悦仍可理解。一年中最黑暗时刻的丰盛不是浪费。它是热气腾腾的证明：计划奏效了，春天无论多远，都已被预备。",
+    "这也许解释了这一天对声称不信阴阳的人的安静吸引。冬至提供一个所有人都能分享的事实：最长夜晚之后，光回归，缓慢然后明显。不需要决心，没有购买能证明真诚。北方一碗饺子，南方汤圆，首尔红豆粥或京都柚子浴——每一种都以本地口音说同一件事。冬天到达转折。我们还在。吃，相聚，等待光做它一直做的事。"
+   ],
+   "vocab": [
+    {
+     "word": "solstice",
+     "ipa": "ˈsɒlstɪs",
+     "tag": "超纲词",
+     "main": "至日；冬至/夏至",
+     "syn": "sun's turning point"
+    },
+    {
+     "word": "ancestor",
+     "ipa": "ˈænsestə",
+     "tag": "超纲词",
+     "main": "祖先；祖宗",
+     "syn": "forebear"
+    },
+    {
+     "word": "hemisphere",
+     "ipa": "ˈhemɪsfɪə",
+     "tag": "超纲词",
+     "main": "半球",
+     "syn": "half of the earth"
+    },
+    {
+     "word": "tropic",
+     "ipa": "ˈtrɒpɪk",
+     "tag": "超纲词",
+     "main": "回归线；热带的",
+     "syn": "latitude line"
+    },
+    {
+     "word": "capricorn",
+     "ipa": "ˈkæprɪkɔːn",
+     "tag": "超纲词",
+     "main": "摩羯座；南回归线（Tropic of Capricorn）",
+     "syn": "southern tropic"
+    },
+    {
+     "word": "imperial",
+     "ipa": "ɪmˈpɪəriəl",
+     "tag": "超纲词",
+     "main": "帝国的；皇帝的",
+     "syn": "of an empire"
+    },
+    {
+     "word": "solemnity",
+     "ipa": "səˈlemnəti",
+     "tag": "超纲词",
+     "main": "庄严；严肃",
+     "syn": "formal seriousness"
+    },
+    {
+     "word": "altar",
+     "ipa": "ˈɔːltə",
+     "tag": "超纲词",
+     "main": "祭坛；圣坛",
+     "syn": "sacred table"
+    },
+    {
+     "word": "prostration",
+     "ipa": "prɒˈstreɪʃn",
+     "tag": "超纲词",
+     "main": "叩拜；俯伏",
+     "syn": "bowing to the ground"
+    },
+    {
+     "word": "alignment",
+     "ipa": "əˈlaɪnmənt",
+     "tag": "超纲词",
+     "main": "对齐；结盟；排列",
+     "syn": "lining up"
+    },
+    {
+     "word": "frostbitten",
+     "ipa": "ˈfrɒstbɪtn",
+     "tag": "超纲词",
+     "main": "冻伤的",
+     "syn": "damaged by cold"
+    },
+    {
+     "word": "imperceptibly",
+     "ipa": "ˌɪmpəˈseptəbli",
+     "tag": "超纲词",
+     "main": "难以察觉地",
+     "syn": "barely noticeably"
+    },
+    {
+     "word": "glutinous",
+     "ipa": "ˈgluːtɪnəs",
+     "tag": "超纲词",
+     "main": "糯的；黏的",
+     "syn": "sticky"
+    },
+    {
+     "word": "lengthen",
+     "ipa": "ˈleŋθən",
+     "tag": "超纲词",
+     "main": "变长；延长",
+     "syn": "grow longer"
+    },
+    {
+     "word": "osmanthus",
+     "ipa": "ɒzˈmænθəs",
+     "tag": "超纲词",
+     "main": "桂花",
+     "syn": "fragrant flower"
+    },
+    {
+     "word": "astronomy",
+     "ipa": "əˈstrɒnəmi",
+     "tag": "超纲词",
+     "main": "天文学",
+     "syn": "study of stars"
+    },
+    {
+     "word": "porridge",
+     "ipa": "ˈpɒrɪdʒ",
+     "tag": "超纲词",
+     "main": "粥；麦片粥",
+     "syn": "boiled grain dish"
+    },
+    {
+     "word": "citrus",
+     "ipa": "ˈsɪtrəs",
+     "tag": "超纲词",
+     "main": "柑橘属果实；柑橘的",
+     "syn": "orange-like fruit"
+    },
+    {
+     "word": "squash",
+     "ipa": "skwɒʃ",
+     "tag": "超纲词",
+     "main": "南瓜；壁球；v. 压扁",
+     "syn": "gourd; crush"
+    },
+    {
+     "word": "dormitory",
+     "ipa": "ˈdɔːmətri",
+     "tag": "超纲词",
+     "main": "宿舍",
+     "syn": "shared bedroom building"
+    },
+    {
+     "word": "rhyme",
+     "ipa": "raɪm",
+     "tag": "超纲词",
+     "main": "韵；押韵诗；v. 押韵",
+     "syn": "matching sounds"
+    },
+    {
+     "word": "sincerity",
+     "ipa": "sɪnˈserəti",
+     "tag": "超纲词",
+     "main": "真诚；诚意",
+     "syn": "honesty of feeling"
+    }
+   ],
+   "wc": 1037
+  }
+ ]
+}

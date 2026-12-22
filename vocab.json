@@ -655,6 +655,22 @@
   ]
  },
  {
+  "word": "acknowledge",
+  "ipa": "əkˈnɒlɪdʒ",
+  "tag": "超纲词",
+  "main": "承认；确认收到",
+  "syn": "admit; recognise",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "When the Bill for Loss Arrives"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "acquaintance",
   "ipa": "əˈkweɪntəns",
   "tag": "",
@@ -1351,6 +1367,38 @@
   ]
  },
  {
+  "word": "afterglow",
+  "ipa": "ˈɑːftəgləʊ",
+  "tag": "超纲词",
+  "main": "余晖；晚霞",
+  "syn": "lingering glow",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "A Quiet Shower at the Edge of the Year"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "afterwards",
+  "ipa": "ˈɑːftəwədz",
+  "tag": "超纲词",
+  "main": "之后；后来",
+  "syn": "later",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "What Birdsong Does to a Tired Mind"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "agency",
   "ipa": "ˈeɪdʒənsi",
   "tag": "六级高频",
@@ -1589,6 +1637,22 @@
   ]
  },
  {
+  "word": "alignment",
+  "ipa": "əˈlaɪnmənt",
+  "tag": "超纲词",
+  "main": "对齐；结盟；排列",
+  "syn": "lining up",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Longest Night, and What We Eat to Mark It"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "alive",
   "ipa": "əˈlaɪv",
   "tag": "",
@@ -1735,6 +1799,22 @@
   ]
  },
  {
+  "word": "altar",
+  "ipa": "ˈɔːltə",
+  "tag": "超纲词",
+  "main": "祭坛；圣坛",
+  "syn": "sacred table",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Longest Night, and What We Eat to Mark It"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "alter",
   "ipa": "ˈɔːltə",
   "tag": "六级高频",
@@ -1792,6 +1872,22 @@
    {
     "date": "2026-12-03",
     "title": "US Parents Sue Google Over Gemini in Schools"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "amateur",
+  "ipa": "ˈæmətə",
+  "tag": "超纲词",
+  "main": "业余爱好者；adj. 业余的",
+  "syn": "non-professional",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "A Quiet Shower at the Edge of the Year"
    }
   ],
   "source": [
@@ -1921,6 +2017,22 @@
   ]
  },
  {
+  "word": "amphibian",
+  "ipa": "æmˈfɪbiən",
+  "tag": "超纲词",
+  "main": "两栖动物；adj. 两栖的",
+  "syn": "frog-like animal",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Engineers Return to the Valley"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "ample",
   "ipa": "ˈæmpl",
   "tag": "六级高频",
@@ -2023,6 +2135,22 @@
   "source": [
    "阅读精练",
    "B辑"
+  ]
+ },
+ {
+  "word": "ancestor",
+  "ipa": "ˈænsestə",
+  "tag": "超纲词",
+  "main": "祖先；祖宗",
+  "syn": "forebear",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Longest Night, and What We Eat to Mark It"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -2226,6 +2354,22 @@
   "source": [
    "阅读精练",
    "Roy核心词"
+  ]
+ },
+ {
+  "word": "announcement",
+  "ipa": "əˈnaʊnsmənt",
+  "tag": "超纲词",
+  "main": "宣布；公告",
+  "syn": "public statement",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "When the Bill for Loss Arrives"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -2452,6 +2596,22 @@
   "from": [],
   "source": [
    "Roy核心词"
+  ]
+ },
+ {
+  "word": "apology",
+  "ipa": "əˈpɒlədʒi",
+  "tag": "超纲词",
+  "main": "道歉；歉意",
+  "syn": "saying sorry",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "When the Bill for Loss Arrives"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -3486,6 +3646,38 @@
   ]
  },
  {
+  "word": "astronomer",
+  "ipa": "əˈstrɒnəmə",
+  "tag": "超纲词",
+  "main": "天文学家",
+  "syn": "star scientist",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "A Quiet Shower at the Edge of the Year"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "astronomy",
+  "ipa": "əˈstrɒnəmi",
+  "tag": "超纲词",
+  "main": "天文学",
+  "syn": "study of stars",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Longest Night, and What We Eat to Mark It"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "atmosphere",
   "ipa": "ˈætməsfɪə",
   "tag": "六级高频",
@@ -4208,6 +4400,22 @@
   ]
  },
  {
+  "word": "azimuth",
+  "ipa": "ˈæzɪməθ",
+  "tag": "超纲词",
+  "main": "方位角",
+  "syn": "compass bearing",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "A Quiet Shower at the Edge of the Year"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "bachelor",
   "ipa": "bˈætʃələ",
   "tag": "",
@@ -4800,6 +5008,22 @@
   "from": [],
   "source": [
    "Roy核心词"
+  ]
+ },
+ {
+  "word": "beaver",
+  "ipa": "ˈbiːvə",
+  "tag": "超纲词",
+  "main": "河狸；海狸",
+  "syn": "dam-building rodent",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Engineers Return to the Valley"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -5497,6 +5721,22 @@
   ]
  },
  {
+  "word": "blackbird",
+  "ipa": "ˈblækbɜːd",
+  "tag": "超纲词",
+  "main": "乌鸫（一种鸣禽）",
+  "syn": "songbird",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "What Birdsong Does to a Tired Mind"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "blame",
   "ipa": "bleɪm",
   "tag": "",
@@ -6053,6 +6293,38 @@
   ]
  },
  {
+  "word": "brace",
+  "ipa": "breɪs",
+  "tag": "超纲词",
+  "main": "使紧绷；做好准备；n. 支架",
+  "syn": "tense up",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "What Birdsong Does to a Tired Mind"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "bracing",
+  "ipa": "ˈbreɪsɪŋ",
+  "tag": "超纲词",
+  "main": "使紧绷；令人振奋的",
+  "syn": "tensing; invigorating",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "What Birdsong Does to a Tired Mind"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "braise",
   "ipa": "breɪz",
   "tag": "超纲词",
@@ -6337,6 +6609,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "brightness",
+  "ipa": "ˈbraɪtnəs",
+  "tag": "超纲词",
+  "main": "亮度；明亮",
+  "syn": "luminosity",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "A Quiet Shower at the Edge of the Year"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -6920,6 +7208,22 @@
   ]
  },
  {
+  "word": "canalise",
+  "ipa": "ˈkænəlaɪz",
+  "tag": "超纲词",
+  "main": "使渠化；把（河流）改成运河",
+  "syn": "channel",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Engineers Return to the Valley"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "cancel",
   "ipa": "ˈkænsl",
   "tag": "",
@@ -7050,6 +7354,22 @@
    {
     "date": "2026-12-15",
     "title": "When the Energy Bill Becomes the Inflation Story"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "capricorn",
+  "ipa": "ˈkæprɪkɔːn",
+  "tag": "超纲词",
+  "main": "摩羯座；南回归线（Tropic of Capricorn）",
+  "syn": "southern tropic",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Longest Night, and What We Eat to Mark It"
    }
   ],
   "source": [
@@ -8104,6 +8424,22 @@
   ]
  },
  {
+  "word": "cherish",
+  "ipa": "ˈtʃerɪʃ",
+  "tag": "超纲词",
+  "main": "珍爱；珍视",
+  "syn": "treasure",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Engineers Return to the Valley"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "chick",
   "ipa": "tʃɪk",
   "tag": "",
@@ -8129,6 +8465,38 @@
    {
     "date": "2026-12-11",
     "title": "The Four-Day Week's Second Act"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "chisel",
+  "ipa": "ˈtʃɪzl",
+  "tag": "超纲词",
+  "main": "凿子；v. 凿刻",
+  "syn": "carving tool",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "Learning by Making, Slowly"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "chorus",
+  "ipa": "ˈkɔːrəs",
+  "tag": "超纲词",
+  "main": "合唱；齐鸣",
+  "syn": "group singing",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "What Birdsong Does to a Tired Mind"
    }
   ],
   "source": [
@@ -8371,6 +8739,22 @@
    {
     "date": "2026-12-15",
     "title": "England Widens the Road Through School"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "citrus",
+  "ipa": "ˈsɪtrəs",
+  "tag": "超纲词",
+  "main": "柑橘属果实；柑橘的",
+  "syn": "orange-like fruit",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Longest Night, and What We Eat to Mark It"
    }
   ],
   "source": [
@@ -8857,6 +9241,22 @@
    {
     "date": "2026-12-02",
     "title": "LangYa 2.0: Teaching AI to Read the Ocean"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "coastline",
+  "ipa": "ˈkəʊstlaɪn",
+  "tag": "超纲词",
+  "main": "海岸线",
+  "syn": "coast",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "When the Bill for Loss Arrives"
    }
   ],
   "source": [
@@ -9782,6 +10182,22 @@
    {
     "date": "2026-12-06",
     "title": "Europe's Founders Are Leaving for America"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "competence",
+  "ipa": "ˈkɒmpɪtəns",
+  "tag": "超纲词",
+  "main": "能力；胜任",
+  "syn": "ability",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "Learning by Making, Slowly"
    }
   ],
   "source": [
@@ -11871,6 +12287,22 @@
   ]
  },
  {
+  "word": "conversion",
+  "ipa": "kənˈvɜːʃn",
+  "tag": "超纲词",
+  "main": "转化；转换",
+  "syn": "transformation",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "Learning by Making, Slowly"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "convert",
   "ipa": "kənˈvɜːt",
   "tag": "六级高频",
@@ -12074,6 +12506,22 @@
   ]
  },
  {
+  "word": "coppice",
+  "ipa": "ˈkɒpɪs",
+  "tag": "超纲词",
+  "main": "矮林；萌生林；v. 伐木萌生",
+  "syn": "cut-back woodland",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Engineers Return to the Valley"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "core",
   "ipa": "kˈɔː",
   "tag": "",
@@ -12198,6 +12646,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "corruption",
+  "ipa": "kəˈrʌpʃn",
+  "tag": "超纲词",
+  "main": "腐败；贪污",
+  "syn": "dishonest dealing",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "When the Bill for Loss Arrives"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -13779,6 +14243,22 @@
   "source": [
    "Roy核心词",
    "B辑"
+  ]
+ },
+ {
+  "word": "deadwood",
+  "ipa": "ˈdedwʊd",
+  "tag": "超纲词",
+  "main": "枯木；无用之物",
+  "syn": "dead timber",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Engineers Return to the Valley"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -16222,6 +16702,22 @@
   ]
  },
  {
+  "word": "disbursement",
+  "ipa": "dɪsˈbɜːsmənt",
+  "tag": "超纲词",
+  "main": "拨付；支出款项",
+  "syn": "payment out",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "When the Bill for Loss Arrives"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "discard",
   "ipa": "dɪˈskɑːd",
   "tag": "",
@@ -16399,6 +16895,22 @@
    {
     "date": "2026-12-19",
     "title": "Learning the Job After the Easy Tasks Vanish"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "discretionary",
+  "ipa": "dɪˈskreʃənri",
+  "tag": "超纲词",
+  "main": "自由裁量的；酌情的",
+  "syn": "optional; at choice",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "When the Bill for Loss Arrives"
    }
   ],
   "source": [
@@ -16590,6 +17102,22 @@
    {
     "date": "2026-12-18",
     "title": "Laid Off in the AI Boom, Still Betting on Tech"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "disorder",
+  "ipa": "dɪsˈɔːdə",
+  "tag": "超纲词",
+  "main": "无序；混乱；紊乱",
+  "syn": "lack of order",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Engineers Return to the Valley"
    }
   ],
   "source": [
@@ -17490,6 +18018,22 @@
   ]
  },
  {
+  "word": "dormitory",
+  "ipa": "ˈdɔːmətri",
+  "tag": "超纲词",
+  "main": "宿舍",
+  "syn": "shared bedroom building",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Longest Night, and What We Eat to Mark It"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "dose",
   "ipa": "dəʊs",
   "tag": "",
@@ -18353,6 +18897,22 @@
    "阅读精练",
    "Roy核心词",
    "B辑"
+  ]
+ },
+ {
+  "word": "ecologist",
+  "ipa": "ɪˈkɒlədʒɪst",
+  "tag": "超纲词",
+  "main": "生态学家",
+  "syn": "ecology scientist",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Engineers Return to the Valley"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -19347,6 +19907,22 @@
   ]
  },
  {
+  "word": "enclosure",
+  "ipa": "ɪnˈkləʊʒə",
+  "tag": "超纲词",
+  "main": "围栏区域；附件",
+  "syn": "fenced area",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Engineers Return to the Valley"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "encode",
   "ipa": "ɪnˈkəʊd",
   "tag": "",
@@ -19780,6 +20356,22 @@
   ]
  },
  {
+  "word": "enrichment",
+  "ipa": "ɪnˈrɪtʃmənt",
+  "tag": "超纲词",
+  "main": "拓展活动；丰富",
+  "syn": "added learning",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "Learning by Making, Slowly"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "enrollment",
   "ipa": "ɪnˈrəʊlmənt",
   "tag": "",
@@ -20170,6 +20762,22 @@
    {
     "date": "2026-12-20",
     "title": "The Bog That Breathes Back"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "ephemeris",
+  "ipa": "ɪˈfemərɪs",
+  "tag": "超纲词",
+  "main": "星历表（天体位置表）",
+  "syn": "sky almanac",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "A Quiet Shower at the Edge of the Year"
    }
   ],
   "source": [
@@ -20818,6 +21426,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "exact",
+  "ipa": "ɪgˈzækt",
+  "tag": "超纲词",
+  "main": "准确的；确切的",
+  "syn": "precise",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "Learning by Making, Slowly"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -22235,6 +22859,22 @@
   ]
  },
  {
+  "word": "familiarity",
+  "ipa": "fəˌmɪliˈærəti",
+  "tag": "超纲词",
+  "main": "熟悉；亲近",
+  "syn": "knowing well",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "What Birdsong Does to a Tired Mind"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "family",
   "ipa": "ˈfæməli",
   "tag": "",
@@ -22302,6 +22942,22 @@
   "from": [],
   "source": [
    "Roy核心词"
+  ]
+ },
+ {
+  "word": "farmland",
+  "ipa": "ˈfɑːmlænd",
+  "tag": "超纲词",
+  "main": "农田；耕地",
+  "syn": "farming land",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "When the Bill for Loss Arrives"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -23092,6 +23748,22 @@
   ]
  },
  {
+  "word": "fireball",
+  "ipa": "ˈfaɪəbɔːl",
+  "tag": "超纲词",
+  "main": "火流星；火球",
+  "syn": "bright meteor",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "A Quiet Shower at the Edge of the Year"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "firebreak",
   "ipa": "ˈfaɪəbreɪk",
   "tag": "",
@@ -23181,6 +23853,22 @@
    {
     "date": "2026-12-01",
     "title": "The Ocean Fund That Lost £200m"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "fit",
+  "ipa": "fɪt",
+  "tag": "超纲词",
+  "main": "合身；契合；adj. 适合的",
+  "syn": "match in size",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "Learning by Making, Slowly"
    }
   ],
   "source": [
@@ -23815,6 +24503,22 @@
    {
     "date": "2026-12-18",
     "title": "A Grade 9 Overnight? The Ads That Promised Too Much"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "footpath",
+  "ipa": "ˈfʊtpɑːθ",
+  "tag": "超纲词",
+  "main": "小径；人行道",
+  "syn": "walking path",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Engineers Return to the Valley"
    }
   ],
   "source": [
@@ -24563,6 +25267,22 @@
   ]
  },
  {
+  "word": "frictionless",
+  "ipa": "ˈfrɪkʃnləs",
+  "tag": "超纲词",
+  "main": "无摩擦的；顺畅无阻的",
+  "syn": "smooth; effortless",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "Learning by Making, Slowly"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "friend",
   "ipa": "frend",
   "tag": "",
@@ -24630,6 +25350,22 @@
   "source": [
    "阅读精练",
    "B辑"
+  ]
+ },
+ {
+  "word": "frostbitten",
+  "ipa": "ˈfrɒstbɪtn",
+  "tag": "超纲词",
+  "main": "冻伤的",
+  "syn": "damaged by cold",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Longest Night, and What We Eat to Mark It"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -25507,6 +26243,22 @@
   ]
  },
  {
+  "word": "glutinous",
+  "ipa": "ˈgluːtɪnəs",
+  "tag": "超纲词",
+  "main": "糯的；黏的",
+  "syn": "sticky",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Longest Night, and What We Eat to Mark It"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "glycaemic",
   "ipa": "glaɪˈsiːmɪk",
   "tag": "超纲词",
@@ -25843,6 +26595,22 @@
   ]
  },
  {
+  "word": "gravel",
+  "ipa": "ˈgrævl",
+  "tag": "超纲词",
+  "main": "砾石；沙砾",
+  "syn": "small stones",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Engineers Return to the Valley"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "gravity",
   "ipa": "ˈgrævəti",
   "tag": "六级高频",
@@ -25955,6 +26723,22 @@
   "source": [
    "Roy核心词",
    "B辑"
+  ]
+ },
+ {
+  "word": "grief",
+  "ipa": "griːf",
+  "tag": "超纲词",
+  "main": "悲伤；悲痛",
+  "syn": "deep sorrow",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "What Birdsong Does to a Tired Mind"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -26427,6 +27211,22 @@
   ]
  },
  {
+  "word": "handful",
+  "ipa": "ˈhændfʊl",
+  "tag": "超纲词",
+  "main": "一小把；少数",
+  "syn": "small number",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "A Quiet Shower at the Edge of the Year"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "handicraft",
   "ipa": "ˈhændikrɑːft",
   "tag": "超纲词",
@@ -26453,6 +27253,22 @@
    {
     "date": "2026-12-03",
     "title": "US Parents Sue Google Over Gemini in Schools"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "handmade",
+  "ipa": "ˌhændˈmeɪd",
+  "tag": "超纲词",
+  "main": "手工制作的",
+  "syn": "made by hand",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "Learning by Making, Slowly"
    }
   ],
   "source": [
@@ -26540,6 +27356,22 @@
    {
     "date": "2026-12-21",
     "title": "The City That Stays Awake Needs a Roster"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "harbour",
+  "ipa": "ˈhɑːbə",
+  "tag": "超纲词",
+  "main": "港口；港湾",
+  "syn": "port",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "When the Bill for Loss Arrives"
    }
   ],
   "source": [
@@ -27060,6 +27892,22 @@
    {
     "date": "2026-12-17",
     "title": "A Galaxy Almost Too Pure to Make Stars"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "hemisphere",
+  "ipa": "ˈhemɪsfɪə",
+  "tag": "超纲词",
+  "main": "半球",
+  "syn": "half of the earth",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Longest Night, and What We Eat to Mark It"
    }
   ],
   "source": [
@@ -27919,6 +28767,22 @@
   ]
  },
  {
+  "word": "hurricane",
+  "ipa": "ˈhʌrɪkən",
+  "tag": "超纲词",
+  "main": "飓风",
+  "syn": "tropical storm",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "When the Bill for Loss Arrives"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "hutong",
   "ipa": "ˈhuːtɒŋ",
   "tag": "超纲词",
@@ -28463,6 +29327,38 @@
   ]
  },
  {
+  "word": "imperceptibly",
+  "ipa": "ˌɪmpəˈseptəbli",
+  "tag": "超纲词",
+  "main": "难以察觉地",
+  "syn": "barely noticeably",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Longest Night, and What We Eat to Mark It"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "imperial",
+  "ipa": "ɪmˈpɪəriəl",
+  "tag": "超纲词",
+  "main": "帝国的；皇帝的",
+  "syn": "of an empire",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Longest Night, and What We Eat to Mark It"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "impersonate",
   "ipa": "ɪmˈpɜːsəneɪt",
   "tag": "",
@@ -28582,6 +29478,22 @@
    {
     "date": "2026-12-10",
     "title": "Solar Becomes Europe's Biggest Source of Power"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "impose",
+  "ipa": "ɪmˈpəʊz",
+  "tag": "超纲词",
+  "main": "强加；征收",
+  "syn": "force upon",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "What Birdsong Does to a Tired Mind"
    }
   ],
   "source": [
@@ -28774,6 +29686,22 @@
    {
     "date": "2026-12-14",
     "title": "World's Largest Wildlife Bridge Opens Near Los Angeles"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "incandescent",
+  "ipa": "ˌɪnkænˈdesnt",
+  "tag": "超纲词",
+  "main": "炽热发光的；白热的",
+  "syn": "glowing with heat",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "A Quiet Shower at the Edge of the Year"
    }
   ],
   "source": [
@@ -29247,6 +30175,22 @@
    {
     "date": "2026-12-01",
     "title": "Prices Rise Again — and Energy Bills Are Next"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "inflict",
+  "ipa": "ɪnˈflɪkt",
+  "tag": "超纲词",
+  "main": "造成（损害）；施加",
+  "syn": "impose harm",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "When the Bill for Loss Arrives"
    }
   ],
   "source": [
@@ -30111,6 +31055,22 @@
   ]
  },
  {
+  "word": "insurer",
+  "ipa": "ɪnˈʃʊərə",
+  "tag": "超纲词",
+  "main": "保险公司；承保人",
+  "syn": "insurance provider",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "When the Bill for Loss Arrives"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "intact",
   "ipa": "ɪnˈtækt",
   "tag": "",
@@ -30677,6 +31637,22 @@
   ]
  },
  {
+  "word": "interval",
+  "ipa": "ˈɪntəvl",
+  "tag": "超纲词",
+  "main": "间隔；间歇",
+  "syn": "gap",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "A Quiet Shower at the Edge of the Year"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "intervene",
   "ipa": "ˌɪntəˈviːn",
   "tag": "六级高频",
@@ -30816,6 +31792,22 @@
   "source": [
    "阅读精练",
    "Roy核心词"
+  ]
+ },
+ {
+  "word": "intuition",
+  "ipa": "ˌɪntjuˈɪʃn",
+  "tag": "超纲词",
+  "main": "直觉",
+  "syn": "gut feeling",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "What Birdsong Does to a Tired Mind"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -31073,6 +32065,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "irritate",
+  "ipa": "ˈɪrɪteɪt",
+  "tag": "超纲词",
+  "main": "惹恼；刺激",
+  "syn": "annoy",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "What Birdsong Does to a Tired Mind"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -31418,6 +32426,22 @@
   ]
  },
  {
+  "word": "keyboard",
+  "ipa": "ˈkiːbɔːd",
+  "tag": "超纲词",
+  "main": "键盘",
+  "syn": "typing board",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "Learning by Making, Slowly"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "kick",
   "ipa": "kˈɪk",
   "tag": "",
@@ -31702,6 +32726,22 @@
   "source": [
    "阅读精练",
    "B辑"
+  ]
+ },
+ {
+  "word": "landowner",
+  "ipa": "ˈlændəʊnə",
+  "tag": "超纲词",
+  "main": "土地所有者",
+  "syn": "property owner",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Engineers Return to the Valley"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -32205,6 +33245,22 @@
   ]
  },
  {
+  "word": "lengthen",
+  "ipa": "ˈleŋθən",
+  "tag": "超纲词",
+  "main": "变长；延长",
+  "syn": "grow longer",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Longest Night, and What We Eat to Mark It"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "lesson",
   "ipa": "ˈlesn",
   "tag": "熟词僻义",
@@ -32399,6 +33455,22 @@
    {
     "date": "2026-12-08",
     "title": "Young Readers Are Bringing Print Back"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "licence",
+  "ipa": "ˈlaɪsns",
+  "tag": "超纲词",
+  "main": "许可证；执照",
+  "syn": "official permit",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Engineers Return to the Valley"
    }
   ],
   "source": [
@@ -34002,6 +35074,22 @@
   ]
  },
  {
+  "word": "marshy",
+  "ipa": "ˈmɑːʃi",
+  "tag": "超纲词",
+  "main": "沼泽的；湿软的",
+  "syn": "boggy",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Engineers Return to the Valley"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "martial",
   "ipa": "ˈmɑːʃl",
   "tag": "",
@@ -34827,6 +35915,22 @@
   ]
  },
  {
+  "word": "meteor",
+  "ipa": "ˈmiːtiə",
+  "tag": "超纲词",
+  "main": "流星；陨星",
+  "syn": "shooting star",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "A Quiet Shower at the Edge of the Year"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "meter",
   "ipa": "mˈiːtə",
   "tag": "",
@@ -35274,6 +36378,22 @@
   ]
  },
  {
+  "word": "ministry",
+  "ipa": "ˈmɪnɪstri",
+  "tag": "超纲词",
+  "main": "部；部委",
+  "syn": "government department",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "When the Bill for Loss Arrives"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "miracle",
   "ipa": "ˈmɪrəkl",
   "tag": "六级高频",
@@ -35396,6 +36516,22 @@
    {
     "date": "2026-12-18",
     "title": "A Grade 9 Overnight? The Ads That Promised Too Much"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "misread",
+  "ipa": "ˌmɪsˈriːd",
+  "tag": "超纲词",
+  "main": "误读；误解",
+  "syn": "read wrongly",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "Learning by Making, Slowly"
    }
   ],
   "source": [
@@ -35697,6 +36833,22 @@
   ]
  },
  {
+  "word": "modesty",
+  "ipa": "ˈmɒdəsti",
+  "tag": "超纲词",
+  "main": "低调；谦逊；适度",
+  "syn": "unassuming quality",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "A Quiet Shower at the Edge of the Year"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "module",
   "ipa": "ˈmɒdjuːl",
   "tag": "",
@@ -35909,6 +37061,22 @@
   ]
  },
  {
+  "word": "moonless",
+  "ipa": "ˈmuːnləs",
+  "tag": "超纲词",
+  "main": "无月的",
+  "syn": "without a moon",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "A Quiet Shower at the Edge of the Year"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "moonlight",
   "ipa": "ˈmuːnlaɪt",
   "tag": "超纲词",
@@ -35997,6 +37165,22 @@
    {
     "date": "2026-11-30",
     "title": "England Rewrites Its School Curriculum"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "mosaic",
+  "ipa": "məʊˈzeɪɪk",
+  "tag": "超纲词",
+  "main": "镶嵌体；马赛克",
+  "syn": "patchwork",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Engineers Return to the Valley"
    }
   ],
   "source": [
@@ -36801,6 +37985,22 @@
   ]
  },
  {
+  "word": "neutral",
+  "ipa": "ˈnjuːtrəl",
+  "tag": "超纲词",
+  "main": "中性的；中立的",
+  "syn": "neither side",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "What Birdsong Does to a Tired Mind"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "newcomer",
   "ipa": "ˈnjuːkʌmə(r)",
   "tag": "",
@@ -37309,6 +38509,22 @@
    {
     "date": "2026-12-20",
     "title": "More Than Books: The Library as a Civic Room"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "obscure",
+  "ipa": "əbˈskjʊə",
+  "tag": "超纲词",
+  "main": "遮蔽；使模糊；adj. 晦涩的",
+  "syn": "hide; unclear",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "A Quiet Shower at the Edge of the Year"
    }
   ],
   "source": [
@@ -37921,6 +39137,22 @@
   ]
  },
  {
+  "word": "optimise",
+  "ipa": "ˈɒptɪmaɪz",
+  "tag": "超纲词",
+  "main": "优化；使最佳化",
+  "syn": "make best use of",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "What Birdsong Does to a Tired Mind"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "optimism",
   "ipa": "ˈɒptɪmɪzəm",
   "tag": "六级高频",
@@ -38285,6 +39517,22 @@
   ]
  },
  {
+  "word": "osmanthus",
+  "ipa": "ɒzˈmænθəs",
+  "tag": "超纲词",
+  "main": "桂花",
+  "syn": "fragrant flower",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Longest Night, and What We Eat to Mark It"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "otherwise",
   "ipa": "ˈʌðəwˌaɪz",
   "tag": "",
@@ -38316,6 +39564,22 @@
    {
     "date": "2026-12-21",
     "title": "A Queue for Power"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "outburst",
+  "ipa": "ˈaʊtbɜːst",
+  "tag": "超纲词",
+  "main": "爆发；迸发",
+  "syn": "sudden flare-up",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "A Quiet Shower at the Edge of the Year"
    }
   ],
   "source": [
@@ -38521,6 +39785,22 @@
    {
     "date": "2026-12-03",
     "title": "Electric Cars Overtake Petrol in Europe — For a Whole Year"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "outshine",
+  "ipa": "aʊtˈʃaɪn",
+  "tag": "超纲词",
+  "main": "比……更明亮；胜过",
+  "syn": "shine brighter than",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "A Quiet Shower at the Edge of the Year"
    }
   ],
   "source": [
@@ -39862,6 +41142,22 @@
   ]
  },
  {
+  "word": "patterned",
+  "ipa": "ˈpætnd",
+  "tag": "超纲词",
+  "main": "有模式的；带图案的",
+  "syn": "regularly structured",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "What Birdsong Does to a Tired Mind"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "pavement",
   "ipa": "ˈpeɪvmənt",
   "tag": "",
@@ -40055,6 +41351,22 @@
    {
     "date": "2026-12-15",
     "title": "England Widens the Road Through School"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "pedantry",
+  "ipa": "ˈpedntri",
+  "tag": "超纲词",
+  "main": "迂腐；学究气",
+  "syn": "fussy correctness",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "Learning by Making, Slowly"
    }
   ],
   "source": [
@@ -40337,6 +41649,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "peripheral",
+  "ipa": "pəˈrɪfərəl",
+  "tag": "超纲词",
+  "main": "周边的；外围的（视觉）",
+  "syn": "side; outer",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "A Quiet Shower at the Edge of the Year"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -41120,6 +42448,22 @@
   ]
  },
  {
+  "word": "plane",
+  "ipa": "pleɪn",
+  "tag": "超纲词",
+  "main": "刨子；平面；v. 刨平",
+  "syn": "smoothing tool",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "Learning by Making, Slowly"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "planet",
   "ipa": "ˈplænɪt",
   "tag": "",
@@ -41552,6 +42896,22 @@
   ]
  },
  {
+  "word": "polluter",
+  "ipa": "pəˈluːtə",
+  "tag": "超纲词",
+  "main": "污染者",
+  "syn": "one who pollutes",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "When the Bill for Loss Arrives"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "pollution",
   "ipa": "pəˈluːʃn",
   "tag": "",
@@ -41652,6 +43012,22 @@
    {
     "date": "2026-12-19",
     "title": "Cities That Drink the Rain"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "porridge",
+  "ipa": "ˈpɒrɪdʒ",
+  "tag": "超纲词",
+  "main": "粥；麦片粥",
+  "syn": "boiled grain dish",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Longest Night, and What We Eat to Mark It"
    }
   ],
   "source": [
@@ -42102,6 +43478,22 @@
   ]
  },
  {
+  "word": "precedent",
+  "ipa": "ˈpresɪdənt",
+  "tag": "超纲词",
+  "main": "先例；前例",
+  "syn": "earlier example",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "When the Bill for Loss Arrives"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "precious",
   "ipa": "prˈeʃəs",
   "tag": "",
@@ -42150,6 +43542,22 @@
   "from": [],
   "source": [
    "Roy核心词"
+  ]
+ },
+ {
+  "word": "precision",
+  "ipa": "prɪˈsɪʒn",
+  "tag": "超纲词",
+  "main": "精确；精密",
+  "syn": "exactness",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "Learning by Making, Slowly"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -42928,6 +44336,22 @@
   ]
  },
  {
+  "word": "probability",
+  "ipa": "ˌprɒbəˈbɪləti",
+  "tag": "超纲词",
+  "main": "概率；可能性",
+  "syn": "likelihood",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "A Quiet Shower at the Edge of the Year"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "probation",
   "ipa": "prəˈbeɪʃn",
   "tag": "",
@@ -43174,6 +44598,22 @@
    {
     "date": "2026-12-09",
     "title": "AI Is Everywhere in Classrooms — But Students Still Aren't Fluent"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "programmer",
+  "ipa": "ˈprəʊgræmə",
+  "tag": "超纲词",
+  "main": "程序员",
+  "syn": "coder",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "Learning by Making, Slowly"
    }
   ],
   "source": [
@@ -43534,6 +44974,22 @@
   ]
  },
  {
+  "word": "prostration",
+  "ipa": "prɒˈstreɪʃn",
+  "tag": "超纲词",
+  "main": "叩拜；俯伏",
+  "syn": "bowing to the ground",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Longest Night, and What We Eat to Mark It"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "protect",
   "ipa": "prəˈtekt",
   "tag": "六级高频",
@@ -43815,6 +45271,22 @@
   ]
  },
  {
+  "word": "psychologist",
+  "ipa": "saɪˈkɒlədʒɪst",
+  "tag": "超纲词",
+  "main": "心理学家",
+  "syn": "mind scientist",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "What Birdsong Does to a Tired Mind"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "public",
   "ipa": "ˈpʌblɪk",
   "tag": "六级高频",
@@ -43880,6 +45352,22 @@
   "source": [
    "阅读精练",
    "B辑"
+  ]
+ },
+ {
+  "word": "pucker",
+  "ipa": "ˈpʌkə",
+  "tag": "超纲词",
+  "main": "起皱；使皱缩",
+  "syn": "wrinkle up",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "Learning by Making, Slowly"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -44436,6 +45924,22 @@
   ]
  },
  {
+  "word": "radiant",
+  "ipa": "ˈreɪdiənt",
+  "tag": "超纲词",
+  "main": "辐射点（流星看似散开的点）；adj. 容光焕发的",
+  "syn": "apparent origin point",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "A Quiet Shower at the Edge of the Year"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "radiation",
   "ipa": "ˌreɪdiˈeɪʃn",
   "tag": "六级高频",
@@ -44955,6 +46459,22 @@
   ]
  },
  {
+  "word": "rebuild",
+  "ipa": "ˌriːˈbɪld",
+  "tag": "超纲词",
+  "main": "重建",
+  "syn": "build again",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "When the Bill for Loss Arrives"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "recall",
   "ipa": "rɪˈkɔːl",
   "tag": "六级高频",
@@ -44964,6 +46484,22 @@
    {
     "date": "2026-12-11",
     "title": "When AI Writes the Essay, Who Gets the Degree?"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "receipt",
+  "ipa": "rɪˈsiːt",
+  "tag": "超纲词",
+  "main": "收据；收到",
+  "syn": "proof of payment",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "When the Bill for Loss Arrives"
    }
   ],
   "source": [
@@ -45023,6 +46559,22 @@
   "source": [
    "阅读精练",
    "B辑"
+  ]
+ },
+ {
+  "word": "recipient",
+  "ipa": "rɪˈsɪpiənt",
+  "tag": "超纲词",
+  "main": "受援者；接受者",
+  "syn": "receiver",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "When the Bill for Loss Arrives"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -46086,6 +47638,22 @@
    {
     "date": "2026-12-21",
     "title": "A Queue for Power"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "reintroduction",
+  "ipa": "ˌriːɪntrəˈdʌkʃn",
+  "tag": "超纲词",
+  "main": "重新引入（物种）",
+  "syn": "bringing back",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Engineers Return to the Valley"
    }
   ],
   "source": [
@@ -47361,6 +48929,22 @@
   ]
  },
  {
+  "word": "resort",
+  "ipa": "rɪˈzɔːt",
+  "tag": "超纲词",
+  "main": "求助手段；度假胜地；v. 求助于",
+  "syn": "last option",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "When the Bill for Loss Arrives"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "resource",
   "ipa": "rɪˈsɔːs",
   "tag": "六级高频",
@@ -48409,6 +49993,22 @@
   ]
  },
  {
+  "word": "rhyme",
+  "ipa": "raɪm",
+  "tag": "超纲词",
+  "main": "韵；押韵诗；v. 押韵",
+  "syn": "matching sounds",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Longest Night, and What We Eat to Mark It"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "rhythm",
   "ipa": "ˈrɪðəm",
   "tag": "",
@@ -48721,6 +50321,22 @@
    {
     "date": "2026-12-20",
     "title": "A Lesson Steeped in Tradition"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "robin",
+  "ipa": "ˈrɒbɪn",
+  "tag": "超纲词",
+  "main": "知更鸟；欧亚鸲",
+  "syn": "small songbird",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "What Birdsong Does to a Tired Mind"
    }
   ],
   "source": [
@@ -49660,6 +51276,22 @@
   ]
  },
  {
+  "word": "sawdust",
+  "ipa": "ˈsɔːdʌst",
+  "tag": "超纲词",
+  "main": "锯末；木屑",
+  "syn": "wood powder",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "Learning by Making, Slowly"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "scaffold",
   "ipa": "ˈskæfəʊld",
   "tag": "超纲词",
@@ -49721,6 +51353,22 @@
   "source": [
    "阅读精练",
    "B辑"
+  ]
+ },
+ {
+  "word": "scaling",
+  "ipa": "ˈskeɪlɪŋ",
+  "tag": "超纲词",
+  "main": "按比例缩放；攀登",
+  "syn": "resizing proportionally",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "Learning by Making, Slowly"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -50114,6 +51762,22 @@
   ]
  },
  {
+  "word": "screech",
+  "ipa": "skriːtʃ",
+  "tag": "超纲词",
+  "main": "尖叫；刺耳声；v. 尖声叫",
+  "syn": "shrill cry",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "What Birdsong Does to a Tired Mind"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "screening",
   "ipa": "ˈskriːnɪŋ",
   "tag": "六级高频",
@@ -50169,6 +51833,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "scrolling",
+  "ipa": "ˈskrəʊlɪŋ",
+  "tag": "超纲词",
+  "main": "刷屏；滚动浏览",
+  "syn": "swiping through",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "What Birdsong Does to a Tired Mind"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -50233,6 +51913,22 @@
    {
     "date": "2026-12-09",
     "title": "We Know Mars Better Than Our Own Ocean Floor"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "seam",
+  "ipa": "siːm",
+  "tag": "超纲词",
+  "main": "接缝；缝线",
+  "syn": "stitched join",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "Learning by Making, Slowly"
    }
   ],
   "source": [
@@ -51472,6 +53168,22 @@
   ]
  },
  {
+  "word": "shipping",
+  "ipa": "ˈʃɪpɪŋ",
+  "tag": "超纲词",
+  "main": "航运；运输",
+  "syn": "sea transport",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "When the Bill for Loss Arrives"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "shoal",
   "ipa": "ʃəʊl",
   "tag": "",
@@ -52061,6 +53773,22 @@
   ]
  },
  {
+  "word": "sincerity",
+  "ipa": "sɪnˈserəti",
+  "tag": "超纲词",
+  "main": "真诚；诚意",
+  "syn": "honesty of feeling",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Longest Night, and What We Eat to Mark It"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "single",
   "ipa": "ˈsɪŋgl",
   "tag": "六级高频",
@@ -52329,6 +54057,22 @@
   ]
  },
  {
+  "word": "smother",
+  "ipa": "ˈsmʌðə",
+  "tag": "超纲词",
+  "main": "闷住；覆盖；使窒息",
+  "syn": "cover thickly",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Engineers Return to the Valley"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "smoulder",
   "ipa": "ˈsməʊldə",
   "tag": "",
@@ -52562,6 +54306,22 @@
   ]
  },
  {
+  "word": "solemnity",
+  "ipa": "səˈlemnəti",
+  "tag": "超纲词",
+  "main": "庄严；严肃",
+  "syn": "formal seriousness",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Longest Night, and What We Eat to Mark It"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "solidarity",
   "ipa": "ˌsɒlɪˈdærəti",
   "tag": "超纲词",
@@ -52587,6 +54347,22 @@
    {
     "date": "2026-12-12",
     "title": "Vitamin S: The Case for Talking to Strangers"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "solstice",
+  "ipa": "ˈsɒlstɪs",
+  "tag": "超纲词",
+  "main": "至日；冬至/夏至",
+  "syn": "sun's turning point",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Longest Night, and What We Eat to Mark It"
    }
   ],
   "source": [
@@ -52719,6 +54495,22 @@
    {
     "date": "2026-12-17",
     "title": "Adopting a Stage, Reviving a Village"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "soundscape",
+  "ipa": "ˈsaʊndskeɪp",
+  "tag": "超纲词",
+  "main": "声景；声音环境",
+  "syn": "sound environment",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "What Birdsong Does to a Tired Mind"
    }
   ],
   "source": [
@@ -52995,6 +54787,38 @@
    {
     "date": "2026-12-06",
     "title": "AI Spots Kidney Cancer Before Any Symptoms"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "specimen",
+  "ipa": "ˈspesɪmən",
+  "tag": "超纲词",
+  "main": "标本；样本",
+  "syn": "example; sample",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Engineers Return to the Valley"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "speck",
+  "ipa": "spek",
+  "tag": "超纲词",
+  "main": "小斑点；微粒",
+  "syn": "tiny spot",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "A Quiet Shower at the Edge of the Year"
    }
   ],
   "source": [
@@ -53427,6 +55251,22 @@
   ]
  },
  {
+  "word": "squash",
+  "ipa": "skwɒʃ",
+  "tag": "超纲词",
+  "main": "南瓜；壁球；v. 压扁",
+  "syn": "gourd; crush",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Longest Night, and What We Eat to Mark It"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "squeeze",
   "ipa": "skwiːz",
   "tag": "六级高频",
@@ -53844,6 +55684,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "startle",
+  "ipa": "ˈstɑːtl",
+  "tag": "超纲词",
+  "main": "使惊跳；惊吓",
+  "syn": "surprise suddenly",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "What Birdsong Does to a Tired Mind"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -54445,6 +56301,22 @@
    {
     "date": "2026-12-14",
     "title": "Paid Company for the Lonely: China's Growing Companionship Business"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "strangle",
+  "ipa": "ˈstræŋgl",
+  "tag": "超纲词",
+  "main": "扼杀；勒死；抑制",
+  "syn": "choke off",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "When the Bill for Loss Arrives"
    }
   ],
   "source": [
@@ -55686,6 +57558,22 @@
   ]
  },
  {
+  "word": "surgeon",
+  "ipa": "ˈsɜːdʒən",
+  "tag": "超纲词",
+  "main": "外科医生",
+  "syn": "operating doctor",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "Learning by Making, Slowly"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "surgery",
   "ipa": "ˈsɜːdʒəri",
   "tag": "六级高频",
@@ -56600,6 +58488,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "tangibility",
+  "ipa": "ˌtændʒəˈbɪləti",
+  "tag": "超纲词",
+  "main": "可触摸性；实在性",
+  "syn": "touchable quality",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "Learning by Making, Slowly"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -58006,6 +59910,22 @@
   ]
  },
  {
+  "word": "tolerate",
+  "ipa": "ˈtɒləreɪt",
+  "tag": "超纲词",
+  "main": "容忍；忍受",
+  "syn": "put up with",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Engineers Return to the Valley"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "tone",
   "ipa": "tˈəʊn",
   "tag": "",
@@ -58958,6 +60878,22 @@
   ]
  },
  {
+  "word": "tropic",
+  "ipa": "ˈtrɒpɪk",
+  "tag": "超纲词",
+  "main": "回归线；热带的",
+  "syn": "latitude line",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Longest Night, and What We Eat to Mark It"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "tropical",
   "ipa": "ˈtrɒpɪkl",
   "tag": "六级高频",
@@ -59718,6 +61654,22 @@
   ]
  },
  {
+  "word": "undisturbed",
+  "ipa": "ˌʌndɪˈstɜːbd",
+  "tag": "超纲词",
+  "main": "未受扰动的；安静的",
+  "syn": "left alone",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Engineers Return to the Valley"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "unease",
   "ipa": "ʌnˈiːz",
   "tag": "",
@@ -59891,6 +61843,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "unidentified",
+  "ipa": "ˌʌnaɪˈdentɪfaɪd",
+  "tag": "超纲词",
+  "main": "未识别的；身份不明的",
+  "syn": "unknown",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "What Birdsong Does to a Tired Mind"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -60099,6 +62067,22 @@
    {
     "date": "2026-12-04",
     "title": "A Four-Day Week for Teachers — But Pupils Stay for Five"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "untidiness",
+  "ipa": "ʌnˈtaɪdinəs",
+  "tag": "超纲词",
+  "main": "不整齐；凌乱",
+  "syn": "messiness",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Engineers Return to the Valley"
    }
   ],
   "source": [
@@ -60484,6 +62468,22 @@
   ]
  },
  {
+  "word": "usable",
+  "ipa": "ˈjuːzəbl",
+  "tag": "超纲词",
+  "main": "可用的；实用的",
+  "syn": "fit to use",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "When the Bill for Loss Arrives"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "utility",
   "ipa": "juːtˈɪlɪti",
   "tag": "",
@@ -60685,6 +62685,22 @@
    "阅读精练",
    "我的单词",
    "B辑"
+  ]
+ },
+ {
+  "word": "vaporise",
+  "ipa": "ˈveɪpəraɪz",
+  "tag": "超纲词",
+  "main": "汽化；蒸发",
+  "syn": "turn to vapour",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "A Quiet Shower at the Edge of the Year"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -61920,6 +63936,22 @@
   ]
  },
  {
+  "word": "warp",
+  "ipa": "wɔːp",
+  "tag": "超纲词",
+  "main": "翘曲；变形；v. 使弯曲",
+  "syn": "bend out of shape",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "Learning by Making, Slowly"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "warranty",
   "ipa": "ˈwɒrənti",
   "tag": "超纲词",
@@ -61993,6 +64025,22 @@
    {
     "date": "2026-12-11",
     "title": "When AI Writes the Essay, Who Gets the Degree?"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "waterlog",
+  "ipa": "ˈwɔːtəlɒg",
+  "tag": "超纲词",
+  "main": "使积水；使浸透水",
+  "syn": "soak; flood",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "The Engineers Return to the Valley"
    }
   ],
   "source": [
@@ -62614,6 +64662,22 @@
   ]
  },
  {
+  "word": "windowless",
+  "ipa": "ˈwɪndəʊləs",
+  "tag": "超纲词",
+  "main": "无窗的",
+  "syn": "without windows",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "What Birdsong Does to a Tired Mind"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "winter",
   "ipa": "ˈwɪntə",
   "tag": "",
@@ -62842,6 +64906,22 @@
   ]
  },
  {
+  "word": "woodwork",
+  "ipa": "ˈwʊdwɜːk",
+  "tag": "超纲词",
+  "main": "木工；木制品",
+  "syn": "carpentry",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "Learning by Making, Slowly"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "workaholic",
   "ipa": "ˌwɜːkəˈhɒlɪk",
   "tag": "超纲词",
@@ -63055,6 +65135,22 @@
   ]
  },
  {
+  "word": "wren",
+  "ipa": "ren",
+  "tag": "超纲词",
+  "main": "鹪鹩",
+  "syn": "tiny songbird",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "What Birdsong Does to a Tired Mind"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "writer",
   "ipa": "ˈraɪtə(r)",
   "tag": "",
@@ -63162,6 +65258,22 @@
    {
     "date": "2026-12-11",
     "title": "The Four-Day Week's Second Act"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "zenithal",
+  "ipa": "ˈzenɪθl",
+  "tag": "超纲词",
+  "main": "天顶的",
+  "syn": "overhead",
+  "from": [
+   {
+    "date": "2026-12-22",
+    "title": "A Quiet Shower at the Edge of the Year"
    }
   ],
   "source": [
