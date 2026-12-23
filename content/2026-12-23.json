@@ -1,0 +1,1084 @@
+{
+ "date": "2026-12-23",
+ "n": 6,
+ "total_vocab": 132,
+ "pages": 13,
+ "pdf": "2026-12-23.pdf",
+ "trial": false,
+ "articles": [
+  {
+   "topic": "科技",
+   "title": "The Forecast That Learned From the Past",
+   "source": "Nature",
+   "sdate": "2026-12-20",
+   "en": [
+    "For most of its history, weather forecasting has been an exercise in physics. Observations from satellites, balloons and ground stations are fed into equations that describe how air moves, and a supercomputer grinds those equations forward, hour by hour, across a grid wrapped around the planet. The method works, but it is expensive: a single high-resolution run can occupy a machine for hours. In the past few years a rival has appeared. Models trained on decades of reanalysis data—reconstructions of past weather—have learned the atmosphere's habits directly, and they produce a ten-day forecast in minutes.",
+    "The newcomers are remarkably good at ordinary weather. In head-to-head tests, leading artificial-intelligence systems match or beat the best physics-based forecasts on most standard measures: temperature, pressure, wind, the track of a cyclone. Ensemble versions, which run many slightly different futures to express uncertainty, have proved valuable, because a probabilistic forecast tells a manager not just what will happen but how much to trust it. Speed compounds the advantage. A forecast that costs almost nothing can be refreshed hourly, run at finer resolution, or sharpened for a single valley. Data assimilation decides how much weight each new barometer reading deserves, and downscaling refines a coarse forecast for one city.",
+    "Yet the same training that makes these models fluent makes them conservative. A system that has learned from the past tends to pull unusual events back towards the familiar. When researchers isolate record-breaking heat, cold or wind—values beyond anything in the training period—the AI forecasts often make the records too mild and too rare, while the older physics model, which knows nothing of precedent, follows the equations into uncharted territory. Perturbation of the starting conditions reveals uncertainty that deterministic runs hide; hindcast tests expose overfitting, convective downpours remain hardest to place, and nowcasting—the shortest range—is where minutes matter. Extrapolation, in other words, is where pattern-matching falters. In a warming climate, the days that matter most are precisely the days without precedent.",
+    "There are quieter weaknesses too. AI models inherit the blind spots of their data: oceans and poor countries are observed sparsely, so forecasts there rest on thinner evidence. Calibration can drift, so that a stated seventy per cent chance of rain arrives far more or less often than it should. And because the models do not explicitly conserve mass or energy, they can occasionally produce weather that looks plausible on a map but could not physically occur. None of this disqualifies them; it defines the supervision they need.",
+    "The likely future is therefore hybrid. Forecasters already speak of workflows in which AI provides speed and breadth while physics provides a check, and in which human judgement decides which signal to trust when the two disagree. Observations remain the foundation: no model can outrun the quality of the measurements fed into it. The forecast has learned from the past with success. Meteorology must now teach it respect for a future that refuses to repeat itself."
+   ],
+   "trans": [
+    "在其历史的大部分时间里，天气预报一直是一项物理学练习。来自卫星、气球、船舶和地面站的观测被输入描述空气如何运动的方程，超级计算机把这些方程逐小时向前推进，跨越一张包裹地球的网格。这种方法有效，但昂贵：一次高分辨率运行可能占用一台机器数小时。过去几年出现了一个对手。在数十年再分析数据——对过去天气的重建——上训练的模型直接学会了大气的习惯，它们能在普通硬件上几分钟内给出十天预报。",
+    "这些新来者在普通天气上好得惊人。在正面对比测试中，领先的人工智能系统在大多数标准指标上与最佳物理预报持平或胜出：温度、气压、风、气旋路径。集合版本运行许多略有不同的未来以表达不确定性，已被证明特别有价值，因为概率预报告诉水库管理者或航空公司不仅会发生什么，还告诉他们该信任多少。数据同化决定每个新气压计读数应得多少权重，降尺度为一座城市细化粗预报。速度放大了优势。几乎零成本的预报可以每小时刷新、以更细分辨率运行，或为单个山谷定制。",
+    "然而，使这些模型流利的同一训练也使它们保守。从过去学习的系统倾向于把异常事件拉回熟悉范围。当研究者分离出破纪录的炎热、寒冷或大风——超出训练期任何值的数值——AI 预报常把纪录弄得太温和、太罕见，而对先例一无所知的旧物理模型则跟随方程进入未知领域。扰动初始条件揭示确定性运行隐藏的不确定性；后报检验暴露过拟合，对流暴雨仍最难定位，而临近预报——最短时效——是分钟重要的地方。换句话说，外推是模式匹配失灵之处。在变暖的气候中，最重要的日子恰恰是没有先例的日子。",
+    "还有更安静的弱点。AI 模型继承其数据的盲点：海洋和贫困国家观测稀疏，因此那里的预报依据更薄弱。校准可能漂移，使标称百分之七十的降雨概率实际出现频率远高于或低于应有水平。而且因为模型不明确守恒质量或能量，它们偶尔能产生在地图上看似合理、物理上却不可能发生的天气。这一切都不取消它们的资格；它定义了它们需要的监督。",
+    "因此可能的未来是混合的。预报员已经谈论这样的工作流程：AI 提供速度和广度，物理提供校验，当两者不一致时由人类判断决定信任哪个信号。无论哪种方式，观测仍是基础：再聪明的模型也跑不过输入测量的质量。预报已以非凡的成功从过去学习。现在的任务是教它尊重一个拒绝重复自身的未来。"
+   ],
+   "vocab": [
+    {
+     "word": "reanalysis",
+     "ipa": "ˌriːəˈnæləsɪs",
+     "tag": "超纲词",
+     "main": "再分析（对过去天气的重建数据）",
+     "syn": "reconstructed past data"
+    },
+    {
+     "word": "extrapolation",
+     "ipa": "ɪkˌstræpəˈleɪʃn",
+     "tag": "超纲词",
+     "main": "外推；推断未知",
+     "syn": "projecting beyond data"
+    },
+    {
+     "word": "ensemble",
+     "ipa": "ɒnˈsɒmbl",
+     "tag": "超纲词",
+     "main": "集合（预报）；全体；乐团",
+     "syn": "set of forecasts"
+    },
+    {
+     "word": "probabilistic",
+     "ipa": "ˌprɒbəbɪˈlɪstɪk",
+     "tag": "超纲词",
+     "main": "概率性的",
+     "syn": "based on probability"
+    },
+    {
+     "word": "calibration",
+     "ipa": "ˌkælɪˈbreɪʃn",
+     "tag": "超纲词",
+     "main": "校准；标定",
+     "syn": "adjusting accuracy"
+    },
+    {
+     "word": "deterministic",
+     "ipa": "ˌdɪtɜːmɪˈnɪstɪk",
+     "tag": "超纲词",
+     "main": "确定性的（预报）",
+     "syn": "single fixed outcome"
+    },
+    {
+     "word": "cyclone",
+     "ipa": "ˈsaɪkləʊn",
+     "tag": "超纲词",
+     "main": "气旋；旋风",
+     "syn": "rotating storm"
+    },
+    {
+     "word": "perturbation",
+     "ipa": "ˌpɜːtəˈbeɪʃn",
+     "tag": "超纲词",
+     "main": "扰动；微小改变",
+     "syn": "small disturbance"
+    },
+    {
+     "word": "nowcasting",
+     "ipa": "ˈnaʊkɑːstɪŋ",
+     "tag": "超纲词",
+     "main": "临近预报（数小时内）",
+     "syn": "very short-range forecast"
+    },
+    {
+     "word": "resolution",
+     "ipa": "ˌrezəˈluːʃn",
+     "tag": "超纲词",
+     "main": "分辨率；决心；解决",
+     "syn": "detail level; resolve"
+    },
+    {
+     "word": "downscaling",
+     "ipa": "ˈdaʊnskeɪlɪŋ",
+     "tag": "超纲词",
+     "main": "降尺度（细化预报）",
+     "syn": "refining to local scale"
+    },
+    {
+     "word": "hindcast",
+     "ipa": "ˈhaɪndkɑːst",
+     "tag": "超纲词",
+     "main": "后报检验；回算预报",
+     "syn": "reforecast of past"
+    },
+    {
+     "word": "falter",
+     "ipa": "ˈfɔːltə",
+     "tag": "超纲词",
+     "main": "失灵；踉跄；犹豫",
+     "syn": "stumble; weaken"
+    },
+    {
+     "word": "sparsely",
+     "ipa": "ˈspɑːsli",
+     "tag": "超纲词",
+     "main": "稀疏地；稀少地",
+     "syn": "thinly scattered"
+    },
+    {
+     "word": "assimilation",
+     "ipa": "əˌsɪmɪˈleɪʃn",
+     "tag": "超纲词",
+     "main": "同化；数据同化；吸收",
+     "syn": "absorbing data"
+    },
+    {
+     "word": "barometer",
+     "ipa": "bəˈrɒmɪtə",
+     "tag": "超纲词",
+     "main": "气压计；晴雨表",
+     "syn": "pressure instrument"
+    },
+    {
+     "word": "convective",
+     "ipa": "kənˈvektɪv",
+     "tag": "超纲词",
+     "main": "对流的",
+     "syn": "rising-air driven"
+    },
+    {
+     "word": "breadth",
+     "ipa": "bredθ",
+     "tag": "超纲词",
+     "main": "广度；宽度",
+     "syn": "wide range"
+    },
+    {
+     "word": "overfitting",
+     "ipa": "ˌəʊvəˈfɪtɪŋ",
+     "tag": "超纲词",
+     "main": "过拟合",
+     "syn": "fitting noise too closely"
+    },
+    {
+     "word": "meteorology",
+     "ipa": "ˌmiːtiəˈrɒlədʒi",
+     "tag": "超纲词",
+     "main": "气象学",
+     "syn": "weather science"
+    },
+    {
+     "word": "uncharted",
+     "ipa": "ʌnˈtʃɑːtɪd",
+     "tag": "超纲词",
+     "main": "未知的；未绘入地图的",
+     "syn": "unexplored"
+    },
+    {
+     "word": "outrun",
+     "ipa": "aʊtˈrʌn",
+     "tag": "超纲词",
+     "main": "跑得比……快；超过",
+     "syn": "exceed; outpace"
+    }
+   ],
+   "wc": 496
+  },
+  {
+   "topic": "环境",
+   "title": "A Forest That Stands in the Sea",
+   "source": "The Guardian",
+   "sdate": "2026-12-18",
+   "en": [
+    "Twice a day the tide arrives, and twice a day the mangrove forest is left standing in mud. To a visitor used to dry land it looks wrong: trees growing in salt water, roots arched above the surface like the legs of so many spiders. In fact it is one of the most productive ecosystems on Earth. Mangroves fringe tropical coasts where rivers meet the sea, tolerating salinity that would kill most plants, breathing through pores in their roots when the tide is out, and dropping pencil-shaped propagules that float until they strand in mud and take hold.",
+    "The services this forest performs are out of proportion to its area. Its dense roots slow incoming waves, so that storm surge reaching a village behind a wide mangrove belt is lower than surge striking an open shore. The same roots trap sediment, building land upward as seas rise, and shelter young fish, crabs and shrimp that later support offshore fisheries. Below ground, waterlogged mud stores carbon for centuries, because decay nearly stops without oxygen. A hectare of mangrove can lock away several times the carbon of a hectare of rainforest, most of it invisible.",
+    "That invisibility has been the problem. For decades mangroves were cleared for shrimp ponds, ports, housing and charcoal, by people who saw only worthless swamp. Aquaculture brought quick income; the flood protection and nursery habitat it replaced were valued by nobody in particular, so they were priced at nothing. Satellite mapping now suggests the global loss has slowed and, in some regions, reversed, as governments and coastal communities count what the forest was doing for free. But new plantings cannot substitute for old forest: a plantation of one species, in straight rows, lacks the structure and diversity of the original.",
+    "Restoration, done well, is largely a matter of restoring water. Mangroves colonise mudflats on their own when tides flow at the right height and frequency; planting seedlings where the hydrology is wrong merely produces rows of dead sticks. Successful projects therefore begin with channels and culverts, not nurseries, and they pay local people to guard young forest rather than to plant it. Where land is scarce and valuable, hybrid defences combine a mangrove belt with a low dike behind it, each doing what the other cannot.",
+    "Seagrass beds, saltmarsh and oyster reefs in the lagoon extend the same protection; benthic animals work the detritus of the intertidal flats, and breathing roots called pneumatophores poke from the mud. Stewardship keeps the mosaic alive. The mangrove's lesson extends beyond the tropics. Much of the world's climate defence will not look like engineering at all: it will look like a forest standing in the sea, a marsh absorbing a flood, a dune allowed to move. Such defences grow, repair themselves and shelter other life while they work. They also require the one thing concrete does not—room. A coast that wants the forest's protection must leave it somewhere to stand, and somewhere to retreat to as the water rises."
+   ],
+   "trans": [
+    "潮汐每天两次到来，每天两次把红树林留在泥中站立。对习惯干地的访客来说这像个错误：树长在盐水中，根拱在水面之上，像许多蜘蛛的腿。事实上它是地球上生产力最高的生态系统之一。红树林环绕河流与海洋相遇的热带海岸，耐受能杀死大多数植物的盐度，退潮时通过根部的孔呼吸，并掉落铅笔形的繁殖体，漂浮直到搁浅在泥中扎根。",
+    "这片森林提供的服务与其面积不成比例。它茂密的根减缓涌入的波浪，使到达宽阔红树林带后村庄的风暴潮明显低于冲击开阔海岸的风暴潮。同样的根捕获沉积物，在海平面上升时向上建造土地，并庇护后来支撑近海渔业的幼鱼、蟹和虾。在地下，浸水的泥把碳储存数百年，因为没有氧气腐烂几乎停止。一公顷红树林锁住的碳可达一公顷雨林的数倍，其中大部分不可见。",
+    "这种不可见一直是问题。几十年来，红树林被清除用于虾塘、港口、住房和木炭，往往由只看到陆海之间无价值沼泽的人所为。水产养殖带来快速收入；它取代的防洪和育苗栖息地不被任何特定人珍视，因此被定价为零。卫星测绘现在表明，全球损失已放缓，在一些地区逆转，因为政府和沿海社区开始计算森林免费做的事情。但新种植不能简单替代老森林：单一种植、成直行的种植园缺乏原始森林的结构和多样性。",
+    "做得好的恢复，主要是恢复水流。当潮汐以正确高度和频率流动时，红树林会自行殖民泥滩；在水文错误的地方种幼苗只会产生一排排死枝。因此成功的项目始于渠道和涵洞，而非苗圃，并且付钱给当地人守护幼林而非种植它。在土地稀缺而宝贵之处，混合防御把红树林带与它后面的低堤结合，各做对方不能做的事。",
+    "潟湖中的海草床、盐沼和牡蛎礁延伸同样的保护；底栖动物处理潮间带泥滩的碎屑，被称为呼吸根的根从泥中探出。管护使镶嵌体存活。红树林的教训超越热带。世界许多气候防御根本不会像工程：它会像站在海中的森林、吸收洪水的沼泽、被允许移动的沙丘。这类防御生长、自我修复，并在工作时庇护其他生命。它们也需要混凝土不需要的一样东西——空间。想要森林保护的海岸必须给它留一个站立的地方，以及水上涨时退却的地方。"
+   ],
+   "vocab": [
+    {
+     "word": "mangrove",
+     "ipa": "ˈmæŋgrəʊv",
+     "tag": "超纲词",
+     "main": "红树林；红树",
+     "syn": "coastal saltwater tree"
+    },
+    {
+     "word": "propagule",
+     "ipa": "ˈprɒpəgjuːl",
+     "tag": "超纲词",
+     "main": "繁殖体（植物）",
+     "syn": "seedling unit"
+    },
+    {
+     "word": "intertidal",
+     "ipa": "ˌɪntəˈtaɪdl",
+     "tag": "超纲词",
+     "main": "潮间带的",
+     "syn": "between tide marks"
+    },
+    {
+     "word": "aquaculture",
+     "ipa": "ˈækwəkʌltʃə",
+     "tag": "超纲词",
+     "main": "水产养殖",
+     "syn": "fish farming"
+    },
+    {
+     "word": "pneumatophore",
+     "ipa": "njuːˈmætəfɔː",
+     "tag": "超纲词",
+     "main": "呼吸根（红树）",
+     "syn": "breathing root"
+    },
+    {
+     "word": "detritus",
+     "ipa": "dɪˈtraɪtəs",
+     "tag": "超纲词",
+     "main": "碎屑；残骸",
+     "syn": "dead organic matter"
+    },
+    {
+     "word": "benthic",
+     "ipa": "ˈbenθɪk",
+     "tag": "超纲词",
+     "main": "底栖的；水底的",
+     "syn": "bottom-dwelling"
+    },
+    {
+     "word": "lagoon",
+     "ipa": "ləˈguːn",
+     "tag": "超纲词",
+     "main": "潟湖；环礁湖",
+     "syn": "shallow coastal lake"
+    },
+    {
+     "word": "swamp",
+     "ipa": "swɒmp",
+     "tag": "超纲词",
+     "main": "沼泽；湿地",
+     "syn": "wetland"
+    },
+    {
+     "word": "seagrass",
+     "ipa": "ˈsiːgrɑːs",
+     "tag": "超纲词",
+     "main": "海草",
+     "syn": "marine grass"
+    },
+    {
+     "word": "seedling",
+     "ipa": "ˈsiːdlɪŋ",
+     "tag": "超纲词",
+     "main": "幼苗；秧苗",
+     "syn": "young plant"
+    },
+    {
+     "word": "saltmarsh",
+     "ipa": "ˈsɔːltmɑːʃ",
+     "tag": "超纲词",
+     "main": "盐沼",
+     "syn": "salty marshland"
+    },
+    {
+     "word": "stewardship",
+     "ipa": "ˈstjuːədʃɪp",
+     "tag": "超纲词",
+     "main": "管护；守护职责",
+     "syn": "careful management"
+    },
+    {
+     "word": "dike",
+     "ipa": "daɪk",
+     "tag": "超纲词",
+     "main": "堤坝；堤防",
+     "syn": "flood bank"
+    },
+    {
+     "word": "dune",
+     "ipa": "djuːn",
+     "tag": "超纲词",
+     "main": "沙丘",
+     "syn": "sand hill"
+    },
+    {
+     "word": "oyster",
+     "ipa": "ˈɔɪstə",
+     "tag": "超纲词",
+     "main": "牡蛎；生蚝",
+     "syn": "shellfish"
+    },
+    {
+     "word": "pore",
+     "ipa": "pɔː",
+     "tag": "超纲词",
+     "main": "孔；毛孔",
+     "syn": "tiny opening"
+    },
+    {
+     "word": "strand",
+     "ipa": "strænd",
+     "tag": "超纲词",
+     "main": "使搁浅；n. 股；缕；海滩",
+     "syn": "run aground"
+    },
+    {
+     "word": "decay",
+     "ipa": "dɪˈkeɪ",
+     "tag": "超纲词",
+     "main": "腐烂；衰败",
+     "syn": "rot; decline"
+    },
+    {
+     "word": "invisibility",
+     "ipa": "ɪnˌvɪzəˈbɪləti",
+     "tag": "超纲词",
+     "main": "不可见性",
+     "syn": "being unseen"
+    },
+    {
+     "word": "colonise",
+     "ipa": "ˈkɒlənaɪz",
+     "tag": "超纲词",
+     "main": "殖民；定居于；拓殖",
+     "syn": "settle and spread"
+    },
+    {
+     "word": "mudflat",
+     "ipa": "ˈmʌdflæt",
+     "tag": "超纲词",
+     "main": "泥滩；滩涂",
+     "syn": "tidal mud area"
+    }
+   ],
+   "wc": 499
+  },
+  {
+   "topic": "社会文化",
+   "title": "Sleeping Across a Continent",
+   "source": "BBC News",
+   "sdate": "2026-12-21",
+   "en": [
+    "There is a particular pleasure in falling asleep in one country and waking in another. For a while Europe seemed determined to abolish it. Budget airlines undercut the night train on price and speed, ageing sleeping cars reached the end of their lives together, and railway companies—each earning one fare per carriage per night where a day train earns several—quietly withdrew. Germany's national operator left the business entirely in 2016. The map of European sleepers, once dense enough to cross the continent in any direction, thinned to a few surviving lines, mostly Austrian.",
+    "Then the mood changed. Concern about flying short distances, a generation of travellers who treat the journey as part of the holiday, and simple arithmetic—one night train replaces both a flight and a hotel—revived demand faster than supply. Austria's Nightjet network expanded; private and cooperative operators launched routes the state railways had abandoned, including a Paris-to-Berlin service restored by an independent company after its subsidy was withdrawn. New carriages, the first designed in decades, offer what the old couchette never did: a lockable mini-cabin for one, at a price between a berth and a hotel room.",
+    "The revival is real but uneven. For every route that opens, others close when subsidies end or track works intervene. Sleeping cars remain scarce because factories build them slowly and operators order cautiously; a train that runs once a night must fill its berths in both directions, in February as well as August. Border crossings add friction that a domestic service never faces: different voltages, signalling systems, languages and rules, each requiring crew and paperwork. The night train is a small diplomatic achievement repeated nightly.",
+    "What passengers are buying, beyond transport, is time used differently. The sleeper converts dead hours into rest and arrives in a city centre at breakfast, without the airport's queues and transfers. It also restores a social texture that flying edited out: the shared compartment, the corridor conversation, the attendant who knocks with coffee as the landscape changes language outside the window. Not everyone sleeps well to the rhythm of rails, and a berth is rarely cheaper than the cheapest flight. The appeal is not universal; it is specific, and growing.",
+    "At the terminus the concourse fills before departure; arrivals spill past backpackers comparing interrail passes, and every wayfarer learns that punctuality, not speed, is the sleeper's promise—one cancellation can strand a trainload in the wrong country. Behind the romance sit locomotives, catenary wires, ballast and junctions, maintained for a single nightly path. Whether the comeback endures depends on unglamorous things: carriage orders placed years ahead, track access charges that do not punish slow overnight paths, and governments willing to treat a cross-border sleeper as infrastructure rather than nostalgia. The demand has been demonstrated. Europe learned to sleep through the journey once, forgot how, and is relearning. Waking in another country, it turns out, was never an obsolete pleasure. It was an infrastructure decision, and decisions can be remade."
+   ],
+   "trans": [
+    "在一个国家入睡、在另一个国家醒来，有一种特别的愉悦。有一段时间欧洲似乎决心废除它。廉价航空在价格和速度上压过夜火车，老化的卧铺车厢同时到达寿命终点，铁路公司——每节车厢每晚只赚一张票价，而日间列车赚几张——悄悄退出。德国国家运营商在2016年完全离开这一业务。欧洲卧铺列车地图曾密到可以向任何方向穿越大陆，后来稀疏到只剩几条幸存线路，大多是奥地利的。",
+    "然后情绪变了。对短途飞行的担忧、一代把旅程当作假期一部分的旅行者，以及简单的算术——一列夜火车同时替代航班和酒店——使需求恢复快于供给。奥地利的 Nightjet 网络扩张；私人和合作运营商开通了国家铁路放弃的线路，包括一条在补贴撤回后由独立公司恢复的巴黎至柏林服务。几十年来首次设计的新车厢提供旧卧铺从未有过的东西：可上锁的单人迷你舱，价格介于铺位和酒店房间之间。",
+    "复兴是真实的，但不均匀。每开通一条线路，就有其他线路在补贴结束或轨道工程介入时关闭。卧铺车厢仍然稀缺，因为工厂建造缓慢、运营商订购谨慎；每晚运行一次的列车必须在两个方向填满铺位，二月和八月都一样。边境穿越增加国内服务从未面对的摩擦：不同电压、信号系统、语言和规则，每项都需要乘务员和文书。夜火车是每晚重复的小型外交成就。",
+    "乘客购买的超越交通，是以不同方式使用的时间。卧铺把死时间转化为休息，在早餐时到达市中心，没有机场的排队和换乘。它也恢复了飞行删去的社交质感：共享包厢、走廊交谈、乘务员在窗外风景变换语言时敲门送咖啡。不是每个人都能伴着铁轨节奏睡好，铺位也很少比最便宜航班便宜。这种吸引力不是普遍的；它是具体的，并且在增长。",
+    "在终点站，出发前大厅挤满；到达旅客从比较欧洲火车通票的背包客旁涌过，每个旅人都学到准时而非速度是卧铺的承诺——一次取消能把一车人困在错误的国家。浪漫背后是机车、接触网、道砟和枢纽站，为每晚一条路径维护。复兴能否持久取决于不光鲜的事：提前数年下的车厢订单、不惩罚缓慢夜间路径的轨道使用费，以及愿意把跨境卧铺当作基础设施而非怀旧的政府。需求已被证明。欧洲曾经学会睡过旅程，忘记了如何，现在重新学习。原来在另一个国家醒来从来不是过时的愉悦。它是一个基础设施决定，而决定可以重做。"
+   ],
+   "vocab": [
+    {
+     "word": "sleeper",
+     "ipa": "ˈsliːpə",
+     "tag": "超纲词",
+     "main": "卧铺列车；卧铺车厢；枕木",
+     "syn": "night train"
+    },
+    {
+     "word": "couchette",
+     "ipa": "kuːˈʃet",
+     "tag": "超纲词",
+     "main": "卧铺铺位（简易）；卧铺车厢",
+     "syn": "simple bunk"
+    },
+    {
+     "word": "berth",
+     "ipa": "bɜːθ",
+     "tag": "超纲词",
+     "main": "铺位；泊位",
+     "syn": "sleeping place"
+    },
+    {
+     "word": "compartment",
+     "ipa": "kəmˈpɑːtmənt",
+     "tag": "超纲词",
+     "main": "包厢；隔间",
+     "syn": "separate section"
+    },
+    {
+     "word": "carriage",
+     "ipa": "ˈkærɪdʒ",
+     "tag": "超纲词",
+     "main": "车厢；马车",
+     "syn": "railway coach"
+    },
+    {
+     "word": "terminus",
+     "ipa": "ˈtɜːmɪnəs",
+     "tag": "超纲词",
+     "main": "终点站；终点",
+     "syn": "end station"
+    },
+    {
+     "word": "concourse",
+     "ipa": "ˈkɒŋkɔːs",
+     "tag": "超纲词",
+     "main": "车站大厅；汇合",
+     "syn": "station hall"
+    },
+    {
+     "word": "punctuality",
+     "ipa": "ˌpʌŋktʃuˈæləti",
+     "tag": "超纲词",
+     "main": "准时；守时",
+     "syn": "being on time"
+    },
+    {
+     "word": "cancellation",
+     "ipa": "ˌkænsəˈleɪʃn",
+     "tag": "超纲词",
+     "main": "取消；注销",
+     "syn": "calling off"
+    },
+    {
+     "word": "lockable",
+     "ipa": "ˈlɒkəbl",
+     "tag": "超纲词",
+     "main": "可上锁的",
+     "syn": "able to be locked"
+    },
+    {
+     "word": "cabin",
+     "ipa": "ˈkæbɪn",
+     "tag": "超纲词",
+     "main": "小舱；船舱；小屋",
+     "syn": "small private room"
+    },
+    {
+     "word": "locomotive",
+     "ipa": "ˌləʊkəˈməʊtɪv",
+     "tag": "超纲词",
+     "main": "机车；火车头",
+     "syn": "engine pulling train"
+    },
+    {
+     "word": "catenary",
+     "ipa": "kəˈtiːnəri",
+     "tag": "超纲词",
+     "main": "接触网（铁路供电线）",
+     "syn": "overhead power wire"
+    },
+    {
+     "word": "ballast",
+     "ipa": "ˈbæləst",
+     "tag": "超纲词",
+     "main": "道砟；压舱物",
+     "syn": "track stones; weight"
+    },
+    {
+     "word": "signalling",
+     "ipa": "ˈsɪgnəlɪŋ",
+     "tag": "超纲词",
+     "main": "信号系统；发信号",
+     "syn": "railway signals"
+    },
+    {
+     "word": "junction",
+     "ipa": "ˈdʒʌŋkʃn",
+     "tag": "超纲词",
+     "main": "枢纽站；交汇点",
+     "syn": "meeting point of lines"
+    },
+    {
+     "word": "attendant",
+     "ipa": "əˈtendənt",
+     "tag": "超纲词",
+     "main": "乘务员；服务员；侍从",
+     "syn": "service staff member"
+    },
+    {
+     "word": "backpacker",
+     "ipa": "ˈbækpækə",
+     "tag": "超纲词",
+     "main": "背包客",
+     "syn": "budget traveller"
+    },
+    {
+     "word": "wayfarer",
+     "ipa": "ˈweɪfeərə",
+     "tag": "超纲词",
+     "main": "旅人；行路人",
+     "syn": "traveller on foot"
+    },
+    {
+     "word": "departure",
+     "ipa": "dɪˈpɑːtʃə",
+     "tag": "超纲词",
+     "main": "出发；离开；背离",
+     "syn": "leaving"
+    },
+    {
+     "word": "arrivals",
+     "ipa": "əˈraɪvlz",
+     "tag": "超纲词",
+     "main": "到达（大厅/旅客）",
+     "syn": "incoming travellers"
+    },
+    {
+     "word": "interrail",
+     "ipa": "ˈɪntəreɪl",
+     "tag": "超纲词",
+     "main": "欧洲火车通票",
+     "syn": "European rail pass"
+    }
+   ],
+   "wc": 497
+  },
+  {
+   "topic": "心理健康",
+   "title": "The People We Barely Know",
+   "source": "The Guardian",
+   "sdate": "2026-12-19",
+   "en": [
+    "Most of us can name the people who would help us move house or answer the phone at two in the morning. Sociologists call them strong ties, and nobody doubts their importance. Harder to notice is the second network: the barista who starts your order when you walk in, the neighbour whose dog you greet by name, the classmate you nod to but have never really spoken with. These are weak ties, and a growing body of research suggests they do quiet, load-bearing work in a life—work we are steadily doing less of.",
+    "The evidence is modest but consistent. On days when people exchange a few words, or even a smile, with acquaintances and near-strangers, they tend to report feeling happier and more as if they belong. The effect surprises us because we forecast it badly: asked beforehand, most people predict that talking to a stranger will be awkward and faintly unpleasant, and so they stay silent, missing an exchange that would probably have gone well. Psychologists call this an affective forecasting error—our confident prediction about our own feelings, wrong in a reliable direction.",
+    "Meanwhile the raw material of weak ties is shrinking. Studies using wearable recorders found that the average number of words people speak aloud each day fell substantially over the years before 2019, and the loss was not one long conversation but hundreds of small ones: the supermarket exchange replaced by self-checkout, the directions no longer asked because the phone knows, the phone call become a text. Each substitution is convenient. Together they thin the casual contact through which a neighbourhood, a campus or a workplace feels like a place one belongs to rather than a backdrop.",
+    "None of this makes small talk a cure for loneliness, and context matters. A chatty bench or a conversation-friendly café table assumes that approaching strangers feels safe; where fraud targeting older people is common, vigilance is rational, and trust needs a visible trigger—a shared purpose, a trusted setting, an introduction. Weak ties also cannot substitute for close relationships, and for some people solitude is restorative rather than empty. The claim is narrower: brief, friendly contact with people we barely know is a real ingredient of wellbeing, not social filler.",
+    "A greeting, a farewell, a thirty-second anecdote: storytelling in miniature. Such civility and courtesy counter anonymity and alienation; even homesickness softens when a familiar face says your name. The yearning is not for intimacy but for recognition, and small-talk is its lightest instrument. The practical implication is almost embarrassingly small. Learn the barista's name. Greet the regular on the morning train. Let the exchange at the market stall take ten seconds longer than efficiency requires. Such moments will not reorganise a life, but they accumulate into a sense of being recognised by the world one moves through. We tend to guard our attention for the people who matter most. The research suggests the people who barely matter, in aggregate, matter more than we think."
+   ],
+   "trans": [
+    "我们大多数人能说出会帮我们搬家或凌晨两点接电话的人。社会学家称他们为强关系，没有人怀疑其重要性。更难注意的是第二张网络：你走进来就开始做你的订单的咖啡师、你以名字问候其狗的邻居、你点头致意但从未真正交谈的同学。这些是弱关系，越来越多的研究表明它们在生活中做安静、承重的工作——而我们正在稳步减少这种工作。",
+    "证据适度但一致。在人们与熟人和近乎陌生人交换几句话、甚至一个微笑的日子里，他们往往报告感觉更快乐、更像自己有所归属。这种效应让我们惊讶，因为我们预测得很糟：事先被问时，大多数人预测与陌生人交谈会尴尬且隐隐不愉快，于是保持沉默，错过一次本可能顺利的交流。心理学家称之为情感预测错误——我们对自己感受的自信预测，以可靠的方向出错。",
+    "与此同时，弱关系的原材料在缩小。使用可穿戴录音设备的研究发现，在2019年之前的年份里，人们每天大声说出的平均词数大幅下降，损失不是一次长谈，而是数百次小谈：被自助结账取代的超市交流、因为手机知道而不再询问的方向、变成短信的电话。每一次替代都方便。它们一起稀释了随意接触，而正是通过这种接触，社区、校园或工作场所感觉像一个人归属的地方，而非背景。",
+    "这一切都不使闲聊成为孤独的疗法，语境很重要。健谈长椅或便于交谈的咖啡桌假设接近陌生人感觉安全；在针对老年人的诈骗常见之处，警惕是理性的，信任需要可见触发——共同目的、可信环境、介绍。弱关系也不能替代亲密关系，对一些人来说独处是恢复性的而非空虚。主张更窄：与我们几乎不认识的人短暂友好接触是幸福的真实成分，不是社交填充物。",
+    "一句问候、一句告别、一个三十秒的轶事：微缩的讲故事。这种礼貌与殷勤对抗匿名与疏离；即使思乡，也会在熟悉的面孔叫出你的名字时软化。渴望不是亲密，而是被认出，闲聊是它最轻的工具。实际含义小得几乎令人尴尬。记住咖啡师的名字。问候早班火车上的常客。让市场摊位上的交流比效率要求的长十秒。这样的时刻不会重组生活，但它们累积成一种被自己穿行的世界认出的感觉。我们倾向于为最重要的人保留注意力。研究表明，几乎不重要的人，总体上比我们想的更重要。"
+   ],
+   "vocab": [
+    {
+     "word": "sociologist",
+     "ipa": "ˌsəʊsiˈɒlədʒɪst",
+     "tag": "超纲词",
+     "main": "社会学家",
+     "syn": "society scientist"
+    },
+    {
+     "word": "barista",
+     "ipa": "bəˈrɪstə",
+     "tag": "超纲词",
+     "main": "咖啡师",
+     "syn": "coffee maker"
+    },
+    {
+     "word": "alienation",
+     "ipa": "ˌeɪliəˈneɪʃn",
+     "tag": "超纲词",
+     "main": "疏离；异化",
+     "syn": "feeling cut off"
+    },
+    {
+     "word": "anonymity",
+     "ipa": "ˌænəˈnɪməti",
+     "tag": "超纲词",
+     "main": "匿名；无名状态",
+     "syn": "being unknown"
+    },
+    {
+     "word": "civility",
+     "ipa": "sɪˈvɪləti",
+     "tag": "超纲词",
+     "main": "礼貌；文明礼仪",
+     "syn": "polite behaviour"
+    },
+    {
+     "word": "courtesy",
+     "ipa": "ˈkɜːtəsi",
+     "tag": "超纲词",
+     "main": "礼貌；殷勤；免费的",
+     "syn": "politeness"
+    },
+    {
+     "word": "affective",
+     "ipa": "əˈfektɪv",
+     "tag": "超纲词",
+     "main": "情感的；情绪的",
+     "syn": "emotional"
+    },
+    {
+     "word": "greeting",
+     "ipa": "ˈgriːtɪŋ",
+     "tag": "超纲词",
+     "main": "问候；招呼",
+     "syn": "words of welcome"
+    },
+    {
+     "word": "recorder",
+     "ipa": "rɪˈkɔːdə",
+     "tag": "超纲词",
+     "main": "录音设备；记录者；竖笛",
+     "syn": "recording device"
+    },
+    {
+     "word": "substitution",
+     "ipa": "ˌsʌbstɪˈtjuːʃn",
+     "tag": "超纲词",
+     "main": "替代；替换",
+     "syn": "replacement"
+    },
+    {
+     "word": "backdrop",
+     "ipa": "ˈbækdrɒp",
+     "tag": "超纲词",
+     "main": "背景；幕布",
+     "syn": "background setting"
+    },
+    {
+     "word": "farewell",
+     "ipa": "ˌfeəˈwel",
+     "tag": "超纲词",
+     "main": "告别；再见",
+     "syn": "goodbye"
+    },
+    {
+     "word": "anecdote",
+     "ipa": "ˈænɪkdəʊt",
+     "tag": "超纲词",
+     "main": "轶事；小故事",
+     "syn": "short true story"
+    },
+    {
+     "word": "storytelling",
+     "ipa": "ˈstɔːritelɪŋ",
+     "tag": "超纲词",
+     "main": "讲故事；叙事",
+     "syn": "telling stories"
+    },
+    {
+     "word": "homesickness",
+     "ipa": "ˈhəʊmsɪknəs",
+     "tag": "超纲词",
+     "main": "思乡；想家",
+     "syn": "longing for home"
+    },
+    {
+     "word": "filler",
+     "ipa": "ˈfɪlə",
+     "tag": "超纲词",
+     "main": "填充物；填料",
+     "syn": "material that fills"
+    },
+    {
+     "word": "yearning",
+     "ipa": "ˈjɜːnɪŋ",
+     "tag": "超纲词",
+     "main": "渴望；向往",
+     "syn": "deep longing"
+    },
+    {
+     "word": "aggregate",
+     "ipa": "ˈægrɪgət",
+     "tag": "超纲词",
+     "main": "总体；合计；adj. 总的",
+     "syn": "total combined"
+    },
+    {
+     "word": "load-bearing",
+     "ipa": "ˈləʊd beərɪŋ",
+     "tag": "超纲词",
+     "main": "承重的；承力的",
+     "syn": "supporting weight"
+    },
+    {
+     "word": "chatty",
+     "ipa": "ˈtʃæti",
+     "tag": "超纲词",
+     "main": "健谈的；爱聊天的",
+     "syn": "talkative"
+    },
+    {
+     "word": "near-stranger",
+     "ipa": "nɪə ˈstreɪndʒə",
+     "tag": "超纲词",
+     "main": "近乎陌生人的人",
+     "syn": "almost a stranger"
+    },
+    {
+     "word": "small-talk",
+     "ipa": "ˈsmɔːl tɔːk",
+     "tag": "超纲词",
+     "main": "闲聊；寒暄",
+     "syn": "light conversation"
+    }
+   ],
+   "wc": 495
+  },
+  {
+   "topic": "职场",
+   "title": "The Degree Is No Longer the Door",
+   "source": "The Economist",
+   "sdate": "2026-12-18",
+   "en": [
+    "For decades the bachelor's degree was the door to white-collar work: not because every job used what the degree taught, but because it was a cheap way to sort a pile of applications. That door is coming off its hinges. Large employers have dropped degree requirements from many postings, surveys find most firms now claim to hire on skills, and screening by grade-point average—once the first filter—has collapsed. The stated logic is appealing. Judge the acting, not the drama school; widen the pool to people who learned by working, serving, coding or caring.",
+    "The awkward finding is how little has changed. When researchers examined hiring at companies that removed degree requirements, they found the policy altered remarkably few appointments—fewer than one in seven hundred new hires owed their job to the change. Postings lost the requirement, but managers kept hiring graduates, because the rest of the machinery stayed the same: the same referral networks, the same interview habits, the same unspoken preference for a familiar credential. Removing a line from an advertisement is not the same as rebuilding selection.",
+    "The bottleneck is verification. A degree, whatever its flaws, certifies that someone persisted for years and passed examinations set by others. A skill claim certifies nothing until it is tested, and employers say verifying claims is their main obstacle. Hence the rise of the audition: work-sample tests, paid trial projects, portfolios examined by practitioners, apprenticeships that let both sides observe before committing. Done well, these are fairer than a transcript and more informative. Done badly—unpaid, lengthy, judged on polish—they become a new filter favouring people with spare time and coaching.",
+    "Degrees are not dying; their monopoly is. For medicine, engineering and other licensed work, formal education remains the only route, and employers still say a degree will matter as much in five years as it does now. What is ending is the degree's role as a universal proxy for ability. That shift puts pressure on universities to show what their graduates can do, and on everyone else to build credible evidence of skill: certificates with real examinations behind them, work that can be inspected, references who saw the work done.",
+    "Employability is also built elsewhere: an internship or traineeship, mentoring by a journeyman, coaching, retraining, a masterclass, a webinar, a bootcamp, a bursary that lets a student finish. Alumni and endowment money can fund such routes; vocation is proved in work. For a student, the lesson is double. The credential still opens doors, where hiring machinery has not actually changed; abandoning it on the strength of a headline would be rash. But the credential alone is a wasting asset if it is not accompanied by demonstrable skill. The door is no longer the degree, and it is not yet purely skill either. It is evidence—of learning, of persistence, of work done to a standard someone else can check. Those who can produce that evidence, by whatever route, will find the door easier to open."
+   ],
+   "trans": [
+    "几十年来，学士学位一直是白领工作的门：不是因为每份工作都用学位所教，而是因为它是筛选一堆申请的廉价方式。那扇门正在脱离铰链。科技、银行和零售的大型雇主已从许多职位发布中删除学位要求，调查发现大多数公司现在声称按技能招聘，而按平均绩点筛选——曾经的第一道过滤——已经崩塌。宣称的逻辑很有吸引力。评判演技，而非戏剧学校；把人才池扩大到通过工作、服役、编程或照护学习的人。",
+    "尴尬的发现是变化多么小。当研究者检查公开删除学位要求的公司的实际招聘时，他们发现该政策改变的任命少得惊人——按一个广泛引用的估计，七百名新员工中不到一人因这一变化得到工作。发布失去了要求，但经理继续雇佣毕业生，因为其余机器保持不变：同样的推荐网络、同样的面试习惯、同样的对熟悉凭证的无言偏好。从广告中删除一行不同于重建选拔。",
+    "瓶颈是验证。学位无论有什么缺陷，都证明某人坚持了数年并通过了他人设置的考试。技能声称在被测试之前什么都不证明，雇主说验证声称是他们的主要障碍。因此试演兴起：工作样本测试、付费试做项目、由从业者审查的作品集、让双方在承诺前观察的学徒制。做得好，这些比成绩单更公平、信息更丰富。做得差——无偿、冗长、按光鲜度评判——它们成为偏袒有空闲时间和辅导的人的新过滤器。",
+    "学位没有消亡；它的垄断正在消亡。对于医学、工程和其他需执照的工作，正规教育仍是唯一路线，雇主仍说学位在五年后将和现在一样重要。正在结束的是学位作为能力通用代理的角色。这一转变给大学施压，要求展示毕业生能做什么，也给其他所有人施压，要求建立可信的技能证据：背后有真实考试的证书、可以检查的作品、见过工作完成情况的推荐人。",
+    "就业能力也在别处建成：实习或受训期、熟练工的导师指导、辅导、再培训、大师课、网络研讨会、训练营、让学生完成学业的助学金。校友和捐赠基金可以资助这些路线；职业在工作中证明。对学生来说，教训是双重的。凭证仍然开门，尤其在招聘机器实际上没有改变之处；凭一条头条放弃它将是鲁莽的。但如果凭证不伴随可证明的技能，它单独就是贬值资产。门不再是学位，也还不是纯粹技能。它是证据——学习的、坚持的、按他人可检查的标准完成工作的证据。那些能以任何路线产生该证据的人，会发现门更容易打开。"
+   ],
+   "vocab": [
+    {
+     "word": "employability",
+     "ipa": "ɪmˌplɔɪəˈbɪləti",
+     "tag": "超纲词",
+     "main": "就业能力",
+     "syn": "ability to get work"
+    },
+    {
+     "word": "retraining",
+     "ipa": "ˌriːˈtreɪnɪŋ",
+     "tag": "超纲词",
+     "main": "再培训；转岗培训",
+     "syn": "training again"
+    },
+    {
+     "word": "posting",
+     "ipa": "ˈpəʊstɪŋ",
+     "tag": "超纲词",
+     "main": "职位发布；派驻；帖子",
+     "syn": "job advertisement"
+    },
+    {
+     "word": "mentoring",
+     "ipa": "ˈmentɔːrɪŋ",
+     "tag": "超纲词",
+     "main": "导师指导；带教",
+     "syn": "guiding a learner"
+    },
+    {
+     "word": "coaching",
+     "ipa": "ˈkəʊtʃɪŋ",
+     "tag": "超纲词",
+     "main": "辅导；教练指导",
+     "syn": "training guidance"
+    },
+    {
+     "word": "referral",
+     "ipa": "rɪˈfɜːrəl",
+     "tag": "超纲词",
+     "main": "推荐；转介",
+     "syn": "recommendation"
+    },
+    {
+     "word": "internship",
+     "ipa": "ˈɪntɜːnʃɪp",
+     "tag": "超纲词",
+     "main": "实习；实习期",
+     "syn": "work placement"
+    },
+    {
+     "word": "traineeship",
+     "ipa": "treɪˈniːʃɪp",
+     "tag": "超纲词",
+     "main": "受训期；培训岗位",
+     "syn": "trainee position"
+    },
+    {
+     "word": "vocation",
+     "ipa": "vəʊˈkeɪʃn",
+     "tag": "超纲词",
+     "main": "职业；天职；使命感",
+     "syn": "calling; profession"
+    },
+    {
+     "word": "audition",
+     "ipa": "ɔːˈdɪʃn",
+     "tag": "超纲词",
+     "main": "试演；试镜；v. 参加试演",
+     "syn": "trial performance"
+    },
+    {
+     "word": "journeyman",
+     "ipa": "ˈdʒɜːnimən",
+     "tag": "超纲词",
+     "main": "熟练工；工匠",
+     "syn": "skilled worker"
+    },
+    {
+     "word": "masterclass",
+     "ipa": "ˈmɑːstəklɑːs",
+     "tag": "超纲词",
+     "main": "大师课",
+     "syn": "expert-led class"
+    },
+    {
+     "word": "webinar",
+     "ipa": "ˈwebɪnɑː",
+     "tag": "超纲词",
+     "main": "网络研讨会；线上讲座",
+     "syn": "online seminar"
+    },
+    {
+     "word": "bootcamp",
+     "ipa": "ˈbuːtkæmp",
+     "tag": "超纲词",
+     "main": "训练营；集训",
+     "syn": "intensive training"
+    },
+    {
+     "word": "polish",
+     "ipa": "ˈpɒlɪʃ",
+     "tag": "超纲词",
+     "main": "光鲜；擦亮；v. 润色",
+     "syn": "shine; refinement"
+    },
+    {
+     "word": "alumni",
+     "ipa": "əˈlʌmnaɪ",
+     "tag": "超纲词",
+     "main": "校友（复数）",
+     "syn": "former students"
+    },
+    {
+     "word": "endowment",
+     "ipa": "ɪnˈdaʊmənt",
+     "tag": "超纲词",
+     "main": "捐赠基金；天赋",
+     "syn": "donated fund"
+    },
+    {
+     "word": "bursary",
+     "ipa": "ˈbɜːsəri",
+     "tag": "超纲词",
+     "main": "助学金；奖学金",
+     "syn": "student grant"
+    },
+    {
+     "word": "rash",
+     "ipa": "ræʃ",
+     "tag": "超纲词",
+     "main": "鲁莽的；皮疹",
+     "syn": "hasty; reckless"
+    },
+    {
+     "word": "demonstrable",
+     "ipa": "dɪˈmɒnstrəbl",
+     "tag": "超纲词",
+     "main": "可证明的；显而易见的",
+     "syn": "provable"
+    },
+    {
+     "word": "appointment",
+     "ipa": "əˈpɔɪntmənt",
+     "tag": "超纲词",
+     "main": "任命；预约；约定",
+     "syn": "job assignment; meeting"
+    },
+    {
+     "word": "unspoken",
+     "ipa": "ʌnˈspəʊkən",
+     "tag": "超纲词",
+     "main": "无言的；未说出口的",
+     "syn": "not said aloud"
+    }
+   ],
+   "wc": 499
+  },
+  {
+   "topic": "传统文化",
+   "title": "A Thousand Years on a Cliff Face",
+   "source": "China Daily",
+   "sdate": "2026-12-20",
+   "en": [
+    "At the edge of the Gobi, where the Dang River cuts a cliff into conglomerate rock, a monk named Lezun is said to have stopped in the year 366 and seen, in the evening light, a thousand Buddhas shining on the cliff face. Whether or not the vision happened, the digging began. Over the next thousand years, generation after generation carved caves into that cliff at Dunhuang, in what is now Gansu province, and painted their walls with the stories, hopes and faces of a civilisation that stood where China met Central Asia. The Mogao Grottoes, as they are called, are less a monument than a library written in pigment and plaster.",
+    "Dunhuang's position explains its art. The town was a gateway on the Silk Road, where caravans rested before or after the desert crossing, and where merchants, soldiers, pilgrims and officials all passed through with money to spend and merit to make. A cave was an act of devotion and also a public statement: donor families had themselves painted in procession on the walls, in the dress of their rank, so that piety and portraiture advanced together. The murals therefore record far more than scripture. They show banquets, weddings, farming, hunting, architecture, musical instruments and clothes—an illustrated archive of daily life across ten dynasties.",
+    "The caves preserve the long conversation between China and Buddhism. Early murals, from the Northern Wei, are spare and intense, their figures elongated, their colours mineral and dark. By the Tang dynasty the walls fill with movement: flying apsaras scatter flowers, orchestras play on clouds, and vast paradise scenes unroll like tapestries, architecture and landscape arranged with a confidence that still startles. Indian, Persian and Central Asian motifs appear, are absorbed, and are made Chinese. To walk the caves in sequence is to watch a foreign religion become a native art, century by century, wall by wall.",
+    "Then the road moved. Sea trade grew, the Silk Road declined, and Dunhuang faded from the maps that mattered. Sand drifted against the cliff; some caves were sealed and forgotten. In 1900 a Taoist priest clearing sand from one cave found a walled-up chamber—the Library Cave—crammed with manuscripts, paintings and printed texts, some a thousand years old, including what is often called the world's earliest dated printed book. Within a few years foreign explorers had bought or taken much of the contents, and the manuscripts of Dunhuang were scattered to London, Paris, St Petersburg and elsewhere, a dispersal that still shapes scholarship and feeling about the site.",
+    "What remained was fragile. The murals are painted on mud plaster over conglomerate, and they suffer from everything the desert and the visitor bring: sand abrasion, humidity from human breath, salts crystallising in the walls, earthquakes, and the simple chemistry of ageing pigment. Some caves have flaked or darkened beyond recognition; others, closed for decades, survive precisely because nobody enters. Conservation at Mogao is therefore an exercise in restraint. The question is rarely how to make a mural look new—restorers reject that ambition—but how to slow its loss without falsifying what time has done.",
+    "The answer, increasingly, is digital. For decades the Dunhuang Academy has photographed and scanned the caves at high resolution, stitching images into whole-cave panoramas that can be entered on a screen from anywhere on Earth. Thirty classic caves are published online in full; hundreds more have been captured for the archive. A student in another continent can now zoom into a donor's sleeve or an inscription that a visitor in the cave, kept behind a barrier in dim light, would never see. Digitisation does not save the original, but it saves the information, and it relieves the pressure of feet and breath on the most visited chambers.",
+    "It also begins, slowly, to reunite what dispersal divided. The Digital Library Cave project gathers images of manuscripts now held overseas, so that texts separated for a century can be read side by side again. Scholars who once travelled between three countries to compare fragments can compare them in an afternoon. There is a quiet justice in this: the technology of the twenty-first century repairing, at least intellectually, the removals of the early twentieth. The paper stays where it is; the knowledge comes home.",
+    "Visitors still come in person, and should. A panorama cannot reproduce the scale of a nine-storey Buddha, or the hush of a cave where the only light falls from the doorway, or the way a painted paradise wraps around corners and ceiling so that the worshipper stood inside the picture. The digital copy is a superb instrument of study and a merciful substitute for fragile rooms. But Mogao was made by hands, in a place, for bodies that knelt. Standing there, one understands that heritage is not only information. It is also presence, and presence cannot be downloaded.",
+    "That tension—between access and preservation, between the copy and the original—now defines heritage work everywhere, from cave temples to manuscripts to entire historic cities. Dunhuang's experience suggests a hierarchy. First, keep the original alive as long as honest conservation allows. Second, record it so completely that loss, when it comes, is not total. Third, share the record as widely as possible, so that a cliff in the Gobi belongs, in knowledge at least, to anyone who cares to look. The monk's vision was of a thousand Buddhas in evening light. The modern version is less mystical and perhaps more durable: a thousand years of painting, held in light of another kind, for whoever comes next.",
+    "A hermit might once have meditated in a cavern above the cliffside path; a novice swept the steps below a small stupa; a stele recorded repairs; and every fresco, however faded, was somebody's offering. There is a further lesson in how the caves were made. No single emperor ordered Mogao into existence, and no single artist signed it. Monks, merchants, soldiers, local families and travelling craftsmen each added a cave, a wall, a donor portrait, a repair. The result is cumulative rather than planned, which is why it records change so faithfully: styles rise and fade, costumes alter, foreign faces appear and then become local ones. A planned monument tells us what a state wanted remembered. Mogao tells us what a whole society, over a millennium, actually cared about.",
+    "That may be why the digital archive feels less like a departure than a continuation. The caves were always a technology for storing memory against forgetting—pigment against sand, plaster against time. Scanning them is the same impulse with better tools. If Lezun's vision was of light on a cliff, the conservators' version is light through a sensor, patiently, cave by cave. A thousand years from now the plaster may be dust. The question Dunhuang asks is whether, by then, we will have kept faith with the people who painted it: not by freezing their work, but by ensuring it can still be seen, studied and wondered at."
+   ],
+   "trans": [
+    "在戈壁边缘，宕河在砾岩中切出一道悬崖，据说一位名叫乐尊的僧人在公元366年停下，在暮光中看到千佛在崖面上闪耀。无论异象是否发生，开凿开始了。在接下来的一千年里，一代又一代人在敦煌——今甘肃省——那道悬崖上开凿洞窟，在墙上绘出一个站在中国与中亚相遇之处的文明的故事、希望和面孔。莫高窟与其说是纪念碑，不如说是一座用颜料和灰泥写成的图书馆。",
+    "敦煌的位置解释了它的艺术。该镇是丝绸之路的门户，商队在穿越沙漠前后休息，商人、士兵、朝圣者和官员都带着可花的钱和可积的功德经过。一个洞窟是虔诚之举，也是公开声明：供养人家族把自己按等级服饰画成行列在墙上，使虔诚与肖像共同推进。因此壁画记录的远不止经文。它们展示宴会、婚礼、农耕、狩猎、建筑、乐器和衣服——跨越十个朝代日常生活的图示档案。",
+    "洞窟保存了中国与佛教的漫长对话。北魏的早期壁画简洁而强烈，人物修长，色彩矿物而深沉。到唐代，墙壁充满动感：飞天散花，乐队在云上演奏，宏大的极乐场景像挂毯展开，建筑与风景以仍令人惊叹的自信排列。印度、波斯和中亚母题出现，被吸收，并变得中国化。按顺序走过洞窟，就是观看一种外来宗教逐世纪、逐墙变成本土艺术。",
+    "然后道路移动了。海上贸易增长，丝绸之路衰落，敦煌从重要的地图上淡出。沙子漂移到悬崖边；一些洞窟被封存遗忘。1900年，一位道士清理一个洞窟的沙子时发现一间封墙的密室——藏经洞——塞满手稿、绘画和印刷文本，有些有一千年历史，包括常被称为世界最早有日期印刷书的作品。几年内，外国探险者买走或带走了大部分内容，敦煌手稿散落到伦敦、巴黎、圣彼得堡等地，这种分散至今塑造着关于该遗址的学术与情感。",
+    "留下的东西脆弱。壁画绘在砾岩上的泥灰泥上，遭受沙漠和访客带来的一切：沙子磨损、人类呼吸的湿度、墙中结晶的盐、地震，以及颜料老化的简单化学。一些洞窟已剥落或变暗到无法辨认；另一些关闭数十年，正因无人进入而存续。因此莫高窟的保护是克制的练习。问题很少是如何让壁画看起来新——修复者拒绝那种野心——而是如何在不伪造时间所做之事的情况下减缓其损失。",
+    "答案越来越是数字化的。几十年来，敦煌研究院以高分辨率拍摄和扫描洞窟，把图像拼接成可从地球任何地方在屏幕上进入的整窟全景。三十个经典洞窟完整在线发布；数百个更多已为档案捕获。另一大陆的学生现在可以放大供养人的袖子或题记，而洞窟中被挡在栏杆后昏暗光线中的访客永远看不到。数字化不能保存原件，但它保存信息，并缓解最受欢迎洞窟的脚步和呼吸压力。",
+    "它也开始缓慢地重新联合分散所分割的。数字藏经洞项目收集现在保存在海外的手稿图像，使分离一个世纪的文本可以再次并排阅读。曾经在三个国家间旅行比较残片的学者，可以在一个下午比较它们。这有一种安静的正义：二十一世纪的技术至少在智识上修复二十世纪初的搬走。纸留在原处；知识回家。",
+    "访客仍亲自来，也应该来。全景不能再现九层佛的规模，或唯一光线从门口落下的洞窟的寂静，或绘制的极乐环绕角落和天花板使礼拜者站在画中的方式。数字副本是极好的研究工具，是脆弱房间的仁慈替代品。但莫高窟由手、在一个地方、为跪拜的身体而作。站在那里，人们理解遗产不仅是信息。它也是在场，而在场不能下载。",
+    "那种张力——可及与保存之间、副本与原件之间——现在定义了各地的遗产工作，从石窟寺到手稿到整个历史城市。敦煌的经验表明一种层级。第一，只要诚实的保护允许，保持原件存活。第二，如此完整地记录它，使损失来临时不是全部。第三，尽可能广泛地分享记录，使戈壁的悬崖至少在知识上属于任何关心观看的人。僧人的异象是暮光中的千佛。现代版本不那么神秘，也许更持久：一千年的绘画，以另一种光保存，为下一个来的人。",
+    "隐士可能曾在崖壁小径上方的洞穴中冥想；小沙弥清扫小佛塔下的台阶；石碑记录修复；每幅壁画无论多褪色，都是某人的供奉。洞窟如何建成还有进一步教训。没有单个皇帝命令莫高窟存在，没有单个艺术家签名。僧人、商人、士兵、当地家族和旅行工匠各添加一个洞窟、一面墙、一幅供养人肖像、一次修复。结果是累积而非规划的，这就是为什么它如此忠实记录变化：风格兴衰，服饰改变，外国面孔出现然后变成本地面孔。规划的纪念碑告诉我们国家想记住什么。莫高窟告诉我们整个社会在一千年里真正关心什么。",
+    "这也许就是为什么数字档案感觉不像离开，而像延续。洞窟一直是抵抗遗忘储存记忆的技术——颜料对沙子，灰泥对时间。扫描它们是同一冲动，只是工具更好。如果乐尊的异象是悬崖上的光，保护者的版本是穿过传感器的光，耐心地、逐窟地。一千年后灰泥可能是尘土。敦煌提出的问题是，到那时，我们是否对绘制它的人守信：不是冻结他们的作品，而是确保它仍能被看见、研究和惊叹。"
+   ],
+   "vocab": [
+    {
+     "word": "fresco",
+     "ipa": "ˈfreskəʊ",
+     "tag": "超纲词",
+     "main": "壁画；湿壁画",
+     "syn": "wall painting"
+    },
+    {
+     "word": "conglomerate",
+     "ipa": "kənˈglɒmərət",
+     "tag": "超纲词",
+     "main": "砾岩；聚合体",
+     "syn": "rock of pebbles"
+    },
+    {
+     "word": "stupa",
+     "ipa": "ˈstuːpə",
+     "tag": "超纲词",
+     "main": "佛塔；窣堵坡",
+     "syn": "Buddhist shrine mound"
+    },
+    {
+     "word": "plaster",
+     "ipa": "ˈplɑːstə",
+     "tag": "超纲词",
+     "main": "灰泥；石膏",
+     "syn": "wall coating"
+    },
+    {
+     "word": "caravan",
+     "ipa": "ˈkærəvæn",
+     "tag": "超纲词",
+     "main": "商队；大篷车",
+     "syn": "travelling merchants"
+    },
+    {
+     "word": "pilgrim",
+     "ipa": "ˈprɪlgrɪm",
+     "tag": "超纲词",
+     "main": "朝圣者；香客",
+     "syn": "religious traveller"
+    },
+    {
+     "word": "devotion",
+     "ipa": "dɪˈvəʊʃn",
+     "tag": "超纲词",
+     "main": "虔诚；奉献；热爱",
+     "syn": "deep dedication"
+    },
+    {
+     "word": "donor",
+     "ipa": "ˈdəʊnə",
+     "tag": "超纲词",
+     "main": "供养人；捐赠者",
+     "syn": "giver"
+    },
+    {
+     "word": "hermit",
+     "ipa": "ˈhɜːmɪt",
+     "tag": "超纲词",
+     "main": "隐士；隐居者",
+     "syn": "solitary recluse"
+    },
+    {
+     "word": "portraiture",
+     "ipa": "ˈpɔːtrətʃə",
+     "tag": "超纲词",
+     "main": "肖像画；肖像艺术",
+     "syn": "portrait painting"
+    },
+    {
+     "word": "scripture",
+     "ipa": "ˈskrɪptʃə",
+     "tag": "超纲词",
+     "main": "经文；圣典",
+     "syn": "sacred text"
+    },
+    {
+     "word": "dynasty",
+     "ipa": "ˈdɪnəsti",
+     "tag": "超纲词",
+     "main": "朝代；王朝",
+     "syn": "ruling family era"
+    },
+    {
+     "word": "apsaras",
+     "ipa": "ˈʌpsərəs",
+     "tag": "超纲词",
+     "main": "飞天（佛教天女）",
+     "syn": "celestial dancer"
+    },
+    {
+     "word": "motif",
+     "ipa": "məʊˈtiːf",
+     "tag": "超纲词",
+     "main": "母题；主题图案",
+     "syn": "recurring design"
+    },
+    {
+     "word": "novice",
+     "ipa": "ˈnɒvɪs",
+     "tag": "超纲词",
+     "main": "新手；初学者；小沙弥",
+     "syn": "beginner"
+    },
+    {
+     "word": "stele",
+     "ipa": "ˈstiːli",
+     "tag": "超纲词",
+     "main": "石碑；碑碣",
+     "syn": "inscribed stone slab"
+    },
+    {
+     "word": "abrasion",
+     "ipa": "əˈbreɪʒn",
+     "tag": "超纲词",
+     "main": "磨损；擦伤",
+     "syn": "wearing away"
+    },
+    {
+     "word": "crystallise",
+     "ipa": "ˈkrɪstəlaɪz",
+     "tag": "超纲词",
+     "main": "结晶；使明确",
+     "syn": "form crystals"
+    },
+    {
+     "word": "panorama",
+     "ipa": "ˌpænəˈrɑːmə",
+     "tag": "超纲词",
+     "main": "全景；全景图",
+     "syn": "wide view"
+    },
+    {
+     "word": "cavern",
+     "ipa": "ˈkævən",
+     "tag": "超纲词",
+     "main": "洞穴；大洞窟",
+     "syn": "large cave"
+    },
+    {
+     "word": "cliffside",
+     "ipa": "ˈklɪfsaɪd",
+     "tag": "超纲词",
+     "main": "崖壁；悬崖边",
+     "syn": "side of a cliff"
+    },
+    {
+     "word": "mystical",
+     "ipa": "ˈmɪstɪkl",
+     "tag": "超纲词",
+     "main": "神秘的；玄妙的",
+     "syn": "spiritually mysterious"
+    }
+   ],
+   "wc": 1159
+  }
+ ]
+}

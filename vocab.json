@@ -48,6 +48,22 @@
   ]
  },
  {
+  "word": "abrasion",
+  "ipa": "əˈbreɪʒn",
+  "tag": "超纲词",
+  "main": "磨损；擦伤",
+  "syn": "wearing away",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Thousand Years on a Cliff Face"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "abrupt",
   "ipa": "əˈbrʌpt",
   "tag": "六级高频",
@@ -1312,6 +1328,22 @@
   ]
  },
  {
+  "word": "affective",
+  "ipa": "əˈfektɪv",
+  "tag": "超纲词",
+  "main": "情感的；情绪的",
+  "syn": "emotional",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The People We Barely Know"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "afford",
   "ipa": "əˈfɔːd",
   "tag": "六级高频",
@@ -1408,6 +1440,22 @@
    {
     "date": "2026-12-13",
     "title": "Tech Giants Urge a Swift Move to Post-Quantum Security"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "aggregate",
+  "ipa": "ˈægrɪgət",
+  "tag": "超纲词",
+  "main": "总体；合计；adj. 总的",
+  "syn": "total combined",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The People We Barely Know"
    }
   ],
   "source": [
@@ -1634,6 +1682,22 @@
   "source": [
    "阅读精练",
    "B辑"
+  ]
+ },
+ {
+  "word": "alienation",
+  "ipa": "ˌeɪliəˈneɪʃn",
+  "tag": "超纲词",
+  "main": "疏离；异化",
+  "syn": "feeling cut off",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The People We Barely Know"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -1872,6 +1936,22 @@
    {
     "date": "2026-12-03",
     "title": "US Parents Sue Google Over Gemini in Schools"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "alumni",
+  "ipa": "əˈlʌmnaɪ",
+  "tag": "超纲词",
+  "main": "校友（复数）",
+  "syn": "former students",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Degree Is No Longer the Door"
    }
   ],
   "source": [
@@ -2225,6 +2305,22 @@
   ]
  },
  {
+  "word": "anecdote",
+  "ipa": "ˈænɪkdəʊt",
+  "tag": "超纲词",
+  "main": "轶事；小故事",
+  "syn": "short true story",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The People We Barely Know"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "angle",
   "ipa": "ˈæŋgl",
   "tag": "熟词僻义",
@@ -2440,6 +2536,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "anonymity",
+  "ipa": "ˌænəˈnɪməti",
+  "tag": "超纲词",
+  "main": "匿名；无名状态",
+  "syn": "being unknown",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The People We Barely Know"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -2788,6 +2900,22 @@
   ]
  },
  {
+  "word": "appointment",
+  "ipa": "əˈpɔɪntmənt",
+  "tag": "超纲词",
+  "main": "任命；预约；约定",
+  "syn": "job assignment; meeting",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Degree Is No Longer the Door"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "appraisal",
   "ipa": "əˈpreɪzl",
   "tag": "超纲词",
@@ -2952,6 +3080,22 @@
   ]
  },
  {
+  "word": "apsaras",
+  "ipa": "ˈʌpsərəs",
+  "tag": "超纲词",
+  "main": "飞天（佛教天女）",
+  "syn": "celestial dancer",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Thousand Years on a Cliff Face"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "aptitude",
   "ipa": "ˈæptɪtjuːd",
   "tag": "",
@@ -2961,6 +3105,22 @@
    {
     "date": "2026-12-19",
     "title": "Learning the Job After the Easy Tasks Vanish"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "aquaculture",
+  "ipa": "ˈækwəkʌltʃə",
+  "tag": "超纲词",
+  "main": "水产养殖",
+  "syn": "fish farming",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Forest That Stands in the Sea"
    }
   ],
   "source": [
@@ -3308,6 +3468,22 @@
   ]
  },
  {
+  "word": "arrivals",
+  "ipa": "əˈraɪvlz",
+  "tag": "超纲词",
+  "main": "到达（大厅/旅客）",
+  "syn": "incoming travellers",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "Sleeping Across a Continent"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "arrow",
   "ipa": "ˈærəʊ",
   "tag": "",
@@ -3531,6 +3707,22 @@
    {
     "date": "2026-12-05",
     "title": "Better Homework, Worse Exams: The AI Learning Penalty"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "assimilation",
+  "ipa": "əˌsɪmɪˈleɪʃn",
+  "tag": "超纲词",
+  "main": "同化；数据同化；吸收",
+  "syn": "absorbing data",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Forecast That Learned From the Past"
    }
   ],
   "source": [
@@ -3768,6 +3960,22 @@
   ]
  },
  {
+  "word": "attendant",
+  "ipa": "əˈtendənt",
+  "tag": "超纲词",
+  "main": "乘务员；服务员；侍从",
+  "syn": "service staff member",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "Sleeping Across a Continent"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "attention",
   "ipa": "əˈtenʃn",
   "tag": "六级高频",
@@ -3950,6 +4158,22 @@
    {
     "date": "2026-12-21",
     "title": "The Voice on the Line Is Not a Person"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "audition",
+  "ipa": "ɔːˈdɪʃn",
+  "tag": "超纲词",
+  "main": "试演；试镜；v. 参加试演",
+  "syn": "trial performance",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Degree Is No Longer the Door"
    }
   ],
   "source": [
@@ -4443,6 +4667,22 @@
   ]
  },
  {
+  "word": "backdrop",
+  "ipa": "ˈbækdrɒp",
+  "tag": "超纲词",
+  "main": "背景；幕布",
+  "syn": "background setting",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The People We Barely Know"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "background",
   "ipa": "ˈbækgraʊnd",
   "tag": "六级高频",
@@ -4484,6 +4724,22 @@
    {
     "date": "2026-12-18",
     "title": "Laid Off in the AI Boom, Still Betting on Tech"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "backpacker",
+  "ipa": "ˈbækpækə",
+  "tag": "超纲词",
+  "main": "背包客",
+  "syn": "budget traveller",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "Sleeping Across a Continent"
    }
   ],
   "source": [
@@ -4604,6 +4860,22 @@
    {
     "date": "2026-12-21",
     "title": "A Queue for Power"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "ballast",
+  "ipa": "ˈbæləst",
+  "tag": "超纲词",
+  "main": "道砟；压舱物",
+  "syn": "track stones; weight",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "Sleeping Across a Continent"
    }
   ],
   "source": [
@@ -4797,6 +5069,22 @@
   ]
  },
  {
+  "word": "barista",
+  "ipa": "bəˈrɪstə",
+  "tag": "超纲词",
+  "main": "咖啡师",
+  "syn": "coffee maker",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The People We Barely Know"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "bark",
   "ipa": "bɑːk",
   "tag": "",
@@ -4822,6 +5110,22 @@
    {
     "date": "2026-12-04",
     "title": "Wolves Are Back in the Netherlands — and Not Everyone Is Pleased"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "barometer",
+  "ipa": "bəˈrɒmɪtə",
+  "tag": "超纲词",
+  "main": "气压计；晴雨表",
+  "syn": "pressure instrument",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Forecast That Learned From the Past"
    }
   ],
   "source": [
@@ -5300,6 +5604,38 @@
    {
     "date": "2026-12-12",
     "title": "Vitamin S: The Case for Talking to Strangers"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "benthic",
+  "ipa": "ˈbenθɪk",
+  "tag": "超纲词",
+  "main": "底栖的；水底的",
+  "syn": "bottom-dwelling",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Forest That Stands in the Sea"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "berth",
+  "ipa": "bɜːθ",
+  "tag": "超纲词",
+  "main": "铺位；泊位",
+  "syn": "sleeping place",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "Sleeping Across a Continent"
    }
   ],
   "source": [
@@ -6124,6 +6460,22 @@
   ]
  },
  {
+  "word": "bootcamp",
+  "ipa": "ˈbuːtkæmp",
+  "tag": "超纲词",
+  "main": "训练营；集训",
+  "syn": "intensive training",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Degree Is No Longer the Door"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "booth",
   "ipa": "buːð",
   "tag": "",
@@ -6425,6 +6777,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "breadth",
+  "ipa": "bredθ",
+  "tag": "超纲词",
+  "main": "广度；宽度",
+  "syn": "wide range",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Forecast That Learned From the Past"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -6956,6 +7324,22 @@
   ]
  },
  {
+  "word": "bursary",
+  "ipa": "ˈbɜːsəri",
+  "tag": "超纲词",
+  "main": "助学金；奖学金",
+  "syn": "student grant",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Degree Is No Longer the Door"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "bustle",
   "ipa": "ˈbʌsl",
   "tag": "",
@@ -6987,6 +7371,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "cabin",
+  "ipa": "ˈkæbɪn",
+  "tag": "超纲词",
+  "main": "小舱；船舱；小屋",
+  "syn": "small private room",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "Sleeping Across a Continent"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -7087,6 +7487,22 @@
    {
     "date": "2026-12-17",
     "title": "Lonely, Isolated, or Both: Why the Difference Matters"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "calibration",
+  "ipa": "ˌkælɪˈbreɪʃn",
+  "tag": "超纲词",
+  "main": "校准；标定",
+  "syn": "adjusting accuracy",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Forecast That Learned From the Past"
    }
   ],
   "source": [
@@ -7237,6 +7653,22 @@
    {
     "date": "2026-11-30",
     "title": "The Slow Disappearance of Casual Friendship"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "cancellation",
+  "ipa": "ˌkænsəˈleɪʃn",
+  "tag": "超纲词",
+  "main": "取消；注销",
+  "syn": "calling off",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "Sleeping Across a Continent"
    }
   ],
   "source": [
@@ -7413,6 +7845,22 @@
   ]
  },
  {
+  "word": "caravan",
+  "ipa": "ˈkærəvæn",
+  "tag": "超纲词",
+  "main": "商队；大篷车",
+  "syn": "travelling merchants",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Thousand Years on a Cliff Face"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "carbon",
   "ipa": "ˈkɑːbən",
   "tag": "六级高频",
@@ -7567,6 +8015,22 @@
    {
     "date": "2026-12-12",
     "title": "The Toolbelt Generation Chooses a Trade"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "carriage",
+  "ipa": "ˈkærɪdʒ",
+  "tag": "超纲词",
+  "main": "车厢；马车",
+  "syn": "railway coach",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "Sleeping Across a Continent"
    }
   ],
   "source": [
@@ -7757,6 +8221,22 @@
   ]
  },
  {
+  "word": "catenary",
+  "ipa": "kəˈtiːnəri",
+  "tag": "超纲词",
+  "main": "接触网（铁路供电线）",
+  "syn": "overhead power wire",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "Sleeping Across a Continent"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "cater",
   "ipa": "ˈkeɪtə(r)",
   "tag": "",
@@ -7872,6 +8352,22 @@
    {
     "date": "2026-12-12",
     "title": "Second-Hand Is the New First Choice"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "cavern",
+  "ipa": "ˈkævən",
+  "tag": "超纲词",
+  "main": "洞穴；大洞窟",
+  "syn": "large cave",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Thousand Years on a Cliff Face"
    }
   ],
   "source": [
@@ -8360,6 +8856,22 @@
   ]
  },
  {
+  "word": "chatty",
+  "ipa": "ˈtʃæti",
+  "tag": "超纲词",
+  "main": "健谈的；爱聊天的",
+  "syn": "talkative",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The People We Barely Know"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "check",
   "ipa": "tʃek",
   "tag": "六级高频",
@@ -8812,6 +9324,22 @@
   ]
  },
  {
+  "word": "civility",
+  "ipa": "sɪˈvɪləti",
+  "tag": "超纲词",
+  "main": "礼貌；文明礼仪",
+  "syn": "polite behaviour",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The People We Barely Know"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "claim",
   "ipa": "kleɪm",
   "tag": "六级高频",
@@ -8976,6 +9504,22 @@
   "from": [],
   "source": [
    "Roy核心词"
+  ]
+ },
+ {
+  "word": "cliffside",
+  "ipa": "ˈklɪfsaɪd",
+  "tag": "超纲词",
+  "main": "崖壁；悬崖边",
+  "syn": "side of a cliff",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Thousand Years on a Cliff Face"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -9185,6 +9729,22 @@
   "source": [
    "Roy核心词",
    "B辑"
+  ]
+ },
+ {
+  "word": "coaching",
+  "ipa": "ˈkəʊtʃɪŋ",
+  "tag": "超纲词",
+  "main": "辅导；教练指导",
+  "syn": "training guidance",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Degree Is No Longer the Door"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -9600,6 +10160,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "colonise",
+  "ipa": "ˈkɒlənaɪz",
+  "tag": "超纲词",
+  "main": "殖民；定居于；拓殖",
+  "syn": "settle and spread",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Forest That Stands in the Sea"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -10087,6 +10663,22 @@
    {
     "date": "2026-12-08",
     "title": "Australia's Social-Media Ban, One Year On"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "compartment",
+  "ipa": "kəmˈpɑːtmənt",
+  "tag": "超纲词",
+  "main": "包厢；隔间",
+  "syn": "separate section",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "Sleeping Across a Continent"
    }
   ],
   "source": [
@@ -10802,6 +11394,22 @@
   ]
  },
  {
+  "word": "concourse",
+  "ipa": "ˈkɒŋkɔːs",
+  "tag": "超纲词",
+  "main": "车站大厅；汇合",
+  "syn": "station hall",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "Sleeping Across a Continent"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "concrete",
   "ipa": "ˈkɒŋkriːt",
   "tag": "六级高频",
@@ -11170,6 +11778,22 @@
    {
     "date": "2026-12-21",
     "title": "A Queue for Power"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "conglomerate",
+  "ipa": "kənˈglɒmərət",
+  "tag": "超纲词",
+  "main": "砾岩；聚合体",
+  "syn": "rock of pebbles",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Thousand Years on a Cliff Face"
    }
   ],
   "source": [
@@ -12184,6 +12808,22 @@
   ]
  },
  {
+  "word": "convective",
+  "ipa": "kənˈvektɪv",
+  "tag": "超纲词",
+  "main": "对流的",
+  "syn": "rising-air driven",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Forecast That Learned From the Past"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "convene",
   "ipa": "kənˈviːn",
   "tag": "超纲词",
@@ -12729,6 +13369,22 @@
   ]
  },
  {
+  "word": "couchette",
+  "ipa": "kuːˈʃet",
+  "tag": "超纲词",
+  "main": "卧铺铺位（简易）；卧铺车厢",
+  "syn": "simple bunk",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "Sleeping Across a Continent"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "cough",
   "ipa": "kˈɒf",
   "tag": "",
@@ -12900,6 +13556,22 @@
   "from": [],
   "source": [
    "Roy核心词"
+  ]
+ },
+ {
+  "word": "courtesy",
+  "ipa": "ˈkɜːtəsi",
+  "tag": "超纲词",
+  "main": "礼貌；殷勤；免费的",
+  "syn": "politeness",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The People We Barely Know"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -13557,6 +14229,22 @@
   ]
  },
  {
+  "word": "crystallise",
+  "ipa": "ˈkrɪstəlaɪz",
+  "tag": "超纲词",
+  "main": "结晶；使明确",
+  "syn": "form crystals",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Thousand Years on a Cliff Face"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "cubicle",
   "ipa": "ˈkjuːbɪkl",
   "tag": "",
@@ -14055,6 +14743,22 @@
   ]
  },
  {
+  "word": "cyclone",
+  "ipa": "ˈsaɪkləʊn",
+  "tag": "超纲词",
+  "main": "气旋；旋风",
+  "syn": "rotating storm",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Forecast That Learned From the Past"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "dam",
   "ipa": "dæm",
   "tag": "",
@@ -14423,6 +15127,22 @@
    {
     "date": "2026-11-26",
     "title": "Can AI Actually Help the Climate? Nations Want to Harness the Technology to Cut Emissions"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "decay",
+  "ipa": "dɪˈkeɪ",
+  "tag": "超纲词",
+  "main": "腐烂；衰败",
+  "syn": "rot; decline",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Forest That Stands in the Sea"
    }
   ],
   "source": [
@@ -15273,6 +15993,22 @@
   ]
  },
  {
+  "word": "demonstrable",
+  "ipa": "dɪˈmɒnstrəbl",
+  "tag": "超纲词",
+  "main": "可证明的；显而易见的",
+  "syn": "provable",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Degree Is No Longer the Door"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "demonstrate",
   "ipa": "ˈdemənstreɪt",
   "tag": "六级高频",
@@ -15374,6 +16110,22 @@
    {
     "date": "2026-12-14",
     "title": "A Cooling Job Market Sends Mixed Signals"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "departure",
+  "ipa": "dɪˈpɑːtʃə",
+  "tag": "超纲词",
+  "main": "出发；离开；背离",
+  "syn": "leaving",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "Sleeping Across a Continent"
    }
   ],
   "source": [
@@ -15977,6 +16729,38 @@
   ]
  },
  {
+  "word": "deterministic",
+  "ipa": "ˌdɪtɜːmɪˈnɪstɪk",
+  "tag": "超纲词",
+  "main": "确定性的（预报）",
+  "syn": "single fixed outcome",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Forecast That Learned From the Past"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "detritus",
+  "ipa": "dɪˈtraɪtəs",
+  "tag": "超纲词",
+  "main": "碎屑；残骸",
+  "syn": "dead organic matter",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Forest That Stands in the Sea"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "devastate",
   "ipa": "ˈdevəsteɪt",
   "tag": "",
@@ -16083,6 +16867,22 @@
    {
     "date": "2026-12-09",
     "title": "UNESCO Adds 60 Living Traditions, From Chinese Cuisine to Road Tennis"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "devotion",
+  "ipa": "dɪˈvəʊʃn",
+  "tag": "超纲词",
+  "main": "虔诚；奉献；热爱",
+  "syn": "deep dedication",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Thousand Years on a Cliff Face"
    }
   ],
   "source": [
@@ -16331,6 +17131,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "dike",
+  "ipa": "daɪk",
+  "tag": "超纲词",
+  "main": "堤坝；堤防",
+  "syn": "flood bank",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Forest That Stands in the Sea"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -17955,6 +18771,22 @@
   ]
  },
  {
+  "word": "donor",
+  "ipa": "ˈdəʊnə",
+  "tag": "超纲词",
+  "main": "供养人；捐赠者",
+  "syn": "giver",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Thousand Years on a Cliff Face"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "doorway",
   "ipa": "ˈdɔːweɪ",
   "tag": "超纲词",
@@ -18096,6 +18928,22 @@
   "from": [],
   "source": [
    "Roy核心词"
+  ]
+ },
+ {
+  "word": "downscaling",
+  "ipa": "ˈdaʊnskeɪlɪŋ",
+  "tag": "超纲词",
+  "main": "降尺度（细化预报）",
+  "syn": "refining to local scale",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Forecast That Learned From the Past"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -18670,6 +19518,22 @@
   ]
  },
  {
+  "word": "dune",
+  "ipa": "djuːn",
+  "tag": "超纲词",
+  "main": "沙丘",
+  "syn": "sand hill",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Forest That Stands in the Sea"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "durability",
   "ipa": "ˌdjʊərəˈbɪləti",
   "tag": "超纲词",
@@ -18787,6 +19651,22 @@
    {
     "date": "2026-11-28",
     "title": "A 'low-gear' economy leaves young people stuck at the door"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "dynasty",
+  "ipa": "ˈdɪnəsti",
+  "tag": "超纲词",
+  "main": "朝代；王朝",
+  "syn": "ruling family era",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Thousand Years on a Cliff Face"
    }
   ],
   "source": [
@@ -19796,6 +20676,22 @@
   ]
  },
  {
+  "word": "employability",
+  "ipa": "ɪmˌplɔɪəˈbɪləti",
+  "tag": "超纲词",
+  "main": "就业能力",
+  "syn": "ability to get work",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Degree Is No Longer the Door"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "employed",
   "ipa": "ɪmˈplɔɪd",
   "tag": "",
@@ -20118,6 +21014,22 @@
   ]
  },
  {
+  "word": "endowment",
+  "ipa": "ɪnˈdaʊmənt",
+  "tag": "超纲词",
+  "main": "捐赠基金；天赋",
+  "syn": "donated fund",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Degree Is No Longer the Door"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "endure",
   "ipa": "ɪnˈdjʊə",
   "tag": "六级高频",
@@ -20398,6 +21310,22 @@
    {
     "date": "2026-11-26",
     "title": "Number of International Students Arriving in US Plunges - Worrying Scientists"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "ensemble",
+  "ipa": "ɒnˈsɒmbl",
+  "tag": "超纲词",
+  "main": "集合（预报）；全体；乐团",
+  "syn": "set of forecasts",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Forecast That Learned From the Past"
    }
   ],
   "source": [
@@ -22459,6 +23387,22 @@
   ]
  },
  {
+  "word": "extrapolation",
+  "ipa": "ɪkˌstræpəˈleɪʃn",
+  "tag": "超纲词",
+  "main": "外推；推断未知",
+  "syn": "projecting beyond data",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Forecast That Learned From the Past"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "extreme",
   "ipa": "ɪkˈstriːm",
   "tag": "六级高频",
@@ -22843,6 +23787,22 @@
   ]
  },
  {
+  "word": "falter",
+  "ipa": "ˈfɔːltə",
+  "tag": "超纲词",
+  "main": "失灵；踉跄；犹豫",
+  "syn": "stumble; weaken",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Forecast That Learned From the Past"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "familiar",
   "ipa": "fəˈmɪliə",
   "tag": "六级高频",
@@ -22942,6 +23902,22 @@
   "from": [],
   "source": [
    "Roy核心词"
+  ]
+ },
+ {
+  "word": "farewell",
+  "ipa": "ˌfeəˈwel",
+  "tag": "超纲词",
+  "main": "告别；再见",
+  "syn": "goodbye",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The People We Barely Know"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -23591,6 +24567,22 @@
    {
     "date": "2026-12-19",
     "title": "Young Hands Keep Old Crafts Alive"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "filler",
+  "ipa": "ˈfɪlə",
+  "tag": "超纲词",
+  "main": "填充物；填料",
+  "syn": "material that fills",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The People We Barely Know"
    }
   ],
   "source": [
@@ -25234,6 +26226,22 @@
   ]
  },
  {
+  "word": "fresco",
+  "ipa": "ˈfreskəʊ",
+  "tag": "超纲词",
+  "main": "壁画；湿壁画",
+  "syn": "wall painting",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Thousand Years on a Cliff Face"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "freshman",
   "ipa": "frˈeʃmən",
   "tag": "",
@@ -26708,6 +27716,22 @@
   ]
  },
  {
+  "word": "greeting",
+  "ipa": "ˈgriːtɪŋ",
+  "tag": "超纲词",
+  "main": "问候；招呼",
+  "syn": "words of welcome",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The People We Barely Know"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "grid",
   "ipa": "grˈɪd",
   "tag": "",
@@ -28008,6 +29032,22 @@
   ]
  },
  {
+  "word": "hermit",
+  "ipa": "ˈhɜːmɪt",
+  "tag": "超纲词",
+  "main": "隐士；隐居者",
+  "syn": "solitary recluse",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Thousand Years on a Cliff Face"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "hesitate",
   "ipa": "ˈhezɪteɪt",
   "tag": "",
@@ -28177,6 +29217,22 @@
    {
     "date": "2026-12-01",
     "title": "The Young Hikers Finding Friendship Off the Screen"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "hindcast",
+  "ipa": "ˈhaɪndkɑːst",
+  "tag": "超纲词",
+  "main": "后报检验；回算预报",
+  "syn": "reforecast of past",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Forecast That Learned From the Past"
    }
   ],
   "source": [
@@ -28384,6 +29440,22 @@
    {
     "date": "2026-12-21",
     "title": "Dinner Leaves a Mark on the Night"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "homesickness",
+  "ipa": "ˈhəʊmsɪknəs",
+  "tag": "超纲词",
+  "main": "思乡；想家",
+  "syn": "longing for home",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The People We Barely Know"
    }
   ],
   "source": [
@@ -31544,6 +32616,22 @@
   ]
  },
  {
+  "word": "internship",
+  "ipa": "ˈɪntɜːnʃɪp",
+  "tag": "超纲词",
+  "main": "实习；实习期",
+  "syn": "work placement",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Degree Is No Longer the Door"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "interpret",
   "ipa": "ɪnˈtɜːprɪt",
   "tag": "六级高频",
@@ -31588,6 +32676,22 @@
   ]
  },
  {
+  "word": "interrail",
+  "ipa": "ˈɪntəreɪl",
+  "tag": "超纲词",
+  "main": "欧洲火车通票",
+  "syn": "European rail pass",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "Sleeping Across a Continent"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "interrupt",
   "ipa": "ˈɪntərˌʌpt",
   "tag": "",
@@ -31608,6 +32712,22 @@
    {
     "date": "2026-12-13",
     "title": "A Four-Day Week Can Mean Two Different Things"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "intertidal",
+  "ipa": "ˌɪntəˈtaɪdl",
+  "tag": "超纲词",
+  "main": "潮间带的",
+  "syn": "between tide marks",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Forest That Stands in the Sea"
    }
   ],
   "source": [
@@ -31910,6 +33030,22 @@
    {
     "date": "2026-11-26",
     "title": "Number of International Students Arriving in US Plunges - Worrying Scientists"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "invisibility",
+  "ipa": "ɪnˌvɪzəˈbɪləti",
+  "tag": "超纲词",
+  "main": "不可见性",
+  "syn": "being unseen",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Forest That Stands in the Sea"
    }
   ],
   "source": [
@@ -32269,6 +33405,22 @@
   ]
  },
  {
+  "word": "journeyman",
+  "ipa": "ˈdʒɜːnimən",
+  "tag": "超纲词",
+  "main": "熟练工；工匠",
+  "syn": "skilled worker",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Degree Is No Longer the Door"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "judge",
   "ipa": "dʒʌdʒ",
   "tag": "六级高频",
@@ -32336,6 +33488,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "junction",
+  "ipa": "ˈdʒʌŋkʃn",
+  "tag": "超纲词",
+  "main": "枢纽站；交汇点",
+  "syn": "meeting point of lines",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "Sleeping Across a Continent"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -32680,6 +33848,22 @@
    {
     "date": "2026-12-08",
     "title": "Australia's Social-Media Ban, One Year On"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "lagoon",
+  "ipa": "ləˈguːn",
+  "tag": "超纲词",
+  "main": "潟湖；环礁湖",
+  "syn": "shallow coastal lake",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Forest That Stands in the Sea"
    }
   ],
   "source": [
@@ -33952,6 +35136,22 @@
   ]
  },
  {
+  "word": "load-bearing",
+  "ipa": "ˈləʊd beərɪŋ",
+  "tag": "超纲词",
+  "main": "承重的；承力的",
+  "syn": "supporting weight",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The People We Barely Know"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "loan",
   "ipa": "ləʊn",
   "tag": "六级高频",
@@ -34000,6 +35200,22 @@
   ]
  },
  {
+  "word": "lockable",
+  "ipa": "ˈlɒkəbl",
+  "tag": "超纲词",
+  "main": "可上锁的",
+  "syn": "able to be locked",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "Sleeping Across a Continent"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "lockdown",
   "ipa": "ˈlɒkdaʊn",
   "tag": "超纲词",
@@ -34030,6 +35246,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "locomotive",
+  "ipa": "ˌləʊkəˈməʊtɪv",
+  "tag": "超纲词",
+  "main": "机车；火车头",
+  "syn": "engine pulling train",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "Sleeping Across a Continent"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -34661,6 +35893,22 @@
   ]
  },
  {
+  "word": "mangrove",
+  "ipa": "ˈmæŋgrəʊv",
+  "tag": "超纲词",
+  "main": "红树林；红树",
+  "syn": "coastal saltwater tree",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Forest That Stands in the Sea"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "manifest",
   "ipa": "mˈænɪfˌest",
   "tag": "",
@@ -35137,6 +36385,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "masterclass",
+  "ipa": "ˈmɑːstəklɑːs",
+  "tag": "超纲词",
+  "main": "大师课",
+  "syn": "expert-led class",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Degree Is No Longer the Door"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -35745,6 +37009,22 @@
   ]
  },
  {
+  "word": "mentoring",
+  "ipa": "ˈmentɔːrɪŋ",
+  "tag": "超纲词",
+  "main": "导师指导；带教",
+  "syn": "guiding a learner",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Degree Is No Longer the Door"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "mentorship",
   "ipa": "ˈmentɔːʃɪp",
   "tag": "超纲词",
@@ -35924,6 +37204,22 @@
    {
     "date": "2026-12-22",
     "title": "A Quiet Shower at the Edge of the Year"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "meteorology",
+  "ipa": "ˌmiːtiəˈrɒlədʒi",
+  "tag": "超纲词",
+  "main": "气象学",
+  "syn": "weather science",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Forecast That Learned From the Past"
    }
   ],
   "source": [
@@ -37220,6 +38516,22 @@
   ]
  },
  {
+  "word": "motif",
+  "ipa": "məʊˈtiːf",
+  "tag": "超纲词",
+  "main": "母题；主题图案",
+  "syn": "recurring design",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Thousand Years on a Cliff Face"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "motionless",
   "ipa": "ˈməʊʃənləs",
   "tag": "",
@@ -37311,6 +38623,22 @@
    {
     "date": "2026-12-11",
     "title": "Walk With Purpose: 6,000 Steps May Be Enough"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "mudflat",
+  "ipa": "ˈmʌdflæt",
+  "tag": "超纲词",
+  "main": "泥滩；滩涂",
+  "syn": "tidal mud area",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Forest That Stands in the Sea"
    }
   ],
   "source": [
@@ -37480,6 +38808,22 @@
   ]
  },
  {
+  "word": "mystical",
+  "ipa": "ˈmɪstɪkl",
+  "tag": "超纲词",
+  "main": "神秘的；玄妙的",
+  "syn": "spiritually mysterious",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Thousand Years on a Cliff Face"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "nap",
   "ipa": "næp",
   "tag": "",
@@ -37607,6 +38951,22 @@
    {
     "date": "2026-12-01",
     "title": "The Young Hikers Finding Friendship Off the Screen"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "near-stranger",
+  "ipa": "nɪə ˈstreɪndʒə",
+  "tag": "超纲词",
+  "main": "近乎陌生人的人",
+  "syn": "almost a stranger",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The People We Barely Know"
    }
   ],
   "source": [
@@ -38336,6 +39696,38 @@
    {
     "date": "2026-12-12",
     "title": "How Chinese Tea Took Over the World's Cafés"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "novice",
+  "ipa": "ˈnɒvɪs",
+  "tag": "超纲词",
+  "main": "新手；初学者；小沙弥",
+  "syn": "beginner",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Thousand Years on a Cliff Face"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "nowcasting",
+  "ipa": "ˈnaʊkɑːstɪŋ",
+  "tag": "超纲词",
+  "main": "临近预报（数小时内）",
+  "syn": "very short-range forecast",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Forecast That Learned From the Past"
    }
   ],
   "source": [
@@ -39776,6 +41168,22 @@
   ]
  },
  {
+  "word": "outrun",
+  "ipa": "aʊtˈrʌn",
+  "tag": "超纲词",
+  "main": "跑得比……快；超过",
+  "syn": "exceed; outpace",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Forecast That Learned From the Past"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "outsell",
   "ipa": "ˌˈaʊtsel",
   "tag": "",
@@ -39961,6 +41369,22 @@
    {
     "date": "2026-12-01",
     "title": "The Ocean Fund That Lost £200m"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "overfitting",
+  "ipa": "ˌəʊvəˈfɪtɪŋ",
+  "tag": "超纲词",
+  "main": "过拟合",
+  "syn": "fitting noise too closely",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Forecast That Learned From the Past"
    }
   ],
   "source": [
@@ -40297,6 +41721,22 @@
   ]
  },
  {
+  "word": "oyster",
+  "ipa": "ˈɔɪstə",
+  "tag": "超纲词",
+  "main": "牡蛎；生蚝",
+  "syn": "shellfish",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Forest That Stands in the Sea"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "pace",
   "ipa": "peɪs",
   "tag": "",
@@ -40515,6 +41955,22 @@
    "阅读精练",
    "Roy核心词",
    "B辑"
+  ]
+ },
+ {
+  "word": "panorama",
+  "ipa": "ˌpænəˈrɑːmə",
+  "tag": "超纲词",
+  "main": "全景；全景图",
+  "syn": "wide view",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Thousand Years on a Cliff Face"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -41921,6 +43377,22 @@
   ]
  },
  {
+  "word": "perturbation",
+  "ipa": "ˌpɜːtəˈbeɪʃn",
+  "tag": "超纲词",
+  "main": "扰动；微小改变",
+  "syn": "small disturbance",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Forecast That Learned From the Past"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "pessimistic",
   "ipa": "ˌpesɪˈmɪstɪk",
   "tag": "六级高频",
@@ -42313,6 +43785,22 @@
   ]
  },
  {
+  "word": "pilgrim",
+  "ipa": "ˈprɪlgrɪm",
+  "tag": "超纲词",
+  "main": "朝圣者；香客",
+  "syn": "religious traveller",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Thousand Years on a Cliff Face"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "pilgrimage",
   "ipa": "ˈpɪlɡrɪmɪdʒ",
   "tag": "超纲词",
@@ -42539,6 +44027,22 @@
   ]
  },
  {
+  "word": "plaster",
+  "ipa": "ˈplɑːstə",
+  "tag": "超纲词",
+  "main": "灰泥；石膏",
+  "syn": "wall coating",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Thousand Years on a Cliff Face"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "plastic",
   "ipa": "plˈɑːstɪk",
   "tag": "",
@@ -42743,6 +44247,22 @@
   ]
  },
  {
+  "word": "pneumatophore",
+  "ipa": "njuːˈmætəfɔː",
+  "tag": "超纲词",
+  "main": "呼吸根（红树）",
+  "syn": "breathing root",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Forest That Stands in the Sea"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "poet",
   "ipa": "ˈpəʊɪt",
   "tag": "",
@@ -42840,6 +44360,22 @@
    {
     "date": "2026-12-08",
     "title": "Japan's Central Bank Prepares Its Third Rate Rise of the Year"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "polish",
+  "ipa": "ˈpɒlɪʃ",
+  "tag": "超纲词",
+  "main": "光鲜；擦亮；v. 润色",
+  "syn": "shine; refinement",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Degree Is No Longer the Door"
    }
   ],
   "source": [
@@ -43003,6 +44539,22 @@
   ]
  },
  {
+  "word": "pore",
+  "ipa": "pɔː",
+  "tag": "超纲词",
+  "main": "孔；毛孔",
+  "syn": "tiny opening",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Forest That Stands in the Sea"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "porous",
   "ipa": "ˈpɔːrəs",
   "tag": "",
@@ -43068,6 +44620,22 @@
   ]
  },
  {
+  "word": "portraiture",
+  "ipa": "ˈpɔːtrətʃə",
+  "tag": "超纲词",
+  "main": "肖像画；肖像艺术",
+  "syn": "portrait painting",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Thousand Years on a Cliff Face"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "pose",
   "ipa": "pəʊz",
   "tag": "熟词僻义",
@@ -43115,6 +44683,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "posting",
+  "ipa": "ˈpəʊstɪŋ",
+  "tag": "超纲词",
+  "main": "职位发布；派驻；帖子",
+  "syn": "job advertisement",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Degree Is No Longer the Door"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -44336,6 +45920,22 @@
   ]
  },
  {
+  "word": "probabilistic",
+  "ipa": "ˌprɒbəbɪˈlɪstɪk",
+  "tag": "超纲词",
+  "main": "概率性的",
+  "syn": "based on probability",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Forecast That Learned From the Past"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "probability",
   "ipa": "ˌprɒbəˈbɪləti",
   "tag": "超纲词",
@@ -44827,6 +46427,22 @@
   "source": [
    "阅读精练",
    "Roy核心词"
+  ]
+ },
+ {
+  "word": "propagule",
+  "ipa": "ˈprɒpəgjuːl",
+  "tag": "超纲词",
+  "main": "繁殖体（植物）",
+  "syn": "seedling unit",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Forest That Stands in the Sea"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -45380,6 +46996,22 @@
    {
     "date": "2026-12-20",
     "title": "Looking Up: How Awe Quiets the Self"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "punctuality",
+  "ipa": "ˌpʌŋktʃuˈæləti",
+  "tag": "超纲词",
+  "main": "准时；守时",
+  "syn": "being on time",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "Sleeping Across a Continent"
    }
   ],
   "source": [
@@ -46152,6 +47784,22 @@
   ]
  },
  {
+  "word": "rash",
+  "ipa": "ræʃ",
+  "tag": "超纲词",
+  "main": "鲁莽的；皮疹",
+  "syn": "hasty; reckless",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Degree Is No Longer the Door"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "rate",
   "ipa": "reɪt",
   "tag": "熟词僻义",
@@ -46391,6 +48039,22 @@
   "from": [],
   "source": [
    "Roy核心词"
+  ]
+ },
+ {
+  "word": "reanalysis",
+  "ipa": "ˌriːəˈnæləsɪs",
+  "tag": "超纲词",
+  "main": "再分析（对过去天气的重建数据）",
+  "syn": "reconstructed past data",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Forecast That Learned From the Past"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -46752,6 +48416,22 @@
   ]
  },
  {
+  "word": "recorder",
+  "ipa": "rɪˈkɔːdə",
+  "tag": "超纲词",
+  "main": "录音设备；记录者；竖笛",
+  "syn": "recording device",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The People We Barely Know"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "recover",
   "ipa": "rɪˈkʌvə",
   "tag": "六级高频",
@@ -47060,6 +48740,22 @@
    {
     "date": "2026-12-12",
     "title": "The River That Remembered Its Fish"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "referral",
+  "ipa": "rɪˈfɜːrəl",
+  "tag": "超纲词",
+  "main": "推荐；转介",
+  "syn": "recommendation",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Degree Is No Longer the Door"
    }
   ],
   "source": [
@@ -48913,6 +50609,22 @@
   ]
  },
  {
+  "word": "resolution",
+  "ipa": "ˌrezəˈluːʃn",
+  "tag": "超纲词",
+  "main": "分辨率；决心；解决",
+  "syn": "detail level; resolve",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Forecast That Learned From the Past"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "resolve",
   "ipa": "rɪˈzɒlv",
   "tag": "六级高频",
@@ -49525,6 +51237,22 @@
    {
     "date": "2026-12-18",
     "title": "Laid Off in the AI Boom, Still Betting on Tech"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "retraining",
+  "ipa": "ˌriːˈtreɪnɪŋ",
+  "tag": "超纲词",
+  "main": "再培训；转岗培训",
+  "syn": "training again",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Degree Is No Longer the Door"
    }
   ],
   "source": [
@@ -51007,6 +52735,22 @@
   ]
  },
  {
+  "word": "saltmarsh",
+  "ipa": "ˈsɔːltmɑːʃ",
+  "tag": "超纲词",
+  "main": "盐沼",
+  "syn": "salty marshland",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Forest That Stands in the Sea"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "sample",
   "ipa": "ˈsɑːmpl",
   "tag": "熟词僻义考点",
@@ -51814,6 +53558,22 @@
   ]
  },
  {
+  "word": "scripture",
+  "ipa": "ˈskrɪptʃə",
+  "tag": "超纲词",
+  "main": "经文；圣典",
+  "syn": "sacred text",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Thousand Years on a Cliff Face"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "scroll",
   "ipa": "skrəʊl",
   "tag": "",
@@ -51913,6 +53673,22 @@
    {
     "date": "2026-12-09",
     "title": "We Know Mars Better Than Our Own Ocean Floor"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "seagrass",
+  "ipa": "ˈsiːgrɑːs",
+  "tag": "超纲词",
+  "main": "海草",
+  "syn": "marine grass",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Forest That Stands in the Sea"
    }
   ],
   "source": [
@@ -52248,6 +54024,22 @@
    {
     "date": "2026-12-17",
     "title": "The Old Bird of Monks Wood"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "seedling",
+  "ipa": "ˈsiːdlɪŋ",
+  "tag": "超纲词",
+  "main": "幼苗；秧苗",
+  "syn": "young plant",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Forest That Stands in the Sea"
    }
   ],
   "source": [
@@ -53610,6 +55402,22 @@
   ]
  },
  {
+  "word": "signalling",
+  "ipa": "ˈsɪgnəlɪŋ",
+  "tag": "超纲词",
+  "main": "信号系统；发信号",
+  "syn": "railway signals",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "Sleeping Across a Continent"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "significant",
   "ipa": "sɪgˈnɪfɪkənt",
   "tag": "六级高频",
@@ -53880,6 +55688,22 @@
   ]
  },
  {
+  "word": "sleeper",
+  "ipa": "ˈsliːpə",
+  "tag": "超纲词",
+  "main": "卧铺列车；卧铺车厢；枕木",
+  "syn": "night train",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "Sleeping Across a Continent"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "sleepless",
   "ipa": "ˈsliːpləs",
   "tag": "",
@@ -54018,6 +55842,22 @@
    {
     "date": "2026-12-20",
     "title": "The Bog That Breathes Back"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "small-talk",
+  "ipa": "ˈsmɔːl tɔːk",
+  "tag": "超纲词",
+  "main": "闲聊；寒暄",
+  "syn": "light conversation",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The People We Barely Know"
    }
   ],
   "source": [
@@ -54250,6 +56090,22 @@
    {
     "date": "2026-11-28",
     "title": "Will a social media ban help young minds? Britain is preparing to find out"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "sociologist",
+  "ipa": "ˌsəʊsiˈɒlədʒɪst",
+  "tag": "超纲词",
+  "main": "社会学家",
+  "syn": "society scientist",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The People We Barely Know"
    }
   ],
   "source": [
@@ -54629,6 +56485,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "sparsely",
+  "ipa": "ˈspɑːsli",
+  "tag": "超纲词",
+  "main": "稀疏地；稀少地",
+  "syn": "thinly scattered",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Forecast That Learned From the Past"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -55942,6 +57814,22 @@
   ]
  },
  {
+  "word": "stele",
+  "ipa": "ˈstiːli",
+  "tag": "超纲词",
+  "main": "石碑；碑碣",
+  "syn": "inscribed stone slab",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Thousand Years on a Cliff Face"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "stereotype",
   "ipa": "ˈsteriətaɪp",
   "tag": "",
@@ -55983,6 +57871,22 @@
    {
     "date": "2026-12-21",
     "title": "The City That Stays Awake Needs a Roster"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "stewardship",
+  "ipa": "ˈstjuːədʃɪp",
+  "tag": "超纲词",
+  "main": "管护；守护职责",
+  "syn": "careful management",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Forest That Stands in the Sea"
    }
   ],
   "source": [
@@ -56176,6 +58080,22 @@
   ]
  },
  {
+  "word": "storytelling",
+  "ipa": "ˈstɔːritelɪŋ",
+  "tag": "超纲词",
+  "main": "讲故事；叙事",
+  "syn": "telling stories",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The People We Barely Know"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "straight",
   "ipa": "strˈeɪt",
   "tag": "",
@@ -56257,6 +58177,22 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "strand",
+  "ipa": "strænd",
+  "tag": "超纲词",
+  "main": "使搁浅；n. 股；缕；海滩",
+  "syn": "run aground",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Forest That Stands in the Sea"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -56802,6 +58738,22 @@
   ]
  },
  {
+  "word": "stupa",
+  "ipa": "ˈstuːpə",
+  "tag": "超纲词",
+  "main": "佛塔；窣堵坡",
+  "syn": "Buddhist shrine mound",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Thousand Years on a Cliff Face"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "subject",
   "ipa": "ˈsʌbdʒɪkt",
   "tag": "熟词僻义",
@@ -57050,6 +59002,22 @@
   "source": [
    "阅读精练",
    "B辑"
+  ]
+ },
+ {
+  "word": "substitution",
+  "ipa": "ˌsʌbstɪˈtjuːʃn",
+  "tag": "超纲词",
+  "main": "替代；替换",
+  "syn": "replacement",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The People We Barely Know"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -57945,6 +59913,22 @@
   "from": [],
   "source": [
    "Roy核心词"
+  ]
+ },
+ {
+  "word": "swamp",
+  "ipa": "swɒmp",
+  "tag": "超纲词",
+  "main": "沼泽；湿地",
+  "syn": "wetland",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "A Forest That Stands in the Sea"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
@@ -59067,6 +61051,22 @@
    {
     "date": "2026-12-05",
     "title": "England Cuts Exam Time and Drops the Grammar Test"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "terminus",
+  "ipa": "ˈtɜːmɪnəs",
+  "tag": "超纲词",
+  "main": "终点站；终点",
+  "syn": "end station",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "Sleeping Across a Continent"
    }
   ],
   "source": [
@@ -60217,6 +62217,22 @@
    {
     "date": "2026-12-16",
     "title": "Who Will Carry the Craft?"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "traineeship",
+  "ipa": "treɪˈniːʃɪp",
+  "tag": "超纲词",
+  "main": "受训期；培训岗位",
+  "syn": "trainee position",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Degree Is No Longer the Door"
    }
   ],
   "source": [
@@ -61409,6 +63425,22 @@
   ]
  },
  {
+  "word": "uncharted",
+  "ipa": "ʌnˈtʃɑːtɪd",
+  "tag": "超纲词",
+  "main": "未知的；未绘入地图的",
+  "syn": "unexplored",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Forecast That Learned From the Past"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "uncomfortable",
   "ipa": "ʌnˈkʌmftəbl",
   "tag": "六级高频",
@@ -62051,6 +64083,22 @@
    {
     "date": "2026-12-21",
     "title": "The Voice on the Line Is Not a Person"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "unspoken",
+  "ipa": "ʌnˈspəʊkən",
+  "tag": "超纲词",
+  "main": "无言的；未说出口的",
+  "syn": "not said aloud",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Degree Is No Longer the Door"
    }
   ],
   "source": [
@@ -63466,6 +65514,22 @@
   ]
  },
  {
+  "word": "vocation",
+  "ipa": "vəʊˈkeɪʃn",
+  "tag": "超纲词",
+  "main": "职业；天职；使命感",
+  "syn": "calling; profession",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Degree Is No Longer the Door"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "vocational",
   "ipa": "vəʊˈkeɪʃənl",
   "tag": "",
@@ -64118,6 +66182,22 @@
   ]
  },
  {
+  "word": "wayfarer",
+  "ipa": "ˈweɪfeərə",
+  "tag": "超纲词",
+  "main": "旅人；行路人",
+  "syn": "traveller on foot",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "Sleeping Across a Continent"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
   "word": "weaken",
   "ipa": "ˈwiːkən",
   "tag": "六级高频",
@@ -64255,6 +66335,22 @@
    {
     "date": "2026-12-02",
     "title": "Young Hands, Old Crafts: Heritage Finds New Life"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "webinar",
+  "ipa": "ˈwebɪnɑː",
+  "tag": "超纲词",
+  "main": "网络研讨会；线上讲座",
+  "syn": "online seminar",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The Degree Is No Longer the Door"
    }
   ],
   "source": [
@@ -65208,6 +67304,22 @@
   "from": [],
   "source": [
    "我的单词"
+  ]
+ },
+ {
+  "word": "yearning",
+  "ipa": "ˈjɜːnɪŋ",
+  "tag": "超纲词",
+  "main": "渴望；向往",
+  "syn": "deep longing",
+  "from": [
+   {
+    "date": "2026-12-23",
+    "title": "The People We Barely Know"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  },
  {
