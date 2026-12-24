@@ -1,5 +1,64 @@
 [
  {
+  "date": "2026-12-24",
+  "n": 6,
+  "total_vocab": 132,
+  "pages": 12,
+  "pdf": "2026-12-24.pdf",
+  "trial": false,
+  "articles": [
+   {
+    "topic": "教育",
+    "title": "The Tutor That Never Sleeps",
+    "wc": 487,
+    "source": "BBC News",
+    "sdate": "2026-12-22",
+    "vocab": 22
+   },
+   {
+    "topic": "经济",
+    "title": "Second-Hand, First Choice",
+    "wc": 483,
+    "source": "The Economist",
+    "sdate": "2026-12-20",
+    "vocab": 22
+   },
+   {
+    "topic": "健康",
+    "title": "The Garden Inside",
+    "wc": 497,
+    "source": "Nature",
+    "sdate": "2026-12-19",
+    "vocab": 22
+   },
+   {
+    "topic": "环境",
+    "title": "Shade Is Infrastructure",
+    "wc": 495,
+    "source": "The Guardian",
+    "sdate": "2026-12-21",
+    "vocab": 22
+   },
+   {
+    "topic": "职场",
+    "title": "Experience, Reconsidered",
+    "wc": 483,
+    "source": "The Economist",
+    "sdate": "2026-12-19",
+    "vocab": 22
+   },
+   {
+    "topic": "社会文化",
+    "title": "The Quietest Room in Town",
+    "wc": 1029,
+    "source": "The Guardian",
+    "sdate": "2026-12-20",
+    "vocab": 22
+   }
+  ],
+  "series": "A"
+ },
+ {
   "date": "2026-12-23",
   "n": 6,
   "total_vocab": 132,

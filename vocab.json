@@ -3263,7 +3263,12 @@
   "tag": "",
   "main": "档案，档案馆 v. 归档，存档",
   "syn": "",
-  "from": [],
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Quietest Room in Town"
+   }
+  ],
   "source": [
    "Roy核心词"
   ]
@@ -6391,7 +6396,12 @@
   "tag": "",
   "main": "奖金",
   "syn": "",
-  "from": [],
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Experience, Reconsidered"
+   }
+  ],
   "source": [
    "Roy核心词"
   ]
@@ -9236,7 +9246,12 @@
   "tag": "",
   "main": "公民；居民，市民",
   "syn": "",
-  "from": [],
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Quietest Room in Town"
+   }
+  ],
   "source": [
    "Roy核心词"
   ]
@@ -19559,6 +19574,10 @@
    {
     "date": "2026-11-26",
     "title": "Net Zero Emissions Won't Reverse Climate Change - Some Nations Look to 'Net Negative'"
+   },
+   {
+    "date": "2026-12-24",
+    "title": "Second-Hand, First Choice"
    }
   ],
   "source": [
@@ -21310,6 +21329,10 @@
    {
     "date": "2026-11-26",
     "title": "Number of International Students Arriving in US Plunges - Worrying Scientists"
+   },
+   {
+    "date": "2026-12-24",
+    "title": "The Tutor That Never Sleeps"
    }
   ],
   "source": [
@@ -48658,6 +48681,10 @@
    {
     "date": "2026-11-28",
     "title": "A 'low-gear' economy leaves young people stuck at the door"
+   },
+   {
+    "date": "2026-12-24",
+    "title": "Experience, Reconsidered"
    }
   ],
   "source": [
@@ -67418,6 +67445,2022 @@
   ],
   "source": [
    "B辑"
+  ]
+ },
+ {
+  "word": "metacognition",
+  "ipa": "ˌmetəkɒɡˈnɪʃn",
+  "tag": "超纲词",
+  "main": "元认知（对自身思维的觉察）",
+  "syn": "thinking about thinking",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Tutor That Never Sleeps"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "prerequisite",
+  "ipa": "ˌpriːˈrekwəzɪt",
+  "tag": "超纲词",
+  "main": "先决条件；前提",
+  "syn": "requirement beforehand",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Tutor That Never Sleeps"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "remedial",
+  "ipa": "rɪˈmiːdiəl",
+  "tag": "超纲词",
+  "main": "补习的；补救的",
+  "syn": "corrective",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Tutor That Never Sleeps"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "elicit",
+  "ipa": "ɪˈlɪsɪt",
+  "tag": "超纲词",
+  "main": "引出；诱出（回答）",
+  "syn": "draw out",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Tutor That Never Sleeps"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "nuanced",
+  "ipa": "ˈnjuːɑːnst",
+  "tag": "超纲词",
+  "main": "微妙的；有细微差别的",
+  "syn": "subtle",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Tutor That Never Sleeps"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "paraphrase",
+  "ipa": "ˈpærəfreɪz",
+  "tag": "超纲词",
+  "main": "复述；改述",
+  "syn": "restate in own words",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Tutor That Never Sleeps"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "verbatim",
+  "ipa": "vɜːˈbeɪtɪm",
+  "tag": "超纲词",
+  "main": "逐字地；一字不差",
+  "syn": "word for word",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Tutor That Never Sleeps"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "attainment",
+  "ipa": "əˈteɪnmənt",
+  "tag": "超纲词",
+  "main": "学业成就；达到",
+  "syn": "achievement level",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Tutor That Never Sleeps"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "truancy",
+  "ipa": "ˈtruːənsi",
+  "tag": "超纲词",
+  "main": "逃学；旷课",
+  "syn": "skipping school",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Tutor That Never Sleeps"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "pastoral",
+  "ipa": "ˈpɑːstərəl",
+  "tag": "超纲词",
+  "main": "学生关怀的；田园的",
+  "syn": "caring for pupils",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Tutor That Never Sleeps"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "recitation",
+  "ipa": "ˌresɪˈteɪʃn",
+  "tag": "超纲词",
+  "main": "背诵；朗诵",
+  "syn": "saying from memory",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Tutor That Never Sleeps"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "workbook",
+  "ipa": "ˈwɜːkbʊk",
+  "tag": "超纲词",
+  "main": "练习册",
+  "syn": "practice book",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Tutor That Never Sleeps"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "didactic",
+  "ipa": "daɪˈdæktɪk",
+  "tag": "超纲词",
+  "main": "说教的；教诲的",
+  "syn": "lecturing",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Tutor That Never Sleeps"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "heuristic",
+  "ipa": "hjʊˈrɪstɪk",
+  "tag": "超纲词",
+  "main": "启发式的；试探性的",
+  "syn": "rule-of-thumb",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Tutor That Never Sleeps"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "summative",
+  "ipa": "ˈsʌmətɪv",
+  "tag": "超纲词",
+  "main": "终结性的（评估）",
+  "syn": "final, judgemental",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Tutor That Never Sleeps"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "proctor",
+  "ipa": "ˈprɒktə(r)",
+  "tag": "超纲词",
+  "main": "监考人",
+  "syn": "exam supervisor",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Tutor That Never Sleeps"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "handwriting",
+  "ipa": "ˈhændraɪtɪŋ",
+  "tag": "超纲词",
+  "main": "手写；笔迹",
+  "syn": "writing by hand",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Tutor That Never Sleeps"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "satchel",
+  "ipa": "ˈsætʃəl",
+  "tag": "超纲词",
+  "main": "书包；挎包",
+  "syn": "school bag",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Tutor That Never Sleeps"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "prefect",
+  "ipa": "ˈpriːfekt",
+  "tag": "超纲词",
+  "main": "级长；学生干部",
+  "syn": "senior pupil monitor",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Tutor That Never Sleeps"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "detention",
+  "ipa": "dɪˈtenʃn",
+  "tag": "超纲词",
+  "main": "留校察看；拘留",
+  "syn": "being kept back",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Tutor That Never Sleeps"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "sophomore",
+  "ipa": "ˈsɒfəmɔː(r)",
+  "tag": "超纲词",
+  "main": "二年级学生",
+  "syn": "second-year student",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Tutor That Never Sleeps"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "affluent",
+  "ipa": "ˈæfluənt",
+  "tag": "超纲词",
+  "main": "富裕的",
+  "syn": "wealthy",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Second-Hand, First Choice"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "refurbish",
+  "ipa": "ˌriːˈfɜːbɪʃ",
+  "tag": "超纲词",
+  "main": "翻新；整修",
+  "syn": "restore",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Second-Hand, First Choice"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "circular",
+  "ipa": "ˈsɜːkjələ(r)",
+  "tag": "超纲词",
+  "main": "循环的；圆形的",
+  "syn": "looping back",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Second-Hand, First Choice"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "disposable",
+  "ipa": "dɪˈspəʊzəbl",
+  "tag": "超纲词",
+  "main": "一次性的；可丢弃的",
+  "syn": "throwaway",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Second-Hand, First Choice"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "frugal",
+  "ipa": "ˈfruːɡl",
+  "tag": "超纲词",
+  "main": "节俭的",
+  "syn": "economical",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Second-Hand, First Choice"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "scarcity",
+  "ipa": "ˈskeəsəti",
+  "tag": "超纲词",
+  "main": "稀缺；不足",
+  "syn": "shortage",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Second-Hand, First Choice"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "obsolescence",
+  "ipa": "ˌɒbsəˈlesns",
+  "tag": "超纲词",
+  "main": "过时；淘汰",
+  "syn": "becoming outdated",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Second-Hand, First Choice"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "ledger",
+  "ipa": "ˈledʒə(r)",
+  "tag": "超纲词",
+  "main": "账本；分类账",
+  "syn": "account book",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Second-Hand, First Choice"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "overdraft",
+  "ipa": "ˈəʊvədrɑːft",
+  "tag": "超纲词",
+  "main": "透支（额）",
+  "syn": "spending beyond balance",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Second-Hand, First Choice"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "collateral",
+  "ipa": "kəˈlætərəl",
+  "tag": "超纲词",
+  "main": "抵押品；担保物",
+  "syn": "security for a loan",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Second-Hand, First Choice"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "stakeholder",
+  "ipa": "ˈsteɪkhəʊldə(r)",
+  "tag": "超纲词",
+  "main": "利益相关者",
+  "syn": "interested party",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Second-Hand, First Choice"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "recession",
+  "ipa": "rɪˈseʃn",
+  "tag": "超纲词",
+  "main": "经济衰退",
+  "syn": "economic downturn",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Second-Hand, First Choice"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "slump",
+  "ipa": "slʌmp",
+  "tag": "超纲词",
+  "main": "萧条；暴跌",
+  "syn": "sharp fall",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Second-Hand, First Choice"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "liquidity",
+  "ipa": "lɪˈkwɪdəti",
+  "tag": "超纲词",
+  "main": "流动性；变现能力",
+  "syn": "ease of turning to cash",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Second-Hand, First Choice"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "bankruptcy",
+  "ipa": "ˈbæŋkrʌptsi",
+  "tag": "超纲词",
+  "main": "破产",
+  "syn": "insolvency",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Second-Hand, First Choice"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "creditor",
+  "ipa": "ˈkredɪtə(r)",
+  "tag": "超纲词",
+  "main": "债权人",
+  "syn": "one who is owed",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Second-Hand, First Choice"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "debtor",
+  "ipa": "ˈdetə(r)",
+  "tag": "超纲词",
+  "main": "债务人",
+  "syn": "one who owes",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Second-Hand, First Choice"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "barter",
+  "ipa": "ˈbɑːtə(r)",
+  "tag": "超纲词",
+  "main": "以物易物；交换",
+  "syn": "trade without money",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Second-Hand, First Choice"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "pawnshop",
+  "ipa": "ˈpɔːnʃɒp",
+  "tag": "超纲词",
+  "main": "当铺",
+  "syn": "shop lending on goods",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Second-Hand, First Choice"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "auctioneer",
+  "ipa": "ˌɔːkʃəˈnɪə(r)",
+  "tag": "超纲词",
+  "main": "拍卖师",
+  "syn": "person running an auction",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Second-Hand, First Choice"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "keepsake",
+  "ipa": "ˈkiːpseɪk",
+  "tag": "超纲词",
+  "main": "纪念品；信物",
+  "syn": "memento",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Second-Hand, First Choice"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "gut",
+  "ipa": "ɡʌt",
+  "tag": "超纲词",
+  "main": "肠道；内脏",
+  "syn": "intestine",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Garden Inside"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "immune",
+  "ipa": "ɪˈmjuːn",
+  "tag": "超纲词",
+  "main": "免疫的",
+  "syn": "defence-related",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Garden Inside"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "lining",
+  "ipa": "ˈlaɪnɪŋ",
+  "tag": "超纲词",
+  "main": "内壁；衬里",
+  "syn": "inner layer",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Garden Inside"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "intestine",
+  "ipa": "ɪnˈtestɪn",
+  "tag": "超纲词",
+  "main": "肠",
+  "syn": "bowel",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Garden Inside"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "fermented",
+  "ipa": "fəˈmentɪd",
+  "tag": "超纲词",
+  "main": "发酵的",
+  "syn": "cultured",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Garden Inside"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "antibiotic",
+  "ipa": "ˌæntibaɪˈɒtɪk",
+  "tag": "超纲词",
+  "main": "抗生素",
+  "syn": "bacteria-killing drug",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Garden Inside"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "placebo",
+  "ipa": "pləˈsiːbəʊ",
+  "tag": "超纲词",
+  "main": "安慰剂",
+  "syn": "dummy treatment",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Garden Inside"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "probiotic",
+  "ipa": "ˌprəʊbaɪˈɒtɪk",
+  "tag": "超纲词",
+  "main": "益生菌（的）",
+  "syn": "beneficial bacteria",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Garden Inside"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "transplant",
+  "ipa": "trænsˈplɑːnt",
+  "tag": "超纲词",
+  "main": "移植；移栽",
+  "syn": "transfer",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Garden Inside"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "prognosis",
+  "ipa": "prɒɡˈnəʊsɪs",
+  "tag": "超纲词",
+  "main": "预后；前景判断",
+  "syn": "expected course",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Garden Inside"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "syndrome",
+  "ipa": "ˈsɪndrəʊm",
+  "tag": "超纲词",
+  "main": "综合征",
+  "syn": "set of symptoms",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Garden Inside"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "dosage",
+  "ipa": "ˈdəʊsɪdʒ",
+  "tag": "超纲词",
+  "main": "剂量",
+  "syn": "amount of a drug",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Garden Inside"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "pharmacy",
+  "ipa": "ˈfɑːməsi",
+  "tag": "超纲词",
+  "main": "药房；药学",
+  "syn": "drug store",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Garden Inside"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "anaesthetic",
+  "ipa": "ˌænɪsˈθetɪk",
+  "tag": "超纲词",
+  "main": "麻醉剂；麻醉的",
+  "syn": "numbing drug",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Garden Inside"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "suture",
+  "ipa": "ˈsuːtʃə(r)",
+  "tag": "超纲词",
+  "main": "缝线；缝合",
+  "syn": "stitch",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Garden Inside"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "bandage",
+  "ipa": "ˈbændɪdʒ",
+  "tag": "超纲词",
+  "main": "绷带",
+  "syn": "wound dressing strip",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Garden Inside"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "splint",
+  "ipa": "splɪnt",
+  "tag": "超纲词",
+  "main": "夹板",
+  "syn": "support for a broken bone",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Garden Inside"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "crutch",
+  "ipa": "krʌtʃ",
+  "tag": "超纲词",
+  "main": "拐杖；支撑",
+  "syn": "walking aid",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Garden Inside"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "ambulance",
+  "ipa": "ˈæmbjələns",
+  "tag": "超纲词",
+  "main": "救护车",
+  "syn": "emergency vehicle",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Garden Inside"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "paramedic",
+  "ipa": "ˌpærəˈmedɪk",
+  "tag": "超纲词",
+  "main": "急救员；护理人员",
+  "syn": "emergency clinician",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Garden Inside"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "outpatient",
+  "ipa": "ˈaʊtpeɪʃnt",
+  "tag": "超纲词",
+  "main": "门诊病人",
+  "syn": "non-resident patient",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Garden Inside"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "herbal",
+  "ipa": "ˈhɜːbl",
+  "tag": "超纲词",
+  "main": "草药的",
+  "syn": "plant-based",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Garden Inside"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "heatwave",
+  "ipa": "ˈhiːtweɪv",
+  "tag": "超纲词",
+  "main": "热浪",
+  "syn": "spell of extreme heat",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Shade Is Infrastructure"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "foliage",
+  "ipa": "ˈfəʊliɪdʒ",
+  "tag": "超纲词",
+  "main": "枝叶；叶子",
+  "syn": "leaves",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Shade Is Infrastructure"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "transpiration",
+  "ipa": "ˌtrænspɪˈreɪʃn",
+  "tag": "超纲词",
+  "main": "蒸腾作用",
+  "syn": "water release by leaves",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Shade Is Infrastructure"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "evaporate",
+  "ipa": "ɪˈvæpəreɪt",
+  "tag": "超纲词",
+  "main": "蒸发",
+  "syn": "turn to vapour",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Shade Is Infrastructure"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "compacted",
+  "ipa": "kəmˈpæktɪd",
+  "tag": "超纲词",
+  "main": "压实的",
+  "syn": "pressed dense",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Shade Is Infrastructure"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "irrigation",
+  "ipa": "ˌɪrɪˈɡeɪʃn",
+  "tag": "超纲词",
+  "main": "灌溉",
+  "syn": "watering system",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Shade Is Infrastructure"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "pruning",
+  "ipa": "ˈpruːnɪŋ",
+  "tag": "超纲词",
+  "main": "修剪（枝叶）",
+  "syn": "trimming branches",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Shade Is Infrastructure"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "shrubbery",
+  "ipa": "ˈʃrʌbəri",
+  "tag": "超纲词",
+  "main": "灌木丛",
+  "syn": "group of shrubs",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Shade Is Infrastructure"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "moorland",
+  "ipa": "ˈmʊələnd",
+  "tag": "超纲词",
+  "main": "荒原；沼泽地",
+  "syn": "open upland",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Shade Is Infrastructure"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "marshland",
+  "ipa": "ˈmɑːʃlænd",
+  "tag": "超纲词",
+  "main": "沼泽地；湿地",
+  "syn": "wet lowland",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Shade Is Infrastructure"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "watershed",
+  "ipa": "ˈwɔːtəʃed",
+  "tag": "超纲词",
+  "main": "流域；分水岭；转折点",
+  "syn": "drainage basin",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Shade Is Infrastructure"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "silt",
+  "ipa": "sɪlt",
+  "tag": "超纲词",
+  "main": "淤泥；泥沙",
+  "syn": "fine sediment",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Shade Is Infrastructure"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "loam",
+  "ipa": "ləʊm",
+  "tag": "超纲词",
+  "main": "壤土；沃土",
+  "syn": "rich soil",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Shade Is Infrastructure"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "subsoil",
+  "ipa": "ˈsʌbsɔɪl",
+  "tag": "超纲词",
+  "main": "底土；心土",
+  "syn": "soil below topsoil",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Shade Is Infrastructure"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "bedrock",
+  "ipa": "ˈbedrɒk",
+  "tag": "超纲词",
+  "main": "基岩；根基",
+  "syn": "solid rock layer",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Shade Is Infrastructure"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "strata",
+  "ipa": "ˈstrɑːtə",
+  "tag": "超纲词",
+  "main": "岩层；地层",
+  "syn": "layers",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Shade Is Infrastructure"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "quarry",
+  "ipa": "ˈkwɒri",
+  "tag": "超纲词",
+  "main": "采石场；猎物",
+  "syn": "stone pit",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Shade Is Infrastructure"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "gorge",
+  "ipa": "ɡɔːdʒ",
+  "tag": "超纲词",
+  "main": "峡谷；狼吞虎咽",
+  "syn": "deep narrow valley",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Shade Is Infrastructure"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "ravine",
+  "ipa": "rəˈviːn",
+  "tag": "超纲词",
+  "main": "沟壑；峡谷",
+  "syn": "narrow steep valley",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Shade Is Infrastructure"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "basin",
+  "ipa": "ˈbeɪsn",
+  "tag": "超纲词",
+  "main": "盆地；流域；盆",
+  "syn": "bowl-shaped land",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Shade Is Infrastructure"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "landslide",
+  "ipa": "ˈlændslaɪd",
+  "tag": "超纲词",
+  "main": "山体滑坡；压倒性胜利",
+  "syn": "falling earth",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Shade Is Infrastructure"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "grove",
+  "ipa": "ɡrəʊv",
+  "tag": "超纲词",
+  "main": "小树林",
+  "syn": "small wood",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Shade Is Infrastructure"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "demography",
+  "ipa": "dɪˈmɒɡrəfi",
+  "tag": "超纲词",
+  "main": "人口统计学；人口结构",
+  "syn": "population study",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Experience, Reconsidered"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "dismantle",
+  "ipa": "dɪsˈmæntl",
+  "tag": "超纲词",
+  "main": "拆除；解散",
+  "syn": "take apart",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Experience, Reconsidered"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "phased",
+  "ipa": "feɪzd",
+  "tag": "超纲词",
+  "main": "分阶段的",
+  "syn": "step by step",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Experience, Reconsidered"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "veteran",
+  "ipa": "ˈvetərən",
+  "tag": "超纲词",
+  "main": "资深者；老兵",
+  "syn": "experienced person",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Experience, Reconsidered"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "condescension",
+  "ipa": "ˌkɒndɪˈsenʃn",
+  "tag": "超纲词",
+  "main": "居高临下；屈尊俯就",
+  "syn": "patronising attitude",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Experience, Reconsidered"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "succession",
+  "ipa": "səkˈseʃn",
+  "tag": "超纲词",
+  "main": "继任；接替",
+  "syn": "taking over",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Experience, Reconsidered"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "workplace",
+  "ipa": "ˈwɜːkpleɪs",
+  "tag": "超纲词",
+  "main": "工作场所",
+  "syn": "place of work",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Experience, Reconsidered"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "hot-desking",
+  "ipa": "ˈhɒt deskɪŋ",
+  "tag": "超纲词",
+  "main": "共享办公桌（制）",
+  "syn": "sharing desks",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Experience, Reconsidered"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "telecommuting",
+  "ipa": "ˈtelikəmjuːtɪŋ",
+  "tag": "超纲词",
+  "main": "远程办公",
+  "syn": "working from home",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Experience, Reconsidered"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "flexitime",
+  "ipa": "ˈfleksitaɪm",
+  "tag": "超纲词",
+  "main": "弹性工时",
+  "syn": "flexible hours",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Experience, Reconsidered"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "reimbursement",
+  "ipa": "ˌriːɪmˈbɜːsmənt",
+  "tag": "超纲词",
+  "main": "报销；偿还",
+  "syn": "paying back expenses",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Experience, Reconsidered"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "mileage",
+  "ipa": "ˈmaɪlɪdʒ",
+  "tag": "超纲词",
+  "main": "里程（数/费）",
+  "syn": "distance travelled",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Experience, Reconsidered"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "subsistence",
+  "ipa": "səbˈsɪstəns",
+  "tag": "超纲词",
+  "main": "生活津贴；生存",
+  "syn": "basic living support",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Experience, Reconsidered"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "relocation",
+  "ipa": "ˌriːləʊˈkeɪʃn",
+  "tag": "超纲词",
+  "main": "搬迁；迁址",
+  "syn": "moving",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Experience, Reconsidered"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "grievance",
+  "ipa": "ˈɡriːvəns",
+  "tag": "超纲词",
+  "main": "申诉；不满",
+  "syn": "formal complaint",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Experience, Reconsidered"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "tribunal",
+  "ipa": "traɪˈbjuːnl",
+  "tag": "超纲词",
+  "main": "法庭；裁判所",
+  "syn": "special court",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Experience, Reconsidered"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "accreditation",
+  "ipa": "əˌkredɪˈteɪʃn",
+  "tag": "超纲词",
+  "main": "资质认证；认可",
+  "syn": "official recognition",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Experience, Reconsidered"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "secondment",
+  "ipa": "sɪˈkɒndmənt",
+  "tag": "超纲词",
+  "main": "借调；外派",
+  "syn": "temporary transfer",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Experience, Reconsidered"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "sabbatical",
+  "ipa": "səˈbætɪkl",
+  "tag": "超纲词",
+  "main": "休假（进修）；学术休假",
+  "syn": "extended leave",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Experience, Reconsidered"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "bereavement",
+  "ipa": "bɪˈriːvmənt",
+  "tag": "超纲词",
+  "main": "丧亲； bereavement leave 丧假",
+  "syn": "loss of a loved one",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "Experience, Reconsidered"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "obituary",
+  "ipa": "əˈbɪtʃuəri",
+  "tag": "超纲词",
+  "main": "讣告；悼念文",
+  "syn": "death notice",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Quietest Room in Town"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "discreetly",
+  "ipa": "dɪˈskriːtli",
+  "tag": "超纲词",
+  "main": "低调地；谨慎地",
+  "syn": "tactfully",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Quietest Room in Town"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "browsing",
+  "ipa": "ˈbraʊzɪŋ",
+  "tag": "超纲词",
+  "main": "浏览；翻阅",
+  "syn": "looking casually",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Quietest Room in Town"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "serendipity",
+  "ipa": "ˌserənˈdɪpəti",
+  "tag": "超纲词",
+  "main": "意外发现的机缘",
+  "syn": "happy accident",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Quietest Room in Town"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "spine",
+  "ipa": "spaɪn",
+  "tag": "超纲词",
+  "main": "书脊；脊柱",
+  "syn": "book's bound edge",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Quietest Room in Town"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "monetise",
+  "ipa": "ˈmʌnɪtaɪz",
+  "tag": "超纲词",
+  "main": "货币化；变现",
+  "syn": "turn into money",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Quietest Room in Town"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "parchment",
+  "ipa": "ˈpɑːtʃmənt",
+  "tag": "超纲词",
+  "main": "羊皮纸",
+  "syn": "animal-skin paper",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Quietest Room in Town"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "vellum",
+  "ipa": "ˈveləm",
+  "tag": "超纲词",
+  "main": "犊皮纸；精制羊皮纸",
+  "syn": "fine parchment",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Quietest Room in Town"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "codex",
+  "ipa": "ˈkəʊdeks",
+  "tag": "超纲词",
+  "main": "古抄本；法典",
+  "syn": "handwritten book",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Quietest Room in Town"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "folio",
+  "ipa": "ˈfəʊliəʊ",
+  "tag": "超纲词",
+  "main": "对开本；页码",
+  "syn": "large-format book",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Quietest Room in Town"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "pamphlet",
+  "ipa": "ˈpæmflət",
+  "tag": "超纲词",
+  "main": "小册子；宣传册",
+  "syn": "small booklet",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Quietest Room in Town"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "treatise",
+  "ipa": "ˈtriːtɪs",
+  "tag": "超纲词",
+  "main": "论著；专题论文",
+  "syn": "formal written work",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Quietest Room in Town"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "anthology",
+  "ipa": "ænˈθɒlədʒi",
+  "tag": "超纲词",
+  "main": "选集；文选",
+  "syn": "collection of pieces",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Quietest Room in Town"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "thesaurus",
+  "ipa": "θɪˈsɔːrəs",
+  "tag": "超纲词",
+  "main": "同义词词典",
+  "syn": "synonym dictionary",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Quietest Room in Town"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "bibliography",
+  "ipa": "ˌbɪbliˈɒɡrəfi",
+  "tag": "超纲词",
+  "main": "书目；参考文献",
+  "syn": "list of sources",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Quietest Room in Town"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "excerpt",
+  "ipa": "ˈeksɜːpt",
+  "tag": "超纲词",
+  "main": "摘录；节选",
+  "syn": "extract",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Quietest Room in Town"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "stanza",
+  "ipa": "ˈstænzə",
+  "tag": "超纲词",
+  "main": "（诗的）节",
+  "syn": "verse paragraph",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Quietest Room in Town"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "couplet",
+  "ipa": "ˈkʌplət",
+  "tag": "超纲词",
+  "main": "对句；联句",
+  "syn": "pair of lines",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Quietest Room in Town"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "sonnet",
+  "ipa": "ˈsɒnɪt",
+  "tag": "超纲词",
+  "main": "十四行诗",
+  "syn": "14-line poem",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Quietest Room in Town"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "elegy",
+  "ipa": "ˈelədʒi",
+  "tag": "超纲词",
+  "main": "挽歌；哀歌",
+  "syn": "poem of mourning",
+  "from": [
+   {
+    "date": "2026-12-24",
+    "title": "The Quietest Room in Town"
+   }
+  ],
+  "source": [
+   "阅读精练"
   ]
  }
 ]

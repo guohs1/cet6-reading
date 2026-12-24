@@ -1,0 +1,1082 @@
+{
+ "date": "2026-12-24",
+ "n": 6,
+ "total_vocab": 132,
+ "pages": 12,
+ "pdf": "2026-12-24.pdf",
+ "trial": false,
+ "articles": [
+  {
+   "topic": "教育",
+   "title": "The Tutor That Never Sleeps",
+   "source": "BBC News",
+   "sdate": "2026-12-22",
+   "en": [
+    "In a classroom in Leeds, a fourteen-year-old who would never raise her hand types a question she is too embarrassed to ask aloud. The reply does not give her the answer. Instead it asks what she thinks happens to the denominator, waits, and then offers a smaller hint. This is the new generation of artificial-intelligence tutors, and its most interesting feature is not speed but restraint: the software has been trained in a pedagogy of patience, refusing to do the work that the student must do herself. Her satchel still holds a workbook from last term, its pages dense with handwriting that the software, to its credit, never mocks.",
+    "Good human tutors have always worked this way. They scaffold a problem, supporting the parts a learner cannot yet carry and withdrawing that support as competence grows. What is new is scale. A skilled tutor can sit with one child; a program can sit with a million, remembering every prerequisite each of them has or has not mastered, and adjusting the next question accordingly. The best systems teach metacognition—the habit of noticing one's own thinking—asking students to paraphrase a rule in their own words rather than recite it verbatim, a modern answer to the old recitation.",
+    "The evidence so far is encouraging but narrow. In controlled trials, students given a well-designed AI tutor for remedial mathematics improved faster than classmates given only practice questions, and the gains were largest for those who started furthest behind. Teachers report another, quieter benefit: the machine elicits attempts from shy students. It never sighs, never glances at the clock, and a novice can stumble through the same idea five times without feeling watched. Headteachers add that attainment is not the only measure: schools using the tutors report less truancy among reluctant mathematicians, and pastoral staff say anxious pupils arrive at lessons calmer.",
+    "Sceptics raise fair objections. A tutor that is always available can quietly erode autonomy, teaching students to reach for a hint before they have wrestled with a problem. Rote fluency can be mistaken for understanding, especially when assessment rewards speed. Nuanced questions of curriculum—what is worth learning at all—cannot be settled by software that only optimises the path to a given goal. A didactic program that lectures, or a heuristic shortcut that guesses, would be easier to build; a summative test still needs a human proctor, and no algorithm should decide detention; the same caution should govern enrolment, where a form is not a child.",
+    "The sensible conclusion is neither worship nor banishment. Intervention should be judged by whether students eventually need less of it. A tutor that never sleeps is a remarkable tool; the goal of education, though, is a student who can think when nobody—human or otherwise—is awake beside her. From the sophomore who finally grasps fractions to the prefect who no longer needs to ask, the measure of the tool is how gracefully it makes itself unnecessary."
+   ],
+   "trans": [
+    "在利兹的一间教室里，一个永远不会举手的十四岁女孩，敲下了她不好意思大声问出口的问题。回复并没有直接给出答案，而是反问她认为分母会发生什么变化，停顿片刻，再给出一个更小的提示。这是新一代人工智能辅导工具，它最有趣的特点不是速度，而是克制：这套软件被训练出一种耐心的教学法，拒绝替学生完成她必须自己完成的工作。她的书包里还装着上学期的练习册，页面上密密麻麻的手写字迹，软件值得称道的是从不嘲笑。",
+    "优秀的人类教师一直这样工作。他们为问题搭脚手架，支撑学习者尚不能承担的部分，并随着能力增长撤走支撑。新的是规模。一位熟练的教师只能陪一个孩子；一个程序可以陪一百万个，记住他们每个人已经或尚未掌握的每一个先决条件，并据此调整下一道题。最好的系统教授元认知——留意自己思维的习惯——要求学生用自己的话复述一条规则，而不是逐字背诵，这是对旧式背诵的现代回应。",
+    "迄今的证据令人鼓舞，但范围有限。在对照试验中，接受设计良好的 AI 辅导进行数学补习的学生，进步快于只做练习题的同学，而且起点最靠后的人收获最大。教师们还报告了另一个更安静的好处：机器能引出害羞学生的尝试。它从不叹气，从不看钟，新手可以在同一个想法上跌跌撞撞五次而不觉得被注视。校长们补充说，学业成就不是唯一指标：使用辅导工具的学校报告说，不情愿学数学的学生逃学减少了，负责学生关怀的教职工说焦虑的学生上课时更平静。",
+    "怀疑者提出了合理的反对。随时可用的辅导工具会悄悄侵蚀自主性，教学生在与问题搏斗之前先伸手要提示。死记硬背的流利可能被误认为理解，尤其当评估奖励速度时。课程的微妙问题——什么值得学——无法由只优化通往既定目标路径的软件来解决。一个说教式的程序或走捷径猜测的启发式方法更容易构建；终结性考试仍需要真人监考，没有算法应决定留校察看，入学时这一原则同样成立。",
+    "明智的结论既非崇拜，也非放逐。干预应以学生最终是否更少需要它来评判。一个永不睡眠的辅导者是了不起的工具；但教育的目标，是一个在身边无人——无论是人还是机器——清醒陪伴时也能思考的学生。从终于理解分数的二年级学生到不再需要提问的级长，衡量这一工具的标准是它多么优雅地让自己变得不再必要。"
+   ],
+   "wc": 487,
+   "vocab": [
+    {
+     "word": "metacognition",
+     "ipa": "ˌmetəkɒɡˈnɪʃn",
+     "tag": "超纲词",
+     "main": "元认知（对自身思维的觉察）",
+     "syn": "thinking about thinking"
+    },
+    {
+     "word": "prerequisite",
+     "ipa": "ˌpriːˈrekwəzɪt",
+     "tag": "超纲词",
+     "main": "先决条件；前提",
+     "syn": "requirement beforehand"
+    },
+    {
+     "word": "remedial",
+     "ipa": "rɪˈmiːdiəl",
+     "tag": "超纲词",
+     "main": "补习的；补救的",
+     "syn": "corrective"
+    },
+    {
+     "word": "elicit",
+     "ipa": "ɪˈlɪsɪt",
+     "tag": "超纲词",
+     "main": "引出；诱出（回答）",
+     "syn": "draw out"
+    },
+    {
+     "word": "nuanced",
+     "ipa": "ˈnjuːɑːnst",
+     "tag": "超纲词",
+     "main": "微妙的；有细微差别的",
+     "syn": "subtle"
+    },
+    {
+     "word": "paraphrase",
+     "ipa": "ˈpærəfreɪz",
+     "tag": "超纲词",
+     "main": "复述；改述",
+     "syn": "restate in own words"
+    },
+    {
+     "word": "verbatim",
+     "ipa": "vɜːˈbeɪtɪm",
+     "tag": "超纲词",
+     "main": "逐字地；一字不差",
+     "syn": "word for word"
+    },
+    {
+     "word": "attainment",
+     "ipa": "əˈteɪnmənt",
+     "tag": "超纲词",
+     "main": "学业成就；达到",
+     "syn": "achievement level"
+    },
+    {
+     "word": "truancy",
+     "ipa": "ˈtruːənsi",
+     "tag": "超纲词",
+     "main": "逃学；旷课",
+     "syn": "skipping school"
+    },
+    {
+     "word": "pastoral",
+     "ipa": "ˈpɑːstərəl",
+     "tag": "超纲词",
+     "main": "学生关怀的；田园的",
+     "syn": "caring for pupils"
+    },
+    {
+     "word": "recitation",
+     "ipa": "ˌresɪˈteɪʃn",
+     "tag": "超纲词",
+     "main": "背诵；朗诵",
+     "syn": "saying from memory"
+    },
+    {
+     "word": "workbook",
+     "ipa": "ˈwɜːkbʊk",
+     "tag": "超纲词",
+     "main": "练习册",
+     "syn": "practice book"
+    },
+    {
+     "word": "didactic",
+     "ipa": "daɪˈdæktɪk",
+     "tag": "超纲词",
+     "main": "说教的；教诲的",
+     "syn": "lecturing"
+    },
+    {
+     "word": "heuristic",
+     "ipa": "hjʊˈrɪstɪk",
+     "tag": "超纲词",
+     "main": "启发式的；试探性的",
+     "syn": "rule-of-thumb"
+    },
+    {
+     "word": "summative",
+     "ipa": "ˈsʌmətɪv",
+     "tag": "超纲词",
+     "main": "终结性的（评估）",
+     "syn": "final, judgemental"
+    },
+    {
+     "word": "proctor",
+     "ipa": "ˈprɒktə(r)",
+     "tag": "超纲词",
+     "main": "监考人",
+     "syn": "exam supervisor"
+    },
+    {
+     "word": "handwriting",
+     "ipa": "ˈhændraɪtɪŋ",
+     "tag": "超纲词",
+     "main": "手写；笔迹",
+     "syn": "writing by hand"
+    },
+    {
+     "word": "satchel",
+     "ipa": "ˈsætʃəl",
+     "tag": "超纲词",
+     "main": "书包；挎包",
+     "syn": "school bag"
+    },
+    {
+     "word": "prefect",
+     "ipa": "ˈpriːfekt",
+     "tag": "超纲词",
+     "main": "级长；学生干部",
+     "syn": "senior pupil monitor"
+    },
+    {
+     "word": "detention",
+     "ipa": "dɪˈtenʃn",
+     "tag": "超纲词",
+     "main": "留校察看；拘留",
+     "syn": "being kept back"
+    },
+    {
+     "word": "enrolment",
+     "ipa": "ɪnˈrəʊlmənt",
+     "tag": "超纲词",
+     "main": "入学；注册",
+     "syn": "signing up"
+    },
+    {
+     "word": "sophomore",
+     "ipa": "ˈsɒfəmɔː(r)",
+     "tag": "超纲词",
+     "main": "二年级学生",
+     "syn": "second-year student"
+    }
+   ]
+  },
+  {
+   "topic": "经济",
+   "title": "Second-Hand, First Choice",
+   "source": "The Economist",
+   "sdate": "2026-12-20",
+   "en": [
+    "The most fashionable coat in the room may be older than the person wearing it. Resale platforms report that second-hand clothing, once a byword for thrift born of necessity, has become a deliberate choice for affluent shoppers who could easily buy new. The economics are simple: a durable garment suffers most of its depreciation the moment it leaves the shop, so the second buyer acquires nearly the same warmth and cut for a fraction of the price, while the seller recovers money from a wardrobe that was only storing regrets. A generation ago the same coat might have passed through a pawnshop or a church jumble sale, entered in a ledger in pencil; now an auctioneer might sell it online before lunch.",
+    "Retailers who once feared this market now court it. Several large chains accept trade-ins, refurbish what they can, and resell it under their own label with a warranty. The margin on a refurbished item can exceed that on a new one, because the raw material arrives almost free. Inventory that would have been written off becomes stock again, and the brand gains a younger customer who might later trade up. For a stakeholder watching the balance sheet, the appeal is liquidity: stock that moves is cash, whereas unsold new lines are collateral for an overdraft.",
+    "Obstacles remain. Authentication is the industry's quiet tax: every designer handbag must be checked against increasingly skilled counterfeit copies, and a single scandal can destroy trust in a platform. Sizing is inconsistent, returns are awkward, and hygiene worries, however irrational, still attach a stigma to used goods in some categories. Sellers of vintage pieces, meanwhile, complain that platforms take a markup on scarcity they did nothing to create. In a recession, or even a mild slump, the trade also keeps small repairers solvent; a creditor would rather see a debtor mend coats than declare bankruptcy.",
+    "The environmental case is real but easily overstated. Extending the life of a coat plainly beats sending it to landfill, and a circular economy in which products are repaired, resold and repaired again uses fewer resources than one built on disposable fashion. Yet cheap second-hand prices can also license more buying overall: a frugal purchase is still a purchase, and wardrobes grow even as each item costs less. The incentive structure matters more than the label on the shop. Barter has returned in digital dress, too: swaps of children's clothes between neighbours, arranged by app, revive an economy older than money, and a keepsake—a grandmother's scarf—may circulate for decades before anyone thinks to price it.",
+    "Still, something cultural has shifted. When a generation treats the resale value of a jacket as part of its worth, manufacturers must design for durability and repair rather than planned obsolescence. That may be the deepest change of all: not that clothes are bought twice, but that they are finally made to deserve a second owner."
+   ],
+   "trans": [
+    "房间里最时髦的外套，可能比穿它的人年纪还大。二手转售平台报告说，二手服装曾经是出于无奈的节俭的代名词，如今已成为富裕购物者的主动选择——他们完全买得起新的。经济学道理很简单：一件耐用的衣服在离开商店的那一刻就承受了大部分贬值，因此第二位买家能以零头价格获得几乎相同的保暖和剪裁，而卖家则从只存放着遗憾的衣柜里收回了钱。一代人以前，同一件外套可能经过当铺或教堂义卖，被用铅笔记入账本；如今拍卖师可能在午餐前就在网上把它卖掉。",
+    "曾经惧怕这个市场的零售商如今在追求它。几家大型连锁店接受以旧换新，翻新能翻新的，再以自有品牌带保修转售。翻新商品的利润率可以超过新品，因为原材料几乎是免费到手的。本会被核销的库存重新变成商品，品牌还赢得了一位日后可能消费升级的年轻顾客。对于关注资产负债表的利益相关者，吸引力在于流动性：能流动的库存是现金，而卖不掉的新品只是透支的抵押品。",
+    "障碍依然存在。真伪鉴定是这个行业的隐形税：每个名牌手包都必须与日益高明的假货对照检查，一次丑闻就能摧毁一个平台的信任。尺码不一致，退货麻烦，而且无论多么不理性，卫生担忧仍让某些品类的二手货背负污名。与此同时，古着卖家抱怨平台对它们并未创造的稀缺性抽取加价。在衰退甚至轻微萧条中，这一贸易也让小修理商保持偿付能力；债权人宁愿看到债务人修补外套，也不愿其宣告破产。",
+    "环保理由是真实的，但容易被夸大。延长一件外套的寿命显然胜过把它送进垃圾填埋场，而产品被修理、转售、再修理的循环经济，比建立在一次性时尚之上的经济使用更少资源。然而廉价的二手价格也可能纵容总体上买得更多：一笔节俭的购买仍是一笔购买，衣柜在每件物品更便宜的同时不断膨胀。激励结构比商店的标签更重要。以物易物也以数字装束回归：邻里间通过应用交换童装，复活了比货币更古老的经济；一件纪念品——祖母的围巾——可能流转几十年，才有人想到给它定价。",
+    "尽管如此，某种文化上的转变已经发生。当一代人把一件夹克的转售价值视为其价值的一部分时，制造商就必须为耐用和可修理而设计，而不是计划性淘汰。这或许是最深层的变化：不是衣服被买两次，而是它们终于被做得值得拥有第二位主人。"
+   ],
+   "wc": 483,
+   "vocab": [
+    {
+     "word": "affluent",
+     "ipa": "ˈæfluənt",
+     "tag": "超纲词",
+     "main": "富裕的",
+     "syn": "wealthy"
+    },
+    {
+     "word": "durable",
+     "ipa": "ˈdjʊərəbl",
+     "tag": "超纲词",
+     "main": "耐用的；持久的",
+     "syn": "long-lasting"
+    },
+    {
+     "word": "refurbish",
+     "ipa": "ˌriːˈfɜːbɪʃ",
+     "tag": "超纲词",
+     "main": "翻新；整修",
+     "syn": "restore"
+    },
+    {
+     "word": "circular",
+     "ipa": "ˈsɜːkjələ(r)",
+     "tag": "超纲词",
+     "main": "循环的；圆形的",
+     "syn": "looping back"
+    },
+    {
+     "word": "disposable",
+     "ipa": "dɪˈspəʊzəbl",
+     "tag": "超纲词",
+     "main": "一次性的；可丢弃的",
+     "syn": "throwaway"
+    },
+    {
+     "word": "frugal",
+     "ipa": "ˈfruːɡl",
+     "tag": "超纲词",
+     "main": "节俭的",
+     "syn": "economical"
+    },
+    {
+     "word": "scarcity",
+     "ipa": "ˈskeəsəti",
+     "tag": "超纲词",
+     "main": "稀缺；不足",
+     "syn": "shortage"
+    },
+    {
+     "word": "obsolescence",
+     "ipa": "ˌɒbsəˈlesns",
+     "tag": "超纲词",
+     "main": "过时；淘汰",
+     "syn": "becoming outdated"
+    },
+    {
+     "word": "ledger",
+     "ipa": "ˈledʒə(r)",
+     "tag": "超纲词",
+     "main": "账本；分类账",
+     "syn": "account book"
+    },
+    {
+     "word": "overdraft",
+     "ipa": "ˈəʊvədrɑːft",
+     "tag": "超纲词",
+     "main": "透支（额）",
+     "syn": "spending beyond balance"
+    },
+    {
+     "word": "collateral",
+     "ipa": "kəˈlætərəl",
+     "tag": "超纲词",
+     "main": "抵押品；担保物",
+     "syn": "security for a loan"
+    },
+    {
+     "word": "stakeholder",
+     "ipa": "ˈsteɪkhəʊldə(r)",
+     "tag": "超纲词",
+     "main": "利益相关者",
+     "syn": "interested party"
+    },
+    {
+     "word": "recession",
+     "ipa": "rɪˈseʃn",
+     "tag": "超纲词",
+     "main": "经济衰退",
+     "syn": "economic downturn"
+    },
+    {
+     "word": "slump",
+     "ipa": "slʌmp",
+     "tag": "超纲词",
+     "main": "萧条；暴跌",
+     "syn": "sharp fall"
+    },
+    {
+     "word": "liquidity",
+     "ipa": "lɪˈkwɪdəti",
+     "tag": "超纲词",
+     "main": "流动性；变现能力",
+     "syn": "ease of turning to cash"
+    },
+    {
+     "word": "bankruptcy",
+     "ipa": "ˈbæŋkrʌptsi",
+     "tag": "超纲词",
+     "main": "破产",
+     "syn": "insolvency"
+    },
+    {
+     "word": "creditor",
+     "ipa": "ˈkredɪtə(r)",
+     "tag": "超纲词",
+     "main": "债权人",
+     "syn": "one who is owed"
+    },
+    {
+     "word": "debtor",
+     "ipa": "ˈdetə(r)",
+     "tag": "超纲词",
+     "main": "债务人",
+     "syn": "one who owes"
+    },
+    {
+     "word": "barter",
+     "ipa": "ˈbɑːtə(r)",
+     "tag": "超纲词",
+     "main": "以物易物；交换",
+     "syn": "trade without money"
+    },
+    {
+     "word": "pawnshop",
+     "ipa": "ˈpɔːnʃɒp",
+     "tag": "超纲词",
+     "main": "当铺",
+     "syn": "shop lending on goods"
+    },
+    {
+     "word": "auctioneer",
+     "ipa": "ˌɔːkʃəˈnɪə(r)",
+     "tag": "超纲词",
+     "main": "拍卖师",
+     "syn": "person running an auction"
+    },
+    {
+     "word": "keepsake",
+     "ipa": "ˈkiːpseɪk",
+     "tag": "超纲词",
+     "main": "纪念品；信物",
+     "syn": "memento"
+    }
+   ]
+  },
+  {
+   "topic": "健康",
+   "title": "The Garden Inside",
+   "source": "Nature",
+   "sdate": "2026-12-19",
+   "en": [
+    " Trillions of bacteria, viruses and fungi live in the gut, collectively called the microbiome, and in the past decade they have been promoted from background extras to leading actors in human health. They help digest fibre that our own enzymes cannot touch, train the immune system to distinguish friend from foe, and produce chemical messengers that reach as far as the brain. The lining of the intestine, only one cell thick in places, is where this crowded ecosystem meets the body it inhabits. Colonisation begins at birth, long before the first meal, and the community assembled in infancy may echo for decades.",
+    "Diversity appears to be the garden's first law. People whose gut communities contain many different strains tend to have lower levels of chronic inflammation, a slow-burning process implicated in heart disease, diabetes and depression. A diet rich in plants feeds that diversity, because each type of fibre favours different microbes; fermented foods such as yoghurt, kimchi and kefir add live cultures of their own. By contrast, a course of antibiotics, however necessary, can clear whole beds of the garden at once, and recovery may take months. Clinicians see the pattern after surgery: a patient under anaesthetic, stitched with a suture and wrapped in a bandage, often needs weeks for digestion to feel normal, and an outpatient clinic may record the syndrome without yet explaining it.",
+    "Researchers are careful, though, to separate correlation from causation. Sick people eat differently, take more medicines and move less, so an altered microbiome may be a consequence of illness rather than its cause. The gold standard remains the controlled trial, in which volunteers are randomly assigned a treatment or a placebo, and such trials of probiotic supplements have produced modest and inconsistent results. A capsule containing a few strains is a poor substitute for the thousands that a varied diet sustains. Dosage matters in a pharmacy, and it matters here: a herbal tonic bought over the counter is not a controlled dose of anything, whatever its label promises about prognosis.",
+    "Metabolism is where the story grows most intriguing. Gut microbes harvest energy from food with different efficiency, influence how the body stores fat, and help regulate hormones that signal hunger and fullness. The barrier, it seems, is not a wall but a negotiation, renewed at every meal. Even injury leaves a trace: the paramedic's splint and the ambulance ride are followed, for some, by a crutch and a changed appetite, and the garden registers the shock. A transplant of microbes, in other words, cannot outvote a lifetime of habits.",
+    "The practical advice, for now, is unglamorous and familiar: eat many kinds of plants, include fermented foods if you enjoy them, use antibiotics only when they are needed, and be sceptical of any supplement that promises to fix the garden in a fortnight. But the central insight will stand: we are not single organisms but ecosystems, and tending the inner garden may be among the oldest forms of medicine we have."
+   ],
+   "trans": [
+    "数万亿细菌、病毒和真菌生活在肠道中，统称为微生物组，在过去十年里，它们已从背景配角晋升为人类健康的主角。它们帮助消化我们自身酶无法处理的纤维，训练免疫系统分辨敌友，并产生能抵达大脑的化学信使。肠道内壁有些地方只有一层细胞厚，正是这个拥挤的生态系统与它栖居的身体相遇之处。定植从出生开始，远在第一餐之前，婴儿期组装的群落可能回响数十年。",
+    "多样性似乎是这座花园的第一法则。肠道群落包含许多不同菌株的人，往往慢性炎症水平较低——这是一种缓慢燃烧的过程，与心脏病、糖尿病和抑郁症有关。富含植物的饮食滋养这种多样性，因为每种纤维偏爱不同的微生物；酸奶、泡菜和开菲尔等发酵食品则带来它们自己的活菌。相比之下，一个疗程的抗生素无论多么必要，都可能一次清除花园的整片苗床，恢复可能需要数月。临床医生在手术后看到这一模式：一位麻醉下被缝线缝合、裹着绷带的患者，消化往往需要数周才感觉正常，门诊可能记录下这一综合征却尚不能解释。",
+    "不过，研究者谨慎地把相关与因果分开。病人吃得不同、服药更多、活动更少，因此微生物组的改变可能是疾病的结果而非原因。金标准仍是对照试验：志愿者被随机分配接受治疗或安慰剂，而这类益生菌补充剂试验的结果平平且不一致。含有少数菌株的胶囊，难以替代多样饮食所维持的成千上万种菌株。剂量在药房重要，在这里也重要：非处方买来的草药补剂不是任何东西的受控剂量，无论其标签对预后承诺什么。",
+    "新陈代谢是这个故事最引人入胜之处。肠道微生物以不同的效率从食物中获取能量，影响身体储存脂肪的方式，并帮助调节发出饥饿与饱腹信号的激素。看来这道屏障不是一堵墙，而是一场谈判，在每一餐重新进行。甚至受伤也会留下痕迹：急救员的夹板和救护车之旅之后，对一些人来说是拐杖和改变的食欲，花园会记录下这次冲击。换言之，微生物移植无法胜过一生的习惯。",
+    "目前的实用建议平淡无奇且耳熟能详：吃多种植物，喜欢的话吃些发酵食品，只在需要时使用抗生素，并对任何承诺两周修复花园的补充剂保持怀疑。但核心洞见将屹立不倒：我们不是单一有机体，而是生态系统，照料内在花园可能是我们拥有的最古老的医学形式之一。"
+   ],
+   "wc": 497,
+   "vocab": [
+    {
+     "word": "gut",
+     "ipa": "ɡʌt",
+     "tag": "超纲词",
+     "main": "肠道；内脏",
+     "syn": "intestine"
+    },
+    {
+     "word": "immune",
+     "ipa": "ɪˈmjuːn",
+     "tag": "超纲词",
+     "main": "免疫的",
+     "syn": "defence-related"
+    },
+    {
+     "word": "lining",
+     "ipa": "ˈlaɪnɪŋ",
+     "tag": "超纲词",
+     "main": "内壁；衬里",
+     "syn": "inner layer"
+    },
+    {
+     "word": "intestine",
+     "ipa": "ɪnˈtestɪn",
+     "tag": "超纲词",
+     "main": "肠",
+     "syn": "bowel"
+    },
+    {
+     "word": "fermented",
+     "ipa": "fəˈmentɪd",
+     "tag": "超纲词",
+     "main": "发酵的",
+     "syn": "cultured"
+    },
+    {
+     "word": "antibiotic",
+     "ipa": "ˌæntibaɪˈɒtɪk",
+     "tag": "超纲词",
+     "main": "抗生素",
+     "syn": "bacteria-killing drug"
+    },
+    {
+     "word": "placebo",
+     "ipa": "pləˈsiːbəʊ",
+     "tag": "超纲词",
+     "main": "安慰剂",
+     "syn": "dummy treatment"
+    },
+    {
+     "word": "probiotic",
+     "ipa": "ˌprəʊbaɪˈɒtɪk",
+     "tag": "超纲词",
+     "main": "益生菌（的）",
+     "syn": "beneficial bacteria"
+    },
+    {
+     "word": "transplant",
+     "ipa": "trænsˈplɑːnt",
+     "tag": "超纲词",
+     "main": "移植；移栽",
+     "syn": "transfer"
+    },
+    {
+     "word": "prognosis",
+     "ipa": "prɒɡˈnəʊsɪs",
+     "tag": "超纲词",
+     "main": "预后；前景判断",
+     "syn": "expected course"
+    },
+    {
+     "word": "syndrome",
+     "ipa": "ˈsɪndrəʊm",
+     "tag": "超纲词",
+     "main": "综合征",
+     "syn": "set of symptoms"
+    },
+    {
+     "word": "dosage",
+     "ipa": "ˈdəʊsɪdʒ",
+     "tag": "超纲词",
+     "main": "剂量",
+     "syn": "amount of a drug"
+    },
+    {
+     "word": "pharmacy",
+     "ipa": "ˈfɑːməsi",
+     "tag": "超纲词",
+     "main": "药房；药学",
+     "syn": "drug store"
+    },
+    {
+     "word": "anaesthetic",
+     "ipa": "ˌænɪsˈθetɪk",
+     "tag": "超纲词",
+     "main": "麻醉剂；麻醉的",
+     "syn": "numbing drug"
+    },
+    {
+     "word": "suture",
+     "ipa": "ˈsuːtʃə(r)",
+     "tag": "超纲词",
+     "main": "缝线；缝合",
+     "syn": "stitch"
+    },
+    {
+     "word": "bandage",
+     "ipa": "ˈbændɪdʒ",
+     "tag": "超纲词",
+     "main": "绷带",
+     "syn": "wound dressing strip"
+    },
+    {
+     "word": "splint",
+     "ipa": "splɪnt",
+     "tag": "超纲词",
+     "main": "夹板",
+     "syn": "support for a broken bone"
+    },
+    {
+     "word": "crutch",
+     "ipa": "krʌtʃ",
+     "tag": "超纲词",
+     "main": "拐杖；支撑",
+     "syn": "walking aid"
+    },
+    {
+     "word": "ambulance",
+     "ipa": "ˈæmbjələns",
+     "tag": "超纲词",
+     "main": "救护车",
+     "syn": "emergency vehicle"
+    },
+    {
+     "word": "paramedic",
+     "ipa": "ˌpærəˈmedɪk",
+     "tag": "超纲词",
+     "main": "急救员；护理人员",
+     "syn": "emergency clinician"
+    },
+    {
+     "word": "outpatient",
+     "ipa": "ˈaʊtpeɪʃnt",
+     "tag": "超纲词",
+     "main": "门诊病人",
+     "syn": "non-resident patient"
+    },
+    {
+     "word": "herbal",
+     "ipa": "ˈhɜːbl",
+     "tag": "超纲词",
+     "main": "草药的",
+     "syn": "plant-based"
+    }
+   ]
+  },
+  {
+   "topic": "环境",
+   "title": "Shade Is Infrastructure",
+   "source": "The Guardian",
+   "sdate": "2026-12-21",
+   "en": [
+    "On a hot afternoon, two streets in the same city can differ by ten degrees. One is lined with mature trees whose canopy turns the pavement into a green tunnel; the other is bare asphalt that stores the day's heat and returns it all evening. As heatwaves lengthen, planners are learning to treat shade not as decoration but as infrastructure, as essential to a functioning city as drains or power lines,. Shrubbery matters too, though it rarely makes the photographs: a hedge at ankle height shelters the soil that a tree will one day need.",
+    "Trees cool in two ways. Their foliage blocks sunlight before it can heat roofs and roads, and through transpiration they release water vapour, a process that can chill the surrounding air as effectively as a roomful of machines. A single large tree may evaporate hundreds of litres on a summer day. The effect is strongest where people actually walk: bus stops, school gates and market squares gain more from one well-placed tree than a distant park gains from a hundred. Water is the other half of the story. In a watershed, rain that falls on moorland or marshland arrives in the city hours later, carrying silt; where streets are shaded and soil is open, more of it soaks into loam and subsoil instead of racing to the drains.",
+    "The benefits are unevenly shared. Wealthy neighbourhoods, planted a century ago, enjoy deep shade, while poorer districts—often built later, with narrower pavements and more traffic—bake. During extreme heat, mortality rises fastest among the elderly and those who work outdoors, precisely the residents least able to escape to cooled interiors. Planting programmes that follow existing greenery rather than need merely widen this inequality, which is why some municipalities now map surface temperature street by street before choosing where saplings go. Roots, given room, reach towards bedrock through layers of strata laid down long before the city, and a basin that once held a river can hold a grove instead.",
+    "Keeping urban trees alive is the unglamorous half of the work. A sapling in a pavement pit faces compacted soil, road salt, drought and the occasional reversing lorry. Species must be chosen for the climate of 2050, not 1950, favouring resilient varieties that tolerate both flood and dry spells. Irrigation during the first summers, proper pruning, and enough underground room for roots decide whether a planting ceremony becomes a canopy or a row of sticks. Stone for the pits often comes from a quarry, and the lorries that carry it remind planners that a gorge or a ravine at the city's edge is part of the same system: strip the slopes, and a landslide after heavy rain will deliver the hillside to the road.",
+    " Cities that count trees among their assets, and budget for their care as they budget for bridges, will find summers more survivable. The coolest technology available to a hot city may also be the oldest—a leaf, multiplied by a million."
+   ],
+   "trans": [
+    "在一个炎热的下午，同一座城市的两条街道可以相差十度。一条两旁是成熟的树木，树冠把人行道变成绿色隧道；另一条是裸露的沥青，储存白天的热量并整晚释放。随着热浪变长，规划者正在学会把树荫不看作装饰，而看作基础设施——对一座运转的城市而言，它和排水系统或电线一样必不可少。灌木丛也重要，尽管它很少出现在照片里：脚踝高度的树篱庇护着一棵树将来需要的土壤。",
+    "树木以两种方式降温。它们的枝叶在阳光加热屋顶和道路之前将其挡住；通过蒸腾作用，它们释放水蒸气，这一过程冷却周围空气的效率不亚于一屋子机器。一棵大树在夏日可能蒸发数百升水。效果在人们实际行走的地方最强：公交站、校门和集市广场从一棵位置得当的树中获益，比远处公园从一百棵树中获益更多。水是故事的另一半。在一个流域中，落在荒原或沼泽地上的雨数小时后抵达城市，携带着淤泥；在街道有荫、土壤开放的地方，更多的雨渗入壤土和底土，而不是冲向排水沟。",
+    "益处分享得并不均匀。一个世纪前栽种的富裕社区享有浓荫，而较贫困的地区——往往建得较晚，人行道更窄、交通更多——则在烘烤。极端高温期间，老年人和户外工作者的死亡率上升最快，而他们恰恰是最无力躲进凉爽室内的人。跟随现有绿化而非需求的植树计划只会扩大这种不平等，这就是为什么一些市政当局现在在决定树苗去向之前，逐街绘制地表温度图。根系若有空间，会穿过城市出现之前沉积的岩层伸向基岩，而曾经容纳河流的盆地可以改为容纳一片树林。",
+    "让城市树木活下去是这项工作不光鲜的一半。人行道坑里的树苗面临压实的土壤、融雪盐、干旱和偶尔倒车的卡车。树种必须为 2050 年而非 1950 年的气候选择，偏爱既耐洪水又耐干旱的韧性品种。最初几个夏天的灌溉、适当的修剪，以及足够的地下根部空间，决定了一场植树仪式会变成树冠还是一排棍子。树坑的石料常来自采石场，运送它的卡车提醒规划者，城市边缘的峡谷或沟壑是同一系统的一部分：剥光山坡，暴雨后的山体滑坡会把山坡送到路上。",
+    "把树木计入资产、像为桥梁预算那样为其养护预算的城市，会发现夏天更可忍受。一座炎热城市可用的最凉爽技术，也许也是最古老的——一片叶子，乘以一百万。"
+   ],
+   "wc": 495,
+   "vocab": [
+    {
+     "word": "heatwave",
+     "ipa": "ˈhiːtweɪv",
+     "tag": "超纲词",
+     "main": "热浪",
+     "syn": "spell of extreme heat"
+    },
+    {
+     "word": "foliage",
+     "ipa": "ˈfəʊliɪdʒ",
+     "tag": "超纲词",
+     "main": "枝叶；叶子",
+     "syn": "leaves"
+    },
+    {
+     "word": "transpiration",
+     "ipa": "ˌtrænspɪˈreɪʃn",
+     "tag": "超纲词",
+     "main": "蒸腾作用",
+     "syn": "water release by leaves"
+    },
+    {
+     "word": "evaporate",
+     "ipa": "ɪˈvæpəreɪt",
+     "tag": "超纲词",
+     "main": "蒸发",
+     "syn": "turn to vapour"
+    },
+    {
+     "word": "compacted",
+     "ipa": "kəmˈpæktɪd",
+     "tag": "超纲词",
+     "main": "压实的",
+     "syn": "pressed dense"
+    },
+    {
+     "word": "irrigation",
+     "ipa": "ˌɪrɪˈɡeɪʃn",
+     "tag": "超纲词",
+     "main": "灌溉",
+     "syn": "watering system"
+    },
+    {
+     "word": "pruning",
+     "ipa": "ˈpruːnɪŋ",
+     "tag": "超纲词",
+     "main": "修剪（枝叶）",
+     "syn": "trimming branches"
+    },
+    {
+     "word": "shrubbery",
+     "ipa": "ˈʃrʌbəri",
+     "tag": "超纲词",
+     "main": "灌木丛",
+     "syn": "group of shrubs"
+    },
+    {
+     "word": "moorland",
+     "ipa": "ˈmʊələnd",
+     "tag": "超纲词",
+     "main": "荒原；沼泽地",
+     "syn": "open upland"
+    },
+    {
+     "word": "marshland",
+     "ipa": "ˈmɑːʃlænd",
+     "tag": "超纲词",
+     "main": "沼泽地；湿地",
+     "syn": "wet lowland"
+    },
+    {
+     "word": "watershed",
+     "ipa": "ˈwɔːtəʃed",
+     "tag": "超纲词",
+     "main": "流域；分水岭；转折点",
+     "syn": "drainage basin"
+    },
+    {
+     "word": "silt",
+     "ipa": "sɪlt",
+     "tag": "超纲词",
+     "main": "淤泥；泥沙",
+     "syn": "fine sediment"
+    },
+    {
+     "word": "loam",
+     "ipa": "ləʊm",
+     "tag": "超纲词",
+     "main": "壤土；沃土",
+     "syn": "rich soil"
+    },
+    {
+     "word": "subsoil",
+     "ipa": "ˈsʌbsɔɪl",
+     "tag": "超纲词",
+     "main": "底土；心土",
+     "syn": "soil below topsoil"
+    },
+    {
+     "word": "bedrock",
+     "ipa": "ˈbedrɒk",
+     "tag": "超纲词",
+     "main": "基岩；根基",
+     "syn": "solid rock layer"
+    },
+    {
+     "word": "strata",
+     "ipa": "ˈstrɑːtə",
+     "tag": "超纲词",
+     "main": "岩层；地层",
+     "syn": "layers"
+    },
+    {
+     "word": "quarry",
+     "ipa": "ˈkwɒri",
+     "tag": "超纲词",
+     "main": "采石场；猎物",
+     "syn": "stone pit"
+    },
+    {
+     "word": "gorge",
+     "ipa": "ɡɔːdʒ",
+     "tag": "超纲词",
+     "main": "峡谷；狼吞虎咽",
+     "syn": "deep narrow valley"
+    },
+    {
+     "word": "ravine",
+     "ipa": "rəˈviːn",
+     "tag": "超纲词",
+     "main": "沟壑；峡谷",
+     "syn": "narrow steep valley"
+    },
+    {
+     "word": "basin",
+     "ipa": "ˈbeɪsn",
+     "tag": "超纲词",
+     "main": "盆地；流域；盆",
+     "syn": "bowl-shaped land"
+    },
+    {
+     "word": "landslide",
+     "ipa": "ˈlændslaɪd",
+     "tag": "超纲词",
+     "main": "山体滑坡；压倒性胜利",
+     "syn": "falling earth"
+    },
+    {
+     "word": "grove",
+     "ipa": "ɡrəʊv",
+     "tag": "超纲词",
+     "main": "小树林",
+     "syn": "small wood"
+    }
+   ]
+  },
+  {
+   "topic": "职场",
+   "title": "Experience, Reconsidered",
+   "source": "The Economist",
+   "sdate": "2026-12-19",
+   "en": [
+    "For decades, employers treated a worker's sixtieth birthday as the beginning of the end. Retirement was a cliff edge: one Friday you were indispensable, the next Monday you were a pensioner. Demography is dismantling that arrangement. As longevity rises and birth rates fall, the workforce is ageing, and companies that once recruited only the young are discovering that experience, properly used, is not a burden but an asset they cannot easily replace. The workplace itself has changed around them: hot-desking, telecommuting and flexitime mean the office is no longer a single room to be exiled from.",
+    "The stereotype of the older worker—slow, technophobic, counting days to retirement—survives mainly among people who have not managed one. Studies of mixed-age teams find that older employees often excel at the unglamorous virtues: spotting the flaw in a plan before it becomes expensive, calming an angry client, remembering why a procedure exists. Their expertise is tacit, built from thousands of small judgements, and it walks out of the door unless a firm plans succession before the farewell cake. A bonus for mentoring, reimbursement of mileage, even a subsistence allowance for travelling to train others—small sums signal that knowledge transfer is real work, not a favour.",
+    "Keeping such workers requires redesigning the job rather than merely praising it. Phased retirement lets an employee reduce hours gradually instead of stopping overnight. Flexible schedules accommodate caring duties and medical appointments without forcing a choice between work and health. Mentoring roles convert private knowledge into shared property: a veteran engineer paired with two novices teaches more in a month of real problems than a manual teaches in a year. Upskilling, meanwhile, must be offered without condescension; nobody learns well while being treated as obsolete. Relocation packages, once aimed at the young and mobile, are now offered to specialists in their sixties whose accreditation took decades to earn; a secondment to a partner firm can refresh a career that redundancy would have ended.",
+    "Bias remains the quiet obstacle. Job advertisements asking for 'digital natives' or 'recent graduates' signal that applications from the over-fifties need not apply, and prejudice in hiring is harder to prove than to practise. Yet the arithmetic is unforgiving: with fewer young entrants, a company that discards tenure discards its own memory. Retaining a trained worker for three extra years is usually cheaper than recruiting and training a replacement, quite apart from the clients who trusted a familiar voice. Grievance procedures and employment tribunals exist because age discrimination still happens; a sabbatical after bereavement, by contrast, shows an employer treating a long life as something to accommodate rather than penalise.",
+    "The deeper shift is conceptual. A career imagined as a sprint to sixty makes little sense in a life that may last ninety years. Employers who grasp this will not merely fill vacancies—they will keep the people who know where everything is buried, and why it was buried there."
+   ],
+   "trans": [
+    "几十年来，雇主把员工的六十岁生日视为终结的开始。退休是一道悬崖：某个星期五你还不可或缺，下个星期一你就成了养老金领取者。人口结构正在拆除这种安排。随着寿命延长、出生率下降，劳动力正在老龄化，曾经只招年轻人的公司发现，经验若使用得当，不是负担，而是难以替代的资产。工作场所本身也在他们周围改变：共享办公桌、远程办公和弹性工时意味着办公室不再是一个会被放逐的单一房间。",
+    "年长员工的刻板印象——迟缓、恐惧技术、数着日子等退休——主要存在于没管理过他们的人中间。对混合年龄团队的研究发现，年长员工往往擅长那些不光鲜的美德：在计划缺陷变得昂贵之前发现它，安抚愤怒的客户，记得一条程序为何存在。他们的专长是默会的，由成千上万个小判断构成，除非公司在告别蛋糕之前规划继任，否则它会走出大门。导师奖金、里程报销，甚至去培训他人的生活津贴——小额款项表明知识传递是真正的工作，而非帮忙。",
+    "留住这样的员工需要重新设计工作，而不只是赞美它。分阶段退休让员工逐步减少工时，而不是一夜停止。灵活的时间表容纳照护职责和医疗预约，不必在工作与健康之间做选择。导师角色把私人知识转化为共享财产：一位资深工程师与两名新手搭档，在一个月真实问题中教的比一本手册一年教的还多。与此同时，技能提升必须不带居高临下地提供；没有人在被当作过时之人时学得好。曾经面向年轻流动者的搬迁套餐，如今提供给六十多岁、资质花了几十年才获得的专家；借调到合作公司可以刷新一份本会被裁员终结的职业。",
+    "偏见仍是安静的障碍。要求“数字原住民”或“应届毕业生”的招聘广告暗示五十岁以上的人不必申请，而招聘中的偏见比实行它更难证明。然而算术是无情的：年轻入职者更少时，一家抛弃资深员工的公司抛弃的是自己的记忆。把一名受过培训的员工多留三年，通常比招聘和培训替代者便宜，更不用说那些信任熟悉声音的客户。申诉程序和劳动法庭的存在，是因为年龄歧视仍在发生；相比之下，丧亲后的休假表明雇主把长寿视为需要包容而非惩罚之事。",
+    "更深层的转变是观念上的。一份被想象为冲刺到六十岁的职业，在可能长达九十年的人生中毫无意义。领悟这一点的雇主不只是填补空缺——他们会留住那些知道一切埋在哪里、以及为何埋在那里的人。"
+   ],
+   "wc": 483,
+   "vocab": [
+    {
+     "word": "demography",
+     "ipa": "dɪˈmɒɡrəfi",
+     "tag": "超纲词",
+     "main": "人口统计学；人口结构",
+     "syn": "population study"
+    },
+    {
+     "word": "dismantle",
+     "ipa": "dɪsˈmæntl",
+     "tag": "超纲词",
+     "main": "拆除；解散",
+     "syn": "take apart"
+    },
+    {
+     "word": "phased",
+     "ipa": "feɪzd",
+     "tag": "超纲词",
+     "main": "分阶段的",
+     "syn": "step by step"
+    },
+    {
+     "word": "veteran",
+     "ipa": "ˈvetərən",
+     "tag": "超纲词",
+     "main": "资深者；老兵",
+     "syn": "experienced person"
+    },
+    {
+     "word": "condescension",
+     "ipa": "ˌkɒndɪˈsenʃn",
+     "tag": "超纲词",
+     "main": "居高临下；屈尊俯就",
+     "syn": "patronising attitude"
+    },
+    {
+     "word": "succession",
+     "ipa": "səkˈseʃn",
+     "tag": "超纲词",
+     "main": "继任；接替",
+     "syn": "taking over"
+    },
+    {
+     "word": "workplace",
+     "ipa": "ˈwɜːkpleɪs",
+     "tag": "超纲词",
+     "main": "工作场所",
+     "syn": "place of work"
+    },
+    {
+     "word": "hot-desking",
+     "ipa": "ˈhɒt deskɪŋ",
+     "tag": "超纲词",
+     "main": "共享办公桌（制）",
+     "syn": "sharing desks"
+    },
+    {
+     "word": "telecommuting",
+     "ipa": "ˈtelikəmjuːtɪŋ",
+     "tag": "超纲词",
+     "main": "远程办公",
+     "syn": "working from home"
+    },
+    {
+     "word": "flexitime",
+     "ipa": "ˈfleksitaɪm",
+     "tag": "超纲词",
+     "main": "弹性工时",
+     "syn": "flexible hours"
+    },
+    {
+     "word": "bonus",
+     "ipa": "ˈbəʊnəs",
+     "tag": "超纲词",
+     "main": "奖金；红利",
+     "syn": "extra payment"
+    },
+    {
+     "word": "reimbursement",
+     "ipa": "ˌriːɪmˈbɜːsmənt",
+     "tag": "超纲词",
+     "main": "报销；偿还",
+     "syn": "paying back expenses"
+    },
+    {
+     "word": "mileage",
+     "ipa": "ˈmaɪlɪdʒ",
+     "tag": "超纲词",
+     "main": "里程（数/费）",
+     "syn": "distance travelled"
+    },
+    {
+     "word": "subsistence",
+     "ipa": "səbˈsɪstəns",
+     "tag": "超纲词",
+     "main": "生活津贴；生存",
+     "syn": "basic living support"
+    },
+    {
+     "word": "relocation",
+     "ipa": "ˌriːləʊˈkeɪʃn",
+     "tag": "超纲词",
+     "main": "搬迁；迁址",
+     "syn": "moving"
+    },
+    {
+     "word": "redundancy",
+     "ipa": "rɪˈdʌndənsi",
+     "tag": "超纲词",
+     "main": "裁员；冗余",
+     "syn": "job loss; excess"
+    },
+    {
+     "word": "grievance",
+     "ipa": "ˈɡriːvəns",
+     "tag": "超纲词",
+     "main": "申诉；不满",
+     "syn": "formal complaint"
+    },
+    {
+     "word": "tribunal",
+     "ipa": "traɪˈbjuːnl",
+     "tag": "超纲词",
+     "main": "法庭；裁判所",
+     "syn": "special court"
+    },
+    {
+     "word": "accreditation",
+     "ipa": "əˌkredɪˈteɪʃn",
+     "tag": "超纲词",
+     "main": "资质认证；认可",
+     "syn": "official recognition"
+    },
+    {
+     "word": "secondment",
+     "ipa": "sɪˈkɒndmənt",
+     "tag": "超纲词",
+     "main": "借调；外派",
+     "syn": "temporary transfer"
+    },
+    {
+     "word": "sabbatical",
+     "ipa": "səˈbætɪkl",
+     "tag": "超纲词",
+     "main": "休假（进修）；学术休假",
+     "syn": "extended leave"
+    },
+    {
+     "word": "bereavement",
+     "ipa": "bɪˈriːvmənt",
+     "tag": "超纲词",
+     "main": "丧亲； bereavement leave 丧假",
+     "syn": "loss of a loved one"
+    }
+   ]
+  },
+  {
+   "topic": "社会文化",
+   "title": "The Quietest Room in Town",
+   "source": "The Guardian",
+   "sdate": "2026-12-20",
+   "en": [
+    "The public library was supposed to be dead by now. A decade ago, obituaries were being drafted in newspapers that have themselves since closed: the internet would provide every book, every fact and every film, and the draughty building with its stamped cards and whispered warnings would become a museum of a slower age. Instead, something unexpected happened. Libraries got busier. In city after city, visits have risen, membership among the young has grown, and the quietest room in town turns out to be one of the most contested spaces in public life.",
+    "Part of the explanation is that the library stopped being only about books. The modern branch is a sanctuary in the literal sense: warm in winter, cool in summer, free to enter and, crucially, free of any obligation to buy. For a pensioner whose flat is cold, a student whose home is crowded, or a jobseeker who needs a computer and an hour of dignity, that combination is rare. Commercial spaces welcome you as a customer; the library welcomes you as a citizen. The distinction sounds abstract until you have nowhere else to go.",
+    "Then there is the work that never appears in the statistics. Librarians help newcomers fill in forms in a language they are still learning, teach grandparents to video-call grandchildren, and run story sessions where toddlers learn that books are pleasures rather than tests. Literacy programmes for adults meet in back rooms, discreetly, because shame is the enemy of learning. Local-history archives preserve photographs, maps and oral histories that no commercial publisher would keep, so that a neighbourhood can remember itself. A library, in short, is civic infrastructure disguised as a quiet room.",
+    "The collection itself has changed character. Browsing, that unfashionable activity, has acquired a new defence: serendipity. A search engine answers the question you asked; a shelf answers questions you had not thought to ask, because the book beside the book you wanted is there by a logic of subject rather than advertising. Readers describe the pleasure of the spine glimpsed at an angle, the inscription left by a stranger in 1974, the marginalia arguing with the author in pencil. None of this is efficient. That is rather the point. Efficiency is what the rest of the internet is for.",
+    "Digital lending, far from killing the building, has recruited for it. E-books and audiobooks borrowed through library apps introduce readers who later appear in person for talks, clubs and courses. The digital divide, however, cuts both ways: those without devices or broadband depend on library terminals for everything from benefit claims to medical appointments, and when a branch closes, the loss is measured not in books but in access. Campaigners who fight closures understand this instinctively, which is why a threatened library can summon a crowd that a threatened shop cannot.",
+    "Solitude is the other, underrated offering. In a culture that monetises attention, a room where nobody wants anything from you—where curiosity is not tracked, ranked or sold—has become a luxury. Students revise there because home is full of screens; writers draft there because the silence of strangers is companionable in a way that silence alone is not. Belonging, it turns out, does not always require conversation. Sometimes it requires only a shared roof, a long table, and permission to stay. In the children's corner, a parent reads the same picture book for the fortieth time, and nobody minds; in the study room, a nurse revises for an exam between night shifts, grateful for a chair that is not at home and a desk that is not at work. The library holds these small, unrecorded ambitions the way a harbour holds boats: without fuss, and ready for weather.",
+    "None of this means libraries are safe. Budgets are squeezed, opening hours trimmed, and professional posts left unfilled until the service becomes a room with books and nobody to defend it. The catalogue may move online, but the judgement of a librarian—what to buy, what to keep, whom to help first—does not automate well. Preservation, too, is a decision renewed each year: manuscripts, newspapers and community records survive only if someone is paid to care whether they do.",
+    "The shelves hold stranger treasures than the new arrivals. A parish register on parchment, a folio of maps too large for any table, a pamphlet printed for a single election in 1832: the archive keeps what the market would discard. Scholars arrive to consult a treatise in a dead language or a codex copied by hand, while schoolchildren, unimpressed, reach for an anthology of ghost stories. A thesaurus with a broken spine, a bibliography annotated by three generations of students, an excerpt copied out in a careful hand—each object carries evidence that reading has always been a social act, conducted in the margins of other people's books.",
+    "Poetry survives here in a way it survives nowhere else. A stanza memorised for a wedding, a couplet quoted at a funeral, a sonnet copied into a card, an elegy read aloud to a room that has gone quiet: the library is where a town stores the words it needs for occasions too large for ordinary speech. Vellum and cloth and cheap paper sit side by side, indifferent to their price, waiting for the next reader to need them. That indifference is the institution's quiet radicalism. It refuses to rank a person's curiosity by their income, and it keeps faith with the unfashionable idea that some things should be held in common, on purpose, for whoever walks in.",
+    "Yet the obituaries keep failing because the institution keeps answering a need that markets answer badly: a place that is everyone's and no one's, where a child and a scholar use the same door. A town that keeps its library is making a statement about what it believes its residents deserve beyond what they can pay for. The quietest room in town is quiet, but it is not silent. It is saying, in the lowest possible voice, that knowledge and warmth and company are public goods. Perhaps that is why, a century and a half after the first free libraries opened, the queue at the door still forms before nine."
+   ],
+   "trans": [
+    "公共图书馆本该已经死了。十年前，讣告正在那些如今自己已经倒闭的报纸上起草：互联网将提供每一本书、每一个事实和每一部电影，那座有盖章卡片和低声警告的通风建筑将成为一个较慢时代的博物馆。相反，意想不到的事情发生了。图书馆变得更忙了。在一座又一座城市，访问量上升，年轻人中的会员增长，镇上最安静的房间原来是公共生活中最受争夺的空间之一。",
+    "部分解释是图书馆不再只是关于书。现代分馆是字面意义上的庇护所：冬暖夏凉，免费进入，而且关键的是，没有任何购买义务。对于公寓寒冷的养老金领取者、家里拥挤的学生，或需要一台电脑和一小时尊严的求职者，这种组合是罕见的。商业空间把你当顾客欢迎；图书馆把你当公民欢迎。这种区别听起来抽象，直到你无处可去。",
+    "然后是那些从不出现在统计中的工作。图书管理员帮助新来者用他们仍在学习的语言填写表格，教祖父母与孙辈视频通话，主持故事会，让幼儿学会书是乐趣而非考试。成人扫盲课程在后屋低调进行，因为羞耻是学习的敌人。地方历史档案保存照片、地图和口述历史，这些是任何商业出版商都不会保存的，好让一个社区能记住自己。简言之，图书馆是伪装成安静房间的公民基础设施。",
+    "馆藏本身也改变了性质。浏览这一不时髦的活动获得了一种新的辩护：意外发现的机缘。搜索引擎回答你问的问题；书架回答你没想到要问的问题，因为你想要的那本书旁边的书，是按主题而非广告的逻辑放在那里的。读者描述以某个角度瞥见书脊的愉悦、陌生人在 1974 年留下的题字、用铅笔与作者争论的页边批注。这一切都不高效。而这正是要点。高效是互联网其余部分的用途。",
+    "数字借阅远非杀死这座建筑，反而为它招募。通过图书馆应用借阅的电子书和有声书，引入了后来亲自来参加讲座、俱乐部和课程的读者。然而数字鸿沟是双刃的：没有设备或宽带的人依赖图书馆终端处理从福利申领到医疗预约的一切，当一家分馆关闭时，损失不是以书而是以获取机会来衡量的。反对关闭的活动人士本能地理解这一点，这就是为什么一座受威胁的图书馆能召唤出一家受威胁的商店无法召唤的人群。",
+    "独处是另一种被低估的供给。在一个将注意力货币化的文化中，一个没人向你索取任何东西的房间——好奇心不被追踪、排名或出售——已成为奢侈品。学生在那里复习，因为家里满是屏幕；作家在那里起草，因为陌生人的沉默有一种独自沉默没有的陪伴感。原来归属感并不总是需要交谈。有时它只需要一个共同的屋顶、一张长桌，和留下的许可。在儿童角，一位家长第四十次读同一本绘本，没人介意；在自习室，一位护士在夜班间隙复习备考，感激一把不在家里的椅子和一张不在工作场所的桌子。图书馆承载着这些微小而未被记录的抱负，如同港湾承载船只：不张扬，并为风浪做好准备。",
+    "这一切并不意味着图书馆是安全的。预算被挤压，开放时间被削减，专业岗位空缺，直到服务变成一个有书却无人捍卫的房间。目录可以搬到网上，但图书管理员的判断——买什么、留什么、先帮谁——并不容易自动化。保存同样是每年重新做出的决定：手稿、报纸和社区记录只有在有人被付钱关心它们是否存续时才能存续。",
+    "书架上藏着比新书更奇特的珍宝。一册羊皮纸上的教区登记簿、一册大到任何桌子都放不下的对开本地图集、一本为 1832 年一次选举印制的小册子：档案保存市场会丢弃的东西。学者们来查阅一部用已消亡语言写的论著或一册手抄的古抄本，而不为所动的学童伸手去拿一本鬼故事选集。一本书脊破损的同义词词典、一份被三代学生批注的书目、一篇用工整字迹抄录的摘录——每件物品都证明阅读一直是一种社会行为，在别人的书页边进行。",
+    "诗歌在这里以别处没有的方式存续。为婚礼背诵的一节诗、在葬礼上引用的对句、抄进卡片的十四行诗、向安静下来的房间朗读的挽歌：图书馆是一座城镇存放它在过于重大、普通言语不够用的场合所需词语的地方。犊皮纸、布面和廉价纸张并排而坐，对价格漠不关心，等待下一位需要它们的读者。这种漠不关心是这一机构安静的激进主义。它拒绝按收入给一个人的好奇心排名，并信守一个不时髦的想法：有些东西应该被有意地共同持有，为任何走进来的人。",
+    "然而讣告不断落空，因为这一机构不断回应市场回应得很差的一种需求：一个属于所有人又不属于任何人的地方，孩子和学者使用同一扇门。一座保留其图书馆的城镇，正在表明它相信居民应得什么，超出他们能付得起的。镇上最安静的房间是安静的，但不是沉默的。它以尽可能低的声音说，知识、温暖和陪伴是公共产品。也许这就是为什么，在第一批免费图书馆开放一个半世纪后，门前的队伍仍在九点前形成。"
+   ],
+   "wc": 1029,
+   "vocab": [
+    {
+     "word": "obituary",
+     "ipa": "əˈbɪtʃuəri",
+     "tag": "超纲词",
+     "main": "讣告；悼念文",
+     "syn": "death notice"
+    },
+    {
+     "word": "citizen",
+     "ipa": "ˈsɪtɪzn",
+     "tag": "超纲词",
+     "main": "公民；市民",
+     "syn": "member of a state"
+    },
+    {
+     "word": "discreetly",
+     "ipa": "dɪˈskriːtli",
+     "tag": "超纲词",
+     "main": "低调地；谨慎地",
+     "syn": "tactfully"
+    },
+    {
+     "word": "browsing",
+     "ipa": "ˈbraʊzɪŋ",
+     "tag": "超纲词",
+     "main": "浏览；翻阅",
+     "syn": "looking casually"
+    },
+    {
+     "word": "serendipity",
+     "ipa": "ˌserənˈdɪpəti",
+     "tag": "超纲词",
+     "main": "意外发现的机缘",
+     "syn": "happy accident"
+    },
+    {
+     "word": "spine",
+     "ipa": "spaɪn",
+     "tag": "超纲词",
+     "main": "书脊；脊柱",
+     "syn": "book's bound edge"
+    },
+    {
+     "word": "monetise",
+     "ipa": "ˈmʌnɪtaɪz",
+     "tag": "超纲词",
+     "main": "货币化；变现",
+     "syn": "turn into money"
+    },
+    {
+     "word": "archive",
+     "ipa": "ˈɑːkaɪv",
+     "tag": "超纲词",
+     "main": "档案；档案馆",
+     "syn": "record collection"
+    },
+    {
+     "word": "parchment",
+     "ipa": "ˈpɑːtʃmənt",
+     "tag": "超纲词",
+     "main": "羊皮纸",
+     "syn": "animal-skin paper"
+    },
+    {
+     "word": "vellum",
+     "ipa": "ˈveləm",
+     "tag": "超纲词",
+     "main": "犊皮纸；精制羊皮纸",
+     "syn": "fine parchment"
+    },
+    {
+     "word": "codex",
+     "ipa": "ˈkəʊdeks",
+     "tag": "超纲词",
+     "main": "古抄本；法典",
+     "syn": "handwritten book"
+    },
+    {
+     "word": "folio",
+     "ipa": "ˈfəʊliəʊ",
+     "tag": "超纲词",
+     "main": "对开本；页码",
+     "syn": "large-format book"
+    },
+    {
+     "word": "pamphlet",
+     "ipa": "ˈpæmflət",
+     "tag": "超纲词",
+     "main": "小册子；宣传册",
+     "syn": "small booklet"
+    },
+    {
+     "word": "treatise",
+     "ipa": "ˈtriːtɪs",
+     "tag": "超纲词",
+     "main": "论著；专题论文",
+     "syn": "formal written work"
+    },
+    {
+     "word": "anthology",
+     "ipa": "ænˈθɒlədʒi",
+     "tag": "超纲词",
+     "main": "选集；文选",
+     "syn": "collection of pieces"
+    },
+    {
+     "word": "thesaurus",
+     "ipa": "θɪˈsɔːrəs",
+     "tag": "超纲词",
+     "main": "同义词词典",
+     "syn": "synonym dictionary"
+    },
+    {
+     "word": "bibliography",
+     "ipa": "ˌbɪbliˈɒɡrəfi",
+     "tag": "超纲词",
+     "main": "书目；参考文献",
+     "syn": "list of sources"
+    },
+    {
+     "word": "excerpt",
+     "ipa": "ˈeksɜːpt",
+     "tag": "超纲词",
+     "main": "摘录；节选",
+     "syn": "extract"
+    },
+    {
+     "word": "stanza",
+     "ipa": "ˈstænzə",
+     "tag": "超纲词",
+     "main": "（诗的）节",
+     "syn": "verse paragraph"
+    },
+    {
+     "word": "couplet",
+     "ipa": "ˈkʌplət",
+     "tag": "超纲词",
+     "main": "对句；联句",
+     "syn": "pair of lines"
+    },
+    {
+     "word": "sonnet",
+     "ipa": "ˈsɒnɪt",
+     "tag": "超纲词",
+     "main": "十四行诗",
+     "syn": "14-line poem"
+    },
+    {
+     "word": "elegy",
+     "ipa": "ˈelədʒi",
+     "tag": "超纲词",
+     "main": "挽歌；哀歌",
+     "syn": "poem of mourning"
+    }
+   ]
+  }
+ ]
+}
