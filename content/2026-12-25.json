@@ -1,0 +1,1084 @@
+{
+ "date": "2026-12-25",
+ "n": 6,
+ "total_vocab": 132,
+ "pages": 12,
+ "pdf": "2026-12-25.pdf",
+ "trial": false,
+ "articles": [
+  {
+   "topic": "科技",
+   "title": "Tiny Satellites Are Learning to Watch the Orbital Traffic Jam",
+   "source": "Nature",
+   "sdate": "2026-12-18",
+   "en": [
+    "Low Earth orbit is becoming crowded in a way that ground telescopes struggle to follow. Thousands of working spacecraft now share narrow orbital bands with derelict rocket bodies, broken panels and paint flakes moving at several kilometres per second. A fragment too small to see from Earth can still puncture a fuel tank, yet operators often learn about a close approach only hours before it happens. Engineers are therefore sending up miniature watchers: satellites no larger than a shoebox that observe traffic from inside the traffic itself.",
+    "These sentinels do not rely on a single instrument. A wide aperture camera records the brief glint reflected from a tumbling object, while a compact lidar unit measures distance by timing pulses of light. When several watchers view the same object from different angles, their software can triangulate its position far more precisely than a lone telescope. The resulting covariance, a mathematical description of how uncertain that position remains, is shared with operators so that they can judge whether a predicted conjunction is a genuine danger or merely a statistical shadow.",
+    "Watching is only half the task. Each watcher carries a gyroscope to steady its pointing, a small store of propellant for evasive shifts, and enough computing power to screen thousands of possible encounters without waiting for instructions from the ground. Its telemetry includes not only its own health but also the ballistic behaviour of nearby objects, whose paths bend differently according to mass, shape and the thin drag of the upper atmosphere. By comparing an object's perigee and apogee over successive passes, analysts can tell whether it is slowly sinking, drifting sideways, or merely appearing to move because its inclination has been measured badly.",
+    "The hardest objects are those that no longer answer. A defunct satellite cannot be told to move, and a cloud of micrometeoroid damage may make its surface reflect light unpredictably. Some teams are testing occultation, watching a star blink as debris crosses in front of it, to detect pieces that are almost invisible in sunlight. Others argue that every new spacecraft should be built for a clean ending: passivation to empty its tanks and batteries, followed by a controlled deorbit manoeuvre that lets the atmosphere incinerate it before it becomes somebody else's problem.",
+    "None of this removes the need for rules. A watcher can warn that two objects will pass within a few hundred metres, but it cannot decide who should move, who should pay for the fuel, or how much risk is acceptable when a weather satellite and a commercial constellation disagree. What the new sentinels offer is time: earlier, sharper warnings, and a shared picture of a realm that has long been governed by guesswork. In a crowded sky, that may be the difference between routine housekeeping and a collision that creates thousands of new hazards."
+   ],
+   "trans": [
+    "近地轨道正变得拥挤，地面望远镜已难以跟上。数千台在轨工作的航天器如今与废弃的火箭箭体、破损的面板和油漆碎片共享狭窄的轨道带，它们以每秒数公里的速度飞行。一块小到从地球上看不见的碎片仍能击穿燃料箱，然而运营者往往在近距离交会发生前几小时才得知消息。因此，工程师们正在发射微型守望者：大小不超过鞋盒的卫星，从交通内部观察交通。",
+    "这些哨兵并不依赖单一仪器。大孔径相机记录翻滚物体反射的短暂闪光，紧凑的激光雷达则通过测量光脉冲的时间来测距。当数台守望者从不同角度观察同一物体时，其软件能比单台望远镜更精确地三角定位。由此得到的协方差——一种描述该位置仍有多大不确定性的数学量——会分享给运营者，让他们判断预测的交会是真正的危险，还是仅仅统计上的影子。",
+    "观察只是任务的一半。每台守望者都装有陀螺仪来稳定指向，备有少量推进剂用于规避机动，并有足够的计算能力在不等待地面指令的情况下筛查数千次可能的交会。它的遥测数据不仅包括自身状态，还包括附近物体的弹道行为；这些物体的路径会因质量、形状和稀薄高层大气的阻力而以不同方式弯曲。通过比较一个物体在连续过境中的近地点和远地点，分析人员可以判断它是在缓慢下沉、侧向漂移，还是仅仅因为轨道倾角测得不准而看似在移动。",
+    "最难处理的是那些不再应答的物体。失效卫星无法被告知移动，而微流星体损伤造成的云团可能使它的表面以不可预测的方式反光。一些团队正在测试掩星法，观察碎片从恒星前方经过时星光的闪烁，以探测在阳光下几乎看不见的碎片。另一些人则主张，每台新航天器都应为干净的终结而设计：先钝化处理，排空燃料箱和电池，再进行受控离轨机动，让大气层将其焚毁，以免它成为别人的麻烦。",
+    "这一切都不能取代规则的必要性。守望者可以警告两个物体将在几百米内擦过，但它无法决定谁应该移动、谁应该为燃料买单，或当气象卫星与商业星座意见不一致时，多大风险可以接受。新哨兵提供的是时间：更早、更清晰的警告，以及一幅关于这个长期靠猜测治理的领域的共享图景。在拥挤的天空中，这可能就是日常维护与一场制造数千个新危险的碰撞之间的区别。"
+   ],
+   "vocab": [
+    {
+     "word": "covariance",
+     "ipa": "kəʊˈveəriəns",
+     "tag": "超纲词",
+     "main": "协方差（位置不确定性的度量）；n. 协变性",
+     "syn": "uncertainty measure"
+    },
+    {
+     "word": "occultation",
+     "ipa": "ˌɒkʌlˈteɪʃn",
+     "tag": "超纲词",
+     "main": "掩星（天体被遮掩的现象）",
+     "syn": "eclipse"
+    },
+    {
+     "word": "passivation",
+     "ipa": "ˌpæsɪˈveɪʃn",
+     "tag": "超纲词",
+     "main": "钝化处理（排空燃料与电池以防爆炸）",
+     "syn": "deactivation"
+    },
+    {
+     "word": "micrometeoroid",
+     "ipa": "ˌmaɪkrəʊˈmiːtiərɔɪd",
+     "tag": "超纲词",
+     "main": "微流星体",
+     "syn": "micrometeorite"
+    },
+    {
+     "word": "deorbit",
+     "ipa": "diːˈɔːbɪt",
+     "tag": "超纲词",
+     "main": "使离轨；v. 脱离轨道坠落",
+     "syn": "reenter"
+    },
+    {
+     "word": "perigee",
+     "ipa": "ˈperɪdʒiː",
+     "tag": "超纲词",
+     "main": "近地点",
+     "syn": "closest point"
+    },
+    {
+     "word": "apogee",
+     "ipa": "ˈæpədʒiː",
+     "tag": "超纲词",
+     "main": "远地点；n. 顶点，极点",
+     "syn": "farthest point"
+    },
+    {
+     "word": "telemetry",
+     "ipa": "tɪˈlemətri",
+     "tag": "超纲词",
+     "main": "遥测（数据）",
+     "syn": "remote measurement"
+    },
+    {
+     "word": "gyroscope",
+     "ipa": "ˈdʒaɪrəskəʊp",
+     "tag": "超纲词",
+     "main": "陀螺仪",
+     "syn": "gyro"
+    },
+    {
+     "word": "conjunction",
+     "ipa": "kənˈdʒʌŋkʃn",
+     "tag": "超纲词",
+     "main": "（天体或航天器的）交会，合；n. 连词，结合",
+     "syn": "close approach"
+    },
+    {
+     "word": "ballistic",
+     "ipa": "bəˈlɪstɪk",
+     "tag": "超纲词",
+     "main": "弹道的；adj. 飞弹的",
+     "syn": "projectile"
+    },
+    {
+     "word": "inclination",
+     "ipa": "ˌɪnklɪˈneɪʃn",
+     "tag": "超纲词",
+     "main": "轨道倾角；n. 倾向，意愿",
+     "syn": "tilt"
+    },
+    {
+     "word": "aperture",
+     "ipa": "ˈæpətʃər",
+     "tag": "超纲词",
+     "main": "孔径，光圈；n. 缝隙",
+     "syn": "opening"
+    },
+    {
+     "word": "lidar",
+     "ipa": "ˈlaɪdɑːr",
+     "tag": "超纲词",
+     "main": "激光雷达",
+     "syn": "laser radar"
+    },
+    {
+     "word": "propellant",
+     "ipa": "prəˈpelənt",
+     "tag": "超纲词",
+     "main": "推进剂",
+     "syn": "fuel"
+    },
+    {
+     "word": "incinerate",
+     "ipa": "ɪnˈsɪnəreɪt",
+     "tag": "超纲词",
+     "main": "焚毁，烧成灰",
+     "syn": "burn up"
+    },
+    {
+     "word": "derelict",
+     "ipa": "ˈderəlɪkt",
+     "tag": "超纲词",
+     "main": "废弃的，无主的；adj. 玩忽职守的",
+     "syn": "abandoned"
+    },
+    {
+     "word": "tumbling",
+     "ipa": "ˈtʌmblɪŋ",
+     "tag": "超纲词",
+     "main": "翻滚的，翻跟头的",
+     "syn": "rolling"
+    },
+    {
+     "word": "glint",
+     "ipa": "glɪnt",
+     "tag": "超纲词",
+     "main": "闪光，闪烁；v. 闪闪发光",
+     "syn": "flash"
+    },
+    {
+     "word": "triangulate",
+     "ipa": "traɪˈæŋgjuleɪt",
+     "tag": "超纲词",
+     "main": "三角测量定位",
+     "syn": "locate"
+    },
+    {
+     "word": "evasive",
+     "ipa": "ɪˈveɪsɪv",
+     "tag": "超纲词",
+     "main": "规避的，躲闪的；adj. 含糊其辞的",
+     "syn": "avoiding"
+    },
+    {
+     "word": "orbital",
+     "ipa": "ˈɔːbɪtl",
+     "tag": "超纲词",
+     "main": "轨道的",
+     "syn": "in orbit"
+    }
+   ],
+   "wc": 470
+  },
+  {
+   "topic": "环境",
+   "title": "The Beavers Are Back, and the River Is Slowing Down",
+   "source": "The Guardian",
+   "sdate": "2026-12-20",
+   "en": [
+    "For decades the stream below the village ran straight and fast, squeezed between steep banks and cleared of fallen trees. Floodwater arrived in a rush, then vanished, leaving fields dry by midsummer. This spring the water sounds different. It slips around bends, spreads into shallow pools and pauses behind a crooked wall of sticks. The engineers responsible are beavers, returned after an absence of several centuries, and their work is quietly rewriting how the valley handles rain.",
+    "A beaver dam is not built to a plan. The animals gnaw through willow and alder stems with orange incisor teeth, drag branches into the current and pack the gaps with mud. Where the stream once cut a single channel, it now begins to meander, dropping alluvial silt on inside bends and carving small oxbow ponds that remain wet long after the main flow falls. Each backwater becomes a nursery: dragonfly larvae hunt among the stems, heron stalk the margins, and otter pass through at dusk looking for trout. A burrow entrance hidden below the waterline leads to a dry chamber where the young are raised.",
+    "The benefits reach beyond wildlife. By holding water back, dams reduce the peak of a flood downstream and release it slowly during dry weeks, topping up the fen and the dark peat soils that store carbon. Slow water drops its load, so turbidity falls and gravel beds stay clean enough for spawning fish. Ecologists counting invertebrate species in the ponds have found many that were absent from the straightened channel, a sign that the food web is thickening from the bottom up.",
+    "Not everyone is delighted. A dam across a drainage ditch can raise water into a neighbour's field, and a felled orchard tree is still a loss, however charming the culprit. That is why recent projects pair translocation with practical safeguards: mesh guards around valued trees, flow pipes that cap the height of a pond, and compensation where inundation is allowed to persist. The aim is not to surrender farmland, but to negotiate a boundary that both farmers and beavers can live with.",
+    "Beavers are often called a keystone species, but the phrase can mislead. They do not restore a river by themselves; they create conditions in which other processes can resume. A riffle forms where water spills over a dam, oxygenating the flow. Sediment settles, roots bind the banks, and shade returns as saplings survive in damp ground. The river, in other words, starts doing the work that concrete once did, only more cheaply and with better company. For a valley learning to live with heavier rain and longer droughts, slowing the water may be the most modern idea of all."
+   ],
+   "trans": [
+    "几十年来，村庄下方的溪流笔直而湍急，被挤在陡峭的河岸之间，倒下的树木也被清除。洪水汹涌而来，随后消失，到盛夏时田野已干涸。今年春天，水声不同了。它绕过弯道，漫入浅池，在一道弯曲的树枝墙后停留。负责这项工程的是海狸，它们在消失数百年后归来，其工作正悄然改写山谷应对降雨的方式。",
+    "海狸坝并非按图纸建造。它们用橙色的门齿啃断柳树和桤木的茎干，把树枝拖入水流，再用泥巴填补缝隙。溪流曾经只切出一条河道，如今开始蜿蜒，在弯道内侧沉积冲积淤泥，并冲出小型牛轭塘，在主流水位下降后很久仍保持湿润。每一处回水都成了育婴房：蜻蜓幼虫在茎干间猎食，苍鹭在边缘潜行，水獭在黄昏时穿过寻找鳟鱼。一个隐藏在水线以下的洞穴入口通向干燥的巢室，幼崽在那里长大。",
+    "好处不止于野生动物。通过拦蓄水流，水坝降低了下游洪峰，并在干旱的几周里缓慢放水，补给沼泽和储存碳的深色泥炭土。慢流沉降了所携带的物质，因此浊度下降，砾石河床保持足够清洁，可供鱼类产卵。生态学家在池塘中清点无脊椎动物物种，发现许多曾在被拉直的河道中缺席的物种，这是食物网自下而上变厚的迹象。",
+    "并非所有人都高兴。横跨排水沟的水坝可能把水抬进邻居的田里，被啃倒的果树终究是损失，无论肇事者多么可爱。因此近期的项目将迁移放归与实际保障相结合：给贵重树木加网罩，用导流管限制池塘水位，并在允许淹没持续的地方给予补偿。目标不是放弃农田，而是协商一条农民和海狸都能接受的边界。",
+    "海狸常被称为关键种，但这个说法可能误导。它们并不能独自修复一条河流；它们创造的是让其他过程得以恢复的条件。水流漫过水坝处形成浅滩急流，为水体增氧。沉积物沉降，根系固结河岸，幼树在潮湿地面存活，树荫随之回归。换句话说，河流开始做混凝土曾经做的工作，只是更便宜，陪伴也更好。对于一个正在学习应对更强降雨和更长干旱的山谷来说，让水慢下来，可能是最现代的想法。"
+   ],
+   "vocab": [
+    {
+     "word": "meander",
+     "ipa": "miˈændər",
+     "tag": "超纲词",
+     "main": "蜿蜒曲折地流；v. 漫步，闲逛",
+     "syn": "wind"
+    },
+    {
+     "word": "alluvial",
+     "ipa": "əˈluːviəl",
+     "tag": "超纲词",
+     "main": "冲积的，淤积的",
+     "syn": "deposited"
+    },
+    {
+     "word": "oxbow",
+     "ipa": "ˈɒksbəʊ",
+     "tag": "超纲词",
+     "main": "牛轭湖，河曲",
+     "syn": "crescent pond"
+    },
+    {
+     "word": "backwater",
+     "ipa": "ˈbækwɔːtər",
+     "tag": "超纲词",
+     "main": "回水，死水潭；n. 落后地区",
+     "syn": "still pool"
+    },
+    {
+     "word": "invertebrate",
+     "ipa": "ɪnˈvɜːtɪbrət",
+     "tag": "超纲词",
+     "main": "无脊椎动物",
+     "syn": "spineless animal"
+    },
+    {
+     "word": "translocation",
+     "ipa": "ˌtrænzləʊˈkeɪʃn",
+     "tag": "超纲词",
+     "main": "迁移放归，异地安置",
+     "syn": "relocation"
+    },
+    {
+     "word": "inundation",
+     "ipa": "ˌɪnʌnˈdeɪʃn",
+     "tag": "超纲词",
+     "main": "淹没，泛滥",
+     "syn": "flooding"
+    },
+    {
+     "word": "turbidity",
+     "ipa": "tɜːˈbɪdəti",
+     "tag": "超纲词",
+     "main": "浊度，浑浊",
+     "syn": "cloudiness"
+    },
+    {
+     "word": "incisor",
+     "ipa": "ɪnˈsaɪzər",
+     "tag": "超纲词",
+     "main": "门齿，切牙",
+     "syn": "front tooth"
+    },
+    {
+     "word": "gnaw",
+     "ipa": "nɔː",
+     "tag": "超纲词",
+     "main": "啃，咬；v. 折磨，困扰",
+     "syn": "chew"
+    },
+    {
+     "word": "willow",
+     "ipa": "ˈwɪləʊ",
+     "tag": "超纲词",
+     "main": "柳树，柳木",
+     "syn": "osier"
+    },
+    {
+     "word": "alder",
+     "ipa": "ˈɔːldər",
+     "tag": "超纲词",
+     "main": "桤木",
+     "syn": "alder tree"
+    },
+    {
+     "word": "peat",
+     "ipa": "piːt",
+     "tag": "超纲词",
+     "main": "泥炭，泥煤",
+     "syn": "bog soil"
+    },
+    {
+     "word": "fen",
+     "ipa": "fen",
+     "tag": "超纲词",
+     "main": "沼泽，低地沼泽",
+     "syn": "marshland"
+    },
+    {
+     "word": "riffle",
+     "ipa": "ˈrɪfl",
+     "tag": "超纲词",
+     "main": "浅滩急流；v. 快速翻动",
+     "syn": "shallow rapid"
+    },
+    {
+     "word": "spawning",
+     "ipa": "ˈspɔːnɪŋ",
+     "tag": "超纲词",
+     "main": "产卵的；n. 产卵",
+     "syn": "breeding"
+    },
+    {
+     "word": "trout",
+     "ipa": "traʊt",
+     "tag": "超纲词",
+     "main": "鳟鱼",
+     "syn": "river fish"
+    },
+    {
+     "word": "otter",
+     "ipa": "ˈɒtər",
+     "tag": "超纲词",
+     "main": "水獭",
+     "syn": "river otter"
+    },
+    {
+     "word": "heron",
+     "ipa": "ˈherən",
+     "tag": "超纲词",
+     "main": "苍鹭",
+     "syn": "wading bird"
+    },
+    {
+     "word": "dragonfly",
+     "ipa": "ˈdrægənflaɪ",
+     "tag": "超纲词",
+     "main": "蜻蜓",
+     "syn": "darning needle"
+    },
+    {
+     "word": "keystone",
+     "ipa": "ˈkiːstəʊn",
+     "tag": "超纲词",
+     "main": "关键种；n. 拱顶石，核心",
+     "syn": "linchpin"
+    },
+    {
+     "word": "burrow",
+     "ipa": "ˈbʌrəʊ",
+     "tag": "超纲词",
+     "main": "洞穴，地洞；v. 挖洞，钻入",
+     "syn": "hole"
+    }
+   ],
+   "wc": 446
+  },
+  {
+   "topic": "心理健康",
+   "title": "Expected Somewhere Again: Friendship, Loneliness and the Social Prescription",
+   "source": "BBC News",
+   "sdate": "2026-12-21",
+   "en": [
+    "When Margaret Ellis, 78, was widowed three years ago, her diary did not empty all at once. Invitations became patchy, then sporadic, as couples she and her husband had known for decades stopped calling. She was not housebound, and she could still manage the shops, yet whole weekends passed in seclusion. 'I was not ill,' she says. 'I was simply no longer expected anywhere.' Her experience illustrates a quieter form of upheaval than bereavement itself: the slow estrangement that can follow when a shared social life loses one of its anchors.",
+    "Psychologists have long argued that friendships, unlike family ties, atrophy without regular attention. A perfunctory message on a birthday may keep a name in an address book, but it rarely provides solace when trouble arrives. Intimacy depends on repeated, low-stakes contact: the banter over tea, the walk taken in all weathers, the confidence exchanged without ceremony. When those occasions fray, people often blame themselves and withdraw further. Reticence then becomes a trap. The longer someone languishes at home, the harder it feels to rekindle a connection or to admit that company is missed.",
+    "That is why some British doctors now treat loneliness as a condition requiring more than advice. Under social prescribing, a patient may be referred not to a specialist clinic but to a link worker, who asks what sort of company might actually be enjoyed. The prescription could be a befriending service for a bereaved person who wants one trusted visitor, an allotment group for someone who prefers side-by-side activity to face-to-face talk, or a choir where camaraderie grows without anyone having to perform sociability. The point is not to fill every hour, but to create a setting in which new ties can form naturally and old ones can be repaired.",
+    "The evidence is promising rather than conclusive. Participants in such schemes often report better mood and greater confidence, and some visit their doctor less often. Yet consolation is not a cure-all. A weekly group cannot sever the link between poverty, poor housing and isolation, nor can it replace care for depression. Critics also warn against turning conviviality into a duty, as if cheerful attendance were itself the medicine. What seems to matter is choice, continuity and a welcome that does not feel like charity. People stay when they are needed as well as helped: watering seedlings, setting out chairs, remembering another member's story.",
+    "Margaret now spends Tuesday mornings at a community garden and Thursday afternoons with a volunteer who first came for tea and stayed to help sort photographs. Neither arrangement restored the life she had before, and she would not claim that loneliness has vanished. But she is expected somewhere again. That modest change may be the real lesson. Friendship is not maintained by grand gestures; it is kept alive by small, repeated acts of attention, offered early enough that absence does not harden into disappearance."
+   ],
+   "trans": [
+    "78岁的玛格丽特·埃利斯三年前丧偶时，她的日程表并不是一下子空下来的。邀请先是变得时有时无，继而只是偶尔出现，因为她和丈夫相识数十年的那些夫妇不再打电话来了。她并非足不出户，也仍能自己去商店购物，然而整个周末都在独处中度过。“我没有生病，”她说，“只是再也没有人等着我去任何地方了。”她的经历说明了一种比丧亲本身更安静的剧变：当共同的社交生活失去一个支点之后，随之而来的缓慢疏远。",
+    "心理学家长期以来认为，友谊不同于亲情，若没有经常的维系便会萎缩。生日时一条敷衍的消息或许能让一个名字留在通讯录里，却很少能在麻烦来临时带来慰藉。亲密感依赖于反复的、低压力的接触：喝茶时的玩笑打趣、风雨无阻的散步、无需仪式的交心。当这些相聚的机会逐渐磨损，人们往往会责怪自己，并进一步退缩。沉默寡言于是成了一个陷阱。一个人待在家里萎靡不振的时间越长，就越觉得难以重新点燃一段联系，也越难承认自己想念有人陪伴。",
+    "这正是一些英国医生如今把孤独视为一种需要的不止是建议的状况的原因。在“社交处方”下，患者可能被转介的不是专科诊所，而是一名联络员，由他询问患者究竟会喜欢什么样的陪伴。处方可以是为想要一位可信赖访客的丧亲者提供的结交朋友服务，可以是为偏好并肩活动而非面对面交谈的人提供的菜园小组，也可以是一个合唱团，在那里友谊在无人需要刻意表现社交能力的情况下自然生长。关键不在于填满每一个小时，而在于创造一个环境，让新的纽带自然形成，旧的纽带得以修复。",
+    "相关证据令人鼓舞，但尚无定论。此类项目的参与者常常报告心情更好、自信更强，有些人看医生的次数也减少了。然而，安慰并不是万灵药。每周一次的小组活动无法切断贫困、住房条件差与孤立之间的联系，也不能替代对抑郁症的治疗。批评者还警告，不要把欢聚变成一种义务，仿佛兴高采烈地出席本身就是药物。真正重要的似乎是选择、连续性，以及一种不让人感到像施舍的欢迎。当人们不仅得到帮助、也被人需要时，他们就会留下来：给幼苗浇水、摆好椅子、记住另一位成员的故事。",
+    "玛格丽特现在周二上午在社区花园度过，周四下午则与一位志愿者在一起；这位志愿者最初是来喝茶的，后来留下来帮忙整理照片。这两种安排都没有恢复她从前的生活，她也不会声称孤独已经消失。但她再次成为某个地方所期待的人了。这种不大的的改变或许才是真正的启示。友谊不是靠宏大的姿态维系的；它靠的是细小而反复的关注之举，而且要在缺席固化为消失之前及时付出。"
+   ],
+   "vocab": [
+    {
+     "word": "widowed",
+     "ipa": "ˈwɪdəʊd",
+     "tag": "超纲词",
+     "main": "丧偶的；adj. 寡居的",
+     "syn": "bereaved of a spouse"
+    },
+    {
+     "word": "patchy",
+     "ipa": "ˈpætʃi",
+     "tag": "超纲词",
+     "main": "时有时无的，不完整的；adj. 斑驳的",
+     "syn": "uneven"
+    },
+    {
+     "word": "sporadic",
+     "ipa": "spəˈrædɪk",
+     "tag": "超纲词",
+     "main": "偶尔发生的，零星的；adj. 分散的",
+     "syn": "occasional"
+    },
+    {
+     "word": "housebound",
+     "ipa": "ˈhaʊsbaʊnd",
+     "tag": "超纲词",
+     "main": "足不出户的；adj. 不能离家的",
+     "syn": "confined to home"
+    },
+    {
+     "word": "seclusion",
+     "ipa": "sɪˈkluːʒn",
+     "tag": "超纲词",
+     "main": "独处，隔离；n. 隐居处",
+     "syn": "isolation"
+    },
+    {
+     "word": "upheaval",
+     "ipa": "ʌpˈhiːvl",
+     "tag": "超纲词",
+     "main": "剧变，动荡；n. 隆起",
+     "syn": "disruption"
+    },
+    {
+     "word": "estrangement",
+     "ipa": "ɪˈstreɪndʒmənt",
+     "tag": "超纲词",
+     "main": "疏远，隔阂；n. 离间",
+     "syn": "alienation"
+    },
+    {
+     "word": "atrophy",
+     "ipa": "ˈætrəfi",
+     "tag": "超纲词",
+     "main": "萎缩，衰退；v. 使萎缩",
+     "syn": "wither"
+    },
+    {
+     "word": "perfunctory",
+     "ipa": "pəˈfʌŋktəri",
+     "tag": "超纲词",
+     "main": "敷衍的，马虎的；adj. 例行公事的",
+     "syn": "cursory"
+    },
+    {
+     "word": "solace",
+     "ipa": "ˈsɒlɪs",
+     "tag": "超纲词",
+     "main": "慰藉，安慰；v. 安慰",
+     "syn": "comfort"
+    },
+    {
+     "word": "banter",
+     "ipa": "ˈbæntər",
+     "tag": "超纲词",
+     "main": "玩笑打趣，逗乐；v. 打趣",
+     "syn": "teasing talk"
+    },
+    {
+     "word": "fray",
+     "ipa": "freɪ",
+     "tag": "超纲词",
+     "main": "磨损，变得紧张；n. 冲突",
+     "syn": "wear thin"
+    },
+    {
+     "word": "reticence",
+     "ipa": "ˈretɪsəns",
+     "tag": "超纲词",
+     "main": "沉默寡言，缄默；n. 保留",
+     "syn": "reserve"
+    },
+    {
+     "word": "languish",
+     "ipa": "ˈlæŋgwɪʃ",
+     "tag": "超纲词",
+     "main": "萎靡不振，苦熬；v. 变得衰弱",
+     "syn": "waste away"
+    },
+    {
+     "word": "rekindle",
+     "ipa": "ˌriːˈkɪndl",
+     "tag": "超纲词",
+     "main": "重新点燃，恢复；v. 再燃起",
+     "syn": "revive"
+    },
+    {
+     "word": "befriending",
+     "ipa": "bɪˈfrendɪŋ",
+     "tag": "超纲词",
+     "main": "结交朋友（服务）；v. 与……交朋友",
+     "syn": "companionship support"
+    },
+    {
+     "word": "bereaved",
+     "ipa": "bɪˈriːvd",
+     "tag": "超纲词",
+     "main": "丧亲的；adj. 失去亲人的",
+     "syn": "grieving"
+    },
+    {
+     "word": "allotment",
+     "ipa": "əˈlɒtmənt",
+     "tag": "超纲词",
+     "main": "小块菜园地；n. 分配，份额",
+     "syn": "garden plot"
+    },
+    {
+     "word": "camaraderie",
+     "ipa": "ˌkæməˈrɑːdəri",
+     "tag": "超纲词",
+     "main": "友谊，同志情谊；n. 友爱",
+     "syn": "fellowship"
+    },
+    {
+     "word": "consolation",
+     "ipa": "ˌkɒnsəˈleɪʃn",
+     "tag": "超纲词",
+     "main": "安慰，慰藉；n. 安慰物",
+     "syn": "comforting"
+    },
+    {
+     "word": "sever",
+     "ipa": "ˈsevər",
+     "tag": "超纲词",
+     "main": "切断，断绝；v. 分开",
+     "syn": "cut off"
+    },
+    {
+     "word": "conviviality",
+     "ipa": "kənˌvɪviˈæləti",
+     "tag": "超纲词",
+     "main": "欢聚，愉快的社交气氛；n. 欢乐",
+     "syn": "sociability"
+    }
+   ],
+   "wc": 481
+  },
+  {
+   "topic": "经济",
+   "title": "The Repair Economy: Profit in Keeping Things Alive",
+   "source": "The Economist",
+   "sdate": "2026-12-19",
+   "en": [
+    "For decades, the economics of household goods rested on a simple bargain: manufacturers sold a new machine, retailers took a margin, and the old one disappeared. That bargain is now being renegotiated. A growing number of firms make money not by persuading customers to replace products sooner, but by keeping the same products working longer, through servicing contracts, leasing, refurbishment and, at the end of a first life, remanufacturing. It is also a contest over who captures the residual value in things that used to be thrown away.",
+    "Design is where the contest begins. Repairability is not a matter of handing owners a screwdriver; it depends on modularity, so that a failed motor, screen or motherboard can be swapped without discarding the whole appliance. It also depends on mundane choices: screws rather than adhesive, a standard fastener rather than a bespoke clip, and circuitry laid out so that disassembly does not destroy the casing. Firmware matters as much as hardware. If software support ends after three years, or a replacement part is rejected because it has not been digitally paired, physical durability counts for little.",
+    "The commercial logic is sometimes called servitization: selling the service a product provides rather than the product itself. A company that leases washing machines by the month, for example, bears the cost when a pump fails, so it has a reason to prevent degradation rather than profit from breakdowns. The same logic applies to lighting sold by the lumen or tyres sold by the mile. Customers may pay a deductible when they cause damage, but routine servicing is bundled in. Done well, it aligns incentives; done badly, it becomes a subscription trap.",
+    "At the end of a contract, the manufacturer also controls the afterlife of the machine. Returned units can be graded for refurbishment, stripped to salvage motors and compressors, and firms can cannibalise the remainder for parts that are no longer made. That is more valuable than shredding everything for scrap, and far better than incineration, yet it requires reverse logistics: vans, warehouses, testing benches and technicians who can tell a tired bearing from a dangerous one. Circularity is a supply chain running backwards.",
+    "Policy is pushing in the same direction. New statutes in Europe and several American states increasingly require spare parts, manuals and software updates to be available for years after a model leaves the shops. That creates work far beyond the factory gate, for the cobbler who resoles boots, the upholstery workshop that rebuilds a sofa frame, and the independent repairer who needs a diagnostic code as much as a wrench. The winners will not simply be firms that sell fewer things. They will be those that learn to earn a steadier income from care, parts and trust over a product's whole life. In the repair economy, longevity is no longer the enemy of profit; handled properly, it is the product."
+   ],
+   "trans": [
+    "几十年来，家用商品的经济学建立在一桩简单的交易之上：制造商卖出一台新机器，零售商赚取差价，旧机器则消失不见。这桩交易如今正在重新谈判。越来越多的企业赚钱靠的不是说服顾客更早更换产品，而是通过服务合同、租赁、翻新，以及在产品第一段寿命结束时进行再制造，让同一件产品工作得更久。它同时也是一场争夺：谁能获取那些过去被扔掉的东西中的剩余价值。",
+    "设计是这场争夺的起点。可维修性不是给物主递一把螺丝刀那么简单；它依赖于模块化，这样一台出故障的电机、屏幕或主板就可以更换，而不必丢弃整台电器。它还依赖于平凡的选择：用螺丝而非黏合剂，用标准紧固件而非定制的卡扣，并把电路布局得使拆解不会破坏外壳。固件与硬件同样重要。如果软件支持在三年后结束，或者一个替换部件因为没有经过数字配对而被拒绝，那么物理上的耐用性便几乎毫无意义。",
+    "这种商业逻辑有时被称为“服务化”：出售产品所提供的服务，而不是产品本身。例如，一家按月出租洗衣机的公司，在水泵故障时要承担成本，因此它有理由防止性能退化，而不是从故障中获利。同样的逻辑也适用于按流明出售的照明，或按英里出售的轮胎。顾客在造成损坏时可能要支付一笔免赔额，但日常服务则包含在内。做得好，它能使激励一致；做得不好，它就会变成订阅陷阱。",
+    "在合同结束时，制造商还掌控着机器的“来世”。退回的设备可以分级用于翻新，拆解以回收电机和压缩机，企业还可以把剩余部分拆件取用，获取那些已不再生产的零件。这比把一切粉碎成废料更有价值，也远胜于焚烧，然而它需要逆向物流：货车、仓库、测试台，以及能分辨磨损轴承与危险轴承的技术人员。循环性是一条逆向运行的供应链。",
+    "政策也在朝同一方向推动。欧洲和美国几个州的新法规日益要求，在一款型号退出商店多年后，备件、手册和软件更新仍须可得。这在工厂大门之外创造了大量工作：为靴子换鞋底的修鞋匠、重建沙发框架的软垫家具作坊，以及既需要诊断代码也需要扳手的独立维修者。赢家不会仅仅是那些卖得更少的企业。它们将是那些学会在产品整个生命周期中从养护、零件和信任中赚取更稳定收入的企业。在维修经济中，长寿不再是利润的敌人；处理得当，它本身就是产品。"
+   ],
+   "vocab": [
+    {
+     "word": "leasing",
+     "ipa": "ˈliːsɪŋ",
+     "tag": "超纲词",
+     "main": "租赁，出租；n. 租约",
+     "syn": "renting out"
+    },
+    {
+     "word": "refurbishment",
+     "ipa": "ˌriːˈfɜːbɪʃmənt",
+     "tag": "超纲词",
+     "main": "翻新，整修；n. 重新装修",
+     "syn": "renovation"
+    },
+    {
+     "word": "remanufacturing",
+     "ipa": "ˌriːˌmænjʊˈfæktʃərɪŋ",
+     "tag": "超纲词",
+     "main": "再制造；n. 重新制造",
+     "syn": "rebuilding to new standard"
+    },
+    {
+     "word": "residual",
+     "ipa": "rɪˈzɪdjuəl",
+     "tag": "超纲词",
+     "main": "剩余的，残余的；n. 残余物",
+     "syn": "remaining"
+    },
+    {
+     "word": "repairability",
+     "ipa": "rɪˌpeərəˈbɪləti",
+     "tag": "超纲词",
+     "main": "可维修性；n. 可修复程度",
+     "syn": "ease of repair"
+    },
+    {
+     "word": "modularity",
+     "ipa": "ˌmɒdjʊˈlærəti",
+     "tag": "超纲词",
+     "main": "模块化；n. 模块性",
+     "syn": "component-based design"
+    },
+    {
+     "word": "motherboard",
+     "ipa": "ˈmʌðərbɔːd",
+     "tag": "超纲词",
+     "main": "主板；n. 母板",
+     "syn": "main circuit board"
+    },
+    {
+     "word": "adhesive",
+     "ipa": "ədˈhiːsɪv",
+     "tag": "超纲词",
+     "main": "黏合剂，胶水；adj. 黏性的",
+     "syn": "glue"
+    },
+    {
+     "word": "fastener",
+     "ipa": "ˈfɑːsnər",
+     "tag": "超纲词",
+     "main": "紧固件，扣件；n. 系结物",
+     "syn": "clip or screw"
+    },
+    {
+     "word": "circuitry",
+     "ipa": "ˈsɜːkɪtri",
+     "tag": "超纲词",
+     "main": "电路，电路系统；n. 电路装置",
+     "syn": "electronic circuits"
+    },
+    {
+     "word": "disassembly",
+     "ipa": "ˌdɪsəˈsembli",
+     "tag": "超纲词",
+     "main": "拆解，拆卸；n. 分解",
+     "syn": "taking apart"
+    },
+    {
+     "word": "firmware",
+     "ipa": "ˈfɜːmweər",
+     "tag": "超纲词",
+     "main": "固件；n. 嵌入式软件",
+     "syn": "embedded software"
+    },
+    {
+     "word": "servitization",
+     "ipa": "ˌsɜːvɪtaɪˈzeɪʃn",
+     "tag": "超纲词",
+     "main": "服务化（卖服务而非产品）；n. 服务转型",
+     "syn": "selling services"
+    },
+    {
+     "word": "degradation",
+     "ipa": "ˌdegrəˈdeɪʃn",
+     "tag": "超纲词",
+     "main": "退化，性能下降；n. 降解，堕落",
+     "syn": "deterioration"
+    },
+    {
+     "word": "deductible",
+     "ipa": "dɪˈdʌktəbl",
+     "tag": "超纲词",
+     "main": "免赔额；adj. 可扣除的",
+     "syn": "excess payment"
+    },
+    {
+     "word": "salvage",
+     "ipa": "ˈsælvɪdʒ",
+     "tag": "超纲词",
+     "main": "回收利用，抢救；n. 打捞物",
+     "syn": "recover"
+    },
+    {
+     "word": "cannibalise",
+     "ipa": "ˈkænɪbəlaɪz",
+     "tag": "超纲词",
+     "main": "拆件取用（从旧设备取零件）；v. 同类相食",
+     "syn": "strip for parts"
+    },
+    {
+     "word": "incineration",
+     "ipa": "ɪnˌsɪnəˈreɪʃn",
+     "tag": "超纲词",
+     "main": "焚烧，焚化；n. 烧成灰",
+     "syn": "burning to ash"
+    },
+    {
+     "word": "circularity",
+     "ipa": "ˌsɜːkjʊˈlærəti",
+     "tag": "超纲词",
+     "main": "循环性，循环经济特性；n. 圆形",
+     "syn": "closed-loop reuse"
+    },
+    {
+     "word": "statute",
+     "ipa": "ˈstætʃuːt",
+     "tag": "超纲词",
+     "main": "法规，成文法；n. 章程",
+     "syn": "law"
+    },
+    {
+     "word": "cobbler",
+     "ipa": "ˈkɒblər",
+     "tag": "超纲词",
+     "main": "修鞋匠；n. 拙劣工匠",
+     "syn": "shoe repairer"
+    },
+    {
+     "word": "upholstery",
+     "ipa": "ʌpˈhəʊlstəri",
+     "tag": "超纲词",
+     "main": "软垫家具，室内装潢织物；n. 家具填充物",
+     "syn": "padded furnishing"
+    }
+   ],
+   "wc": 480
+  },
+  {
+   "topic": "传统文化",
+   "title": "Blue Cloth, Patient Hands: Keeping a Family Craft Alive",
+   "source": "中国日报英文版",
+   "sdate": "2026-12-20",
+   "en": [
+    "At dawn, before the tour buses reach the old town, Zhou Ailan is already standing beside a row of earthen vats, lifting a length of cloth from dark blue liquid. The fabric emerges almost black, then turns a deep, clear indigo as air touches it. For Zhou, 63, the change of colour is not a trick for visitors. It is the daily proof that knowledge passed down through her family still works, provided someone is willing to learn it slowly.",
+    "Her workshop makes silk scarves and table runners, beginning not with finished thread but with mulberry leaves. Local families once practised sericulture in spare rooms, feeding silkworms until each chrysalis was wrapped in a cocoon. Reeling those cocoons produced a filament finer than hair, which workers wound into a skein and then onto a bobbin. Today most raw silk arrives from elsewhere, yet Zhou still teaches trainees how the material was made, because, she says, a maker who ignores origins will mishandle everything that follows.",
+    "On a wooden loom, the shuttle carries coloured thread across the weft, building patterns of waves, plum blossom and geometric borders. Natural dyes demand patience. Madder gives reds, safflower yields soft pinks, and tannin from plant material deepens browns. A mordant helps colour bind to the fibre, but temperature, water and timing matter as much as any recipe. The finished gossamer scarf may look diaphanous, almost weightless, while its lustrous surface catches light with every movement.",
+    "Custodianship of such skills was once hereditary, with daughters and sons expected to inherit both tools and obligations. That expectation has weakened. Young people can earn steadier remuneration in factories, delivery work or online retail, whereas weaving requires months of practice before dexterity becomes income. Zhou therefore stopped waiting for a family successor. She recruits from vocational schools, pays trainees during their first year and lets them sell small designs under their own names.",
+    "Cheap printed imitations remain a threat, especially when shoppers compare photographs rather than touch cloth. Zhou responds by opening the workshop, labelling each dye source and explaining why two apparently identical scarves differ in price. Short courses for city residents now subsidise longer training, while online orders allow the workshop to avoid depending entirely on seasonal tourism. Some graduates leave, but several have stayed to teach beginners, turning a fragile line of inheritance into a wider circle.",
+    "Whether that circle will endure is uncertain. Rents rise, mulberry groves shrink as land is developed, and the physical strain of the loom discourages some recruits. Yet on market days, former trainees return with children who watch blue cloth brighten in the air. Zhou does not promise them a lifetime trade. She offers something more modest and perhaps more durable: a skill they can carry elsewhere, and a reason to value the hands that taught them."
+   ],
+   "trans": [
+    "清晨，在旅游大巴抵达古镇之前，周爱兰已经站在一排陶缸旁，从深蓝色液体中提起一匹布。布料刚出缸时近乎黑色，接触空气后便变成深邃清透的靛蓝色。对63岁的周爱兰来说，颜色的变化不是表演给游客看的把戏，而是每天都在证明：家族传下来的知识依然管用，前提是有人愿意慢慢学。",
+    "她的工作坊制作丝巾和桌旗，起点不是成品丝线，而是桑叶。过去，当地人家在空房间里养蚕，喂食蚕宝宝，直到每只蚕蛹都被蚕茧包裹。缫丝能得到比头发还细的丝缕，工人再把丝绕成绞、缠到线轴上。如今大多数生丝从外地运来，但周爱兰仍教徒弟材料是怎样制成的，因为她说，不懂源头的匠人，后面每一步都容易做错。",
+    "在木织机上，梭子带着彩线穿过纬线，织出波浪、梅花和几何边框图案。天然染色需要耐心：茜草染出红色，红花带来柔和的粉色，植物中的单宁让棕色更深。媒染剂有助于颜色附着在纤维上，但温度、水质和时机与配方同样重要。成品薄纱围巾看似半透明、几乎没有重量，光泽的表面却随着每一次移动捕捉光线。",
+    "这类技艺的守护过去是世袭的，儿女被期待同时继承工具和责任。如今这种期待已经减弱。年轻人在工厂、配送或网络零售中能获得更稳定的报酬，而织布需要数月练习，灵巧的手艺才能变成收入。因此周爱兰不再等待家族继承人。她从职业学校招人，第一年就给徒弟发工资，还让他们以自己的名字出售小件设计。",
+    "廉价的印花仿制品仍是威胁，尤其当购物者只比较照片、并不触摸布料时。周爱兰的应对是开放工作坊、标注每种染料的来源，并解释为何两条看似相同的围巾价格不同。面向城市居民的短期课程如今补贴着更长期的培训，网络订单也使工作坊不必完全依赖季节性旅游。有些学员离开了，但也有几人留下来教初学者，把脆弱的传承线变成了一个更宽广的圈子。",
+    "这个圈子能否延续仍不确定。租金上涨，桑园随着土地开发而缩小，织机的体力消耗也让一些新人望而却步。然而在赶集日，曾经的徒弟会带着孩子回来，看蓝布在空气中变亮。周爱兰并不承诺给他们一份终身职业。她提供的是更朴素、也许更持久的东西：一门可以带到别处的手艺，以及一个珍惜教过自己的那双手的理由。"
+   ],
+   "vocab": [
+    {
+     "word": "custodianship",
+     "ipa": "kʌˈstəʊdiənʃɪp",
+     "tag": "超纲词",
+     "main": "（技艺等的）守护与传承；n. 保管职责",
+     "syn": "stewardship"
+    },
+    {
+     "word": "hereditary",
+     "ipa": "hɪˈredɪtəri",
+     "tag": "超纲词",
+     "main": "世袭的，代代相传的；adj. 遗传的",
+     "syn": "inherited"
+    },
+    {
+     "word": "remuneration",
+     "ipa": "rɪˌmjuːnəˈreɪʃn",
+     "tag": "超纲词",
+     "main": "报酬，酬劳",
+     "syn": "pay"
+    },
+    {
+     "word": "sericulture",
+     "ipa": "ˈserɪkʌltʃə",
+     "tag": "超纲词",
+     "main": "养蚕业，蚕桑业",
+     "syn": "silk farming"
+    },
+    {
+     "word": "mulberry",
+     "ipa": "ˈmʌlbəri",
+     "tag": "超纲词",
+     "main": "桑树；桑葚",
+     "syn": "mulberry tree"
+    },
+    {
+     "word": "chrysalis",
+     "ipa": "ˈkrɪsəlɪs",
+     "tag": "超纲词",
+     "main": "蚕蛹，蛹",
+     "syn": "pupa"
+    },
+    {
+     "word": "filament",
+     "ipa": "ˈfɪləmənt",
+     "tag": "超纲词",
+     "main": "细丝，丝缕；n. 灯丝",
+     "syn": "thread"
+    },
+    {
+     "word": "reeling",
+     "ipa": "ˈriːlɪŋ",
+     "tag": "超纲词",
+     "main": "缫丝，抽丝；v. 眩晕；蹒跚",
+     "syn": "winding silk"
+    },
+    {
+     "word": "skein",
+     "ipa": "skeɪn",
+     "tag": "超纲词",
+     "main": "一绞（纱线）",
+     "syn": "hank"
+    },
+    {
+     "word": "bobbin",
+     "ipa": "ˈbɒbɪn",
+     "tag": "超纲词",
+     "main": "线轴，绕线筒",
+     "syn": "spool"
+    },
+    {
+     "word": "shuttle",
+     "ipa": "ˈʃʌtl",
+     "tag": "超纲词",
+     "main": "梭子；n. 班车；v. 往返穿梭",
+     "syn": "loom shuttle"
+    },
+    {
+     "word": "weft",
+     "ipa": "weft",
+     "tag": "超纲词",
+     "main": "纬线，纬纱",
+     "syn": "cross thread"
+    },
+    {
+     "word": "mordant",
+     "ipa": "ˈmɔːdnt",
+     "tag": "超纲词",
+     "main": "媒染剂，媒染料；adj. 尖刻的",
+     "syn": "dye fixative"
+    },
+    {
+     "word": "indigo",
+     "ipa": "ˈɪndɪgəʊ",
+     "tag": "超纲词",
+     "main": "靛蓝色；靛蓝染料",
+     "syn": "deep blue"
+    },
+    {
+     "word": "madder",
+     "ipa": "ˈmædə",
+     "tag": "超纲词",
+     "main": "茜草（红色染料植物）",
+     "syn": "red dye plant"
+    },
+    {
+     "word": "safflower",
+     "ipa": "ˈsæflaʊə",
+     "tag": "超纲词",
+     "main": "红花（染料植物）",
+     "syn": "dye flower"
+    },
+    {
+     "word": "tannin",
+     "ipa": "ˈtænɪn",
+     "tag": "超纲词",
+     "main": "单宁，鞣酸",
+     "syn": "plant astringent"
+    },
+    {
+     "word": "gossamer",
+     "ipa": "ˈgɒsəmə",
+     "tag": "超纲词",
+     "main": "薄纱般轻盈的；n. 蛛丝；薄纱",
+     "syn": "feathery"
+    },
+    {
+     "word": "diaphanous",
+     "ipa": "daɪˈæfənəs",
+     "tag": "超纲词",
+     "main": "半透明的，轻薄透亮的",
+     "syn": "translucent"
+    },
+    {
+     "word": "lustrous",
+     "ipa": "ˈlʌstrəs",
+     "tag": "超纲词",
+     "main": "有光泽的，光亮的",
+     "syn": "shiny"
+    },
+    {
+     "word": "dexterity",
+     "ipa": "dekˈsterəti",
+     "tag": "超纲词",
+     "main": "灵巧，熟练的手艺",
+     "syn": "skill"
+    },
+    {
+     "word": "successor",
+     "ipa": "səkˈsesə",
+     "tag": "超纲词",
+     "main": "继承人，接班人",
+     "syn": "heir"
+    }
+   ],
+   "wc": 468
+  },
+  {
+   "topic": "社会文化",
+   "title": "The Canteen as a Living Room: How a Neighbourhood Eats Together",
+   "source": "The Guardian",
+   "sdate": "2026-12-22",
+   "en": [
+    "By eleven in the morning, the queue at the neighbourhood canteen already stretches past the noticeboard, the potted plants and a rack of umbrellas left by people who arrived for breakfast and never quite left. A widower in a flat cap reads the newspaper at the same corner table every day. Two delivery riders share a bowl of soup between shifts. A grandmother spoon-feeds a toddler while arguing cheerfully with the woman opposite about whose grandchild has learned to walk first. Nobody is in a hurry, although lunch, strictly speaking, is the only thing being sold.",
+    "The canteen opened three years ago in a former residents' committee office, after a local survey found that many older people living alone were skipping meals or cooking the same pot of rice for days. The district government pays part of the rent and subsidised meals for residents over seventy, while everyone else pays a modest price for two dishes, rice and soup. In the first month, managers expected mainly pensioners. Instead, cleaners, shop assistants, parents, office workers and students began to arrive, drawn by food that was cheap, hot and ready without washing up.",
+    "That mixture is the point. At a commercial restaurant, customers sort themselves by income, age and taste; here, the long shared tables make such sorting harder. A retired teacher may sit beside a courier, and a child doing homework may listen to a retired engineer explain why bridges hum in the wind. The arrangement is quietly egalitarian, not because differences disappear, but because the same tray, the same menu and the same price apply to almost everyone. People who would rarely meet in a lift or a park meet repeatedly over lunch, and repetition turns strangers into familiar faces.",
+    "Anthropologists use the word commensality for eating together, and they argue that it does social work far beyond nutrition. Sharing food signals trust, creates obligations and gives people a reason to notice when someone is missing. The canteen's conviviality is visible in small exchanges: an extra dumpling pushed across a plate, a phone number written on a napkin, a regular asking the cashier whether Mrs Liu has come in today. Such gestures look trivial beside grand policies on ageing or urban renewal, yet they are how a neighbourhood learns who needs help before a crisis makes the need obvious.",
+    "Health was part of the original plan. A nutritionist reviews the weekly menu, balancing protein with vegetables and keeping sodium lower than in many takeaway meals. This matters in a district where hypertension and diabetes are common, and where some residents must watch salt, sugar and portion size without turning every meal into a medical lecture. The cooks still serve congee in the morning and a slow-cooked casserole at weekends, but they have learned to season more lightly and to offer brown rice beside white. Regulars complained at first, then began asking for the recipes, which the kitchen now prints in large type near the door.",
+    "None of this is financially simple. Food prices rise, cooks must be paid properly, and the building sits in an area where gentrification has pushed rents beyond what a low-priced canteen could bear alone. Many of the people who rely on it live with precarity: irregular shifts, small pensions, caring duties or jobs that vanish with little warning. Public subsidy therefore does more than discount lunch. It protects a piece of social infrastructure, much as a library or a bus route is protected, because the value lies not only in each meal served but in the daily contact that meals make possible. Managers also publish accounts on the wall each quarter, showing how much public money arrived, what food cost, and how many meals were served, so residents can judge whether the subsidy is being used well.",
+    "Design choices help to avoid stigmatisation. There is no separate queue for subsidised diners, no coloured card announcing who has paid less, and no language of charity on the walls. That matters because marginalisation often begins with small humiliations: being asked to prove poverty in public, or being served food that looks like an afterthought. Here, older residents can also volunteer, taste new dishes and vote on menus, so they appear not only as recipients but as hosts. Dignity, in this setting, is not an abstract slogan. It is the right to complain that the soup needs more ginger and to be taken seriously.",
+    "The canteen has gradually become a point of interdependence rather than a one-way service. Volunteers run a befriending table for people who arrive alone and would like company, while others deliver meals to residents who are temporarily ill. A nurse visits twice a month to check blood pressure. A legal adviser holds a small clinic beside the tea urn, answering questions about tenancy and benefits. None of these activities was in the first business plan. They grew because staff noticed problems over lunch and because trust, once established at a table, made it easier for people to accept help elsewhere.",
+    "Behind the counter, the work is practical and unglamorous. Cooks plan quantities carefully so that leftover food is rare, and vegetable peelings go to compost for the community garden behind the building. A cook lifts a tray of greens with a broad spatula, tastes the broth, and calls out the next dish before the queue has time to grow restless. The menu changes with the market: winter cabbage and tofu, summer bitter melon, mushrooms after rain. Familiar flavours matter. A canteen that served only worthy salads would soon be empty, however virtuous its intentions.",
+    "Whether such places can spread is an open question. Each neighbourhood has different tastes, languages, rents and patterns of work, and copying the model without local cooks or stable funding would produce little more than a cheap restaurant with better slogans. Yet the lesson travels. Cities often invest in landmarks while neglecting the ordinary rooms where people actually meet. A canteen cannot solve loneliness, low pay or the shortage of care, but it can give those problems a human address. At noon, when trays clatter and the widower folds his newspaper to make room for a student, the neighbourhood is not merely being fed. It is practising how to remain a neighbourhood."
+   ],
+   "trans": [
+    "上午十一点，社区食堂的队伍已经排过了公告栏、盆栽和一排伞架——有些伞是吃早餐的人留下的，他们吃完后一直没有真正离开。一位戴平顶帽的鳏夫每天都在同一张角落桌边看报。两名外卖骑手在班次间分喝一碗汤。一位奶奶一边喂幼儿吃饭，一边兴致勃勃地和对面的女士争论谁的孙辈先学会走路。严格来说，这里卖的只有午饭，但没有人显得匆忙。",
+    "这家食堂三年前在一间原居委会办公室里开业。此前一项本地调查发现，许多独居老人会省掉一餐，或一锅米饭吃好几天。区政府承担部分租金，并为七十岁以上居民提供补贴餐，其他人则以不高的价格买两菜一饭一汤。开业第一个月，管理者以为来的主要是退休老人。结果清洁工、店员、家长、上班族和学生也陆续到来，因为这里的饭菜便宜、热乎，还不用洗碗。",
+    "这种混合正是关键所在。在商业餐厅里，顾客会按收入、年龄和口味自然分开；在这里，长长的共享餐桌让这种分隔变得困难。退休教师可能坐在快递员旁边，写作业的孩子可能听退休工程师讲桥梁为何在风中嗡鸣。这种安排悄然带有平等色彩，并不是因为差异消失了，而是因为几乎人人都用同样的托盘、同样的菜单、同样的价格。那些在电梯或公园里很少相遇的人，反复在午餐时碰面，重复便把陌生人变成了熟脸。",
+    "人类学家用“共餐”一词指一起吃饭，并认为它的社会作用远不止营养。分享食物传递信任、形成互惠，也让人有理由留意谁今天没有来。食堂的热闹融洽体现在小小的往来中：把多出的一个饺子推过盘子，在餐巾纸上写下电话号码，常客向收银员打听刘阿姨今天来没来。与关于老龄化或城市更新的宏大政策相比，这些举动看似微不足道，但社区正是这样在危机使需求变得明显之前，就先知道谁需要帮助。",
+    "健康是最初计划的一部分。一位营养师审核每周菜单，在蛋白质和蔬菜之间取得平衡，并让钠含量低于许多外卖餐。在这个高血压和糖尿病常见的社区，这一点很重要；一些居民需要控制盐、糖和分量，却不想把每一餐都变成医学讲座。厨师们早上仍供应粥，周末仍做慢炖砂锅菜，但他们学会了调味清淡些，并在白米饭旁提供糙米。常客起初抱怨，后来开始索要食谱，厨房如今把食谱用大字打印出来贴在门边。",
+    "这一切在财务上并不简单。食材价格上涨，厨师必须得到合理报酬，而建筑所在区域因士绅化租金攀升，远非一家低价食堂独自能承受。许多依赖它的人生活在不稳定之中：班次不固定、养老金微薄、承担照护责任，或工作可能毫无预警地消失。因此公共补贴的作用不只是让午餐便宜。它保护的是一处社会基础设施，正如图书馆或公交线路受到保护一样，因为价值不仅在于每一餐本身，也在于餐食所促成的日常接触。管理者还每季度把账目贴在墙上，公布公共资金到账多少、食材花费多少、供应了多少餐，以便居民判断补贴是否用得妥当。",
+    "设计上的选择有助于避免污名化。补贴用餐者没有单独的队伍，没有彩色卡片宣告谁付得更少，墙上也没有慈善话语。这一点很重要，因为边缘化往往始于小小的羞辱：被要求当众证明贫穷，或被端上像是敷衍了事的食物。在这里，老年居民也可以做志愿者、品尝新菜、为菜单投票，于是他们不只是受助者，也是主人。在这样的环境里，尊严不是抽象口号，而是可以抱怨汤里姜放少了、并被认真对待的权利。",
+    "食堂逐渐成为一个相互依存的节点，而不是单向服务。志愿者为独自前来、希望有人陪伴的人设了交友桌，另一些人则给暂时生病的居民送餐。一名护士每月来两次测血压。一位法律顾问在茶水桶旁设了小咨询点，回答租住和福利问题。这些活动都不在最初的商业计划里。它们之所以生长，是因为工作人员在午餐时注意到问题，也因为一旦在餐桌上建立信任，人们就更容易在其他方面接受帮助。",
+    "柜台后面的工作实际而朴素。厨师仔细计划分量，使剩菜很少出现，菜皮则送去堆肥，用于楼后的社区花园。一名厨师用宽铲子托起一盘青菜，尝了尝汤，在队伍变得不耐烦之前喊出下一道菜。菜单随市场变化：冬天的白菜豆腐、夏天的苦瓜、雨后的蘑菇。熟悉的味道很重要。一家只供应“健康沙拉”的食堂很快就会空无一人，无论其意图多么高尚。",
+    "这样的场所能否推广仍是开放问题。每个社区的口味、语言、租金和工作模式都不同，若没有本地厨师或稳定资金就照搬模式，得到的不过是一家口号更好听的廉价餐馆。但其中的经验可以迁移。城市常投资地标，却忽视人们真正相遇的普通房间。食堂无法解决孤独、低薪或照护短缺，却能给这些问题一个具体的、人性化的落点。中午，当托盘叮当作响、鳏夫折起报纸为学生腾出位置时，这个社区不只是在被喂饱。它正在练习如何继续成为一个社区。"
+   ],
+   "vocab": [
+    {
+     "word": "commensality",
+     "ipa": "kəˌmenˈsæləti",
+     "tag": "超纲词",
+     "main": "共餐，一起进食（的社会行为）",
+     "syn": "eating together"
+    },
+    {
+     "word": "anthropologist",
+     "ipa": "ˌænθrəˈpɒlədʒɪst",
+     "tag": "超纲词",
+     "main": "人类学家",
+     "syn": "scholar of human societies"
+    },
+    {
+     "word": "egalitarian",
+     "ipa": "ɪˌgælɪˈteəriən",
+     "tag": "超纲词",
+     "main": "平等的，主张人人平等的",
+     "syn": "equal"
+    },
+    {
+     "word": "subsidised",
+     "ipa": "ˈsʌbsɪdaɪzd",
+     "tag": "超纲词",
+     "main": "受补贴的；v. 补贴，资助",
+     "syn": "supported"
+    },
+    {
+     "word": "gentrification",
+     "ipa": "ˌdʒentrɪfɪˈkeɪʃn",
+     "tag": "超纲词",
+     "main": "士绅化，社区高档化（推高租金）",
+     "syn": "upscaling"
+    },
+    {
+     "word": "precarity",
+     "ipa": "prɪˈkeərəti",
+     "tag": "超纲词",
+     "main": "（生计）不稳定，朝不保夕",
+     "syn": "insecurity"
+    },
+    {
+     "word": "stigmatisation",
+     "ipa": "ˌstɪgmətaɪˈzeɪʃn",
+     "tag": "超纲词",
+     "main": "污名化",
+     "syn": "labelling"
+    },
+    {
+     "word": "marginalisation",
+     "ipa": "ˌmɑːdʒɪnəlaɪˈzeɪʃn",
+     "tag": "超纲词",
+     "main": "边缘化",
+     "syn": "exclusion"
+    },
+    {
+     "word": "interdependence",
+     "ipa": "ˌɪntədɪˈpendəns",
+     "tag": "超纲词",
+     "main": "相互依存",
+     "syn": "mutual reliance"
+    },
+    {
+     "word": "tenancy",
+     "ipa": "ˈtenənsi",
+     "tag": "超纲词",
+     "main": "租赁；租期",
+     "syn": "renting arrangement"
+    },
+    {
+     "word": "nutritionist",
+     "ipa": "njuːˈtrɪʃənɪst",
+     "tag": "超纲词",
+     "main": "营养师，营养学家",
+     "syn": "dietitian"
+    },
+    {
+     "word": "hypertension",
+     "ipa": "ˌhaɪpəˈtenʃn",
+     "tag": "超纲词",
+     "main": "高血压",
+     "syn": "high blood pressure"
+    },
+    {
+     "word": "diabetes",
+     "ipa": "ˌdaɪəˈbiːtiːz",
+     "tag": "超纲词",
+     "main": "糖尿病",
+     "syn": "diabetic condition"
+    },
+    {
+     "word": "sodium",
+     "ipa": "ˈsəʊdiəm",
+     "tag": "超纲词",
+     "main": "钠（盐分中的元素）",
+     "syn": "salt element"
+    },
+    {
+     "word": "protein",
+     "ipa": "ˈprəʊtiːn",
+     "tag": "超纲词",
+     "main": "蛋白质",
+     "syn": "nutrient"
+    },
+    {
+     "word": "leftover",
+     "ipa": "ˈleftəʊvə",
+     "tag": "超纲词",
+     "main": "剩菜，剩余食物；adj. 剩余的",
+     "syn": "remaining food"
+    },
+    {
+     "word": "compost",
+     "ipa": "ˈkɒmpɒst",
+     "tag": "超纲词",
+     "main": "堆肥；v. 把……制成堆肥",
+     "syn": "fertiliser"
+    },
+    {
+     "word": "congee",
+     "ipa": "ˈkɒndʒiː",
+     "tag": "超纲词",
+     "main": "粥，稀饭",
+     "syn": "rice porridge"
+    },
+    {
+     "word": "casserole",
+     "ipa": "ˈkæsərəʊl",
+     "tag": "超纲词",
+     "main": "砂锅菜，炖菜；n. 砂锅",
+     "syn": "stew"
+    },
+    {
+     "word": "spatula",
+     "ipa": "ˈspætʃələ",
+     "tag": "超纲词",
+     "main": "铲子，刮刀",
+     "syn": "turner"
+    },
+    {
+     "word": "canteen",
+     "ipa": "kænˈtiːn",
+     "tag": "超纲词",
+     "main": "食堂，餐厅；n. 水壶",
+     "syn": "cafeteria"
+    },
+    {
+     "word": "widower",
+     "ipa": "ˈwɪdəʊə",
+     "tag": "超纲词",
+     "main": "鳏夫，丧偶男子",
+     "syn": "bereaved husband"
+    }
+   ],
+   "wc": 1042
+  }
+ ]
+}
