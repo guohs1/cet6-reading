@@ -1,0 +1,1084 @@
+{
+ "date": "2026-12-26",
+ "n": 6,
+ "total_vocab": 132,
+ "pages": 12,
+ "pdf": "2026-12-26.pdf",
+ "trial": false,
+ "articles": [
+  {
+   "en": [
+    "For more than a century, superconductivity has promised an almost magical bargain: electricity that flows without loss and magnets of extraordinary strength. The obstacle is temperature. Most materials enter this state only when cooled far below freezing, so any gain in efficiency must first pay for refrigeration. A material that works under warmer conditions therefore matters because it could change the economics of everything built around it.",
+    "In an ordinary wire, electrons collide with vibrating atoms, and resistivity turns part of their energy into heat. In a superconductor, electrons move in coordinated pairs, gliding past disturbances that would scatter them individually. Physicists describe excitations of this ordered state with ideas such as the quasiparticle, while the phonon, a quantum of lattice vibration, helps explain how pairs form. The state also expels magnetic field, a diamagnetic response strong enough, in demonstrations, to support levitation above a magnet.",
+    "Raising the temperature at which this order survives is only the first milestone. A useful conductor must also carry large currents in strong magnetic fields without slipping back into resistance. Magnetic flux can penetrate the material as tiny whirlpools; if they move, energy is lost through dissipation. Engineers try to anchor them at defects. A ceramic may be granular, with crystal boundaries weakening the current path, and brittle rather than ductile, cracking when bent into cable.",
+    "Reports of warmer superconductors should therefore be read with excitement and caution. A transition temperature measured in a tiny sample under extreme pressure does not automatically yield a wire that can be manufactured by the kilometre. Some materials require epitaxial growth, layer upon layer on a matched surface. Others are sensitive to stoichiometric balance: a slight excess of one element can spoil performance. Current may depend on percolation, finding a continuous route through better-connected regions rather than flowing evenly everywhere.",
+    "Even so, every step away from the coldest regime has practical value. Equipment needing liquid helium depends on a complex cryostat and a scarce coolant. If a device can operate with a simpler cryocooler, or with the liquefaction of a more abundant gas, maintenance becomes easier. Warmer operation also reduces embrittlement of surrounding parts and makes a sudden quench, the abrupt return to resistance, easier to manage before stored energy damages the magnet. Hysteresis, the lag of magnetic response behind a changing field, must still be controlled, but engineering margins improve.",
+    "The likely future is incremental rather than theatrical. Warmer superconductors may first strengthen medical imaging, research magnets, power cables in crowded cities, and motors where compactness justifies cost. Room-temperature operation remains distant, and claims for it demand independent replication. Yet as the required cold becomes less extreme, superconductivity moves from a specialised technology guarded by cryogenic plant towards a tool ordinary infrastructure might plausibly use."
+   ],
+   "sdate": "2026-12-16",
+   "source": "Nature",
+   "title": "Warmer Superconductors, Colder Problems",
+   "topic": "科技",
+   "trans": [
+    "一个多世纪以来，超导一直许诺一种近乎神奇的交易：电流无损耗地流动、强度非凡的磁体。障碍是温度。大多数材料只有在冷却到远低于冰点时才进入这种状态，因此效率上的任何收益都必须先为制冷买单。因此，一种能在更温暖条件下工作的材料之所以重要，是因为它可能改变围绕它建造的一切的经济性。",
+    "在普通导线中，电子与振动的原子碰撞，电阻率把它们的一部分能量变成热。而在超导体中，电子成对协调运动，滑过那些会使单个电子散射的扰动。物理学家用准粒子等概念描述这种有序状态的激发，而声子——晶格振动的量子——有助于解释电子对如何形成。这种状态还会排斥磁场，其抗磁响应在演示中强到足以支撑磁体上方的悬浮。",
+    "提高这种有序状态能存续的温度只是第一个里程碑。有用的导体还必须在强磁场中承载大电流而不滑回电阻状态。磁通可以以微小旋涡的形式穿透材料；如果它们移动，能量就会通过耗散损失。工程师试图把它们锚定在缺陷处。陶瓷可能是颗粒状的，晶体边界削弱电流路径；它也脆而不延展，弯成电缆时会开裂。",
+    "因此，关于更温暖超导体的报道应带着兴奋与谨慎来读。在极端压力下于微小样品中测得的转变温度，并不会自动产生可按公里制造的导线。一些材料需要外延生长，在匹配的表面上逐层生长。另一些对化学计量平衡敏感：某种元素稍有过量就可能破坏性能。电流可能依赖逾渗，即寻找一条穿过连接较好区域的连续路线，而不是处处均匀流动。",
+    "即便如此，每一步远离最寒冷的区间都有实际价值。需要液氦的设备依赖复杂的低温恒温器和稀缺的冷却剂。如果器件能用更简单的低温冷却器工作，或用更丰富气体的液化，维护就更容易。更温暖的运行还减少周围部件的脆化，并使突然的失超——即突然恢复电阻——更容易在储存能量损坏磁体之前被管理。磁滞，即磁响应滞后于变化磁场，仍须控制，但工程裕度改善了。",
+    "可能的未来是渐进的而非戏剧性的。更温暖的超导体可能首先强化医学成像、研究磁体、拥挤城市中的电力电缆，以及紧凑性值得成本的电机。室温运行仍遥远，对它的宣称需要独立复现。然而，随着所需寒冷变得不那么极端，超导正从由低温设备守护的专门技术，走向普通基础设施或许能合理使用的工具。"
+   ],
+   "vocab": [
+    {
+     "ipa": "ˌsuːpəˌkɒndʌkˈtɪvəti",
+     "main": "超导性",
+     "syn": "zero-resistance conduction",
+     "tag": "超纲词",
+     "word": "superconductivity"
+    },
+    {
+     "ipa": "ˈkweɪzaɪˌpɑːtɪkl",
+     "main": "准粒子",
+     "syn": "collective excitation",
+     "tag": "超纲词",
+     "word": "quasiparticle"
+    },
+    {
+     "ipa": "ˈfəʊnɒn",
+     "main": "声子",
+     "syn": "lattice-vibration quantum",
+     "tag": "超纲词",
+     "word": "phonon"
+    },
+    {
+     "ipa": "ˌkraɪəˈdʒenɪk",
+     "main": "低温的；极低温的",
+     "syn": "very-low-temperature",
+     "tag": "超纲词",
+     "word": "cryogenic"
+    },
+    {
+     "ipa": "ˌdaɪəmægˈnetɪk",
+     "main": "抗磁的",
+     "syn": "field-repelling",
+     "tag": "超纲词",
+     "word": "diamagnetic"
+    },
+    {
+     "ipa": "ˌhɪstəˈriːsɪs",
+     "main": "磁滞；滞后现象",
+     "syn": "lagging response",
+     "tag": "超纲词",
+     "word": "hysteresis"
+    },
+    {
+     "ipa": "ˌepɪˈtæksiəl",
+     "main": "外延的",
+     "syn": "layer-grown",
+     "tag": "超纲词",
+     "word": "epitaxial"
+    },
+    {
+     "ipa": "ˌstɔɪkiəˈmetrɪk",
+     "main": "化学计量的",
+     "syn": "composition-balanced",
+     "tag": "超纲词",
+     "word": "stoichiometric"
+    },
+    {
+     "ipa": "ˌpɜːkəˈleɪʃn",
+     "main": "逾渗；渗流",
+     "syn": "connected-path flow",
+     "tag": "超纲词",
+     "word": "percolation"
+    },
+    {
+     "ipa": "ˈkraɪəstæt",
+     "main": "低温恒温器",
+     "syn": "cold chamber",
+     "tag": "超纲词",
+     "word": "cryostat"
+    },
+    {
+     "ipa": "ˈkraɪəʊˌkuːlə(r)",
+     "main": "低温冷却器",
+     "syn": "refrigeration unit",
+     "tag": "超纲词",
+     "word": "cryocooler"
+    },
+    {
+     "ipa": "ˌlɪkwɪˈfækʃn",
+     "main": "液化",
+     "syn": "condensation into liquid",
+     "tag": "超纲词",
+     "word": "liquefaction"
+    },
+    {
+     "ipa": "ɪmˈbrɪtlmənt",
+     "main": "脆化",
+     "syn": "loss of toughness",
+     "tag": "超纲词",
+     "word": "embrittlement"
+    },
+    {
+     "ipa": "kwentʃ",
+     "main": "失超；v. 熄灭；解渴",
+     "syn": "sudden loss of superconductivity",
+     "tag": "超纲词",
+     "word": "quench"
+    },
+    {
+     "ipa": "ˈbrɪtl",
+     "main": "脆的，易碎的",
+     "syn": "fragile",
+     "tag": "超纲词",
+     "word": "brittle"
+    },
+    {
+     "ipa": "ˈdʌktaɪl",
+     "main": "延展的；可塑的",
+     "syn": "malleable",
+     "tag": "超纲词",
+     "word": "ductile"
+    },
+    {
+     "ipa": "ˈgrænjələ(r)",
+     "main": "颗粒状的；粒状的",
+     "syn": "grainy",
+     "tag": "超纲词",
+     "word": "granular"
+    },
+    {
+     "ipa": "ˌriːzɪˈstɪvəti",
+     "main": "电阻率",
+     "syn": "electrical resistance",
+     "tag": "超纲词",
+     "word": "resistivity"
+    },
+    {
+     "ipa": "ˌdɪsɪˈpeɪʃn",
+     "main": "耗散；消散",
+     "syn": "energy loss",
+     "tag": "超纲词",
+     "word": "dissipation"
+    },
+    {
+     "ipa": "ˌlevɪˈteɪʃn",
+     "main": "悬浮",
+     "syn": "floating",
+     "tag": "超纲词",
+     "word": "levitation"
+    },
+    {
+     "ipa": "flʌks",
+     "main": "磁通；通量；不断变化",
+     "syn": "flow",
+     "tag": "超纲词",
+     "word": "flux"
+    },
+    {
+     "ipa": "rɪˌfrɪdʒəˈreɪʃn",
+     "main": "制冷",
+     "syn": "cooling",
+     "tag": "超纲词",
+     "word": "refrigeration"
+    }
+   ],
+   "wc": 458
+  },
+  {
+   "en": [
+    "In Białowieża, on the border between Poland and Belarus, trunks lean, fall and soften into the ground. A glade opens where an old tree has died, then shrubs rush in before young trees close the light again. This is one of Europe's last primeval lowland forests, where beech, hornbeam, oak and spruce grow old together and death becomes part of the architecture.",
+    "That untidiness is precisely the point. A fallen trunk shelters fungi, beetles and seedlings; its slow decay feeds mycelium networks below ground and keeps moisture through dry weeks. Lichen spreads over bark that has not been stripped or sprayed. In wetter corners, fern and bracken crowd the shade, while bramble and hawthorn offer fruit and cover at the edge. Even a standing snag, a dead tree still upright, can hold nests and roosting bats. Remove every imperfect stem, and the forest becomes poorer.",
+    "The animals tell the same story. The European bison, once brought back from near extinction, moves through clearings in heavy groups, grazing in ways that keep some spaces open. Wolves, returned after long absence, do not simply add drama; by hunting deer they alter where herbivores feed, which affects which saplings survive. The lynx slips through quieter cover, largely unseen. Scavenger species, from ravens to beetles, turn carrion into food for the wider web rather than waste to be removed.",
+    "Human history is present too, though not always as destruction. People have cut hay in forest meadows, kept bees in hollow trees, and shaped some trees as a pollard, repeatedly cutting branches above the reach of grazing animals. A windthrow, where storms uproot a group of trees, may look like damage to a forester who values straight timber. Ecologically, it creates pits, mounds and a sudden feast of light. The question is whether people should command every process or set limits and step back.",
+    "That distinction lies behind arguments over logging and bark beetles. A commercial forest can be replanted and harvested on schedule; a primeval forest cannot be recreated by planting the same species in rows. Its value lies in continuity: old trees, dead wood, undisturbed soil and relationships assembled over centuries. On the drier heath, among heather, bilberry and cranberry, smaller plants show a mosaic, not a single stand. Aspen and rowan seed into gaps, feeding insects and birds before taller species overtake them.",
+    "Protecting Białowieża therefore means resisting the urge to improve it. Dangerous trees beside a path may need attention, and neighbouring communities deserve a voice. Where natural processes still lead, conservation is less about designing a final picture than defending time, space and disturbance itself. Let the bison graze, let the wolf hunt, let the trunk rot where it falls: the forest, given room, knows how to continue."
+   ],
+   "sdate": "2026-12-14",
+   "source": "The Guardian",
+   "title": "Letting the Old Forest Decide",
+   "topic": "环境",
+   "trans": [
+    "在波兰与白俄罗斯边境的比亚沃维耶扎，树干倾斜、倒下、软化进土地。老树死去之处打开一片林间空地，随后灌木涌入，之后幼树再次遮闭光线。这是欧洲最后的原始低地森林之一，山毛榉、鹅耳枥、橡树和云杉在此一起变老，死亡成为建筑的一部分。",
+    "这种不整洁正是关键。倒下的树干庇护真菌、甲虫和幼苗；它缓慢的腐烂滋养地下的菌丝网络，并在干燥的几周里保持水分。地衣蔓延在未被剥皮或喷药的树皮上。在更潮湿的角落，蕨类和欧洲蕨挤满阴影，而黑莓和山楂在边缘提供果实和掩护。即使是枯立木——一棵仍直立的死树——也能容纳巢穴和栖息的蝙蝠。移除每一根不完美的树干，森林就会变得贫瘠。",
+    "动物讲述同样的故事。欧洲野牛曾从近乎灭绝中被带回，以沉重的群体穿过空地，放牧使一些空间保持开阔。狼在长期缺席后回归，不只是增添戏剧性；通过猎食鹿，它们改变食草动物在哪里进食，进而影响哪些幼树能存活。猞猁悄悄穿过更安静的掩护，大多不被看见。从渡鸦到甲虫，食腐物种把腐肉变成更广泛食物网的食物，而不是要移除的废物。",
+    "人类历史也在场，尽管并不总是以破坏的形式。人们曾在森林草地上割干草，在空心树里养蜂，并把一些树塑造成截顶树，反复在放牧动物够不到的高度砍枝。风倒——暴风雨连根拔起一群树——对珍视笔直木材的林业人员来说可能像损害。生态上，它创造坑、土丘和突如其来的光之盛宴。问题是人应该命令每个过程，还是设定限度然后退后。",
+    "这一区别是关于伐木和树皮甲虫争论的背后。商业森林可以按计划补种和采收；原始森林不能通过成排种植相同物种来重造。它的价值在于连续性：老树、枯木、未受扰动的土壤和几个世纪组装起来的关系。在更干燥的荒原上，在石楠、越橘和蔓越莓之间，较小的植物表明这是一片马赛克，而不是单一的树林。山杨和花楸播种进空隙，在更高物种超过它们之前喂养昆虫和鸟类。",
+    "因此保护比亚沃维耶扎意味着抵抗改善它的冲动。路径旁的危险树木可能需要处理，邻近社区值得有发言权。在自然过程仍主导之处，保护较少是设计一幅最终图景，而是捍卫时间、空间和扰动本身。让野牛放牧，让狼猎食，让树干在倒下之处腐烂：森林只要有空间，就知道如何继续。"
+   ],
+   "vocab": [
+    {
+     "ipa": "praɪˈmiːvl",
+     "main": "原始的；远古的",
+     "syn": "ancient",
+     "tag": "超纲词",
+     "word": "primeval"
+    },
+    {
+     "ipa": "maɪˈsiːliəm",
+     "main": "菌丝体",
+     "syn": "fungal network",
+     "tag": "超纲词",
+     "word": "mycelium"
+    },
+    {
+     "ipa": "ˈhɔːnbiːm",
+     "main": "鹅耳枥",
+     "syn": "carpinus tree",
+     "tag": "超纲词",
+     "word": "hornbeam"
+    },
+    {
+     "ipa": "ˈwɪndθrəʊ",
+     "main": "风倒（树木被风连根拔起）",
+     "syn": "storm uprooting",
+     "tag": "超纲词",
+     "word": "windthrow"
+    },
+    {
+     "ipa": "ˈpɒləd",
+     "main": "截顶树；v. 截去树梢",
+     "syn": "cut-back tree",
+     "tag": "超纲词",
+     "word": "pollard"
+    },
+    {
+     "ipa": "ˈlaɪkən",
+     "main": "地衣",
+     "syn": "crustose growth",
+     "tag": "超纲词",
+     "word": "lichen"
+    },
+    {
+     "ipa": "ˈbrækən",
+     "main": "欧洲蕨；蕨类植物",
+     "syn": "large fern",
+     "tag": "超纲词",
+     "word": "bracken"
+    },
+    {
+     "ipa": "ˈbræmbl",
+     "main": "黑莓灌木；荆棘",
+     "syn": "blackberry bush",
+     "tag": "超纲词",
+     "word": "bramble"
+    },
+    {
+     "ipa": "ˈhɔːθɔːn",
+     "main": "山楂（树）",
+     "syn": "thorny shrub",
+     "tag": "超纲词",
+     "word": "hawthorn"
+    },
+    {
+     "ipa": "ˈbɪlbəri",
+     "main": "越橘",
+     "syn": "wild blueberry",
+     "tag": "超纲词",
+     "word": "bilberry"
+    },
+    {
+     "ipa": "ˈkrænbəri",
+     "main": "蔓越莓",
+     "syn": "tart red berry",
+     "tag": "超纲词",
+     "word": "cranberry"
+    },
+    {
+     "ipa": "ˈskævɪndʒə(r)",
+     "main": "食腐动物；清道夫",
+     "syn": "carrion feeder",
+     "tag": "超纲词",
+     "word": "scavenger"
+    },
+    {
+     "ipa": "ˈkæriən",
+     "main": "腐肉",
+     "syn": "dead flesh",
+     "tag": "超纲词",
+     "word": "carrion"
+    },
+    {
+     "ipa": "ˈbaɪsn",
+     "main": "野牛",
+     "syn": "wild ox",
+     "tag": "超纲词",
+     "word": "bison"
+    },
+    {
+     "ipa": "lɪŋks",
+     "main": "猞猁",
+     "syn": "wild cat",
+     "tag": "超纲词",
+     "word": "lynx"
+    },
+    {
+     "ipa": "biːtʃ",
+     "main": "山毛榉",
+     "syn": "fagus tree",
+     "tag": "超纲词",
+     "word": "beech"
+    },
+    {
+     "ipa": "gleɪd",
+     "main": "林间空地",
+     "syn": "clearing",
+     "tag": "超纲词",
+     "word": "glade"
+    },
+    {
+     "ipa": "hiːθ",
+     "main": "荒原；石楠地",
+     "syn": "open moor",
+     "tag": "超纲词",
+     "word": "heath"
+    },
+    {
+     "ipa": "snæg",
+     "main": "枯立木；v. 钩住；阻碍",
+     "syn": "dead standing tree",
+     "tag": "超纲词",
+     "word": "snag"
+    },
+    {
+     "ipa": "ˈfʌŋgaɪ",
+     "main": "真菌（复数）",
+     "syn": "moulds and mushrooms",
+     "tag": "超纲词",
+     "word": "fungi"
+    },
+    {
+     "ipa": "fɜːn",
+     "main": "蕨类植物",
+     "syn": "pteridophyte",
+     "tag": "超纲词",
+     "word": "fern"
+    },
+    {
+     "ipa": "ˈæspən",
+     "main": "山杨",
+     "syn": "poplar",
+     "tag": "超纲词",
+     "word": "aspen"
+    }
+   ],
+   "wc": 458
+  },
+  {
+   "topic": "教育",
+   "title": "A Second Language, Learned Late",
+   "source": "BBC News",
+   "sdate": "2026-12-18",
+   "en": [
+    "Learning a second language in adulthood is often treated as a test of memory, yet it is better understood as training in attention. A monolingual adult who begins late must learn to hear a new phoneme, shape an unfamiliar diphthong, and notice how morphology changes meaning. Such effort draws on neuroplasticity, the brain's capacity to reorganise connections through practice, and on inhibition, the ability to suppress the first language while the second is being used.",
+    "The rewards are not confined to travel or work. Bilingualism can make switching between tasks feel more deliberate, because code-switching requires a speaker to monitor context, audience and purpose. Multilingual classrooms show a related benefit: pupils who compare a cognate or a loanword across languages often become more alert to how words are built. Even a modest polyglot repertoire can weaken the assumption that one way of naming the world is natural and inevitable.",
+    "Adult learners nevertheless face obstacles that children rarely meet. Pronunciation may harden through fossilisation, when errors stop improving despite further study, while an interlanguage can settle into habits borrowed from the mother tongue. Overgeneralisation adds another trap: a rule learned for regular verbs is applied where exceptions should prevail. Orthography can mislead as well, since spelling may preserve history rather than sound. Regular rehearsal, chunking phrases into usable units, and feedback that targets one weakness at a time usually help more than silent reading alone.",
+    "Schools must decide how much room such learning deserves. Immersion, where subjects are taught through the new language, can build confidence quickly, but it demands trained teachers and materials that many systems lack. In places marked by diglossia, where a formal variety sits above everyday speech, adding a foreign language may either widen opportunity or deepen inequality between pupils whose families can buy support and those who cannot. A timetable crowded with examinations leaves little space for conversation, yet without speaking, knowledge remains fragile.",
+    "None of this proves that late learning prevents illness or guarantees sharper thinking in old age; claims about aphasia, memory loss and general intelligence need caution. Plasticity is real, but it is not magic. The strongest case for adult language study is plainer and more durable: it expands whom people can understand, work with and care for, while teaching them to notice their own minds at work. For schools, the question is not whether languages matter, but which mixture of time, teaching and practice makes that promise available to more than a privileged few."
+   ],
+   "trans": [
+    "成年后学习第二语言常被看作记忆力的考验，但更准确地说，它是注意力的训练。一位只会一种语言的成年学习者起步较晚，必须学会听辨一个新的音位、发出不熟悉的双元音，并留意词形变化如何改变意义。这种努力依靠神经可塑性——大脑通过练习重组连接的能力，也依靠抑制能力，即在使用第二语言时压制第一语言。",
+    "回报并不局限于旅行或工作。双语能力能让任务切换更具自觉性，因为语码转换要求说话者留意语境、听众和目的。多语课堂也显示出类似益处：比较不同语言中的同源词或外来词的学生，往往对词语的构成更敏感。即使只掌握几种语言，也能削弱那种认为某一种命名世界的方式天然且不可避免的假设。",
+    "不过，成年学习者面临儿童很少遇到的障碍。发音可能因僵化而停滞，即错误在进一步学习后仍不再改善；中介语也可能固化为从母语借来的习惯。过度概括是另一个陷阱：为规则动词学到的规则被套用到本应适用例外的地方。正字法同样会误导，因为拼写保留的可能是历史而非读音。定期练习、把短语组块成可用单元，以及每次针对一个弱点的反馈，通常比单纯默读更有帮助。",
+    "学校必须决定这类学习应占多少空间。沉浸式教学，即用新语言讲授科目，能迅速建立信心，但它需要训练有素的教师和许多体系所缺乏的教材。在存在双言制的地方，正式语体凌驾于日常口语之上，增设一门外语可能拓宽机会，也可能加深能购买家庭支持的学生与不能者之间的不平等。被考试挤满的课程表几乎不留会话空间，然而没有开口练习，知识依然脆弱。",
+    "这一切并不能证明晚学语言可以预防疾病，或保证老年时思维更敏锐；关于失语症、记忆衰退和总体智力的说法都需要谨慎。可塑性是真实的，但不是魔法。支持成人语言学习的最有力理由更朴素也更持久：它拓展了人们能够理解、合作与关怀的对象，同时教会他们留意自己的思维运作。对学校而言，问题不在于语言是否重要，而在于怎样组合时间、教学与练习，才能让这一承诺惠及少数特权者之外更多的人。"
+   ],
+   "vocab": [
+    {
+     "word": "neuroplasticity",
+     "ipa": "ˌnjʊərəʊplæˈstɪsəti",
+     "tag": "超纲词",
+     "main": "神经可塑性",
+     "syn": "brain adaptability"
+    },
+    {
+     "word": "diglossia",
+     "ipa": "daɪˈglɒsiə",
+     "tag": "超纲词",
+     "main": "双言制（正式语体与日常口语并存）",
+     "syn": "dual language use"
+    },
+    {
+     "word": "phoneme",
+     "ipa": "ˈfəʊniːm",
+     "tag": "超纲词",
+     "main": "音位（区分意义的最小语音单位）",
+     "syn": "speech sound unit"
+    },
+    {
+     "word": "diphthong",
+     "ipa": "ˈdɪfθɒŋ",
+     "tag": "超纲词",
+     "main": "双元音",
+     "syn": "gliding vowel"
+    },
+    {
+     "word": "fossilisation",
+     "ipa": "ˌfɒsəlaɪˈzeɪʃn",
+     "tag": "超纲词",
+     "main": "（语言错误）僵化，固化",
+     "syn": "error hardening"
+    },
+    {
+     "word": "interlanguage",
+     "ipa": "ˈɪntəˌlæŋgwɪdʒ",
+     "tag": "超纲词",
+     "main": "中介语（学习者过渡性语言系统）",
+     "syn": "learner language"
+    },
+    {
+     "word": "overgeneralisation",
+     "ipa": "ˌəʊvəˌdʒenrəlaɪˈzeɪʃn",
+     "tag": "超纲词",
+     "main": "过度概括",
+     "syn": "excessive generalising"
+    },
+    {
+     "word": "bilingualism",
+     "ipa": "baɪˈlɪŋgwəlɪzəm",
+     "tag": "超纲词",
+     "main": "双语能力，双语现象",
+     "syn": "dual-language ability"
+    },
+    {
+     "word": "monolingual",
+     "ipa": "ˌmɒnəˈlɪŋgwəl",
+     "tag": "超纲词",
+     "main": "单语的，只会一种语言的；n. 单语者",
+     "syn": "single-language"
+    },
+    {
+     "word": "code-switching",
+     "ipa": "ˈkəʊd ˌswɪtʃɪŋ",
+     "tag": "超纲词",
+     "main": "语码转换（在语言间切换）",
+     "syn": "language switching"
+    },
+    {
+     "word": "immersion",
+     "ipa": "ɪˈmɜːʃn",
+     "tag": "超纲词",
+     "main": "沉浸式教学；n. 沉浸，浸没",
+     "syn": "total exposure"
+    },
+    {
+     "word": "inhibition",
+     "ipa": "ˌɪnhɪˈbɪʃn",
+     "tag": "超纲词",
+     "main": "抑制；n. 拘束，顾忌",
+     "syn": "suppression"
+    },
+    {
+     "word": "plasticity",
+     "ipa": "plæˈstɪsəti",
+     "tag": "超纲词",
+     "main": "可塑性",
+     "syn": "adaptability"
+    },
+    {
+     "word": "aphasia",
+     "ipa": "əˈfeɪziə",
+     "tag": "超纲词",
+     "main": "失语症",
+     "syn": "language loss"
+    },
+    {
+     "word": "multilingual",
+     "ipa": "ˌmʌltiˈlɪŋgwəl",
+     "tag": "超纲词",
+     "main": "通晓多种语言的，多语的",
+     "syn": "many-language"
+    },
+    {
+     "word": "rehearsal",
+     "ipa": "rɪˈhɜːsl",
+     "tag": "超纲词",
+     "main": "练习，排练；n. 彩排，预演",
+     "syn": "practice session"
+    },
+    {
+     "word": "chunking",
+     "ipa": "ˈtʃʌŋkɪŋ",
+     "tag": "超纲词",
+     "main": "组块（把信息切成可用单元）",
+     "syn": "grouping into units"
+    },
+    {
+     "word": "morphology",
+     "ipa": "mɔːˈfɒlədʒi",
+     "tag": "超纲词",
+     "main": "词形学，形态学；n. 形态，结构",
+     "syn": "word structure"
+    },
+    {
+     "word": "orthography",
+     "ipa": "ɔːˈθɒgrəfi",
+     "tag": "超纲词",
+     "main": "正字法，拼写体系",
+     "syn": "spelling system"
+    },
+    {
+     "word": "polyglot",
+     "ipa": "ˈpɒliglɒt",
+     "tag": "超纲词",
+     "main": "通晓多种语言的人；adj. 多语的",
+     "syn": "multilingual person"
+    },
+    {
+     "word": "cognate",
+     "ipa": "ˈkɒgneɪt",
+     "tag": "超纲词",
+     "main": "同源词；adj. 同源的，同类的",
+     "syn": "related word"
+    },
+    {
+     "word": "loanword",
+     "ipa": "ˈləʊnwɜːd",
+     "tag": "超纲词",
+     "main": "外来词，借词",
+     "syn": "borrowed word"
+    }
+   ],
+   "wc": 412
+  },
+  {
+   "topic": "经济",
+   "title": "Owning Together in an Expensive City",
+   "source": "The Economist",
+   "sdate": "2026-12-20",
+   "en": [
+    "In expensive cities, the housing cooperative offers a middle path between renting from a landlord and buying a home outright. Residents collectively own the building through a shared charter, while each household holds a right to occupy a flat. That structure can keep prices below the open market, because resale gains are limited by covenant and the aim is stability rather than speculation. It also gives tenants a voice in decisions that a distant owner might otherwise make alone.",
+    "Finance is the first hurdle. A cooperative must borrow for purchase or renovation, yet lenders may hesitate when individual homes cannot easily be sold after foreclosure. Underwriting therefore examines the whole building: its arrears, reserves, insurance and solvency, not merely one borrower's income. Members may need a guarantor, an escrow account for repairs, and a clear amortisation schedule showing how principal will be repaid. Where land is leasehold rather than freehold, the remaining term can decide whether a loan is offered at all.",
+    "Governance is the second hurdle. Bylaws must say who may join, how charges are set, and what quorum is required for major votes. A syndicate of lenders, a city agency or a community trust may attach conditions, while an easement for access or utilities can limit later building work. Disputes over noise, subletting or densification can end in deadlock if rules are vague. Conveyancing, too, is slower when lawyers must check shared obligations as well as individual title.",
+    "Supporters argue that these burdens buy something valuable: protection from eviction, predictable charges and a stake in the neighbourhood. Critics reply that cooperatives can become closed clubs, favouring applicants with savings, stable jobs and strong creditworthiness. Waiting lists may reward patience and connections rather than need. Public help, whether through cheap land, tax relief or loan guarantees, should therefore come with open admissions, transparent accounts and limits on resale profit, so that subsidy serves access instead of privilege.",
+    "Cooperatives will not solve a citywide shortage by themselves; new supply, transport and planning reform still matter. But they show that ownership need not mean a single household carrying all the risk, nor renting need mean powerlessness. When finance is patient and rules are fair, shared ownership can turn residents from customers of the housing market into stewards of the place where they live. That promise depends, however, on honest bookkeeping, patient meetings and a willingness to welcome newcomers who may not resemble the founders. Without those habits, shared ownership can reproduce the exclusions it was meant to cure."
+   ],
+   "trans": [
+    "在房价高昂的城市，住房合作社提供了介于向房东租房与直接购房之间的中间道路。居民通过共同章程集体拥有整栋楼，每户则持有入住一套公寓的权利。这种结构能把价格压在公开市场之下，因为转售收益受契约限制，目标是稳定而非投机。它也让租户在原本可能由远方业主单独决定的事务中有了发言权。",
+    "融资是第一道难关。合作社必须为购买或翻新借款，但当单个住房在止赎后难以出售时，贷款方可能犹豫。因此，贷款审核要审查整栋楼：其拖欠款、储备金、保险与偿付能力，而不仅仅是某个借款人的收入。成员可能需要担保人、用于维修的第三方托管账户，以及清楚显示本金如何偿还的分期偿还表。若土地是租赁保有权而非永久产权，剩余期限甚至能决定贷款是否获批。",
+    "治理是第二道难关。章程必须说明谁可以加入、费用如何制定、重大表决需要多少法定人数。银团、市政机构或社区信托可能附加条件，而通行或公用设施的地役权可能限制日后的建筑工程。若规则含糊，关于噪音、转租或加密开发的争执可能陷入僵局。产权转让也更缓慢，因为律师既要核查共同义务，也要核查个人产权。",
+    "支持者认为，这些负担换来的是有价值的东西：免于被驱逐的保护、可预测的费用，以及在社区中的一份权益。批评者则反驳说，合作社可能变成封闭的俱乐部，偏袒有积蓄、工作稳定、信用状况良好的申请者。候补名单奖励的可能是耐心和人脉而非需求。因此，公共援助无论是廉价土地、税收减免还是贷款担保，都应附带公开招生、透明账目和转售利润上限，使补贴服务于可及性而非特权。",
+    "合作社本身无法解决全市性的住房短缺；新增供应、交通与规划改革依然重要。但它们表明，产权不必意味着单个家庭承担全部风险，租房也不必意味着无能为力。当融资有耐心、规则公平时，共享产权能把居民从住房市场的顾客转变为自己生活之地的守护者。不过，这一承诺取决于诚实的账目、耐心的会议，以及愿意接纳与创办者并不相似的新来者。没有这些习惯，共享产权可能复制它本想消除的排斥。"
+   ],
+   "vocab": [
+    {
+     "word": "amortisation",
+     "ipa": "əˌmɔːtaɪˈzeɪʃn",
+     "tag": "超纲词",
+     "main": "分期偿还；n. 摊销",
+     "syn": "gradual repayment"
+    },
+    {
+     "word": "bylaws",
+     "ipa": "ˈbaɪlɔːz",
+     "tag": "超纲词",
+     "main": "章程，内部规章",
+     "syn": "internal rules"
+    },
+    {
+     "word": "quorum",
+     "ipa": "ˈkwɔːrəm",
+     "tag": "超纲词",
+     "main": "法定人数",
+     "syn": "minimum attendance"
+    },
+    {
+     "word": "escrow",
+     "ipa": "ˈeskrəʊ",
+     "tag": "超纲词",
+     "main": "第三方托管（资金）；n. 托管协议",
+     "syn": "third-party holding"
+    },
+    {
+     "word": "leasehold",
+     "ipa": "ˈliːshəʊld",
+     "tag": "超纲词",
+     "main": "租赁保有权；adj. 租赁的",
+     "syn": "leased tenure"
+    },
+    {
+     "word": "freehold",
+     "ipa": "ˈfriːhəʊld",
+     "tag": "超纲词",
+     "main": "永久产权；adj. 永久保有的",
+     "syn": "outright ownership"
+    },
+    {
+     "word": "syndicate",
+     "ipa": "ˈsɪndɪkət",
+     "tag": "超纲词",
+     "main": "银团，联合体；v. 联合组织",
+     "syn": "consortium"
+    },
+    {
+     "word": "underwriting",
+     "ipa": "ˈʌndəˌraɪtɪŋ",
+     "tag": "超纲词",
+     "main": "贷款审核，承保；n. 承销",
+     "syn": "risk assessment"
+    },
+    {
+     "word": "solvency",
+     "ipa": "ˈsɒlvənsi",
+     "tag": "超纲词",
+     "main": "偿付能力",
+     "syn": "financial soundness"
+    },
+    {
+     "word": "arrears",
+     "ipa": "əˈrɪəz",
+     "tag": "超纲词",
+     "main": "拖欠款，欠款",
+     "syn": "overdue payments"
+    },
+    {
+     "word": "foreclosure",
+     "ipa": "fɔːˈkləʊʒə",
+     "tag": "超纲词",
+     "main": "止赎，取消抵押品赎回权",
+     "syn": "repossession"
+    },
+    {
+     "word": "landlord",
+     "ipa": "ˈlændlɔːd",
+     "tag": "超纲词",
+     "main": "房东；n. 地主，店主",
+     "syn": "property owner"
+    },
+    {
+     "word": "eviction",
+     "ipa": "ɪˈvɪkʃn",
+     "tag": "超纲词",
+     "main": "驱逐（租户），收回房产",
+     "syn": "forced removal"
+    },
+    {
+     "word": "renovation",
+     "ipa": "ˌrenəˈveɪʃn",
+     "tag": "超纲词",
+     "main": "翻新，整修",
+     "syn": "refurbishment"
+    },
+    {
+     "word": "deadlock",
+     "ipa": "ˈdedlɒk",
+     "tag": "超纲词",
+     "main": "僵局；v. 使陷入僵局",
+     "syn": "stalemate"
+    },
+    {
+     "word": "charter",
+     "ipa": "ˈtʃɑːtə",
+     "tag": "超纲词",
+     "main": "章程，宪章；v. 包租，租用",
+     "syn": "founding document"
+    },
+    {
+     "word": "covenant",
+     "ipa": "ˈkʌvənənt",
+     "tag": "超纲词",
+     "main": "契约，约定；v. 立约，保证",
+     "syn": "binding agreement"
+    },
+    {
+     "word": "easement",
+     "ipa": "ˈiːzmənt",
+     "tag": "超纲词",
+     "main": "地役权（通行或使用他人土地的权利）；n. 减轻，缓解",
+     "syn": "right of access"
+    },
+    {
+     "word": "conveyancing",
+     "ipa": "kənˈveɪənsɪŋ",
+     "tag": "超纲词",
+     "main": "产权转让（法律手续）",
+     "syn": "property transfer"
+    },
+    {
+     "word": "creditworthiness",
+     "ipa": "ˈkredɪtˌwɜːðinəs",
+     "tag": "超纲词",
+     "main": "信用状况，偿债信誉",
+     "syn": "credit standing"
+    },
+    {
+     "word": "guarantor",
+     "ipa": "ˌgærənˈtɔː",
+     "tag": "超纲词",
+     "main": "担保人",
+     "syn": "backer"
+    },
+    {
+     "word": "densification",
+     "ipa": "ˌdensɪfɪˈkeɪʃn",
+     "tag": "超纲词",
+     "main": "加密开发，提高建筑密度",
+     "syn": "increased density"
+    }
+   ],
+   "wc": 417
+  },
+  {
+   "topic": "传统文化",
+   "title": "A Living Shadow Behind the Screen",
+   "source": "中国日报英文版",
+   "sdate": "2026-12-21",
+   "en": [
+    "Behind a backlit screen, a hero raises his sword, turns in mid-air and lands. Only his silhouette is visible, yet a wrist's angle shows anger, hesitation and triumph. This is Chinese shadow puppetry, in which flat leather figures on thin rods come alive through light, music and song.",
+    "The craft begins long before the show. A maker draws with a stencil, then uses knives and an awl, cutting every incision by hand so the translucent leather glows rather than blocks light. A jointed figure may need separate pieces for the head, arms and legs, joined so a puppeteer can make it bow, fight or weep. Behind the screen, gauze softens the glare; in older village shows, even an oil lamp's wick could make a face gentle or ghostly. Such painstaking work cannot be hurried without showing.",
+    "For centuries, itinerant troupes carried boxes of figures from village to village, performing at fairs and weddings. A ballad might recount a loyal general, a gong and a fiddle marked each entrance, and the singer could chant in local dialect, making distant history feel like family gossip. Older artists now lament that such occasions dwindle as young people leave for cities and screens offer faster entertainment at home. Yet the story has not ended. In workshops and small theatres, younger performers are learning to carve, sing and manipulate several figures at once, often filming rehearsals for online audiences.",
+    "Technology has given the art a second stage. Museums and schools digitise fragile figures, recording each pattern before the leather cracks, and short videos can captivate viewers who would never buy a ticket. Animation can even copy a hand-cut figure's trembling edge. But something is lost when the shadow becomes perfectly smooth. A live puppeteer breathes with the music, answers a child's shout, and lets a figure pause when laughter rolls through the room. The slight delay, the visible rods and the risk of a tangled sinew string are not defects; they remind spectators a human hand makes the illusion live.",
+    "The future of shadow puppetry may therefore depend on refusing a simple choice between preservation and performance. Digital copies can protect designs and invite curiosity, but cannot replace a crowded room's warmth or an artist's masterful timing. If young makers are paid fairly, taught patiently and allowed to invent new stories, the old screen may still mesmerise phone-raised audiences. The light will change; what matters is that someone still stands behind it, making flat leather cast a living shadow."
+   ],
+   "trans": [
+    "在一块背光的幕布后面，一位英雄举起宝剑，凌空转身落地。观众只能看见他的剪影，却能从手腕的角度看出愤怒、迟疑与胜利。这就是中国皮影戏：用细杆操纵的平面皮革人物，在光影、音乐和唱腔中活了起来。",
+    "这门手艺在演出开始前很久便已开始。艺人先用模板画出图样，再用刀和锥子手工刻出每一道切口，使半透明的皮革能够透光发亮，而不只是挡住光线。一个有关节的人物可能需要头、臂、腿等多个部件，连接得十分顺滑，操纵者才能让它鞠躬、打斗或哭泣。幕布后面，纱布柔和了强光；在过去的乡村演出中，甚至油灯的灯芯都能决定一张脸看起来是温柔还是阴森。这样的成果需要极费工夫，赶工的痕迹都会显现在影子上。",
+    "几个世纪以来，流动的戏班带着装满皮影的箱子走村串巷，在集市和婚礼上演出。一段叙事歌谣可能讲述一位忠诚的将军，锣和胡琴标志着每个角色登场，主唱则用当地方言吟唱，让遥远的历史听起来像自家闲话。年长的艺人如今感叹，这样的场合越来越少，因为年轻人进城谋生，屏幕在家中提供了更快的娱乐。然而故事并未结束。在作坊和小剧场里，年轻演员正在学习雕刻、演唱和同时操纵多个人物，常常还把排练拍下来，给网络观众看。",
+    "技术给了这门艺术第二个舞台。博物馆和学校把脆弱的皮影数字化，在皮革开裂前记录下每一个纹样，短视频也能吸引那些绝不会买票看传统演出的人。动画软件甚至能复制手工剪制人物边缘的颤动。但当影子变得完美平滑时，某种东西便丢失了。现场操纵者随着音乐呼吸，回应孩子的喊声，在笑声席卷全场时让人物停顿片刻。轻微的延迟、可见的操纵杆、筋线缠绕的风险都不是缺陷；它们提醒观众，是人手在实时制造这场幻象。",
+    "因此，皮影戏的未来或许取决于拒绝在保存与演出之间做简单取舍。数字副本可以保护图样、唤起好奇，却不能取代拥挤房间的温度，也不能取代艺人高超的时机把握。如果年轻艺人得到公平报酬、耐心传授，并被允许创作新故事，这块古老的幕布仍能迷住在手机陪伴下长大的观众。光会改变；重要的是，仍有人站在光后，让平面的皮革投下活生生的影子。"
+   ],
+   "vocab": [
+    {
+     "word": "silhouette",
+     "ipa": "ˈsɪluet",
+     "tag": "超纲词",
+     "main": "剪影，轮廓；v. 使显出轮廓",
+     "syn": "outline"
+    },
+    {
+     "word": "translucent",
+     "ipa": "trænzˈluːsnt",
+     "tag": "超纲词",
+     "main": "半透明的，透光的",
+     "syn": "semi-transparent"
+    },
+    {
+     "word": "puppeteer",
+     "ipa": "ˌpʌpɪˈtɪə",
+     "tag": "超纲词",
+     "main": "皮影操纵者，木偶艺人",
+     "syn": "puppet performer"
+    },
+    {
+     "word": "backlit",
+     "ipa": "ˈbæklɪt",
+     "tag": "超纲词",
+     "main": "背光的，从后面照亮的",
+     "syn": "lit from behind"
+    },
+    {
+     "word": "jointed",
+     "ipa": "ˈdʒɔɪntɪd",
+     "tag": "超纲词",
+     "main": "有关节的，可活动的",
+     "syn": "articulated"
+    },
+    {
+     "word": "incision",
+     "ipa": "ɪnˈsɪʒn",
+     "tag": "超纲词",
+     "main": "切口，刻痕；n. 切开",
+     "syn": "cut"
+    },
+    {
+     "word": "stencil",
+     "ipa": "ˈstensl",
+     "tag": "超纲词",
+     "main": "模板，镂空图样；v. 用模板印制",
+     "syn": "template"
+    },
+    {
+     "word": "awl",
+     "ipa": "ɔːl",
+     "tag": "超纲词",
+     "main": "锥子，尖钻",
+     "syn": "pointed tool"
+    },
+    {
+     "word": "sinew",
+     "ipa": "ˈsɪnjuː",
+     "tag": "超纲词",
+     "main": "筋，肌腱；n. 力量，支柱",
+     "syn": "tendon"
+    },
+    {
+     "word": "gauze",
+     "ipa": "gɔːz",
+     "tag": "超纲词",
+     "main": "纱布，薄纱；n. 薄雾",
+     "syn": "thin cloth"
+    },
+    {
+     "word": "wick",
+     "ipa": "wɪk",
+     "tag": "超纲词",
+     "main": "灯芯，烛芯",
+     "syn": "lamp cord"
+    },
+    {
+     "word": "digitise",
+     "ipa": "ˈdɪdʒɪtaɪz",
+     "tag": "超纲词",
+     "main": "使数字化",
+     "syn": "convert to digital form"
+    },
+    {
+     "word": "ballad",
+     "ipa": "ˈbæləd",
+     "tag": "超纲词",
+     "main": "叙事歌谣，民谣",
+     "syn": "narrative song"
+    },
+    {
+     "word": "gong",
+     "ipa": "gɒŋ",
+     "tag": "超纲词",
+     "main": "锣；n. 奖章（英）",
+     "syn": "percussion disc"
+    },
+    {
+     "word": "fiddle",
+     "ipa": "ˈfɪdl",
+     "tag": "超纲词",
+     "main": "小提琴，胡琴类乐器；v. 摆弄，篡改",
+     "syn": "violin"
+    },
+    {
+     "word": "chant",
+     "ipa": "tʃɑːnt",
+     "tag": "超纲词",
+     "main": "吟唱，唱诵；n. 吟诵声",
+     "syn": "sing repeatedly"
+    },
+    {
+     "word": "itinerant",
+     "ipa": "aɪˈtɪnərənt",
+     "tag": "超纲词",
+     "main": "流动的，巡回的；n. 巡回工作者",
+     "syn": "travelling"
+    },
+    {
+     "word": "dwindle",
+     "ipa": "ˈdwɪndl",
+     "tag": "超纲词",
+     "main": "逐渐减少，缩小",
+     "syn": "shrink gradually"
+    },
+    {
+     "word": "captivate",
+     "ipa": "ˈkæptɪveɪt",
+     "tag": "超纲词",
+     "main": "吸引，迷住",
+     "syn": "fascinate"
+    },
+    {
+     "word": "mesmerise",
+     "ipa": "ˈmezməraɪz",
+     "tag": "超纲词",
+     "main": "使着迷，使目不转睛",
+     "syn": "hypnotise"
+    },
+    {
+     "word": "painstaking",
+     "ipa": "ˈpeɪnzˌteɪkɪŋ",
+     "tag": "超纲词",
+     "main": "极费工夫的，煞费苦心的",
+     "syn": "meticulous"
+    },
+    {
+     "word": "masterful",
+     "ipa": "ˈmɑːstəfl",
+     "tag": "超纲词",
+     "main": "高超的，技艺精湛的；adj. 专横的",
+     "syn": "skilful"
+    }
+   ],
+   "wc": 414
+  },
+  {
+   "topic": "社会文化",
+   "title": "Sleeping Through Europe: The Night Train Returns",
+   "source": "The Guardian",
+   "sdate": "2026-12-22",
+   "en": [
+    "The night train leaves the city just as the restaurants are closing, and by the time it crosses the first river the corridor has taken on the hush of a shared house. Someone is brushing their teeth in the vestibule, a steward is folding down beds, and strangers who were silent on the platform begin to exchange the small courtesies of people who will sleep a few feet apart. In an age of cheap flights and same-day delivery, the slow overnight journey across Europe is enjoying an unlikely renaissance, powered less by nostalgia than by a practical wish to wake up somewhere else without surrendering a day to an airport.",
+    "Part of the appeal is simple arithmetic. A bunk in a shared cabin, or even a private room with a mattress and a duvet, can replace both a hotel night and a morning flight. Travellers compare the ticket with the cost of a taxi to an outlying airport, a surcharge for a suitcase, and the hours lost to queues, then decide that the train is not expensive but efficient. Operators, meanwhile, have learned to sell the journey as an experience rather than a compromise: a welcome drink in the buffet car, a breakfast tray at dawn, and booking pages that promise a city-centre arrival. When a route sells out weeks ahead, it is rarely because passengers have nowhere else to go; it is because they actively prefer to travel while asleep.",
+    "The social life of the sleeper is unlike that of any other vehicle. In a four-berth cabin, a student, a retired teacher and a couple with a paper map may negotiate lights, luggage and the order in which they will change into pyjamas, all with a convivial politeness that would seem odd on a bus. The conductor collects tickets, explains where customs officers may board during the night, and becomes, briefly, the guardian of everyone's rest. Conversations start over the clatter of points and fade as the train finds its rhythm. Someone may snore, someone else may read until two in the morning, and yet the shared inconvenience often produces a gentleness that anonymous travel rarely allows.",
+    "For many passengers, the romance is real but not naive. They know the showers are tiny, the wifi unreliable and the coffee merely adequate. What they value is the feeling of distance being earned rather than erased. A flight compresses a continent into a waiting room and a descent; a night train lets geography pass at human speed, even if most of it is seen through half-closed eyes. You doze as suburbs give way to fields, wake briefly when the brakes sigh in a border town, and open the blind to find a viaduct over a misty valley or a fjord shining under early light. The itinerary becomes a story with chapters, not a line between two codes on a boarding pass.",
+    "The environmental case is frequently quoted and needs care. A well-filled electric train generally produces far less carbon per passenger than a short flight, especially when the alternative involves driving to an airport and staying in a hotel. But a nearly empty sleeper, hauled over mountains by a diesel locomotive and returning without passengers, is not automatically virtuous. The honest comparison depends on occupancy, energy sources and what journey is actually being replaced. Advocates who claim that every night train is green by definition weaken their own argument; the stronger claim is that, with decent load factors and clean power, sleeping through distance can cut emissions while preserving the pleasure of travel.",
+    "Economics, however, remain the hard part. Sleeper carriages are expensive to buy and maintain, each bed occupies space that could hold several daytime seats, and staff must be paid through the night. A train that crosses three countries may need fresh crews, different safety rules and paths through congested stations at awkward hours. Ticket revenue alone seldom covers the full cost, which is why some services survive on public support justified by regional links, tourism or climate policy. Critics ask whether subsidies would do more good on frequent intercity trains used by commuters every day. Defenders reply that a network is more than its busiest routes, and that a night service can connect smaller cities which daytime timetables leave isolated.",
+    "Operators are experimenting with answers. Some refurbish old carriages with private cabins, key cards and better sound insulation; others keep simple shared compartments at prices students can afford. Dynamic pricing fills quiet Tuesdays and charges more for summer Fridays, while partnerships with hotels and rail passes try to make the whole trip feel seamless. There are also proposals for new trains designed from the start for sleeping, with pods that let a solo traveller recline in privacy without paying for a whole room. Such designs could solve the old dilemma between the cheap but sociable bunk and the comfortable but costly private cabin, though they will take years and large orders to become common.",
+    "Not everyone is converted. Business travellers with a nine o'clock meeting may still choose the first flight, and families with small children can find a night in a narrow cabin more stressful than restful. Delays matter more when a missed connection means losing a day, and a bleary arrival after broken sleep is a poor advertisement for slow travel. Border checks, engineering works and strikes can turn a carefully planned journey into a lesson in patience. The nostalgic image of white tablecloths and whispered corridors survives because it is partly true, but it should not hide the mundane truth that a night train is a complex machine operating across legal and linguistic frontiers.",
+    "Still, the direction of travel is clear. As travellers become more uneasy about flying for short distances, and as cities market themselves to visitors who arrive rested rather than rushed, the night train has moved from relic to option. Its future will probably be neither a mass replacement for aviation nor a luxury toy for enthusiasts, but a durable niche: routes where the distance suits one night's sleep, where the somnolent rhythm of the rails is part of the destination, and where waking in a new country still feels like a small, civilised miracle. The murmur in the corridor, the steward knocking with coffee, the blind rising on an unfamiliar station: these are not merely charming details. They are evidence that speed is not the only form of convenience, and that sometimes the best way to save time is to sleep through it."
+   ],
+   "trans": [
+    "夜班列车在餐馆打烊时分离开城市，驶过第一条河时，走廊已有了合住房屋般的安静。有人在车厢连接处刷牙，乘务员在放下床铺，站台上沉默不语的陌生人开始互致小小的礼貌——他们即将在相隔几英尺的地方入睡。在廉价航班和当日达的时代，缓慢的欧洲夜行之旅正迎来一场出人意料的复兴，其动力与其说是怀旧，不如说是一个实际的愿望：在不把一整天交给机场的情况下，在另一个地方醒来。",
+    "吸引力的一部分是简单的算术。合住包厢里的一张铺位，甚至一间带床垫和羽绒被的私人包厢，可以同时替代一晚酒店和一班晨间航班。旅客把车票与去偏远机场的出租车费、行李附加费、排队耗费的时间相比较，然后认定火车不是贵，而是高效。与此同时，运营商已学会把旅程当作体验而非妥协来售卖：餐车里的一杯迎宾酒、黎明时分的早餐托盘、承诺抵达市中心的订票页面。当一条线路提前数周售罄时，很少是因为乘客无处可去，而是因为他们主动偏爱在睡梦中旅行。",
+    "卧铺列车的社交生活与任何其他交通工具都不同。在四人包厢里，一名学生、一位退休教师和一对拿着纸质地图的夫妇，会以一种在公共汽车上显得奇怪的、融洽有礼的方式协商灯光、行李和换睡衣的顺序。列车员收走车票，说明海关人员可能在夜间何处上车，并短暂地成为所有人安眠的守护者。谈话在道岔的哐当声中开始，又随着列车找到节奏而消退。有人可能打鼾，有人可能读到凌晨两点，然而共同的不便常常催生出匿名旅行很少允许的温和。",
+    "对许多乘客来说，浪漫是真实的，但并不天真。他们知道淋浴间狭小、无线网络不可靠、咖啡也只是尚可。他们珍视的是距离被一步步走完、而非被抹去的感觉。航班把一块大陆压缩成候机室和一次下降；夜班列车让地理以人的速度掠过，哪怕大部分景色只被半闭的眼睛瞥见。你在郊区让位于田野时打盹，在边境小镇刹车叹息时短暂醒来，拉开百叶窗，发现一座高架桥横跨雾气弥漫的山谷，或一片峡湾在晨光下闪耀。行程成了一个有章节的故事，而不是登机牌上两个代码之间的一条线。",
+    "环保理由常被引用，但需要谨慎。一列满载的电力列车，每位乘客的碳排放通常远低于短途航班，尤其是当替代方案包括开车去机场和住酒店时。但一列几乎空载、由柴油机车拖过山区、返程时没有乘客的卧铺列车，并不自动就是美德。诚实的比较取决于上座率、能源来源，以及它实际替代的是哪段旅程。声称每列夜班列车天生环保的倡导者反而削弱了自己的论点；更有力的说法是，在上座率不错、电力清洁的情况下，睡过这段距离可以减少排放，同时保留旅行的愉悦。",
+    "然而，经济账仍是难点。卧铺车厢购置和维护昂贵，每张床占用的空间本可容纳数个日间座位，工作人员还要整夜付薪。一列穿越三国的列车可能需要更换乘务组、遵守不同的安全规则，并在尴尬的时段通过拥堵的车站。仅靠票款收入很少能覆盖全部成本，这正是一些服务靠公共支持存续的原因，其理由是区域联系、旅游或气候政策。批评者问，补贴用在通勤者每天乘坐的频繁城际列车上是否更有益。支持者则回应，铁路网不止是最繁忙的线路，夜班服务可以连接日间时刻表所孤立的较小城市。",
+    "运营商正在尝试各种答案。一些翻新旧车厢，配备私人包厢、房卡和更好的隔音；另一些保留学生负担得起的简单合住包厢。动态定价填满冷清的周二，并对夏季周五收费更高，与酒店和铁路通票的合作则试图让整趟旅程无缝衔接。还有人提议从一开始就为睡眠设计的新列车，配有让独行旅客私密躺卧、又不必包下一整间房的睡眠舱。这类设计可以解决廉价但需社交的铺位与舒适但昂贵的私人包厢之间的老两难，尽管它们需要数年和大额订单才能普及。",
+    "并非所有人都被说服。九点要开会的商务旅客仍可能选择头班航班，带着幼儿的家庭可能觉得在狭窄包厢里过夜与其说休息不如说紧张。当误了换乘意味着损失一整天时，延误就更要紧，而睡得支离破碎后一脸倦容地抵达，是慢旅行的差广告。边境检查、工程作业和罢工能把精心规划的旅程变成一堂耐心课。白色桌布和低语走廊的怀旧形象之所以存续，是因为它部分属实，但它不应掩盖一个平凡的真相：夜班列车是一台跨越法律与语言边界运行的复杂机器。",
+    "尽管如此，方向是清晰的。随着旅客对短途飞行越来越不安，城市也向那些休息充分而非匆匆抵达的访客推销自己，夜班列车已从遗物变成了选项。它的未来大概既不会大规模取代航空，也不会成为爱好者的奢侈玩具，而是一个持久的小众市场：距离恰好适合一夜安眠的线路，铁轨令人昏昏欲睡的节奏成为目的地的一部分，在一个新国家醒来仍像一个小小的、文明的奇迹。走廊里的低语、乘务员敲门送咖啡、百叶窗升起露出陌生的车站——这些不只是迷人的细节。它们证明，速度不是便利的唯一形式，有时节省时间的最好办法，是睡着把它度过。"
+   ],
+   "vocab": [
+    {
+     "word": "renaissance",
+     "ipa": "rɪˈneɪsns",
+     "tag": "超纲词",
+     "main": "复兴，重新流行；n. 文艺复兴",
+     "syn": "revival"
+    },
+    {
+     "word": "nostalgic",
+     "ipa": "nɒˈstældʒɪk",
+     "tag": "超纲词",
+     "main": "怀旧的",
+     "syn": "sentimental about the past"
+    },
+    {
+     "word": "bunk",
+     "ipa": "bʌŋk",
+     "tag": "超纲词",
+     "main": "铺位，床铺；n. 胡说",
+     "syn": "berth"
+    },
+    {
+     "word": "conductor",
+     "ipa": "kənˈdʌktə",
+     "tag": "超纲词",
+     "main": "列车员；n. 指挥，导体",
+     "syn": "train attendant"
+    },
+    {
+     "word": "itinerary",
+     "ipa": "aɪˈtɪnərəri",
+     "tag": "超纲词",
+     "main": "行程，路线",
+     "syn": "travel plan"
+    },
+    {
+     "word": "recline",
+     "ipa": "rɪˈklaɪn",
+     "tag": "超纲词",
+     "main": "斜躺，靠卧",
+     "syn": "lean back"
+    },
+    {
+     "word": "snore",
+     "ipa": "snɔː",
+     "tag": "超纲词",
+     "main": "打鼾",
+     "syn": "breathe noisily in sleep"
+    },
+    {
+     "word": "customs",
+     "ipa": "ˈkʌstəmz",
+     "tag": "超纲词",
+     "main": "海关；n. 风俗，习惯",
+     "syn": "border control"
+    },
+    {
+     "word": "clatter",
+     "ipa": "ˈklætə",
+     "tag": "超纲词",
+     "main": "哐当声；v. 哐当作响",
+     "syn": "rattling noise"
+    },
+    {
+     "word": "somnolent",
+     "ipa": "ˈsɒmnələnt",
+     "tag": "超纲词",
+     "main": "令人昏昏欲睡的，困倦的",
+     "syn": "sleep-inducing"
+    },
+    {
+     "word": "convivial",
+     "ipa": "kənˈvɪviəl",
+     "tag": "超纲词",
+     "main": "融洽愉快的，欢乐的",
+     "syn": "sociable"
+    },
+    {
+     "word": "vestibule",
+     "ipa": "ˈvestɪbjuːl",
+     "tag": "超纲词",
+     "main": "车厢连接处，门厅",
+     "syn": "entrance area"
+    },
+    {
+     "word": "duvet",
+     "ipa": "ˈduːveɪ",
+     "tag": "超纲词",
+     "main": "羽绒被",
+     "syn": "quilt"
+    },
+    {
+     "word": "mattress",
+     "ipa": "ˈmætrəs",
+     "tag": "超纲词",
+     "main": "床垫",
+     "syn": "bed pad"
+    },
+    {
+     "word": "steward",
+     "ipa": "ˈstjuːəd",
+     "tag": "超纲词",
+     "main": "乘务员，服务员；n. 管家",
+     "syn": "attendant"
+    },
+    {
+     "word": "buffet",
+     "ipa": "ˈbʊfeɪ",
+     "tag": "超纲词",
+     "main": "自助餐，餐车；v. 连续猛击",
+     "syn": "self-service meal"
+    },
+    {
+     "word": "viaduct",
+     "ipa": "ˈvaɪədʌkt",
+     "tag": "超纲词",
+     "main": "高架桥，旱桥",
+     "syn": "elevated bridge"
+    },
+    {
+     "word": "fjord",
+     "ipa": "fjɔːd",
+     "tag": "超纲词",
+     "main": "峡湾",
+     "syn": "narrow sea inlet"
+    },
+    {
+     "word": "doze",
+     "ipa": "dəʊz",
+     "tag": "超纲词",
+     "main": "打盹，小睡；n. 瞌睡",
+     "syn": "nap lightly"
+    },
+    {
+     "word": "bleary",
+     "ipa": "ˈblɪəri",
+     "tag": "超纲词",
+     "main": "睡眼惺忪的，模糊的",
+     "syn": "blurred with sleep"
+    },
+    {
+     "word": "surcharge",
+     "ipa": "ˈsɜːtʃɑːdʒ",
+     "tag": "超纲词",
+     "main": "附加费；v. 收取附加费",
+     "syn": "extra charge"
+    },
+    {
+     "word": "intercity",
+     "ipa": "ˌɪntəˈsɪti",
+     "tag": "超纲词",
+     "main": "城际的",
+     "syn": "between cities"
+    }
+   ],
+   "wc": 1082
+  }
+ ]
+}
