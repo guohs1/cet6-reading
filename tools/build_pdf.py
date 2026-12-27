@@ -66,7 +66,7 @@ def faint_watermark():
         bbox = im.getbbox()
         if bbox:
             im = im.crop(bbox)
-        im.putalpha(im.getchannel("A").point(lambda v: int(v * 0.12)))
+        im.putalpha(im.getchannel("A").point(lambda v: int(v * 0.09)))
         fd, tmp = tempfile.mkstemp(suffix=".png")
         os.close(fd)
         im.save(tmp)
@@ -102,6 +102,10 @@ def build(date, content_path, out_path):
                         % (top, wm))
 
     body = ['<h1>六级阅读精练 · %s</h1>' % esc(date)]
+    if date == "2026-12-27":
+        body.append('<div class="note">版式转换说明（仅本期）：自本期起重心转向句式与语法——'
+                    '词汇缩减为每篇 8 个障碍词，新增长难句拆解（常规篇 2 条、长文 3 条）与句式仿写，'
+                    '语法点按清单编号一个一个练（本期主练 1–13 号）；之后各期不再重复说明。</div>')
     for i, a in enumerate(arts):
         is_long = (a.get("wc") or 0) >= 900
         topic_line = "第 %d 篇 · %s" % (i + 1, a.get("topic", ""))
@@ -119,13 +123,19 @@ def build(date, content_path, out_path):
         for p in a.get("en", []):
             body.append('<p class="en">%s</p>' % esc(p))
         vocab = a.get("vocab", [])
+        new_fmt = bool(a.get("long") or a.get("imit"))
         core = [r for r in vocab if r.get("tag") != "超纲词"]
         extra = [r for r in vocab if r.get("tag") == "超纲词"]
-        heading = ("核心词汇（%d 词）" % len(vocab)) if len(vocab) >= 15 \
-            else ("生词注释（%d 词）" % len(vocab))
+        if new_fmt:
+            heading = "障碍词（%d 词）" % len(vocab)
+            ordered = vocab
+        else:
+            heading = ("核心词汇（%d 词）" % len(vocab)) if len(vocab) >= 15 \
+                else ("生词注释（%d 词）" % len(vocab))
+            ordered = core + extra
         body.append('<h3>%s</h3>' % heading)
         rows = []
-        for r in core + extra:
+        for r in ordered:
             is_extra = r.get("tag") == "超纲词"
             tag = "超纲词" if is_extra else "六级词汇"
             tag_cls = "tag extra" if is_extra else "tag"
@@ -141,6 +151,20 @@ def build(date, content_path, out_path):
             '<table><thead><tr><th>单词（原形）· 音标</th><th>释义</th>'
             '<th>同义替换</th></tr></thead><tbody>%s</tbody></table>'
             % "".join(rows))
+        long_items = a.get("long") or []
+        if long_items:
+            body.append('<h3>长难句拆解（%d 条）</h3>' % len(long_items))
+            for j, item in enumerate(long_items, 1):
+                body.append('<div class="longitem"><p class="sent">%d. %s</p>'
+                            '<p>结构：%s</p><p>语法点：%s</p><p>译文：%s</p></div>'
+                            % (j, esc(item.get("sent", "")), esc(item.get("structure", "")),
+                               esc(item.get("grammar", "")), esc(item.get("trans", ""))))
+        imit = a.get("imit") or {}
+        if imit.get("q"):
+            body.append('<h3>句式仿写</h3><p class="imitq">%s</p>'
+                        '<div class="writeline"></div><div class="writeline"></div>'
+                        '<p class="imitans">参考答案：<span class="en-ans">%s</span></p>'
+                        % (esc(imit.get("q", "")), esc(imit.get("ans", ""))))
         trans = a.get("trans") or []
         if trans:
             body.append('<h3 class="trans-title">中文译文</h3>')
@@ -181,6 +205,16 @@ def build(date, content_path, out_path):
     .tag.extra { color: #8b0000; }
     .trans-title { font-size: 13.5pt; margin: 5mm 0 3mm 0; }
     .zh { font-size: 9.3pt; line-height: 15pt; text-align: left; margin: 0 0 2mm 0; }
+    .note { border: 0.6pt solid #999; background: #f4f4f4; padding: 2.5mm 3mm;
+            font-size: 9pt; line-height: 1.5; margin-bottom: 4mm; }
+    .longitem { margin: 0 0 3mm 0; }
+    .longitem .sent { font-family: 'Liberation Serif','DejaVu Serif',serif;
+                      font-size: 10.5pt; line-height: 1.45; margin: 0 0 1mm 0; }
+    .longitem p { font-size: 9.3pt; line-height: 1.5; margin: 0 0 0.8mm 0; }
+    .imitq { font-size: 9.8pt; line-height: 1.5; margin: 0 0 1mm 0; }
+    .writeline { border-bottom: 0.5pt solid #bbb; height: 7mm; }
+    .imitans { font-size: 7.8pt; color: #777; line-height: 1.45; margin: 1.2mm 0 0 0; }
+    .en-ans { font-family: 'Liberation Serif','DejaVu Serif',serif; }
     """.replace("DATE", date)
 
     doc = ("<!DOCTYPE html><html><head><meta charset='utf-8'>"

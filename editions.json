@@ -1,5 +1,64 @@
 [
  {
+  "date": "2026-12-27",
+  "n": 6,
+  "total_vocab": 48,
+  "pages": 13,
+  "pdf": "2026-12-27.pdf",
+  "trial": false,
+  "articles": [
+   {
+    "topic": "科技",
+    "title": "AI Agents Move From Chatbots to Colleagues",
+    "wc": 462,
+    "source": "BBC News",
+    "sdate": "2026-12-18",
+    "vocab": 8
+   },
+   {
+    "topic": "环境",
+    "title": "Wetlands Are Becoming the City's Coolest Infrastructure",
+    "wc": 437,
+    "source": "The Guardian",
+    "sdate": "2026-12-15",
+    "vocab": 8
+   },
+   {
+    "topic": "教育",
+    "title": "The Workshop Is Back in Fashion",
+    "wc": 461,
+    "source": "The Economist",
+    "sdate": "2026-12-08",
+    "vocab": 8
+   },
+   {
+    "topic": "心理健康",
+    "title": "A Short Run for a Clearer Head",
+    "wc": 435,
+    "source": "BBC News",
+    "sdate": "2026-12-15",
+    "vocab": 8
+   },
+   {
+    "topic": "经济与职场",
+    "title": "The Corner Shop as Quiet Infrastructure",
+    "wc": 455,
+    "source": "The Guardian",
+    "sdate": "2026-12-18",
+    "vocab": 8
+   },
+   {
+    "topic": "传统文化",
+    "title": "After Dark, the Museum Tells Another Story",
+    "wc": 1084,
+    "source": "中国日报英文版",
+    "sdate": "2026-12-20",
+    "vocab": 8
+   }
+  ],
+  "series": "A"
+ },
+ {
   "date": "2026-12-26",
   "n": 6,
   "total_vocab": 132,

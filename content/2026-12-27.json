@@ -1,0 +1,610 @@
+{
+ "date": "2026-12-27",
+ "n": 6,
+ "total_vocab": 48,
+ "pages": 13,
+ "pdf": "2026-12-27.pdf",
+ "trial": false,
+ "articles": [
+  {
+   "topic": "科技",
+   "title": "AI Agents Move From Chatbots to Colleagues",
+   "source": "BBC News",
+   "sdate": "2026-12-18",
+   "en": [
+    "For years, office software waited for instructions. A worker opened an application, typed a command, checked the result and repeated the process until a task was finished. That routine is now changing. Across banks, hospitals and logistics firms, managers are testing AI agents that can plan a sequence of steps, use several programs and report back when the work is done. The technology does not replace every decision, but it is shifting the human role from doing each click to setting goals and judging outcomes.",
+    "The clearest change is visible in routine administration. An agent can read a supplier invoice, compare it with a purchase order, reconcile the amounts and flag any discrepancy for a person to examine. In customer service, similar systems gather account history, draft a reply and book a follow-up call. These tasks follow rules, produce records and rarely require original thought, so they suit software that can orchestrate tools in a fixed order while leaving exceptions to staff.",
+    "Yet giving software more freedom creates a new problem: control. Companies therefore place agents in a sandbox, a restricted digital space where they can practise on copied data without touching live accounts. Managers also decide which actions need approval, how long access lasts and when to revoke permission if a system behaves oddly. A clear interface matters as much as a clever model, because staff must see what the agent intends to do before money moves or a message reaches a customer.",
+    "The next hurdle is interoperability. Most organisations store information in old databases, spreadsheets and specialist programs that were never designed to cooperate. An agent that works in one department may fail in another simply because labels differ or a password rule blocks it. Vendors promise open standards, but buyers have learned to ask for demonstrations on their own messy systems rather than polished examples prepared in advance.",
+    "The results so far are mixed. Pilot schemes have shortened processing times and reduced queues, but some firms cancelled projects after agents invented references or sent confident answers based on incomplete files. Since 2024, regulators have pressed companies to keep logs, name a person who will oversee each system and prove that errors can be traced. Last year, several large employers paused wider rollouts until those safeguards were in place, even though the underlying models had improved.",
+    "That caution may define the next phase. The winners are unlikely to be firms that hand over the most work at once; they will be those that redesign jobs carefully, train staff to check machine output and measure whether time saved becomes better service. AI agents are becoming part of ordinary work, not because they are flawless, but because organisations are learning where bounded autonomy helps and where human judgement must remain in charge."
+   ],
+   "trans": [
+    "多年来，办公软件一直等待指令。员工打开一个应用，输入命令，检查结果，并重复这一过程，直到任务完成。这一日常正在改变。在银行、医院和物流公司，管理者正在测试能够规划一系列步骤、使用多个程序并在工作完成后汇报的 AI 智能体。这项技术并不能取代每一个决策，但它正在把人的角色从完成每一次点击，转向设定目标和判断结果。",
+    "最明显的变化出现在日常行政工作中。智能体可以读取供应商发票，将其与采购订单比较，核对金额，并标记任何差异供人工审查。在客户服务中，类似系统会收集账户历史、起草回复并预约回访电话。这些任务遵循规则、产生记录，很少需要原创思考，因此适合能够按固定顺序协调工具、同时把例外情况留给员工的软件。",
+    "然而，给予软件更多自由会带来新问题：控制。因此，公司把智能体放在沙盒中，这是一个受限的数字空间，它们可以在复制的数据上练习，而不触碰真实账户。管理者还决定哪些行动需要批准、访问权限持续多久，以及系统行为异常时何时撤销权限。清晰的界面与聪明的模型同样重要，因为在资金转移或消息到达客户之前，员工必须看到智能体打算做什么。",
+    "互操作性是下一个障碍。大多数组织把信息存放在旧数据库、电子表格和专业程序中，这些系统从未被设计为相互协作。一个在某部门能工作的智能体，在另一部门可能仅仅因为标签不同或密码规则阻挡而失败。供应商承诺开放标准，但买家已学会要求在自己杂乱的系统上演示，而不是看事先准备好的精美示例。",
+    "迄今结果喜忧参半。试点项目缩短了处理时间、减少了排队，但一些公司在智能体编造引用或基于不完整文件发送自信答案后取消了项目。自2024年以来，监管机构一直敦促公司保留日志、指定负责监督每个系统的人，并证明错误可以追溯。去年，尽管底层模型有所改进，几家大型雇主仍暂停了更广泛的推广，直到这些保障措施到位。",
+    "这种谨慎可能定义下一阶段。赢家不太可能是那些一次性交出最多工作的公司；它们将是那些仔细重新设计岗位、培训员工检查机器输出，并衡量节省的时间是否转化为更好服务的公司。AI 智能体正在成为日常工作的一部分，不是因为它们完美无缺，而是因为组织正在学习有限自主在何处有帮助，以及人类判断必须在何处继续掌控。"
+   ],
+   "vocab": [
+    {
+     "word": "orchestrate",
+     "ipa": "ˈɔːkɪstreɪt",
+     "tag": "超纲词",
+     "main": "协调安排，统筹（多项工具或步骤）；v. 为管弦乐队编曲",
+     "syn": "coordinate"
+    },
+    {
+     "word": "reconcile",
+     "ipa": "ˈrekənsaɪl",
+     "tag": "六级词汇",
+     "main": "核对使一致，调和（账目）；v. 使和解",
+     "syn": "balance"
+    },
+    {
+     "word": "discrepancy",
+     "ipa": "dɪˈskrepənsi",
+     "tag": "超纲词",
+     "main": "差异，不一致之处",
+     "syn": "inconsistency"
+    },
+    {
+     "word": "sandbox",
+     "ipa": "ˈsændbɒks",
+     "tag": "超纲词",
+     "main": "沙盒（受限的测试环境）；n. 沙坑",
+     "syn": "test environment"
+    },
+    {
+     "word": "revoke",
+     "ipa": "rɪˈvəʊk",
+     "tag": "六级词汇",
+     "main": "撤销，废除（权限、许可）",
+     "syn": "withdraw"
+    },
+    {
+     "word": "interface",
+     "ipa": "ˈɪntəfeɪs",
+     "tag": "六级词汇",
+     "main": "界面，接口；v. （使）连接，交互",
+     "syn": "dashboard"
+    },
+    {
+     "word": "interoperability",
+     "ipa": "ˌɪntərˌɒpərəˈbɪləti",
+     "tag": "超纲词",
+     "main": "互操作性（不同系统协同工作的能力）",
+     "syn": "compatibility"
+    },
+    {
+     "word": "oversee",
+     "ipa": "ˌəʊvəˈsiː",
+     "tag": "六级词汇",
+     "main": "监督，监管；v. 俯瞰",
+     "syn": "supervise"
+    }
+   ],
+   "long": [
+    {
+     "sent": "Across banks, hospitals and logistics firms, managers are testing AI agents that can plan a sequence of steps, use several programs and report back when the work is done.",
+     "structure": "主干为 managers are testing AI agents；that 引导定语从句修饰 agents，从句中 can 后并列 plan、use、report back 三个动词；when 引导时间状语从句；句首 Across... 为地点状语。",
+     "grammar": "主练点1：一般现在时表客观事实/习惯与现在进行时表当前趋势——are testing 用现在进行时强调当前正在展开的趋势，而非长期习惯；与首段 waited、opened 等过去叙述及下文 follow、produce 等一般现在时表规律形成对照。",
+     "trans": "在银行、医院和物流公司，管理者正在测试能够规划一系列步骤、使用多个程序并在工作完成后汇报的 AI 智能体。"
+    },
+    {
+     "sent": "Last year, several large employers paused wider rollouts until those safeguards were in place, even though the underlying models had improved.",
+     "structure": "主干为 several large employers paused wider rollouts；until 引导时间状语从句；even though 引导让步状语从句，had improved 为过去完成时；Last year 为明确的过去时间状语。",
+     "grammar": "主练点2：现在完成时与过去时的时间界限——有 Last year 这一已结束的明确时间点，须用过去时 paused，不能用现在完成时；对比同段 Since 2024, regulators have pressed...，since 加起点表延续至今，故用现在完成时。",
+     "trans": "去年，尽管底层模型有所改进，几家大型雇主仍暂停了更广泛的推广，直到这些保障措施到位。"
+    }
+   ],
+   "imit": {
+    "q": "请用「Across..., ... are testing ... that can ...」的句式翻译： 在学校和医院，工作人员正在试用能够整理记录、提醒复诊并在完成后汇报的软件。",
+    "ans": "Across schools and hospitals, staff are testing software that can organise records, remind patients of follow-up visits and report back when the work is done."
+   },
+   "wc": 462
+  },
+  {
+   "topic": "环境",
+   "title": "Wetlands Are Becoming the City's Coolest Infrastructure",
+   "source": "The Guardian",
+   "sdate": "2026-12-15",
+   "en": [
+    "On a summer afternoon, a city park can feel several degrees cooler than the street beside it. Trees provide shade, soil holds moisture and water evaporates from leaves, yet planners have been treating green space as decoration rather than infrastructure for decades. That view is changing as heatwaves grow longer and intense rain overwhelms drains. From Rotterdam to Singapore, cities are restoring wetlands and floodable parks that cool neighbourhoods in dry weather and store stormwater when clouds burst.",
+    "The physics is simple but powerful. Dark asphalt absorbs sunlight and releases heat after sunset, while pale, reflective surfaces bounce more energy away. A surface with high albedo, meaning it reflects a large share of incoming light, stays cooler than a black roof. Vegetation adds another effect: roots draw water from the ground, leaves release it as vapour, and moving air carries heat away. Good ventilation between buildings matters too, because a breeze can prevent hot air from settling over pavements and bus stops.",
+    "Wetlands perform a similar service for water. Reeds and grasses slow a flood, trap sediment and allow water to sink into the soil, where it can recharge underground stores. Microbes in muddy roots break down some pollutants, reducing the nutrients that cause eutrophication in lakes and rivers. When wetlands disappear under concrete, rain rushes into pipes instead, carrying oil and fertiliser with it and raising the risk of sudden flooding downstream.",
+    "Restoration is not simply a matter of planting anything green. Designers must choose native plants that support insects and birds, while removing invasive species that spread quickly and crowd out local life. A healthy pollinator population, from bees to hoverflies, helps nearby gardens and street trees reproduce. Paths, viewing platforms and shallow edges also invite residents to use the space, which builds public support for maintenance long after the opening ceremony.",
+    "Money remains the hardest argument. A wetland park may cost more at first than a concrete basin, and land in a dense district is valuable. But accountants are beginning to count avoided flood damage, lower energy bills and fewer heat-related hospital visits. In several European cities, projects that had once looked like luxuries have paid for themselves by protecting homes and keeping outdoor workers safer during extreme heat.",
+    "The lesson is not that nature can solve every urban problem alone. Cities still need sound drains, shaded housing and emergency plans. Yet treating parks, rivers and wetlands as working systems, rather than scenery, gives planners more tools at once: cooler streets, cleaner water and places where wildlife can return. In a hotter century, that combination may be as essential as roads and power lines."
+   ],
+   "trans": [
+    "夏日午后，城市公园会比旁边的街道凉爽几度。树木提供阴凉，土壤保持水分，水从叶片蒸发，然而几十年来规划者一直把绿地视为装饰而非基础设施。随着热浪持续时间变长、强降雨使排水系统不堪重负，这一看法正在改变。从鹿特丹到新加坡，城市正在恢复湿地和可淹没的公园，它们在干燥天气为社区降温，在暴雨时储存雨水。",
+    "其物理原理简单却强大。深色沥青吸收阳光并在日落后释放热量，而浅色、反光的表面反射更多能量。反照率高的表面，即反射大部分入射光的表面，比黑色屋顶更凉爽。植被还有另一作用：根系从地下吸水，叶片将其以蒸汽形式释放，流动的空气带走热量。建筑之间的良好通风也很重要，因为微风可以防止热空气停留在人行道和公交站上方。",
+    "湿地对水也发挥类似作用。芦苇和草减缓洪水、截留沉积物，并让水渗入土壤，在那里补给地下水库。泥泞根系中的微生物分解一些污染物，减少导致湖泊和河流富营养化的营养物质。当湿地消失在混凝土下时，雨水转而冲入管道，携带油污和化肥，增加下游突发洪水的风险。",
+    "恢复不仅仅是种任何绿色植物的问题。设计者必须选择支持昆虫和鸟类的本地植物，同时清除迅速蔓延、挤占本地生物生存空间的入侵物种。健康的传粉者种群，从蜜蜂到食蚜蝇，帮助附近花园和行道树繁殖。小径、观景平台和浅水边缘也邀请居民使用该空间，这在开幕式之后很久仍能建立公众对维护的支持。",
+    "资金仍是最难的争论。湿地公园初期可能比混凝土蓄水池成本更高，而密集地区的土地很宝贵。但会计人员开始计算避免的洪水损失、更低的能源账单和更少的热相关住院。在几个欧洲城市，曾经看似奢侈的项目已通过保护住宅和在极端高温下保障户外工作者安全而收回成本。",
+    "教训并非自然能独自解决每个城市问题。城市仍需要完善的排水、阴凉的住房和应急计划。然而，把公园、河流和湿地视为工作系统而非风景，能同时给规划者更多工具：更凉爽的街道、更清洁的水以及野生动物可以回归的地方。在更炎热的世纪，这种组合可能与道路和电力线一样必不可少。"
+   ],
+   "vocab": [
+    {
+     "word": "stormwater",
+     "ipa": "ˈstɔːmwɔːtə",
+     "tag": "超纲词",
+     "main": "雨水径流，暴雨径流",
+     "syn": "rain runoff"
+    },
+    {
+     "word": "reflective",
+     "ipa": "rɪˈflektɪv",
+     "tag": "六级词汇",
+     "main": "反光的，反射的；adj. 沉思的",
+     "syn": "shiny"
+    },
+    {
+     "word": "albedo",
+     "ipa": "ælˈbiːdəʊ",
+     "tag": "超纲词",
+     "main": "反照率（表面反射阳光的比例）",
+     "syn": "reflectivity"
+    },
+    {
+     "word": "ventilation",
+     "ipa": "ˌventɪˈleɪʃn",
+     "tag": "六级词汇",
+     "main": "通风，空气流通",
+     "syn": "airflow"
+    },
+    {
+     "word": "recharge",
+     "ipa": "ˌriːˈtʃɑːdʒ",
+     "tag": "超纲词",
+     "main": "补给，补充（地下水）；v. 给电池充电",
+     "syn": "replenish"
+    },
+    {
+     "word": "eutrophication",
+     "ipa": "juːˌtrɒfɪˈkeɪʃn",
+     "tag": "超纲词",
+     "main": "富营养化（水体营养过剩）",
+     "syn": "nutrient enrichment"
+    },
+    {
+     "word": "invasive",
+     "ipa": "ɪnˈveɪsɪv",
+     "tag": "超纲词",
+     "main": "入侵性的，蔓延的；adj. 侵入性的（手术）",
+     "syn": "spreading"
+    },
+    {
+     "word": "pollinator",
+     "ipa": "ˈpɒlɪneɪtə",
+     "tag": "超纲词",
+     "main": "传粉者，传粉昆虫",
+     "syn": "pollen carrier"
+    }
+   ],
+   "long": [
+    {
+     "sent": "Trees provide shade, soil holds moisture and water evaporates from leaves, yet planners have been treating green space as decoration rather than infrastructure for decades.",
+     "structure": "前半为三个并列分句 Trees provide...、soil holds...、water evaporates...，yet 连接转折分句 planners have been treating...；as decoration rather than infrastructure 作宾语补足语，for decades 为持续时间状语。",
+     "grammar": "主练点3：现在完成进行时表持续至今——have been treating（have been + 现在分词）强调几十年来一直持续的观念/做法并延续到现在，与 for decades 搭配；对比一般现在时 provide/holds/evaporates 表客观规律。",
+     "trans": "树木提供阴凉，土壤保持水分，水从叶片蒸发，然而几十年来规划者一直把绿地视为装饰而非基础设施。"
+    },
+    {
+     "sent": "In several European cities, projects that had once looked like luxuries have paid for themselves by protecting homes and keeping outdoor workers safer during extreme heat.",
+     "structure": "主干为 projects have paid for themselves（现在完成时）；that 引导定语从句修饰 projects，从句谓语 had looked 为过去完成时；by protecting... and keeping... 为方式状语，两个动名词并列。",
+     "grammar": "主练点4：过去完成时表过去的过去——had once looked（had + 过去分词）表示在 have paid 这一已发生结果之前更早的过去状态，即先被看作奢侈、后收回成本，时间层次先后分明。",
+     "trans": "在几个欧洲城市，曾经看似奢侈的项目已通过保护住宅和在极端高温下保障户外工作者安全而收回成本。"
+    }
+   ],
+   "imit": {
+    "q": "请用「... have paid for themselves by ... and ...」的句式翻译： 这些屋顶花园已通过降低室温和减少雨水径流而收回了成本。",
+    "ans": "These rooftop gardens have paid for themselves by lowering indoor temperatures and reducing stormwater runoff."
+   },
+   "wc": 437
+  },
+  {
+   "en": [
+    "For years, parents in many rich countries treated a university degree as the only respectable route to a secure job. That assumption is now being tested. As governments encourage reshoring and firms complain that they cannot find technicians, colleges that teach practical trades are filling classrooms that once stood half empty. Their appeal is simple: a shorter course, lower fees and a diploma that leads directly to work.",
+    "The change is most visible in towns where a factory, hospital or construction firm works closely with a local college. Students spend part of the week in a classroom and part on a placement, learning under people who do the job every day. A trainee electrician, for example, may wire a real building rather than a practice board, while a foreman checks the work and explains why a small mistake can become an expensive fault. Employers, in turn, get to know recruits before they hire them. Parents who once worried about status are beginning to notice the arithmetic: a graduate with a practical skill may earn a steady wage at twenty, while a friend with a general degree is still searching for a first job and paying rent in an expensive city.",
+    "Colleges are responding with unusual speed. Next term, one college in the north of England will expand its evening workshops, is going to recruit two more instructors, and is to open a second site in an industrial park, where the first cohort is about to begin a twelve-week programme in plumbing and carpentry. Such courses are aimed not only at school leavers but also at adults who want to change jobs without giving up their income for three years.",
+    "Expansion, however, brings problems of space, equipment and safety. While the main hall is being rewired for welding booths, evening classes have been moved to a temporary unit, and every trainee has been issued with protective clothing before the first practical session. Teachers say that good tools matter as much as good textbooks: students who learn on outdated machines may struggle when they meet modern equipment at work, however strong their theory may be.",
+    "None of this means that universities are finished, or that every teenager should choose a trade. Academic study still opens doors that practical training does not. But the old hierarchy, in which working with your hands was treated as a second-best option, looks increasingly out of date. In an economy short of people who can build, repair and maintain things, the workshop has become a classroom with a waiting list. The lesson for schools is not to push every pupil in one direction, but to present both routes honestly, with real information about pay, prospects and the kind of work each path actually involves from day to day."
+   ],
+   "imit": {
+    "ans": "Next month, the city library will extend its opening hours, is going to hire two more librarians, and is to open a branch in the community centre, where the first reading group is about to begin its activities.",
+    "q": "用将来时的多种表达仿写：下个月，市图书馆将延长开放时间，计划再雇两名管理员，并将在社区中心开设分馆，第一批读书会即将在那里开始活动。（will / be going to / be to do / be about to 各用一次）"
+   },
+   "long": [
+    {
+     "grammar": "主练点5：将来时多种表达——will expand 表将来计划/决定，be going to recruit 表已打算的安排，be to open 表按计划或正式安排将要发生，be about to begin 表即刻就要开始；四种形式同句对照，语气由一般将来渐强到迫在眉睫。",
+     "sent": "Next term, one college in the north of England will expand its evening workshops, is going to recruit two more instructors, and is to open a second site in an industrial park, where the first cohort is about to begin a twelve-week programme in plumbing and carpentry.",
+     "structure": "主干为 one college ... will expand ..., is going to recruit ... and is to open ...，三个并列谓语共用同一主语；Next term 为时间状语；where 引导非限制性定语从句修饰 a second site，从句主干为 the first cohort is about to begin a ... programme。",
+     "trans": "下学期，英格兰北部的一所学院将扩建其晚间车间，计划再招聘两名教师，并将在一座工业园区开设第二个校区，第一批学员即将在那里开始为期十二周的管道与木工课程。"
+    },
+    {
+     "grammar": "主练点6：被动语态基本式与被动进行/完成式——is being rewired 是现在进行时的被动式（be being + 过去分词，表正在被重新布线），have been moved / has been issued 是现在完成时的被动式（have/has been + 过去分词，表已完成且结果仍在）。",
+     "sent": "While the main hall is being rewired for welding booths, evening classes have been moved to a temporary unit, and every trainee has been issued with protective clothing before the first practical session.",
+     "structure": "While 引导时间状语从句，主干为 the main hall is being rewired；主句由 and 连接两个并列分句：evening classes have been moved ... 与 every trainee has been issued with ...；before the first practical session 为时间状语。",
+     "trans": "当主车间正在为焊接工位重新布线时，晚间课程已被转移到一处临时场地，每名学员在第一节实操课前都已领到防护服。"
+    }
+   ],
+   "sdate": "2026-12-08",
+   "source": "The Economist",
+   "title": "The Workshop Is Back in Fashion",
+   "topic": "教育",
+   "trans": [
+    "多年来，许多富裕国家的家长把大学学位视为通往稳定工作的唯一体面途径。这一观念如今正受到检验。随着各国政府鼓励制造业回流、企业抱怨招不到技术人员，教授实用技艺的学院正在填满曾经半空的教室。它们的吸引力很简单：学制更短、费用更低，而且文凭能直接通向工作。",
+    "这一变化在工厂、医院或建筑公司与当地学院密切合作的城镇最为明显。学生一周中一部分时间在教室上课，一部分时间参加实习安置，在每天从事这项工作的人指导下学习。例如，一名电工学员可能要为一栋真实建筑布线，而不是在练习板上操作，同时一名工头会检查其工作，并解释为什么一个小错误可能变成代价高昂的故障。而雇主则能在正式雇用之前先了解这些新人。 曾经担心社会地位的家长开始注意到这笔账：一个掌握实用技能的毕业生二十岁时可能已拿到稳定工资，而一个拥有普通学位的朋友还在寻找第一份工作，并在昂贵的城市里付着房租。",
+    "学院的反应异常迅速。下学期，英格兰北部的一所学院将扩建其晚间车间，计划再招聘两名教师，并将在一座工业园区开设第二个校区，第一批学员即将在那里开始为期十二周的管道与木工课程。这类课程不仅面向离校生，也面向那些想换工作、又不想三年没有收入的成年人。",
+    "然而，扩张也带来了空间、设备和安全方面的问题。当主车间正在为焊接工位重新布线时，晚间课程已被转移到一处临时场地，每名学员在第一节实操课前都已领到防护服。教师们说，好的工具与好的教材同样重要：在过时机器上学习的学生，即使理论再扎实，到了工作中面对现代设备时也可能感到吃力。",
+    "这一切并不意味着大学已经没落，也不意味着每个青少年都应选择一门手艺。学术学习仍然能打开实用培训打不开的门。但那种把动手工作视为次选的旧等级观念，看起来越来越过时。在一个缺少能建造、修理和维护东西的人的经济体中，车间已经变成了一间需要排队等候的教室。 对学校而言，启示不是把每个学生都推向同一个方向，而是诚实地呈现两条路径，提供关于薪酬、前景以及每条路径日常实际涉及何种工作的真实信息。"
+   ],
+   "vocab": [
+    {
+     "ipa": "ˌriːˈʃɔːrɪŋ",
+     "main": "（制造业）回流，迁回本土",
+     "syn": "relocation home",
+     "tag": "超纲词",
+     "word": "reshoring"
+    },
+    {
+     "ipa": "dɪˈpləʊmə",
+     "main": "文凭，毕业证书；n. 资格证书",
+     "syn": "certificate",
+     "tag": "六级词汇",
+     "word": "diploma"
+    },
+    {
+     "ipa": "ˈpleɪsmənt",
+     "main": "实习安置，工作实习；n. 放置，安放",
+     "syn": "internship",
+     "tag": "六级词汇",
+     "word": "placement"
+    },
+    {
+     "ipa": "ˌtreɪˈniː",
+     "main": "学员，实习生，受训者",
+     "syn": "apprentice",
+     "tag": "六级词汇",
+     "word": "trainee"
+    },
+    {
+     "ipa": "ˈfɔːmən",
+     "main": "工头，领班；n. 陪审团主席",
+     "syn": "supervisor",
+     "tag": "超纲词",
+     "word": "foreman"
+    },
+    {
+     "ipa": "ˈplʌmɪŋ",
+     "main": "管道工程，水暖系统",
+     "syn": "pipework",
+     "tag": "超纲词",
+     "word": "plumbing"
+    },
+    {
+     "ipa": "ˈkɑːpəntri",
+     "main": "木工，木匠活",
+     "syn": "woodwork",
+     "tag": "超纲词",
+     "word": "carpentry"
+    },
+    {
+     "ipa": "ˈweldɪŋ",
+     "main": "焊接",
+     "syn": "joining by heat",
+     "tag": "超纲词",
+     "word": "welding"
+    }
+   ],
+   "wc": 461
+  },
+  {
+   "en": [
+    "On a grey morning in December, it is tempting to stay indoors, scroll through messages and promise to exercise tomorrow. Yet a growing body of research suggests that even a brief walk or run can lift mood for hours afterwards. For people whose days are largely sedentary, the effect may be especially noticeable: the body wakes up, breathing deepens, and problems that felt overwhelming at a desk often look smaller outdoors. The barrier is rarely knowledge; most people already know that movement is good for them. It is the first five minutes, when shoes must be found and the cold must be faced, that decide whether the plan survives.",
+    "Scientists are still untangling exactly why movement helps. Such aerobic exercise raises the heart rate and increases blood flow to the brain. It may also prompt the release of chemicals such as endorphin, which can ease pain and produce a mild sense of pleasure. Just as important, exercise gives the mind a break from rumination. Counting steps, watching the path or keeping time with music leaves less room for the same anxious thought to circle again and again.",
+    "The evidence, though, needs careful reading. A student who feels calmer after a run must have slept better the night before, may have benefited from daylight, or might simply have escaped a noisy room for half an hour, although researchers could have mistaken correlation for cause in some early studies. Better trials, which compare similar groups over several weeks, still find a real benefit, but it is usually moderate rather than miraculous.",
+    "That is why specialists talk about moderation rather than heroic effort. Beginners should start with short and regular sessions, ought to leave time for recovery, need not chase a personal best every week, and dare not ignore pain that persists for several days. Such overtraining can leave people exhausted and irritable, wiping out the very gains they hoped for. A routine that survives bad weather and busy weeks beats an ambitious plan abandoned by February.",
+    "Exercise is not a substitute for treatment when low mood is severe or long-lasting, and nobody should feel guilty for resting. But as one tool among others, alongside sleep, daylight, friendship and, for some, meditation, regular movement is unusually cheap and widely available. It also answers a quieter problem: boredom. A walk with a purpose, however small, reminds a tired mind that the day can still change direction, and that stamina for life is built one ordinary session at a time. Starting small is not a failure of ambition. It is often the reason a habit lasts long enough to matter."
+   ],
+   "imit": {
+    "ans": "He did not come to class today; he must have been ill, may have seen a doctor, or might simply have overslept, although the teacher could have mistaken his absence for skipping class.",
+    "q": "用情态动词表推测仿写：他今天没来上课，必定是生病了，可能去看了医生，也可能只是睡过头了，尽管老师可能把他的缺席误当成了逃课。（must / may / might / could + have done 各用一次）"
+   },
+   "long": [
+    {
+     "grammar": "主练点7：情态动词表推测——must have slept 表对过去的肯定推测（必定已经），may have benefited / might have escaped 表可能性推测（可能已经，might 语气更弱），could have mistaken 表过去可能发生（也可能已经误认）；均为情态动词 + have + 过去分词。",
+     "sent": "A student who feels calmer after a run must have slept better the night before, may have benefited from daylight, or might simply have escaped a noisy room for half an hour, although researchers could have mistaken correlation for cause in some early studies.",
+     "structure": "主干为 A student ... must have slept ..., may have benefited ... or might ... have escaped ...，三个并列谓语共用主语 A student；who feels calmer after a run 为定语从句修饰 student；although 引导让步状语从句，主干为 researchers could have mistaken correlation for cause。",
+     "trans": "一名跑步后感到更平静的学生，必定是前一晚睡得更好，可能是受益于日光，也可能只是离开了嘈杂的房间半小时，尽管研究者在一些早期研究中可能把相关性误当成了因果关系。"
+    },
+    {
+     "grammar": "主练点8：情态动词表义务与建议——should start 与 ought to leave 表建议/应当，need not chase 表不必（need 作情态动词，否定式 need not + 动词原形），dare not ignore 表不敢/绝不能（dare 作情态动词，否定式 dare not + 动词原形）。",
+     "sent": "Beginners should start with short and regular sessions, ought to leave time for recovery, need not chase a personal best every week, and dare not ignore pain that persists for several days.",
+     "structure": "主干为 Beginners should start ..., ought to leave ..., need not chase ... and dare not ignore pain，四个并列谓语共用主语 Beginners；that persists for several days 为定语从句修饰 pain。",
+     "trans": "初学者应该从短时、规律的锻炼开始，应当留出恢复时间，不必每周都追求个人最佳成绩，也绝不能忽视持续数日的疼痛。"
+    }
+   ],
+   "sdate": "2026-12-15",
+   "source": "BBC News",
+   "title": "A Short Run for a Clearer Head",
+   "topic": "心理健康",
+   "trans": [
+    "在十二月一个灰蒙蒙的早晨，人很容易想待在室内，刷着消息，并承诺明天再锻炼。然而，越来越多的研究表明，即使是短暂的散步或跑步，也能在之后数小时内提升情绪。对于整天基本久坐不动的人来说，这种效果可能尤其明显：身体被唤醒，呼吸加深，那些在办公桌前显得难以承受的问题，到了户外往往看起来没那么严重了。 障碍很少在于知识；大多数人本来就知道运动对自己有益。真正决定计划能否坚持下去的，是最初的五分钟——要找到鞋子，还要面对寒冷。",
+    "科学家们仍在梳理运动究竟为何有益。有氧运动会提高心率，增加流向大脑的血液。它还可能促使内啡肽等化学物质释放，这类物质能缓解疼痛并带来轻微的愉悦感。同样重要的是，运动让大脑从反复思虑中得到休息。数步数、留意路面或随着音乐打拍子，都会让同一个焦虑念头一遍遍打转的空间变小。",
+    "不过，相关证据需要仔细解读。一名跑步后感到更平静的学生，必定是前一晚睡得更好，可能是受益于日光，也可能只是离开了嘈杂的房间半小时，尽管研究者在一些早期研究中可能把相关性误当成了因果关系。那些在数周内比较相似群体的更严谨试验，仍然发现了真实的益处，但这种益处通常是适度的，而非奇迹般的。",
+    "这正是专家们谈论适度而非拼命努力的原因。初学者应该从短时、规律的锻炼开始，应当留出恢复时间，不必每周都追求个人最佳成绩，也绝不能忽视持续数日的疼痛。过度训练会让人筋疲力尽、烦躁易怒，抹去他们原本希望获得的收益。一套能在坏天气和忙碌周里坚持下来的日常安排，胜过一个到二月就被放弃的雄心勃勃的计划。",
+    "当情绪低落严重或持续很久时，运动不能替代治疗，任何人也不应因休息而感到内疚。但作为众多工具之一，与睡眠、日光、友谊以及对某些人而言的冥想并列，规律运动异常便宜且随处可得。它还回应了一个更安静的问题：无聊。一次有目的的散步，无论多么微小，都会提醒疲惫的大脑：这一天仍然可以改变方向，而生活的耐力正是在一次次平常的锻炼中建立起来的。 从小处开始不是缺乏雄心，这往往正是一个习惯能持续足够久、产生实际作用的原因。"
+   ],
+   "vocab": [
+    {
+     "ipa": "ˈsedəntəri",
+     "main": "久坐不动的，坐着的",
+     "syn": "inactive",
+     "tag": "六级词汇",
+     "word": "sedentary"
+    },
+    {
+     "ipa": "eəˈrəʊbɪk",
+     "main": "有氧的，需氧的",
+     "syn": "oxygen-using",
+     "tag": "超纲词",
+     "word": "aerobic"
+    },
+    {
+     "ipa": "enˈdɔːfɪn",
+     "main": "内啡肽（体内天然镇痛物质）",
+     "syn": "natural painkiller",
+     "tag": "超纲词",
+     "word": "endorphin"
+    },
+    {
+     "ipa": "ˌmɒdəˈreɪʃən",
+     "main": "适度，节制；n. 温和，缓和",
+     "syn": "restraint",
+     "tag": "六级词汇",
+     "word": "moderation"
+    },
+    {
+     "ipa": "ˌəʊvəˈtreɪnɪŋ",
+     "main": "过度训练",
+     "syn": "excessive training",
+     "tag": "超纲词",
+     "word": "overtraining"
+    },
+    {
+     "ipa": "ˌmedɪˈteɪʃən",
+     "main": "冥想，静坐；n. 沉思，深思",
+     "syn": "mindfulness practice",
+     "tag": "六级词汇",
+     "word": "meditation"
+    },
+    {
+     "ipa": "ˈbɔːdəm",
+     "main": "无聊，厌倦",
+     "syn": "tedium",
+     "tag": "六级词汇",
+     "word": "boredom"
+    },
+    {
+     "ipa": "ˈstæmɪnə",
+     "main": "耐力，持久力，体力",
+     "syn": "endurance",
+     "tag": "六级词汇",
+     "word": "stamina"
+    }
+   ],
+   "wc": 435
+  },
+  {
+   "en": [
+    "At seven in the morning, before the buses fill and the office towers light up, the proprietor of a small grocery lifts the shutter and sweeps the pavement outside her storefront. She knows which customers take sugar in their tea, whose grandson has just started school, and who will ask her to read a hospital letter. Such knowledge looks informal, even old-fashioned, but in a city of ageing residents it has become a form of economic infrastructure.",
+    "The arithmetic, however, is unforgiving. Rent, electricity and delivery charges rise faster than the price of rice or milk, while supermarkets and online platforms can undercut almost every staple. A small shop cannot stock everything, and what it does stock may not sell. The perishable food on its shelves is the sharpest risk: buy too little and regulars leave empty-handed; buy too much and spoilage eats the week's profit. A careful markdown in the late afternoon, selling greens and bread at a small loss, is often better than throwing them away at night.",
+    "What keeps such shops alive is not scale but a loyal clientele. Older shoppers, in particular, value a short walk, a familiar face and the chance to buy one onion rather than a sealed bag of six. Their frugality is sometimes mistaken for unwillingness to spend, yet it reflects a lifetime of budgeting on fixed incomes. A shop that respects that discipline, by weighing small quantities honestly and explaining price rises plainly, earns patronage that advertising cannot buy. Trust, repeated daily in tiny transactions, becomes a kind of credit.",
+    "Many owners have therefore widened what a shop is for. They take in parcels, top up travel cards, print documents, order medicine for collection and keep a stool by the counter for anyone who needs to rest. In a district where flats are small and lifts are unreliable, the corner shop has become a place to collect parcels, charge a phone and ask whether the clinic has reopened after a holiday. None of these services is lucrative on its own. Together, they give residents reasons to come through the door, and a reason to return is often worth more than a discount.",
+    "Cities that praise lively streets should notice this quiet work. Planning rules that favour only large units, or rents set as if every tenant were a chain, can erase the very businesses that make a neighbourhood walkable. Modest help, such as shared delivery schemes, simpler licences for pavement seating and protection for long-established traders, would cost less than rebuilding social life after it has gone. To keep such a shop open is to accept that profit will rarely come from volume alone. It comes, instead, from being needed, in small ways, every single day."
+   ],
+   "imit": {
+    "ans": "To run a neighbourhood bookshop is to accept that readers may come slowly, but will return year after year.",
+    "q": "仿照「To keep such a shop open is to accept that...」的句式，写一句话：要经营一家社区书店，就要接受读者来得慢、但会年年回来这一事实。"
+   },
+   "long": [
+    {
+     "grammar": "主练点9：不定式作主语/宾语/表语。本句同时出现不定式作主语与作表语，前后呼应，形成「做某事就是接受某事」的判断结构。",
+     "sent": "To keep such a shop open is to accept that profit will rarely come from volume alone.",
+     "structure": "主干为 To keep such a shop open is to accept that...：句首不定式短语作主语，系动词 is 后接不定式短语作表语；that 引导宾语从句，作 accept 的宾语，从句中 profit 为主语，will come 为谓语，from volume alone 为介词短语。",
+     "trans": "要让这样一家店开下去，就要接受利润很少只来自销量。"
+    },
+    {
+     "grammar": "主练点10：不定式作定语后置修饰名词。to collect parcels 等三个不定式紧跟在名词 place 之后，说明这是一个「用来做何事」的地方，后两个省略 to。",
+     "sent": "In a district where flats are small and lifts are unreliable, the corner shop has become a place to collect parcels, charge a phone and ask whether the clinic has reopened after a holiday.",
+     "structure": "主干为 the corner shop has become a place；句首介词短语 In a district 作地点状语，where 引导定语从句修饰 district，从句内 flats 与 lifts 两个并列主谓结构；place 后接三个并列不定式 to collect、(to) charge、(to) ask 作后置定语，whether 引导宾语从句作 ask 的宾语。",
+     "trans": "在一个住宅狭小、电梯不可靠的街区，街角小店已经成为一个可以取包裹、给手机充电、询问诊所假期后是否重新开门的地方。"
+    }
+   ],
+   "sdate": "2026-12-18",
+   "source": "The Guardian",
+   "title": "The Corner Shop as Quiet Infrastructure",
+   "topic": "经济与职场",
+   "trans": [
+    "清晨七点，在公交车挤满乘客、写字楼亮起灯光之前，一家小杂货店的店主拉起卷帘门，清扫店面外的人行道。她知道哪些顾客喝茶要放糖，谁的孙子刚上学，谁会请她帮忙读医院的信件。这类了解看似随意、甚至有些过时，但在一座居民日益老龄化的城市里，它已经成为一种经济基础设施。",
+    "然而，账目算起来毫不留情。房租、电费和配送费涨得比米价、奶价还快，而超市和网络平台几乎能把每一种主食都卖得更便宜。小店不可能什么都备货，备了的货也未必卖得出去。货架上的易腐食品风险最大：进货太少，老顾客会空手而归；进货太多，变质损耗就会吃掉一周的利润。傍晚时仔细地降价处理，把青菜和面包略亏本卖掉，往往比夜里把它们扔掉要好。",
+    "让这类店铺活下去的不是规模，而是忠诚的顾客群。尤其是老年购物者，他们看重路程短、面孔熟悉，以及能只买一个洋葱、而不必买一整袋六个。他们的节俭有时被误解为不愿花钱，其实那反映了靠固定收入过日子一辈子养成的预算习惯。一家尊重这种习惯的店——称少量商品时诚实、解释涨价时坦白——就能赢得广告买不来的惠顾。信任在每天细小的交易中反复积累，便成了一种信用。",
+    "因此，许多店主拓宽了店铺的用途。他们代收包裹、给交通卡充值、打印文件、代订药品供人领取，还在柜台旁放一把凳子，供需要休息的人坐。在一个住宅狭小、电梯不可靠的街区，街角小店已经成为一个可以取包裹、给手机充电、询问诊所假期后是否重新开门的地方。这些服务单看哪一项都不赚钱，但合在一起，它们给了居民进门的理由，而一个让人愿意再来的理由，往往比折扣更值钱。",
+    "那些赞美街道活力的城市，应该注意到这份安静的工作。只偏爱大面积商铺的规划规则，或是把每位租户都当作连锁店来定租金，都会抹去那些让街区适合步行的生意。适度的帮助——比如共享配送计划、简化人行道座位许可、保护经营多年的商户——代价远低于在社会生活消失后再去重建它。要让这样一家店开下去，就要接受利润很少只来自销量。利润来自它每天以细小的方式被人需要。"
+   ],
+   "vocab": [
+    {
+     "ipa": "prəˈpraɪətər",
+     "main": "店主，业主；n. 所有人",
+     "syn": "owner",
+     "tag": "六级词汇",
+     "word": "proprietor"
+    },
+    {
+     "ipa": "ˈstɔːfrʌnt",
+     "main": "店面，临街铺面",
+     "syn": "shopfront",
+     "tag": "超纲词",
+     "word": "storefront"
+    },
+    {
+     "ipa": "ˈperɪʃəbl",
+     "main": "易腐烂的，易变质的；n. 易腐食品",
+     "syn": "spoiling",
+     "tag": "六级词汇",
+     "word": "perishable"
+    },
+    {
+     "ipa": "ˈspɔɪlɪdʒ",
+     "main": "变质损耗，腐坏造成的损失",
+     "syn": "waste",
+     "tag": "超纲词",
+     "word": "spoilage"
+    },
+    {
+     "ipa": "ˈmɑːrkdaʊn",
+     "main": "降价，减价幅度；n. 标记语言（Markdown）",
+     "syn": "reduction",
+     "tag": "超纲词",
+     "word": "markdown"
+    },
+    {
+     "ipa": "ˌkliːənˈtel",
+     "main": "顾客群，客户群",
+     "syn": "customers",
+     "tag": "超纲词",
+     "word": "clientele"
+    },
+    {
+     "ipa": "fruːˈgæləti",
+     "main": "节俭，俭省",
+     "syn": "thrift",
+     "tag": "超纲词",
+     "word": "frugality"
+    },
+    {
+     "ipa": "ˈpætrənɪdʒ",
+     "main": "惠顾，光顾；n. 赞助，资助",
+     "syn": "custom",
+     "tag": "超纲词",
+     "word": "patronage"
+    }
+   ],
+   "wc": 455
+  },
+  {
+   "en": [
+    "At eight in the evening, when most offices have emptied and the winter streets shine with frost, a queue is still forming outside the city museum. Students arrive with notebooks, grandparents bring children in padded coats, and a young couple who might never visit by day stop to read the poster twice. Inside, the lights are lower than usual, the courtyards smell faintly of tea, and a guide is explaining why the longest night of the year once mattered so much to farming families. The museum has not changed its collection for the night. It has changed the hour, and with it, the mood in which the past is met.",
+    "The museum extended its hours in order to reach people who work through the day, only to discover that darkness itself had become part of the attraction. Visitors move more slowly after dark, speak more quietly and stay longer in front of a single case. So as to keep the evening from feeling like a rushed extension of office hours, the staff dim the corridors, open the garden pavilion and let a small string ensemble play where school groups usually gather. What began as a practical answer to busy schedules has turned into a different way of paying attention.",
+    "The centrepiece this season is an exhibition built around the twenty-four solar terms. A yellowed almanac lies open at the page for the winter solstice, its margins crowded with notes about soup, debt and the repair of a roof. Nearby, a diagram shows how the equinox divides day and night almost evenly, while recordings of market cries and temple bells mark the turning of the year in sound rather than numbers. For city children who buy strawberries in January, the old calendar can seem remote. Placed beside seed packets, work songs and a farmer's patched jacket, it becomes a record of waiting, and of knowing when not to hurry. A wall chart invites visitors to match each term with a food, a flower and a piece of work, and the answers are rarely as simple as the labels suggest. Spring, in this telling, is not a date but a negotiation among soil, rain and human patience.",
+    "Other galleries reward the same patience. A chipped earthenware bowl, too plain to draw a crowd at noon, holds a whole household in its curve: the hand that shaped it, the fire that hardened it and the meals it carried through years of scarcity. Each artefact on the night route has been chosen not for rarity alone but for the questions it can start. Why was this key worn smooth on one side? Who mended this shoe, and for whom? A good label, the staff say, should answer one question and leave another open, so that looking becomes a conversation rather than a test. Children are given torches with soft beams and asked to find three signs of repair, a game that quietly teaches them to value mending over replacement.",
+    "In a side room, the conversation is literal. An elderly descendant of a dockside family sits beside a photograph of his grandfather and tells visitors how the river froze, how coal was shared and how a wedding procession once crossed the ice with drums. Preserving a city, one curator argues, means more than keeping its finest objects safe; it also means recording the voices that can still explain what those objects were for. Visitors are invited to add their own memories to a wall of cards, and many admit to feeling that their family's small history belongs in the building too.",
+    "Outside, the courtyard offers another kind of archive. Standing beneath the bare branches of a ginkgo tree, a local opera singer warms her voice while an audience settles onto stone benches with cups of hot water. The aria she chooses is short, a farewell sung by a daughter leaving home, and the words carry easily in the cold air. A child in the front row, mimicking the singer's raised sleeve, learns the gesture before she understands the story. That order, body first and explanation later, is how many traditions have always travelled from one generation to the next.",
+    "Not every memory in the building is gentle. A long wall of photographs shows streets that no longer exist: a bathhouse with a tiled roof, a row of workshops, a cinema whose hand-painted posters promised adventure every Friday. Captions give the year of demolition for each site, but former residents have added their own notes underneath, naming the noodle stall on the corner or the neighbour who kept pigeons on the roof. The effect is not simple nostalgia. It asks a harder question about what a growing city owes to the people whose everyday landmarks have been cleared away. Several visitors recognise a doorway or a signboard and call others over, turning a private recollection into a small public ceremony of naming what has vanished.",
+    "There are risks in turning heritage into an evening out. Queues can make contemplation impossible, fragile objects cannot bear unlimited light and touch, and a programme designed for photographs may flatten the very customs it claims to celebrate. The museum has therefore capped ticket numbers, rotated sensitive pieces back into storage and trained volunteers to slow visitors down rather than hurry them along. An epitaph copied from a family tomb, for example, is shown only as a rubbing, while the stone itself rests in the dark. Care, in this setting, is not the opposite of access; it is what makes access possible for longer than one season. Numbers, too, are part of the lesson: a city that cannot say no to a crowd will soon have less worth crowding for.",
+    "By half past ten, the last visitors drift towards the gate, carrying paper lanterns made in a workshop and arguing cheerfully about which solar term fits their own birthdays. Nothing spectacular has happened. No treasure has been unveiled, and no record has been broken. Yet people who arrived as strangers have listened to an old man's story, hummed a tune they half remember and looked closely at a bowl they would once have passed without a glance. The night has given them a slower measure of value, one in which attention counts for more than novelty and memory is treated as a public good. If a museum can do that after dark, in the middle of winter, it is not merely storing the past. It is teaching a city how to keep company with it."
+   ],
+   "imit": {
+    "ans": "The library kept its reading room open late in order to help students preparing for exams, only to discover that many came simply to enjoy the quiet.",
+    "q": "仿照「The museum extended its hours in order to..., only to discover that...」的句式，写一句话：图书馆把自习室开放到深夜，是为了方便备考的学生，结果却发现许多人只是来享受安静。"
+   },
+   "long": [
+    {
+     "grammar": "主练点11：不定式作目的/结果状语 in order to/so as to/only to。本句前半 in order to 表目的，后半 only to 表未曾预料的结果，一句对照两种用法。",
+     "sent": "The museum extended its hours in order to reach people who work through the day, only to discover that darkness itself had become part of the attraction.",
+     "structure": "主干为 The museum extended its hours；in order to reach people 作目的状语，who 引导定语从句修饰 people；only to discover that... 作结果状语，表示出乎意料的结果，that 引导宾语从句作 discover 的宾语。",
+     "trans": "博物馆延长开放时间，是为了让白天工作的人也能来参观，结果却发现黑暗本身成了吸引力的一部分。"
+    },
+    {
+     "grammar": "主练点12：动名词作主语/宾语及固定搭配。Preserving 作主语，keeping、recording 作宾语；mean doing 与 admit to doing 等均为动名词固定搭配（本篇正文另有 admit to feeling）。",
+     "sent": "Preserving a city, one curator argues, means more than keeping its finest objects safe; it also means recording the voices that can still explain what those objects were for.",
+     "structure": "主干为 Preserving a city means more than keeping...；句首动名词短语 Preserving a city 作主语，one curator argues 为插入成分；keeping its finest objects safe 为动名词短语作介词 than 的宾语；分号后 it also means recording the voices，recording... 作 means 的宾语，that 引导定语从句修饰 voices，what 引导宾语从句作 explain 的宾语。",
+     "trans": "一位策展人认为，保存一座城市，不只是保管好它最精美的物件，也要记录那些仍能解释这些物件用途的声音。"
+    },
+    {
+     "grammar": "主练点13：现在分词作定语与状语。本句 Standing... 作状语表主动伴随；本篇正文中 mimicking the singer's raised sleeve 同为现在分词作状语，the turning of the year 中 turning 为动名词，需与分词区分。",
+     "sent": "Standing beneath the bare branches of a ginkgo tree, a local opera singer warms her voice while an audience settles onto stone benches with cups of hot water.",
+     "structure": "主干为 a local opera singer warms her voice；句首现在分词短语 Standing beneath... 作状语，表伴随状态，其逻辑主语与主句主语 singer 一致；while 引导时间状语从句，an audience settles onto stone benches 为从句主干，with cups of hot water 为介词短语表伴随。",
+     "trans": "一位地方戏曲演员站在银杏树的光枝下开嗓，观众端着热水在石凳上坐定。"
+    }
+   ],
+   "sdate": "2026-12-20",
+   "source": "中国日报英文版",
+   "title": "After Dark, the Museum Tells Another Story",
+   "topic": "传统文化",
+   "trans": [
+    "晚上八点，大多数办公室已经空了，冬日的街道在霜冻中闪着光，市博物馆外却仍在排起长队。学生们带着笔记本赶来，祖辈牵着穿棉袄的孩子，一对白天也许从不会来参观的年轻情侣停下脚步，把海报看了两遍。馆内灯光比平日低，庭院里飘着淡淡的茶香，一位讲解员正说明为什么一年中最长的夜晚曾对农家如此重要。博物馆没有为这个夜晚更换藏品，它改变的是时间，以及人们与过去相遇时的心境。",
+    "博物馆延长开放时间，是为了让白天工作的人也能来参观，结果却发现黑暗本身成了吸引力的一部分。夜幕降临后，参观者走得更慢、说话更轻，在一个展柜前停留得更久。为了不让夜晚像是办公时间的匆忙延续，工作人员调暗走廊灯光，开放花园凉亭，并让一支小型弦乐合奏团在平日学生团体集合的地方演奏。一个为忙碌日程而设的实际办法，变成了一种不同的专注方式。",
+    "本季的核心展览围绕二十四节气展开。一本发黄的历书摊开在冬至那一页，页边密密麻麻记着汤、债务和修屋顶的事。旁边，一幅图示说明春分如何几乎均分昼夜，而市集叫卖声和寺庙钟声的录音，则用声音而非数字标记一年的流转。对一月就能买到草莓的城市孩子来说，旧历法似乎很遥远。但当它与种子包、劳动号子和农民打补丁的外套放在一起时，它便成了一份关于等待的记录，也记录着何时不该匆忙。 一面墙上图表邀请参观者把每个节气与一种食物、一朵花和一项农活配对，而答案很少像标签看起来那么简单。在这种讲述里，春天不是一个日期，而是土壤、雨水与人的耐心之间的一场协商。",
+    "其他展厅同样奖励这种耐心。一只缺口的陶碗朴素得在正午引不起围观，它的弧线里却盛着一整个家庭：塑造它的手、烧硬它的火，以及它在多年匮乏中盛过的饭菜。夜游路线上的每一件文物，入选都不只是因为稀有，而是因为它能引发的问题。这把钥匙为什么只有一侧被磨光？这只鞋是谁补的，又是为谁补的？工作人员说，好的说明牌应该回答一个问题、再留下一个问题，让观看成为对话，而不是考试。 孩子们领到光线柔和的手电筒，被要求找出三处修补的痕迹，这个游戏悄悄教会他们珍视修补胜于替换。",
+    "在一间侧厅里，对话是真实发生的。一位码头边家庭的后代老人坐在祖父的照片旁，向参观者讲述河水如何结冰、煤炭如何分着用、一支迎亲队伍如何曾敲着鼓走过冰面。一位策展人认为，保存一座城市，不只是保管好它最精美的物件，也要记录那些仍能解释这些物件用途的声音。参观者受邀把自己的记忆写在卡片墙上，许多人承认，他们觉得自己家庭的小历史也属于这座建筑。",
+    "庭院里是另一种档案。一位地方戏曲演员站在银杏树的光枝下开嗓，观众端着热水在石凳上坐定。她选的唱段很短，是一位女儿离家时唱的告别曲，歌词在冷空气中传得很远。前排一个孩子模仿着演员抬起的水袖，在理解故事之前先学会了动作。这种顺序——先身体、后解释——正是许多传统代代相传的方式。",
+    "这座建筑里的记忆并不全都温和。一面长墙上贴着已经消失的街道照片：一座瓦顶浴池、一排作坊、一家每周五都用手绘海报许诺冒险的电影院。说明文字给出了每处地点的拆除年份，但原住居民在下方加上了自己的注释，写下街角的面摊，或在屋顶养鸽子的邻居。其效果不是简单的怀旧。它提出一个更难的问题：一座成长中的城市，对那些日常地标已被清除的人们负有什么责任？ 几位参观者认出一扇门或一块招牌，便招呼别人过来，把私人的回忆变成一场为消失之物命名的、小小的公共仪式。",
+    "把遗产变成夜晚消遣也有风险。排队会让沉思变得不可能，脆弱的物件承受不了无限制的光照和触摸，为拍照而设计的活动可能把它声称要庆祝的习俗压扁。因此博物馆限制了票数，把敏感展品轮换回库房，并培训志愿者让参观者慢下来、而不是催促他们。例如，一段从家族墓碑上抄下的墓志铭只以拓片形式展出，石碑本身则在黑暗中休息。在这种场合，呵护不是开放的对立面；它正是让开放能持续不止一个季节的原因。 人数限制本身也是这堂课的一部分：一座不能对人群说不的城市，很快就会失去值得人群涌来的东西。",
+    "十点半，最后的参观者走向大门，手里提着在工作坊做的纸灯笼，愉快地争论哪个节气最合自己的生日。没有什么惊天动地的事情发生。没有珍宝揭幕，也没有纪录被打破。然而，那些以陌生人身份到来的人，听完了一位老人的故事，哼起了一首半记得的曲子，仔细看了一只他们从前会一瞥而过的碗。这个夜晚给了他们一种更缓慢的价值尺度，在其中专注比新奇更重要，记忆被视为一种公共财富。如果一座博物馆能在冬夜做到这些，它就不只是在存放过去。它在教一座城市如何与过去作伴。"
+   ],
+   "vocab": [
+    {
+     "ipa": "ˈɔːlmənæk",
+     "main": "历书，年鉴",
+     "syn": "calendar",
+     "tag": "超纲词",
+     "word": "almanac"
+    },
+    {
+     "ipa": "ˈiːkwɪnɒks",
+     "main": "春分（或秋分），昼夜平分点",
+     "syn": "solstice-point",
+     "tag": "超纲词",
+     "word": "equinox"
+    },
+    {
+     "ipa": "ˈɜːrθənwer",
+     "main": "陶器，土器",
+     "syn": "pottery",
+     "tag": "超纲词",
+     "word": "earthenware"
+    },
+    {
+     "ipa": "ˈɑːrtɪfækt",
+     "main": "人工制品，文物",
+     "syn": "relic",
+     "tag": "超纲词",
+     "word": "artefact"
+    },
+    {
+     "ipa": "dɪˈsendənt",
+     "main": "后代，子孙；adj. 下降的",
+     "syn": "offspring",
+     "tag": "六级词汇",
+     "word": "descendant"
+    },
+    {
+     "ipa": "kjʊˈreɪtər",
+     "main": "策展人，博物馆馆长",
+     "syn": "keeper",
+     "tag": "超纲词",
+     "word": "curator"
+    },
+    {
+     "ipa": "ˌdeməˈlɪʃn",
+     "main": "拆除，拆毁",
+     "syn": "destruction",
+     "tag": "六级词汇",
+     "word": "demolition"
+    },
+    {
+     "ipa": "ˈepɪtɑːf",
+     "main": "墓志铭",
+     "syn": "inscription",
+     "tag": "超纲词",
+     "word": "epitaph"
+    }
+   ],
+   "wc": 1084
+  }
+ ]
+}
