@@ -17,3 +17,13 @@
   Cache-Control: public, max-age=604800
 /*.html
   Cache-Control: public, max-age=0, must-revalidate
+
+/stocks/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  X-Frame-Options: DENY
+/stocks/sw.js
+  Cache-Control: no-cache
+/stocks/
+  Cache-Control: no-cache

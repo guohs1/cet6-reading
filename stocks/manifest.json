@@ -1,0 +1,16 @@
+{
+  "id":"./",
+  "name":"望盘 · 个人持仓盯盘面板",
+  "short_name":"望盘",
+  "lang":"zh-CN",
+  "description":"在本机查看持仓、记录交易和模拟买卖。",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "background_color":"#f4f7fc",
+  "theme_color":"#2354ea",
+  "icons":[
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
