@@ -1,5 +1,64 @@
 [
  {
+  "date": "2026-12-28",
+  "n": 6,
+  "total_vocab": 48,
+  "pages": 13,
+  "pdf": "2026-12-28.pdf",
+  "trial": false,
+  "articles": [
+   {
+    "topic": "科技",
+    "title": "A Third Thumb the Brain Learns to Own",
+    "wc": 445,
+    "source": "Nature",
+    "sdate": "2026-12-21",
+    "vocab": 8
+   },
+   {
+    "topic": "环境",
+    "title": "City Trees Cool the Streets, but They Are No Cure-All",
+    "wc": 445,
+    "source": "The Guardian",
+    "sdate": "2026-12-20",
+    "vocab": 8
+   },
+   {
+    "topic": "教育",
+    "title": "Why Students Still Flock to the Library",
+    "wc": 454,
+    "source": "BBC News",
+    "sdate": "2026-12-16",
+    "vocab": 8
+   },
+   {
+    "topic": "心理健康",
+    "title": "Singing Together, Feeling Better",
+    "wc": 436,
+    "source": "BBC News",
+    "sdate": "2026-12-18",
+    "vocab": 8
+   },
+   {
+    "topic": "经济与职场",
+    "title": "Four Days, Same Pay, Harder Questions",
+    "wc": 444,
+    "source": "The Economist",
+    "sdate": "2026-12-20",
+    "vocab": 8
+   },
+   {
+    "topic": "传统文化",
+    "title": "Where the Night Market Keeps Heritage Alive",
+    "wc": 1060,
+    "source": "中国日报英文版",
+    "sdate": "2026-12-14",
+    "vocab": 8
+   }
+  ],
+  "series": "A"
+ },
+ {
   "date": "2026-12-27",
   "n": 6,
   "total_vocab": 48,

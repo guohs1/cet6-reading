@@ -1,0 +1,618 @@
+{
+ "date": "2026-12-28",
+ "n": 6,
+ "total_vocab": 48,
+ "pages": 13,
+ "pdf": "2026-12-28.pdf",
+ "trial": false,
+ "articles": [
+  {
+   "en": [
+    "Imagine picking up a cup with an extra thumb, or holding a phone while the same hand opens a door. That is the promise of the Third Thumb, a robotic device developed at the University of Cambridge and described in Nature Communications on 21 December. Unlike a prosthetic limb designed to replace what is missing, it is a form of augmentation for a hand that already works, adding a digit opposite the natural thumb.",
+    "More than 100 people took part in the study, making it one of the largest tests of such a device. Participants wore the extra thumb on their right hand and controlled it with pressure sensors placed under each big toe. Pressing one toe moved the thumb across the palm, while pressing the other bent it towards the fingers. The arrangement sounds awkward, yet most people learned the basic movements within minutes and soon used it to grasp, lift and sort objects.",
+    "The most surprising finding concerned touch. The device itself had no tactile sensors, so it sent no direct signal to the wearer when it contacted an object. Even so, participants could tell when the extra thumb had touched something, and roughly how firmly. The brain, the researchers argue, was reading indirect clues from the skin of the hand, the strap and the muscles, then combining them into a new sense of contact.",
+    "Having practised with the device for a week, the volunteers returned for brain scans that compared activity before and after training. The scans showed that the brain had begun to incorporate the extra digit into its map of the hand. In other words, the body map had stretched rather than simply ignoring the unfamiliar part. This sense of embodiment grew stronger as control became more intuitive and less dependent on conscious effort.",
+    "That flexibility matters well beyond a laboratory novelty. For people who use a prosthesis, feeling that an artificial hand belongs to the body can improve control and encourage regular use. For brain-computer interfaces, the results suggest that the nervous system can learn new channels of information, even when the signal arrives through an unusual route. A device controlled by the feet, or by another remaining muscle, might therefore feel surprisingly natural after training.",
+    "Questions remain about long-term use, safety and whether extra digits would help in everyday work rather than merely impress in experiments. The team also wants to test people with different bodies and abilities, so that future designs do not assume one standard hand. Still, the study offers a hopeful message: the brain is not fixed to the body we are born with, and with practice it can learn to own a little more."
+   ],
+   "imit": {
+    "ans": "Having practised the piano for three months, she performed in public for the first time.",
+    "q": "请用 having done 分词完成式作状语的句式翻译：练了三个月钢琴后，她第一次在公众面前演奏。"
+   },
+   "long": [
+    {
+     "grammar": "主练点14：过去分词作定语与状语。过去分词短语置于名词后作定语时相当于定语从句，designed 表示被动和完成，相当于 which is designed；若置于句首作状语，逻辑主语须与主句主语一致。",
+     "sent": "Unlike a prosthetic limb designed to replace what is missing, it is a form of augmentation for a hand that already works, adding a digit opposite the natural thumb.",
+     "structure": "主干是 it is a form of augmentation；句首 Unlike... 为介词短语作状语，其中 designed to replace what is missing 是过去分词短语作定语修饰 limb，what is missing 是宾语从句；句末 adding... 是现在分词短语作伴随状语，that already works 是定语从句修饰 hand。",
+     "trans": "与旨在替代缺失部位的假肢不同，它是对一只本来就能正常工作的手进行增强，在天然拇指的对侧增加一根手指。"
+    },
+    {
+     "grammar": "主练点15：分词完成式 having done。当分词动作先于主句动作发生并强调先后顺序时，用 having + 过去分词作状语，如本句先练习一周、后返回扫描；其逻辑主语通常与主句主语一致。",
+     "sent": "Having practised with the device for a week, the volunteers returned for brain scans that compared activity before and after training.",
+     "structure": "主干是 the volunteers returned for brain scans；句首 Having practised... 是分词完成式作时间状语，逻辑主语为 volunteers；that compared activity... 是定语从句修饰 scans。",
+     "trans": "在练习使用该设备一周后，志愿者们回来接受脑部扫描，以比较训练前后的活动。"
+    }
+   ],
+   "sdate": "2026-12-21",
+   "source": "Nature",
+   "title": "A Third Thumb the Brain Learns to Own",
+   "topic": "科技",
+   "trans": [
+    "想象一下，用一根多出来的拇指端起杯子，或者同一只手拿着手机的同时还能开门。这正是剑桥大学研发的“第三拇指”所带来的可能，该研究于12月21日发表在《自然·通讯》上。与旨在替代缺失部位的假肢不同，它是对一只本来就能正常工作的手进行增强，在天然拇指的对侧增加一根手指。",
+    "100多人参与了这项研究，使其成为同类设备规模最大的测试之一。参与者将这根额外的拇指戴在右手上，用放在每只大脚趾下方的压力传感器来控制它。按下其中一只脚趾，拇指会横过手掌移动；按下另一只，则会让它向手指弯曲。这种安排听起来别扭，但大多数人几分钟内就学会了基本动作，很快就能用它抓握、举起和分拣物品。",
+    "最令人惊讶的发现与触觉有关。该设备本身没有触觉传感器，因此当它接触物体时，不会向佩戴者发送直接信号。即便如此，参与者仍能判断额外的拇指是否碰到了东西，以及大致用了多大力。研究人员认为，大脑在读取来自手部皮肤、绑带和肌肉的间接线索，并将它们整合成一种新的接触感。",
+    "在练习使用该设备一周后，志愿者们回来接受脑部扫描，以比较训练前后的活动。扫描显示，大脑已开始将这根额外的手指纳入其手部地图。换言之，身体地图被拉伸了，而不是简单地忽略这个陌生的部位。随着控制变得更凭直觉、更少依赖有意识的努力，这种具身感也变得更强。",
+    "这种灵活性远不止是实验室里的新奇玩意。对使用假肢的人来说，感觉人工手属于自己的身体，可以改善控制并鼓励经常使用。对脑机接口而言，结果表明神经系统可以学习新的信息通道，即使信号是通过不寻常的路径到达的。因此，一个由脚或另一块残余肌肉控制的设备，经过训练后可能会感觉出人意料地自然。",
+    "关于长期使用、安全，以及额外的手指在日常工作中是否真有帮助、而不只是在实验中令人印象深刻，仍有疑问。团队还希望测试身体和能力不同的人，使未来设计不预设一种标准的手。尽管如此，这项研究传递了一个充满希望的信息：大脑并不被我们与生俱来的身体所固定，通过练习，它可以学会拥有多一点。"
+   ],
+   "vocab": [
+    {
+     "ipa": "prɒsˈθetɪk",
+     "main": "假肢的，人造的；n. 假肢",
+     "syn": "artificial",
+     "tag": "超纲词",
+     "word": "prosthetic"
+    },
+    {
+     "ipa": "ˌɔːgmenˈteɪʃn",
+     "main": "增强，扩充",
+     "syn": "enhancement",
+     "tag": "超纲词",
+     "word": "augmentation"
+    },
+    {
+     "ipa": "lɪm",
+     "main": "肢体；n. 树枝",
+     "syn": "arm or leg",
+     "tag": "六级词汇",
+     "word": "limb"
+    },
+    {
+     "ipa": "təʊ",
+     "main": "脚趾；n. 鞋尖",
+     "syn": "digit",
+     "tag": "六级词汇",
+     "word": "toe"
+    },
+    {
+     "ipa": "ˌɪndəˈrekt",
+     "main": "间接的；adj. 迂回的",
+     "syn": "secondary",
+     "tag": "六级词汇",
+     "word": "indirect"
+    },
+    {
+     "ipa": "ɪnˈkɔːpəreɪt",
+     "main": "纳入，包含；v. 合并",
+     "syn": "include",
+     "tag": "六级词汇",
+     "word": "incorporate"
+    },
+    {
+     "ipa": "ɪmˈbɒdimənt",
+     "main": "具身感，体现；n. 化身",
+     "syn": "realisation",
+     "tag": "超纲词",
+     "word": "embodiment"
+    },
+    {
+     "ipa": "ɪnˈtjuːɪtɪv",
+     "main": "凭直觉的，直观的",
+     "syn": "instinctive",
+     "tag": "超纲词",
+     "word": "intuitive"
+    }
+   ],
+   "wc": 445
+  },
+  {
+   "en": [
+    "Planting trees is often presented as the simplest answer to hotter cities, and new research confirms that they can make a striking difference. A Cambridge-led review of 182 studies covering 110 cities found that, at pedestrian level, trees could lower temperatures by as much as 12°C in some places. The benefit was greatest where shade fell on pavements and walls that would otherwise store heat through the day. For older people, outdoor workers and children walking to school, that difference can decide whether a journey feels merely uncomfortable or becomes a genuine risk to health during a prolonged heatwave in midsummer.",
+    "The cooling comes from two processes. Leaves block sunlight, while evaporation from soil and foliage uses heat energy that might otherwise warm the air. In hot, arid climates, where the air can still absorb moisture, this effect is powerful. In humid cities, however, high humidity limits further evaporation, so trees provide welcome shade but much less extra cooling, and still air beneath dense crowns can feel oppressive.",
+    "Timing also matters. During the day, a broad canopy is a shield; at night, the same canopy can become a blanket. The canopy being dense and low, heat rising from roads may be trapped instead of escaping to the sky, leaving streets slightly warmer after dark. This does not cancel the daytime gain, but it shows why planting without a plan can disappoint residents who expected relief at every hour.",
+    "Species and position therefore need strategic thought. Trees that grow tall, spread widely and tolerate drought suit some districts, while smaller or more open crowns may preserve airflow in narrow streets. Planting along the sunniest side of a road, near bus stops and outside schools protects people where exposure is highest. Poorly placed trees, by contrast, may impede breezes, damage pavements or die for lack of water.",
+    "The researchers stress that urban forests work best as part of a wider package. With shade structures placed over markets and reflective materials applied to roofs, neighbourhoods can reduce overheating even where roots have little room. Light-coloured surfaces bounce sunlight away, while arcades, awnings and well-designed buildings create thermal comfort without waiting years for a sapling to mature. Trees then add beauty, cleaner air and habitats as well as cooling.",
+    "None of this is an argument against planting. It is an argument for planting well, maintaining what is planted and being honest about limits. As heatwaves intensify, cities need every degree of cooling they can find, but they also need shade where people actually walk, water for young trees and designs suited to local climate. A tree is a powerful ally, provided planners treat it as infrastructure rather than decoration."
+   ],
+   "imit": {
+    "ans": "With the windows closed, the classroom became stuffy.",
+    "q": "请用 with 复合结构（with + 宾语 + 过去分词）翻译：窗户关着，教室里变得闷热起来。"
+   },
+   "long": [
+    {
+     "grammar": "主练点16：独立主格结构。由名词（或代词）+分词构成，逻辑主语与主句主语不同，整体作状语表示原因、时间或伴随情况，如 The canopy being dense 相当于 Because the canopy is dense。",
+     "sent": "The canopy being dense and low, heat rising from roads may be trapped instead of escaping to the sky, leaving streets slightly warmer after dark.",
+     "structure": "主干是 heat... may be trapped；句首 The canopy being dense and low 是独立主格结构作原因状语，自带逻辑主语 canopy；rising from roads 是现在分词短语作定语修饰 heat，leaving... 是现在分词短语作结果状语。",
+     "trans": "由于树冠浓密且低矮，从道路上升的热量可能被困住、无法散向天空，使街道在天黑后略微更暖。"
+    },
+    {
+     "grammar": "主练点17：with 复合结构。结构为 with + 宾语 + 宾语补足语（分词、形容词、介词短语等），作状语表伴随、原因或条件；宾语与补足语是被动关系时用过去分词，如 materials applied 表示材料被应用。",
+     "sent": "With shade structures placed over markets and reflective materials applied to roofs, neighbourhoods can reduce overheating even where roots have little room.",
+     "structure": "主干是 neighbourhoods can reduce overheating；句首 With... 是 with 复合结构作条件/方式状语，含两个并列的 with+宾语+过去分词；even where roots have little room 是让步状语从句。",
+     "trans": "将遮阳结构置于市场上方、将反射材料用于屋顶，即使在根系空间有限的地方，社区也能减少过热。"
+    }
+   ],
+   "sdate": "2026-12-20",
+   "source": "The Guardian",
+   "title": "City Trees Cool the Streets, but They Are No Cure-All",
+   "topic": "环境",
+   "trans": [
+    "种树常被描绘为应对城市变热的最简单答案，而新研究证实，树木确实能带来显著改变。一项由剑桥主导、涵盖110个城市182项研究的综述发现，在行人高度，树木在某些地方可使温度降低多达12摄氏度。当树荫落在原本会在白天蓄热的人行道和墙壁上时，益处最大。对老年人、户外工作者和步行上学的孩子来说，这种差异能决定一次出行只是让人不适，还是在盛夏持续热浪中成为真正的健康风险。",
+    "降温来自两个过程。树叶遮挡阳光，而土壤和枝叶的蒸发会消耗原本可能加热空气的热能。在炎热干旱的气候中，空气仍能吸收水分，这种效应很强。然而在潮湿城市，高湿度限制了进一步蒸发，因此树木能提供受欢迎的树荫，却几乎不能带来多少额外降温，浓密树冠下静止的空气还会让人感到闷热。",
+    "时间也很重要。白天，宽阔的树冠是盾牌；夜晚，同一树冠可能变成毯子。由于树冠浓密且低矮，从道路上升的热量可能被困住、无法散向天空，使街道在天黑后略微更暖。这并不会抵消白天的收益，但它说明了为什么无计划的种植会让期待全天都凉爽的居民失望。",
+    "因此，树种和位置需要战略性思考。长得高、冠幅宽且耐旱的树适合一些地区，而较小或更疏朗的树冠则可在狭窄街道保持空气流通。在道路最向阳的一侧、公交站附近和学校外种植，能在暴露最严重的地方保护人们。相比之下，位置不佳的树可能阻挡微风、损坏人行道，或因缺水而死亡。",
+    "研究人员强调，城市森林作为更广泛组合的一部分时效果最好。将遮阳结构置于市场上方、将反射材料用于屋顶，即使在根系空间有限的地方，社区也能减少过热。浅色表面反射阳光，拱廊、遮阳篷和设计良好的建筑无需等待幼苗多年长成就能创造热舒适。树木则在此之外增添美观、更清洁的空气和栖息地，以及降温作用。",
+    "这一切都不是反对种树的理由，而是主张种得好、养护好所种的树，并诚实面对其局限。随着热浪加剧，城市需要能找到的每一度降温，但也需要在人们真正行走的地方有树荫、为幼树供水，并有适合当地气候的设计。树是强大的盟友，前提是规划者将其视为基础设施而非装饰。"
+   ],
+   "vocab": [
+    {
+     "ipa": "pəˈdestriən",
+     "main": "行人的；n. 行人",
+     "syn": "walker",
+     "tag": "六级词汇",
+     "word": "pedestrian"
+    },
+    {
+     "ipa": "ɪˌvæpəˈreɪʃn",
+     "main": "蒸发",
+     "syn": "vaporisation",
+     "tag": "超纲词",
+     "word": "evaporation"
+    },
+    {
+     "ipa": "ˈærɪd",
+     "main": "干旱的；adj. 枯燥的",
+     "syn": "dry",
+     "tag": "超纲词",
+     "word": "arid"
+    },
+    {
+     "ipa": "hjuːˈmɪdəti",
+     "main": "湿度，潮湿",
+     "syn": "moistness",
+     "tag": "超纲词",
+     "word": "humidity"
+    },
+    {
+     "ipa": "ˈeəfləʊ",
+     "main": "气流，空气流通",
+     "syn": "ventilation",
+     "tag": "超纲词",
+     "word": "airflow"
+    },
+    {
+     "ipa": "ˌəʊvəˈhiːtɪŋ",
+     "main": "过热；v. 使过热",
+     "syn": "excessive heating",
+     "tag": "超纲词",
+     "word": "overheating"
+    },
+    {
+     "ipa": "ˈθɜːml",
+     "main": "热的，保暖的",
+     "syn": "heat-related",
+     "tag": "超纲词",
+     "word": "thermal"
+    },
+    {
+     "ipa": "ɪmˈpiːd",
+     "main": "阻碍，妨碍",
+     "syn": "hinder",
+     "tag": "六级词汇",
+     "word": "impede"
+    }
+   ],
+   "wc": 445
+  },
+  {
+   "topic": "教育",
+   "title": "Why Students Still Flock to the Library",
+   "source": "BBC News",
+   "sdate": "2026-12-16",
+   "en": [
+    "Almost everything a student needs is now on a phone. Lectures are recorded, journals are online, and group chats never close. Yet on many campuses the hardest seat to find is in the library, where queues form before opening and desks fill fast. In a digital age, the building offers something screens struggle to provide: a place where study feels like the main event rather than one tab among many.",
+    "Part of the appeal is quiet. In a hushed reading room, turning pages and tapping keyboards create a shared agreement to concentrate. Students say silence makes it easier to immerse themselves in difficult work and harder to procrastinate, because everyone nearby is working too. Walking into the reading room before nine, students often leave their phones face down and settle into a routine that tells the brain the day has properly begun. Studies suggest such rituals help people start tasks they might avoid at home.",
+    "Paper keeps its pull. Printed books do not buzz, run out of battery or open a new window when a finger slips. Many students print articles, underline passages and write notes by hand, arguing that the slower process helps them remember. A periodical can be flicked through to reveal neighbouring ideas, while a dissertation nearby reminds final-year students that long projects end. Checking a citation in a physical volume can feel safer than copying from an unclear search result.",
+    "Libraries are social as well as silent. Most mix silent floors with group rooms, some of them soundproof, where students can rehearse presentations, test each other or untangle a problem together without disturbing anyone else. Studying alone in a bedroom can be efficient, but it can be lonely and distracting. In the library, companionship does not require conversation; seeing familiar faces at the same table can make a long evening feel shared rather than endured.",
+    "Universities have responded by extending opening hours, adding power sockets and introducing seat booking in busy weeks. Live occupancy displays show which floors have space, while some libraries stay open around the clock before examinations. Students come for warmth, light, reliable internet and a desk that is not also a dining table. For those in crowded housing, the library may be the only place guaranteeing personal space for hours.",
+    "It is hardly surprising that students keep returning, then, even as collections move online. Screen fatigue is real: after lectures, messages and videos, eyes ache and attention frays. The library slows the pace and separates work from the rest of life. It cannot write an essay or revise for an exam, but it can make beginning feel easier. Its oldest feature, a room of people quietly getting on with things, may be its most modern advantage."
+   ],
+   "trans": [
+    "如今，学生需要的一切几乎都在手机里。讲座有录播，期刊能上网查看，群聊也从不真正关闭。然而，在许多校园里，最难找的座位仍然在图书馆：开馆前就有人排队，桌子很快便坐满。在数字时代，这座建筑提供了屏幕难以给予的东西——一个让学习成为主角、而不是众多标签页之一的地方。",
+    "吸引力的一部分在于安静。在寂静的阅览室里，翻书页和敲键盘的声音形成了一种共同专注的默契。学生们说，沉默让他们更容易沉浸于艰难的学习任务，也更难拖延，因为周围的人都在学习。早上九点前走进阅览室，学生们常把手机扣放，投入一套日常流程，让大脑知道一天正式开始了。研究表明，这类仪式感有助于人们开始那些在家可能会逃避的任务。",
+    "纸质材料也依然有吸引力。印刷书籍不会震动、不会没电，也不会因手指一滑就打开新窗口。许多学生仍会打印文章、划出段落并手写笔记，认为较慢的过程有助于记忆。装订成册的期刊可以随手翻阅，从而发现相邻的观点；附近书架上的学位论文则提醒大四学生，漫长的项目终究会完成。就连在实体书中核对一处引文，也比从来源不明的搜索结果中抄录更令人安心。",
+    "图书馆既安静，也具有社交性。如今大多数图书馆把安静楼层与小组讨论室结合起来，其中一些讨论室是隔音的，学生可以在里面排练汇报、互相提问或共同梳理难题，而不打扰他人。在卧室里独自学习可能高效，但也可能孤单，而且出奇地容易分心。在图书馆，陪伴并不需要交谈；只要看到同一张桌旁熟悉的面孔，漫长的夜晚便像是共同度过，而不是独自熬过。",
+    "大学的回应是延长开放时间、增加电源插座，并在繁忙周推出座位预约。实时占用率显示屏会标明哪些楼层还有空位，一些图书馆在考试前还会全天开放。学生们来这里也是为了温暖、灯光、稳定的网络，以及一张不兼作餐桌的书桌。对于住在拥挤住所里的人来说，图书馆可能是唯一能连续数小时保证个人空间的地方。",
+    "因此，即使馆藏不断转到线上，学生们仍不断回来，也就不足为奇了。屏幕疲劳是真实存在的：一整天上课、回消息、看视频后，眼睛会酸痛，注意力也会涣散。图书馆放慢了节奏，把学习与生活的其他部分分开。它不能替人写论文或复习考试，却能让开始变得更容易。它最古老的特点——一屋子人安静地做着各自的事情——也许正是它最现代的优势。"
+   ],
+   "vocab": [
+    {
+     "word": "hushed",
+     "ipa": "hʌʃt",
+     "tag": "超纲词",
+     "main": "安静的，寂静的；v. 使安静下来",
+     "syn": "quiet"
+    },
+    {
+     "word": "immerse",
+     "ipa": "ɪˈmɜːs",
+     "tag": "六级词汇",
+     "main": "使沉浸于，全神贯注于；v. 浸入（液体）",
+     "syn": "absorb"
+    },
+    {
+     "word": "procrastinate",
+     "ipa": "prəʊˈkræstɪneɪt",
+     "tag": "超纲词",
+     "main": "拖延，耽搁",
+     "syn": "delay"
+    },
+    {
+     "word": "periodical",
+     "ipa": "ˌpɪəriˈɒdɪkl",
+     "tag": "六级词汇",
+     "main": "期刊；adj. 定期的，周期的",
+     "syn": "journal"
+    },
+    {
+     "word": "dissertation",
+     "ipa": "ˌdɪsəˈteɪʃn",
+     "tag": "超纲词",
+     "main": "学位论文；n. 专题论文",
+     "syn": "thesis"
+    },
+    {
+     "word": "citation",
+     "ipa": "saɪˈteɪʃn",
+     "tag": "超纲词",
+     "main": "引文出处，引用标注；n. 引文；表彰",
+     "syn": "reference"
+    },
+    {
+     "word": "soundproof",
+     "ipa": "ˈsaʊndpruːf",
+     "tag": "超纲词",
+     "main": "隔音的；v. 使隔音",
+     "syn": "noise-proof"
+    },
+    {
+     "word": "occupancy",
+     "ipa": "ˈɒkjəpənsi",
+     "tag": "超纲词",
+     "main": "占用率，使用情况；n. 居住，占用",
+     "syn": "use"
+    }
+   ],
+   "long": [
+    {
+     "sent": "Walking into the reading room before nine, students often leave their phones face down and settle into a routine that tells the brain the day has properly begun.",
+     "structure": "主干是 students often leave... and settle into...，两个谓语并列；句首 Walking into... 是现在分词短语作时间/伴随状语，routine 后接 that 引导的定语从句修饰 routine。",
+     "grammar": "主练点 18. 非谓语逻辑主语一致与悬垂分词辨析：分词短语的逻辑主语是主句主语 students，是学生走进阅览室，前后一致，所以正确。若写成 Walking into the reading room, the phones are left face down，分词的逻辑主语变成 phones，手机不可能走进阅览室，便是悬垂分词错误。",
+     "trans": "早上九点前走进阅览室，学生们常把手机扣放，投入一套日常流程，让大脑知道一天正式开始了。"
+    },
+    {
+     "sent": "It is hardly surprising that students keep returning, then, even as collections move online.",
+     "structure": "主干是 It is hardly surprising，it 为形式主语；that students keep returning 是真正的主语从句，then 为插入的副词，even as collections move online 是让步状语从句。",
+     "grammar": "主练点 19. 主语从句与形式主语 it：真正主语 that 从句较长时，常用形式主语 it 占位，把从句后置，构成 It is + 形容词 + that...，避免头重脚轻；hardly surprising 表示“几乎不令人意外”，语气比 not surprising 更委婉。",
+     "trans": "因此，即使馆藏不断转到线上，学生们仍不断回来，也就不足为奇了。"
+    }
+   ],
+   "imit": {
+    "q": "用现在分词短语作状语仿写：把手机调成静音后，她打开笔记本，开始复习昨天的讲座内容。（注意分词的逻辑主语须与主句主语一致）",
+    "ans": "Putting her phone on silent, she opened her notebook and began reviewing yesterday's lecture."
+   },
+   "wc": 454
+  },
+  {
+   "topic": "心理健康",
+   "title": "Singing Together, Feeling Better",
+   "source": "BBC News",
+   "sdate": "2026-12-18",
+   "en": [
+    "On a wet Tuesday evening in a community hall, about forty people stand in a circle, warming up their voices with a hum. There are no auditions, no uniforms and no requirement to read music. Some are confident singers, others insist they cannot sing at all, yet within minutes the room produces one steady sound. Community choir sessions like this are now familiar, and health workers increasingly ask why people leave feeling better.",
+    "Singing is physical before it is musical. To sustain a note, singers breathe deeply, using the diaphragm as they inhale and exhale in time with others. That controlled breathing can feel calming, like slow breathing in relaxation exercises. Studies suggest group singing may help lower stress and lift mood, though researchers promise no cure for anxiety or depression. Holding a melody and remembering a refrain also demand gentle concentration, leaving less room for rumination.",
+    "Doing something together also matters. When voices synchronise, people must listen as much as they perform, adjusting volume and timing so no single voice dominates. The resonance of a room full of sound can produce a brief sense of catharsis, a release described as laughing and crying at once. A soothing final song slows the pace before people collect coats and chat. Unlike exercise classes, a choir lets individuals hide inside the group sound while contributing.",
+    "Doctors have begun to take notice through social prescribing, in which patients are referred to activities such as walking groups, gardening or singing, not only medicine. The idea is not that a song replaces treatment. Rather, regular, sociable activity can tackle loneliness and give people a reason to leave home. For someone recently bereaved, retired or new to an area, a weekly session offers names to learn and a place where absence is noticed.",
+    "Group leaders say the low threshold is essential. Sessions are often cheap or free, in accessible venues, with familiar songs, large-print lyric sheets and repetition. Newcomers can mouth words, hum or listen until confidence grows. The reason is that participation, not perfection, is the point: nobody is marked, ranked or asked to perform alone. That makes singing welcoming for people nervous about sport or talking therapies.",
+    "None of this makes a choir a miracle. Evidence is developing, groups vary, and some prefer quieter pastimes. But the growing interest makes it clear that health is shaped by more than clinics and prescriptions. A hall, a leader with a piano and forty neighbours breathing in time cannot solve every problem, yet they can create an hour of connection in an empty week. For many singers, that is reason enough to return."
+   ],
+   "trans": [
+    "一个下雨的周二晚上，社区礼堂里约四十个人松散地围成一圈，哼唱着热嗓。这里没有试音，没有统一服装，也不要求会看乐谱。有些人唱得很自信，另一些人坚称自己根本不会唱，但几分钟内，整个房间便发出一个统一而稳定的声音。这样的社区合唱活动如今已很常见，卫生工作者也越来越关注：为什么人们离开时感觉比来时更好。",
+    "唱歌首先是身体活动，其次才是音乐活动。为了持续唱一个音，歌者会呼吸得更深，运用横膈膜，并随着他人节奏吸气、缓慢呼气。这种受控呼吸能带来平静感，有点像放松练习中的慢呼吸。研究表明，集体唱歌可能有助于降低压力、改善情绪，尽管研究者并不承诺它能治愈焦虑或抑郁。记住旋律和副歌也需要适度专注，从而减少反复思虑的空间。",
+    "共同做一件事本身也有作用。当声音同步时，人们既要演唱也要倾听，调整音量和节奏，以免某个声音盖过其他人。满屋声音的共鸣能带来短暂的情感宣泄，有些参与者形容那像是同时想笑又想哭。最后一首舒缓的歌曲会让节奏慢下来，随后人们拿起外套聊天。与健身课不同，合唱团让个人可以藏在集体声音里，同时有所贡献。",
+    "医生们开始通过“社会处方”关注这一点：患者被转介的不只是药物，还有散步小组、园艺或唱歌等活动。其想法并不是用一首歌代替治疗。相反，定期的社交活动可以缓解孤独、重建日常规律，并给人们走出家门的理由。对于刚经历丧亲、退休或初到一地的人来说，每周一次的活动意味着有新名字可记，也有一个缺席会被注意到的地方。",
+    "团体带领者说，低门槛至关重要。活动通常便宜或免费，在无障碍场所举行，围绕熟悉的歌曲、大字歌词单和大量重复展开。新来者可以对口型、哼曲调，或只是先听着，直到信心增长。原因在于，关键是参与，而不是完美：没有人会被打分、排名或要求独唱。这让唱歌对那些害怕运动或谈话治疗的人来说格外友好。",
+    "这一切并不意味着合唱团是奇迹。相关证据仍在积累，各团体质量不一，也有人更喜欢安静的消遣。但日益增长的关注清楚地表明，健康受到的影响远不止诊所和处方。一间礼堂、一位弹钢琴的带领者和四十位同步呼吸的邻居无法解决所有问题，却能在一个原本空荡的一周里创造一小时的联结。对许多歌者来说，这已是足够回来的理由。"
+   ],
+   "vocab": [
+    {
+     "word": "choir",
+     "ipa": "ˈkwaɪə",
+     "tag": "超纲词",
+     "main": "合唱团；n. 教堂唱诗班",
+     "syn": "chorus"
+    },
+    {
+     "word": "diaphragm",
+     "ipa": "ˈdaɪəfræm",
+     "tag": "超纲词",
+     "main": "横膈膜；n. 隔膜；光圈",
+     "syn": "midriff"
+    },
+    {
+     "word": "refrain",
+     "ipa": "rɪˈfreɪn",
+     "tag": "六级词汇",
+     "main": "副歌，叠句；v. 克制，避免",
+     "syn": "chorus"
+    },
+    {
+     "word": "synchronise",
+     "ipa": "ˈsɪŋkrənaɪz",
+     "tag": "超纲词",
+     "main": "使同步，协调一致；v. 同时发生",
+     "syn": "coordinate"
+    },
+    {
+     "word": "resonance",
+     "ipa": "ˈrezənəns",
+     "tag": "超纲词",
+     "main": "共鸣；n. 回响；反响",
+     "syn": "echo"
+    },
+    {
+     "word": "catharsis",
+     "ipa": "kəˈθɑːsɪs",
+     "tag": "超纲词",
+     "main": "情感宣泄，疏解",
+     "syn": "release"
+    },
+    {
+     "word": "soothing",
+     "ipa": "ˈsuːðɪŋ",
+     "tag": "超纲词",
+     "main": "舒缓的，令人平静的；v. 安慰，减轻",
+     "syn": "calming"
+    },
+    {
+     "word": "sociable",
+     "ipa": "ˈsəʊʃəbl",
+     "tag": "六级词汇",
+     "main": "乐于社交的，合群的",
+     "syn": "friendly"
+    }
+   ],
+   "long": [
+    {
+     "sent": "But the growing interest makes it clear that health is shaped by more than clinics and prescriptions.",
+     "structure": "主干是 the growing interest makes it clear，it 是形式宾语，clear 是宾语补足语；that health is shaped... 是真正的宾语从句，被后置到句末，more than... 作比较状语。",
+     "grammar": "主练点 20. 宾语从句与宾语后置 make it clear that…：当宾语是从句且后面还有补足语时，常用形式宾语 it 占位，构成 make/find/think it + 形容词 + that 从句，把真正的宾语从句后置，避免结构拥挤。",
+     "trans": "但日益增长的关注清楚地表明，健康受到的影响远不止诊所和处方。"
+    },
+    {
+     "sent": "The reason is that participation, not perfection, is the point: nobody is marked, ranked or asked to perform alone.",
+     "structure": "主干是 The reason is...，that participation, not perfection, is the point 是表语从句，not perfection 是插入的对比成分；冒号后 nobody is marked, ranked or asked... 是并列被动谓语，进一步解释前文。",
+     "grammar": "主练点 21. 表语从句：系动词 is 后接 that 引导的从句作表语，说明 reason 的具体内容；the reason is that... 是固定表达，that 一般不省略，也不用 because 替代。",
+     "trans": "原因在于，关键是参与，而不是完美：没有人会被打分、排名或要求独唱。"
+    }
+   ],
+   "imit": {
+    "q": "用 make it clear that… 句式仿写：这次活动清楚地表明，友谊可以在任何年龄建立。",
+    "ans": "The event made it clear that friendships can be formed at any age."
+   },
+   "wc": 436
+  },
+  {
+   "topic": "经济与职场",
+   "title": "Four Days, Same Pay, Harder Questions",
+   "source": "The Economist",
+   "sdate": "2026-12-20",
+   "en": [
+    "The four-day week has moved from a fringe perk to a serious management experiment. Coordinated trials in Britain, Iceland, Portugal, South Africa and elsewhere have tested a simple bargain, often summarised as 100-80-100: staff receive full pay, work roughly four-fifths of their former hours, and are expected to deliver the same output. Most participating firms have kept some version of the arrangement after the trial ended.",
+    "What the trial really tested was not whether people like an extra day off, but whether organisations can work differently. Employees generally report less exhaustion and better sleep, while revenue has stayed broadly stable or risen slightly. Absence and resignations often fall. Yet the gains rarely come from simply working faster. They come from a decision to abolish meetings with no clear purpose, protect uninterrupted time, and move routine updates into asynchronous messages that colleagues can read when convenient.",
+    "A shorter week is not merely a compressed one. Squeezing five long days into four can leave people more tired, especially if targets stay unchanged and breaks quietly disappear. Successful firms reclaim time first: they shorten agendas, limit attendance, cancel standing meetings and let teams refuse low-value requests. Only then do they decide which day can be dropped, staggered or rotated. The policy is less a gift of leisure than a forced audit of how work is organised.",
+    "Skepticism is still warranted. The fact that volunteers reported higher morale does not prove that the same policy would work everywhere. Firms joining such trials are often well managed, financially secure and sympathetic to the idea; staff may also work especially hard to make the experiment succeed. This self-selection makes it risky to extrapolate from enthusiastic offices to the whole economy. Longer follow-up must show whether gains fade, customers notice slower replies, or the fifth day creeps back through messages at home.",
+    "The hardest problems arise where coverage must be continuous. A software team can close on Fridays, but a hospital ward, call centre or hotel cannot simply pause. Frontline employers must redesign rotas, hire more staff or accept longer waits, all of which cost money. Continuity matters too: patients, clients and pupils may need the same person, not merely an available one. Staggering days off helps, but small teams have little slack, so extra cover may require higher prices, public funding or shorter opening hours.",
+    "The idea is not a fad, but slogans will not settle it. The useful question is which tasks can be removed, which services must stay open, and who pays for extra cover. Where those questions have honest answers, four days can be enough. Where they do not, the calendar alone will not perform a miracle."
+   ],
+   "trans": [
+    "四天工作制已从一种边缘福利变成一项严肃的管理实验。英国、冰岛、葡萄牙、南非等地的协同试验检验了一种简单约定，常被概括为“100-80-100”：员工领取全额工资，工作时间约为原来的五分之四，同时被期待完成同样的产出。大多数参与企业在试验结束后都保留了某种形式的这一安排。",
+    "试验真正检验的并不是人们是否喜欢多休息一天，而是组织能否以不同方式工作。员工普遍表示疲惫感减轻、睡眠改善，而营收大体保持稳定或略有上升。缺勤和离职往往减少。然而，收益很少来自单纯加快工作速度。它们来自决定废除没有明确目的的会议、保护不受打扰的时间，并把日常更新转为异步消息，让同事在方便时阅读。",
+    "更短的工作周并不只是被压缩的工作周。把五个长工作日挤进四天，可能让人更累，尤其是在目标不变、休息时间悄悄消失时。成功的企业先夺回时间：缩短议程、限制参会人数、取消例行会议，并让团队拒绝低价值请求。然后它们才决定哪一天可以取消、错开或轮换。这一政策与其说是赠予闲暇，不如说是对工作组织方式的一次强制审查。",
+    "保持怀疑仍有必要。志愿者报告士气更高这一事实，并不能证明同一政策在任何地方都行得通。参加此类试验的企业往往管理良好、财务稳健且认同这一理念；员工也可能格外努力，以使试验成功。这种自我选择使得从热情的办公室推断整个经济十分危险。更长期的跟踪必须表明，收益是否会消退、客户是否会注意到回复变慢，或第五个工作日是否会通过在家处理消息悄悄回来。",
+    "最棘手的问题出现在必须持续提供覆盖的领域。软件团队可以在周五关门，但医院病房、客服中心或酒店不能简单暂停。一线雇主必须重新设计排班、增聘员工或接受更长等待，这些都要花钱。连续性也很重要：病人、客户和学生可能需要同一个人，而不仅仅是一个有空的人。错开休息日有帮助，但小团队几乎没有余量，因此额外覆盖可能需要更高价格、公共资金或更短营业时间。",
+    "这个想法不是一时风尚，但口号无法解决它。有用的问题是：哪些任务可以取消，哪些服务必须保持开放，以及谁来为额外覆盖付费。当这些问题有诚实的答案时，四天可以足够；当没有时，仅靠日历不会创造奇迹。"
+   ],
+   "vocab": [
+    {
+     "word": "abolish",
+     "ipa": "əˈbɒlɪʃ",
+     "tag": "六级词汇",
+     "main": "废除，取消；vt. 废止（法律、制度等）",
+     "syn": "scrap"
+    },
+    {
+     "word": "asynchronous",
+     "ipa": "eɪˈsɪŋkrənəs",
+     "tag": "超纲词",
+     "main": "异步的，不要求同时进行的",
+     "syn": "non-simultaneous"
+    },
+    {
+     "word": "reclaim",
+     "ipa": "rɪˈkleɪm",
+     "tag": "六级词汇",
+     "main": "夺回，重新利用；vt. 要求归还；回收",
+     "syn": "recover"
+    },
+    {
+     "word": "skepticism",
+     "ipa": "ˈskeptɪsɪzəm",
+     "tag": "超纲词",
+     "main": "怀疑态度，不轻信",
+     "syn": "doubt"
+    },
+    {
+     "word": "extrapolate",
+     "ipa": "ɪkˈstræpəleɪt",
+     "tag": "超纲词",
+     "main": "由已知情况推断，推及；vt. 外推",
+     "syn": "infer"
+    },
+    {
+     "word": "coverage",
+     "ipa": "ˈkʌvərɪdʒ",
+     "tag": "六级词汇",
+     "main": "服务覆盖，值班覆盖；n. 新闻报道；保险范围",
+     "syn": "cover"
+    },
+    {
+     "word": "frontline",
+     "ipa": "ˈfrʌntlaɪn",
+     "tag": "超纲词",
+     "main": "一线的，直接面对公众的；n. 前线",
+     "syn": "customer-facing"
+    },
+    {
+     "word": "continuity",
+     "ipa": "ˌkɒntɪˈnjuːəti",
+     "tag": "超纲词",
+     "main": "连续性，持续性；n. 连贯性",
+     "syn": "consistency"
+    }
+   ],
+   "long": [
+    {
+     "sent": "The fact that volunteers reported higher morale does not prove that the same policy would work everywhere.",
+     "structure": "主干是 The fact ... does not prove that...；第一个 that 引导的从句紧跟抽象名词 fact，说明 fact 的具体内容；第二个 that 引导宾语从句，作 prove 的宾语。句中没有插入成分，两个 that 从句功能不同。",
+     "grammar": "22. 同位语从句 the fact that… 与定语从句的区分：同位语从句解释抽象名词（如 fact、idea、news）的具体内容，that 在从句中不作主语或宾语，不能省略；定语从句则修饰先行词，that 要在从句中充当成分。本句第一个 that 从句说明“事实是什么”，是同位语从句；若写 the fact that he mentioned，that 作 mentioned 的宾语，则是定语从句。",
+     "trans": "志愿者报告士气更高这一事实，并不能证明同一政策在任何地方都行得通。"
+    },
+    {
+     "sent": "What the trial really tested was not whether people like an extra day off, but whether organisations can work differently.",
+     "structure": "主干是 What the trial really tested was not..., but...，构成 not...but... 的对照结构；What the trial really tested 是主语从句，两个 whether 从句并列作表语。really 为状语，强调 tested。",
+     "grammar": "23. what 引导的名词性从句：what 相当于 the thing that，在从句中作 tested 的宾语，同时整个从句在主句中作主语，谓语用单数 was。翻译时可译为“试验真正检验的是……”。注意 what 本身兼有连接与指代作用，不能再加先行词 the thing。",
+     "trans": "试验真正检验的并不是人们是否喜欢多休息一天，而是组织能否以不同方式工作。"
+    }
+   ],
+   "imit": {
+    "q": "用 What ... was not ..., but ... 句式仿写：这项改革真正改变的不是员工的工作地点，而是他们安排时间的方式。",
+    "ans": "What the reform really changed was not where employees worked, but how they arranged their time."
+   },
+   "wc": 444
+  },
+  {
+   "topic": "传统文化",
+   "title": "Where the Night Market Keeps Heritage Alive",
+   "source": "中国日报英文版",
+   "sdate": "2026-12-14",
+   "en": [
+    "On a December evening in Guilin, the lanes of Dongxi Alley glowed with lanterns, steam rose from bowls of oil tea and rice noodles, and a crowd gathered not only to eat but to watch. From December 10 to 14, the historic quarter hosted an intangible cultural heritage night market, bringing together Caidiao opera, Nuo dance, lion dance and folk songs with tie-dyeing, stone painting, Zhuang brocade and Dong embroidery. Stalls that might once have sold only snacks became small stages and workshops, where visitors could taste, listen, touch and ask how things were made. Near a wooden pavilion, children tried simple dance steps while their grandparents compared the patterns on embroidered cloth, turning a shopping trip into a lesson shared across generations.",
+    "The setting matters. Dongxi Alley, which preserves old streets near the centre of Guilin in the Guangxi Zhuang autonomous region, has been recognised as a national-level cluster for night-time cultural and tourism consumption. That official label sounds bureaucratic, but it captures a real change in Chinese cities after dark. Night markets were long treated mainly as places for cheap food and small trade, sometimes tolerated and sometimes cleared away in campaigns for order. Increasingly, they are planned as cultural spaces in their own right, with performances, exhibitions, craft demonstrations and routes that encourage people to linger rather than simply pass through. Lighting, seating and clear signs may seem like minor details, yet they decide whether families stay for an hour or leave after a quick meal.",
+    "The appeal is easy to see. Heritage can feel distant when it sits behind glass in a museum or appears only at formal festivals. In a night market, a song is heard between the clatter of bowls, and a piece of cloth is understood by watching hands move across a loom. A young visitor who would not buy a ticket for a traditional opera may stop for three minutes because a drum sounds interesting, then stay to learn why a mask is painted in a particular colour. The market lowers the threshold for encounter; it turns inheritance into an evening out.",
+    "For artisans, the change can bring income as well as attention. A vendor who once relied on a fixed shop may now meet tourists, students and collectors in a single weekend, while a hawker selling local snacks benefits from the crowd drawn by a performance nearby. Younger craftspeople are especially important. Some have returned to their hometowns after studying design or working in larger cities, bringing new packaging, online shops and a sharper sense of what urban consumers will pay for. They may turn a traditional pattern into a scarf, a phone case or a small trinket without entirely abandoning the technique behind it.",
+    "Short video has accelerated this process. A thirty-second clip of dye unfolding in blue patterns, or of a lion leaping between poles, can travel far beyond Guilin before the market closes. Such exposure helps obscure skills find an audience, and it gives local governments a vivid way to promote a city. Yet the camera also rewards what is bright, brief and easily repeated. Slow processes are hard to film, and a performance shortened for visitors may lose the story, ritual or local dialect that once gave it meaning. Visibility is not the same as understanding.",
+    "That tension feeds a familiar debate over whether commercialization protects heritage or hollows it out. Supporters argue that culture which cannot support its practitioners will survive only as a subsidised display. If a brocade weaver can earn a living, an apprentice is more likely to appear; if a folk singer is paid, songs are rehearsed rather than remembered only by the elderly. Critics reply that the market favours what sells quickly. Identical souvenirs, staged costumes and food streets that look the same in every city can crowd out the local differences that made a place worth visiting.",
+    "Authenticity, however, is not simply a matter of freezing the past. Living traditions have always borrowed, adapted and responded to new audiences. A Dong embroiderer who uses a new colour is not necessarily betraying her craft, just as a cook who adjusts spice for visitors is not automatically cooking something false. The harder question is who decides what changes, who receives the money, and whether practitioners retain control over how their work is presented. A market that treats artisans as decoration is different from one that pays them as teachers, performers and owners of knowledge.",
+    "Local government therefore has a delicate role. It can provide lighting, sanitation, pedestrian routes, safety checks and publicity, all of which small stallholders struggle to arrange alone. It can also set rules on rents and stall allocation so that established local vendors are not displaced by chains with deeper pockets. But over-management carries its own risk. If every sign, costume and menu must fit a single approved image, the market may become tidy at the cost of the improvisation and variety that made it lively. Good governance protects the conditions for culture without scripting every encounter.",
+    "Similar experiments are appearing across China, from temple fairs revived as night bazaars to old factory districts filled with craft stalls, bookshops and small theatres. Their success depends less on the number of lanterns than on the relationship between place and practice. A mural copied from elsewhere adds colour but little memory; a pottery stall run by a family from a nearby village can connect a purchase to a person and a landscape. Visitors increasingly seek that connection, especially younger travellers who document trips online but also ask where objects come from and how they were made.",
+    "The Guilin market lasted only a few days, yet it points to a longer negotiation over what a city owes its past and how its residents earn a living in the present. Night markets will not by themselves save endangered crafts, nor should every tradition be forced to perform for tourists. At their best, though, they offer a practical middle ground: food draws people in, skill holds their attention, and a fair share of the spending reaches those who keep the skill alive. When the lanterns are switched off, what remains should be more than photographs. It should be a reason for the next generation to learn. That modest hope, repeated in many towns, may matter more than any single festival or slogan about cultural confidence."
+   ],
+   "trans": [
+    "12月的一个傍晚，桂林东西巷的巷道里灯笼亮起，油茶和米粉的碗上热气升腾，人群聚集于此，不只是为了吃，也是为了观看。12月10日至14日，这片历史街区举办了非物质文化遗产夜市，将彩调、傩舞、狮舞和民歌与扎染、石画、壮锦和东绣汇聚在一起。曾经可能只卖小吃的摊位变成了小舞台和作坊，游客可以品尝、聆听、触摸，并询问物品如何制作。在一座木亭旁，孩子们尝试简单的舞步，祖辈则比较刺绣布料上的图案，一次购物之行变成了跨代共享的一课。",
+    "场景本身很重要。东西巷保留着桂林市中心附近的老街，位于广西壮族自治区，已被认定为国家级夜间文化和旅游消费集聚区。这个官方称谓听起来有些官僚，却捕捉到了中国城市入夜后的真实变化。长期以来，夜市主要被视为廉价食物和小生意的地方，有时被容忍，有时在整治行动中被清理。如今，它们越来越被规划为独立的文化空间，设有表演、展览、手工艺展示，以及鼓励人们停留而非匆匆路过的路线。照明、座椅和清晰标识看似细节，却决定家庭会停留一小时，还是匆匆吃完就离开。",
+    "其吸引力显而易见。当遗产陈列在博物馆玻璃后，或只出现在正式节庆中时，它可能显得遥远。在夜市里，歌声在碗碟声之间响起，一块布料的意义可以通过观看双手在织机上移动来理解。一位不会买票看传统戏曲的年轻游客，可能因为鼓声有趣而停留三分钟，随后留下来了解面具为何涂成某种颜色。夜市降低了接触的门槛，把传承变成了一次夜间出行。",
+    "对工匠而言，这种变化既能带来收入，也能带来关注。一位曾经依赖固定店铺的摊主，如今可能在一个周末就遇到游客、学生和收藏者；卖本地小吃的小贩则受益于附近表演吸引的人群。年轻手艺人尤其重要。一些人在学习设计或在大城市工作后回到家乡，带来了新包装、网店，以及对城市消费者愿意为什么付费的更敏锐判断。他们可能把传统图案做成围巾、手机壳或小饰品，同时并不完全放弃背后的技艺。",
+    "短视频加速了这一过程。一段三十秒的视频，展示染料展开成蓝色图案，或狮子在桩间跃起，就能在夜市收摊前传到桂林之外。这种曝光帮助鲜为人知的技艺找到受众，也为地方政府宣传城市提供了生动方式。然而，镜头也偏爱明亮、短暂、易于重复的内容。缓慢的过程难以拍摄，为游客缩短的表演可能失去曾经赋予其意义的故事、仪式或当地方言。被看见并不等于被理解。",
+    "这种张力引发了一场熟悉的争论：商业化究竟保护遗产，还是将其掏空。支持者认为，不能养活从业者的文化只能作为受补贴的展示存活。如果壮锦织工能谋生，学徒更可能出现；如果民歌手能得到报酬，歌曲就会被排练，而不只是由老人记忆。批评者则回应说，市场偏爱卖得快的东西。千篇一律的纪念品、舞台化的服装，以及每个城市都相似的美食街，会挤掉让一个地方值得探访的本地差异。",
+    "然而，原真性并不只是冻结过去。活的传统一直在借鉴、适应并回应新受众。一位使用新颜色的东绣绣娘未必背叛了她的手艺，正如一位为游客调整辣度的厨师并不自动是在做虚假的食物。更难的问题是：谁决定改变什么，谁获得收入，以及从业者是否保留对作品呈现方式的控制。把工匠当作装饰的市场，不同于把他们作为教师、表演者和知识拥有者来付酬的市场。",
+    "因此，地方政府的角色十分微妙。它可以提供照明、卫生设施、步行路线、安全检查和宣传，这些都是小摊主难以独自安排的。它也可以制定租金和摊位分配规则，以免本地老摊主被资金更雄厚的连锁品牌挤走。但过度管理也有风险。如果每个招牌、服装和菜单都必须符合单一获批形象，市场可能变得整齐，却牺牲了让它充满活力的即兴与多样性。良好的治理保护文化生长的条件，却不为每一次相遇编写剧本。",
+    "类似尝试正在中国各地出现，从复兴为夜间集市的庙会，到摆满手工艺摊位、书店和小剧场的老厂区。它们的成功与其说取决于灯笼数量，不如说取决于地点与实践之间的关系。一幅从别处复制的壁画增添色彩，却很少带来记忆；一个由附近村庄家庭经营的陶器摊位，能把一次购买与一个人、一片风景联系起来。游客越来越寻求这种联系，尤其是年轻旅行者，他们在网上记录行程，也会询问物品来自哪里、如何制作。",
+    "桂林的夜市只持续了几天，却指向一场更长久的协商：一座城市欠它的过去什么，居民又如何在当下谋生。夜市本身不会拯救濒危手工艺，也不应强迫每种传统都为游客表演。但在最佳状态下，它们提供了一个实际的中间地带：食物吸引人们走近，技艺留住他们的注意力，而消费收入中有公平一份到达那些让技艺存活的人手中。当灯笼熄灭时，留下的应不只是照片，还应是下一代愿意学习的理由。这种朴素的希望在许多城镇重复出现，或许比任何单一节庆或关于文化自信的口号都更重要。"
+   ],
+   "vocab": [
+    {
+     "word": "pavilion",
+     "ipa": "pəˈvɪliən",
+     "tag": "超纲词",
+     "main": "亭子，亭阁；n. 展馆",
+     "syn": "gazebo"
+    },
+    {
+     "word": "vendor",
+     "ipa": "ˈvendə(r)",
+     "tag": "超纲词",
+     "main": "摊主，小贩；n. 供应商",
+     "syn": "seller"
+    },
+    {
+     "word": "hawker",
+     "ipa": "ˈhɔːkə(r)",
+     "tag": "超纲词",
+     "main": "小贩，沿街叫卖者",
+     "syn": "peddler"
+    },
+    {
+     "word": "trinket",
+     "ipa": "ˈtrɪŋkɪt",
+     "tag": "超纲词",
+     "main": "小饰品，不值钱的小玩意儿",
+     "syn": "souvenir"
+    },
+    {
+     "word": "commercialization",
+     "ipa": "kəˌmɜːʃəlaɪˈzeɪʃn",
+     "tag": "超纲词",
+     "main": "商业化",
+     "syn": "marketisation"
+    },
+    {
+     "word": "sanitation",
+     "ipa": "ˌsænɪˈteɪʃn",
+     "tag": "超纲词",
+     "main": "环境卫生，卫生设施",
+     "syn": "hygiene"
+    },
+    {
+     "word": "mural",
+     "ipa": "ˈmjʊərəl",
+     "tag": "超纲词",
+     "main": "壁画；adj. 墙上的",
+     "syn": "wall painting"
+    },
+    {
+     "word": "pottery",
+     "ipa": "ˈpɒtəri",
+     "tag": "六级词汇",
+     "main": "陶器，陶艺；n. 陶器作坊",
+     "syn": "ceramics"
+    }
+   ],
+   "long": [
+    {
+     "sent": "That tension feeds a familiar debate over whether commercialization protects heritage or hollows it out.",
+     "structure": "主干是 That tension feeds a familiar debate；介词 over 后接 whether 引导的宾语从句，说明争论的内容。从句中 whether...or... 并列两个谓语 protects 与 hollows。",
+     "grammar": "24. whether/if 的区别与介词后宾语从句：介词后只能用 whether，不能用 if；whether 还可与 or not 连用、引导主语或表语从句并表示“是否”。if 多用于宾语从句或条件句。本句 debate over whether... 是介词 over 的宾语从句，必须用 whether。",
+     "trans": "这种张力引发了一场熟悉的争论：商业化究竟保护遗产，还是将其掏空。"
+    },
+    {
+     "sent": "A market that treats artisans as decoration is different from one that pays them as teachers, performers and owners of knowledge.",
+     "structure": "主干是 A market ... is different from one...；两个 that 引导的限制性定语从句分别修饰 market 与 one（指 a market），that 在从句中作主语。as decoration 与 as teachers... 为介词短语作宾语补足语。",
+     "grammar": "25. 限制性定语从句关系代词 that/which/who/whom/whose：指物常用 that/which，指人用 who（主格）/whom（宾格），表示所属用 whose；限制性从句不用逗号，删去后先行词指代不清。本句 that 作主语不可省略。",
+     "trans": "把工匠当作装饰的市场，不同于把他们作为教师、表演者和知识拥有者来付酬的市场。"
+    },
+    {
+     "sent": "Dongxi Alley, which preserves old streets near the centre of Guilin in the Guangxi Zhuang autonomous region, has been recognised as a national-level cluster for night-time cultural and tourism consumption.",
+     "structure": "主干是 Dongxi Alley has been recognised as a ... cluster；逗号之间的 which 从句为非限制性定语从句，补充说明 Dongxi Alley，which 作 preserves 的主语。in the Guangxi... 为地点状语。",
+     "grammar": "26. 非限制性定语从句（逗号+which/who）：用逗号与主句隔开，只作补充说明，删去不影响主句基本意思；指物用 which（不能用 that），指人用 who。翻译时常译成独立分句或括号式补充。",
+     "trans": "东西巷保留着桂林市中心附近的老街，位于广西壮族自治区，已被认定为国家级夜间文化和旅游消费集聚区。"
+    }
+   ],
+   "imit": {
+    "q": "用逗号加 which 的非限制性定语从句仿写：这座老桥建于清代，如今仍是居民散步和集市活动的中心。",
+    "ans": "The old bridge, which was built in the Qing dynasty, remains a centre for residents' walks and market activities."
+   },
+   "wc": 1060
+  }
+ ]
+}
