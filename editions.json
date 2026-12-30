@@ -1,5 +1,123 @@
 [
  {
+  "date": "2026-12-30",
+  "n": 6,
+  "total_vocab": 48,
+  "pages": 13,
+  "pdf": "2026-12-30.pdf",
+  "trial": false,
+  "articles": [
+   {
+    "topic": "科技",
+    "title": "Newborn Naked Mole-Rats Can Breathe Through Their Skin",
+    "wc": 444,
+    "source": "Nature",
+    "sdate": "2026-12-17",
+    "vocab": 8
+   },
+   {
+    "topic": "环境",
+    "title": "Rivers Reveal a Global Map of Antibiotic Resistance",
+    "wc": 436,
+    "source": "Nature",
+    "sdate": "2026-12-08",
+    "vocab": 8
+   },
+   {
+    "topic": "心理健康",
+    "title": "A Ban in Search of Evidence",
+    "wc": 397,
+    "source": "The Guardian",
+    "sdate": "2026-11-18",
+    "vocab": 8
+   },
+   {
+    "topic": "经济与职场",
+    "title": "The Office, Part-Time",
+    "wc": 387,
+    "source": "The Economist",
+    "sdate": "2026-12-08",
+    "vocab": 8
+   },
+   {
+    "topic": "传统文化",
+    "title": "A Village That Sings in Many Voices",
+    "wc": 451,
+    "source": "China Daily",
+    "sdate": "2026-12-25",
+    "vocab": 8
+   },
+   {
+    "topic": "社会文化",
+    "title": "Saving Scotland's Darkest Skies",
+    "wc": 1061,
+    "source": "The Guardian",
+    "sdate": "2026-12-26",
+    "vocab": 8
+   }
+  ],
+  "series": "A"
+ },
+ {
+  "date": "2026-12-29",
+  "n": 6,
+  "total_vocab": 48,
+  "pages": 14,
+  "pdf": "2026-12-29.pdf",
+  "trial": false,
+  "articles": [
+   {
+    "topic": "科技",
+    "title": "A Brainless Anemone with a Ring That Thinks",
+    "wc": 444,
+    "source": "Nature",
+    "sdate": "2026-12-22",
+    "vocab": 8
+   },
+   {
+    "topic": "环境",
+    "title": "Deep Water Finds a Faster Way Back",
+    "wc": 426,
+    "source": "Nature",
+    "sdate": "2026-12-16",
+    "vocab": 8
+   },
+   {
+    "topic": "教育与社区",
+    "title": "The £1 School That Came Back to Life",
+    "wc": 451,
+    "source": "BBC",
+    "sdate": "2026-12-27",
+    "vocab": 8
+   },
+   {
+    "topic": "心理健康",
+    "title": "Putting the Phone Down, Picking Up the Clay",
+    "wc": 431,
+    "source": "BBC",
+    "sdate": "2026-12-27",
+    "vocab": 8
+   },
+   {
+    "topic": "经济与职场",
+    "title": "If Work Became Optional, Would Life Feel Empty?",
+    "wc": 463,
+    "source": "The Economist",
+    "sdate": "2026-12-19",
+    "vocab": 8
+   },
+   {
+    "topic": "传统文化",
+    "title": "A Whole Way of Eating Joins the Heritage List",
+    "wc": 1096,
+    "source": "中国日报英文版",
+    "sdate": "2026-12-07",
+    "vocab": 8
+   }
+  ],
+  "series": "A"
+ },
+ {
   "date": "2026-12-28",
   "n": 6,
   "total_vocab": 48,
