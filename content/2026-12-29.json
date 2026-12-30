@@ -1,0 +1,616 @@
+{
+ "date": "2026-12-29",
+ "n": 6,
+ "total_vocab": 48,
+ "pages": 14,
+ "pdf": "2026-12-29.pdf",
+ "trial": false,
+ "articles": [
+  {
+   "topic": "科技",
+   "title": "A Brainless Anemone with a Ring That Thinks",
+   "source": "Nature",
+   "sdate": "2026-12-22",
+   "en": [
+    "A sea anemone has no brain and no spinal cord, yet it can feed in a surprisingly orderly way. The species Nematostella vectensis reaches out with its tentacles, catches tiny brine shrimp, and carries each one to its mouth. That sequence of movements looks simple, but it requires timing: the tentacles must grip, bend and release in turn, while the mouth opens at the right moment. For a soft organism without a central command centre, the performance raises a basic question about how its scattered nerve net makes decisions.",
+    "Researchers at the Stowers Institute reported an answer on 22 December in Nature Communications. Around the mouth of the anemone they found a tightly packed ring of enlarged neurons. The ring sits around the mouth, where food must pass after the tentacles have done their work, and its cells resemble the information-processing cells of a central nervous system. Rather than spreading evenly through the body, these neurons cluster at the very place where feeding is completed.",
+    "Single-cell RNA sequencing helped the team identify what the ring cells actually do. Two types of neuron in the ring do not express receptors for sensing the outside world. Instead, they receive signals from other neurons and adjust how strongly those signals are passed on. In other words, they do not detect the shrimp themselves; they help decide what the rest of the nerve net should do next.",
+    "That arrangement points to an intermediate stage in which local neurons gather signals and modulate one another before a response is produced. The authors argue that the ring represents a level of organisation between a loose nerve net and a true central nervous system. It is not a brain, and it does not control the whole body, but it shows how a local hub can emerge when one task, such as swallowing, needs coordination.",
+    "The chemistry of the ring is also revealing. The anemone has 40 genes encoding receptors similar to subunits of GABA-A receptors, which in humans help regulate neural activity. When the researchers switched off one of these receptors, the animals could still catch food with their tentacles, but they began to swallow more slowly. Catching and swallowing, it seems, can be separated: the first step continued, while the step managed near the mouth was delayed.",
+    "The finding does not turn the anemone into a miniature human, nor does it explain every movement the animal makes. What it does offer is a glimpse of how nervous systems may have become more organised over evolution. Before there were brains, there may have been rings: local centres that gathered signals, weighed them, and turned a simple reflex into a coordinated act."
+   ],
+   "trans": [
+    "海葵没有大脑，也没有脊髓，却能以出人意料地有序的方式进食。物种 Nematostella vectensis 伸出触手，捕捉微小的卤虫，并将每一只送到口边。这一系列动作看起来简单，却需要时序配合：触手必须依次抓握、弯曲和松开，同时口部要在恰当的时刻张开。对于一个没有中央指挥中心的柔软生物来说，这种表现提出了一个基本问题：它分散的神经网是如何做出决定的？",
+    "Stowers Institute 的研究人员于12月22日在《自然·通讯》上报告了答案。他们在海葵口部周围发现了一圈紧密聚集的膨大神经元。这个环位于口部周围，食物在触手完成工作后必须从那里通过，其细胞类似于中枢神经系统的信息处理细胞。这些神经元并非均匀分布在全身，而是聚集在进食完成的地方。",
+    "单细胞 RNA 测序帮助团队确定了环内细胞究竟做什么。环中的两类神经元不表达感知外界的受体。相反，它们接收来自其他神经元的信号，并调节这些信号传递的强度。换言之，它们本身并不探测卤虫，而是帮助决定神经网的其余部分接下来该做什么。",
+    "这种安排指向一个中间阶段，在这个阶段，局部神经元汇集信号并相互调节，然后才产生反应。作者认为，这个环代表了松散神经网与真正的中枢神经系统之间的一种组织层级。它不是大脑，也不控制全身，但它表明，当吞咽等一项任务需要协调时，一个局部枢纽如何能够出现。",
+    "这个环的化学机制也很有启示性。海葵有40个基因，编码类似 GABA-A 受体亚基的受体，而这种受体在人类中帮助调节神经活动。当研究人员关闭其中一个受体后，这些动物仍能用触手捕捉食物，但开始吞咽得更慢。看来，捕捉和吞咽可以分开：第一步仍在继续，而由口部附近管理的步骤则被延迟了。",
+    "这一发现并不会把海葵变成微型人类，也不能解释它做的每一个动作。它所提供的，是神经系统在进化中如何变得更有组织的一瞥。在大脑出现之前，可能先有环：汇集信号、权衡信号，并将简单反射转化为协调行动的局部中心。"
+   ],
+   "vocab": [
+    {
+     "word": "anemone",
+     "ipa": "əˈneməni",
+     "main": "海葵",
+     "syn": "sea anemone",
+     "tag": "超纲词"
+    },
+    {
+     "word": "tentacle",
+     "ipa": "ˈtentəkl",
+     "main": "触手，触角",
+     "syn": "feeler",
+     "tag": "超纲词"
+    },
+    {
+     "word": "neuron",
+     "ipa": "ˈnjʊərɒn",
+     "main": "神经元，神经细胞",
+     "syn": "nerve cell",
+     "tag": "超纲词"
+    },
+    {
+     "word": "receptor",
+     "ipa": "rɪˈseptə(r)",
+     "main": "受体；n. 感受器",
+     "syn": "sensor",
+     "tag": "超纲词"
+    },
+    {
+     "word": "intermediate",
+     "ipa": "ˌɪntəˈmiːdiət",
+     "main": "中间的，过渡的；adj. 中级的",
+     "syn": "transitional",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "modulate",
+     "ipa": "ˈmɒdjuleɪt",
+     "main": "调节，调控；v. 调制（声音等）",
+     "syn": "adjust",
+     "tag": "超纲词"
+    },
+    {
+     "word": "subunit",
+     "ipa": "ˈsʌbjuːnɪt",
+     "main": "亚基，子单位",
+     "syn": "component part",
+     "tag": "超纲词"
+    },
+    {
+     "word": "organism",
+     "ipa": "ˈɔːgənɪzəm",
+     "main": "生物，有机体",
+     "syn": "living thing",
+     "tag": "六级词汇"
+    }
+   ],
+   "long": [
+    {
+     "sent": "The ring sits around the mouth, where food must pass after the tentacles have done their work, and its cells resemble the information-processing cells of a central nervous system.",
+     "structure": "主干是 The ring sits around the mouth and its cells resemble the information-processing cells；where food must pass... 是关系副词 where 引导的定语从句，修饰先行词 mouth，where 在从句中作地点状语，相当于 in/at which；after the tentacles have done their work 是时间状语从句。",
+     "grammar": "主练点27：关系副词 when/where/why 引导定语从句。先行词表时间、地点或原因且关系词在从句中作状语时，分别用 when、where、why，相当于介词+which，如 where = at/in which；若关系词在从句中作主语或宾语，则须改用 which/that。",
+     "trans": "这个环位于口部周围，食物在触手完成工作后必须从那里通过，其细胞类似于中枢神经系统的信息处理细胞。"
+    },
+    {
+     "sent": "That arrangement points to an intermediate stage in which local neurons gather signals and modulate one another before a response is produced.",
+     "structure": "主干是 That arrangement points to an intermediate stage；in which local neurons gather signals and modulate one another 是定语从句修饰 stage，in which 中 which 指代 stage、in 表“在该阶段中”；before a response is produced 是时间状语从句。",
+     "grammar": "主练点28：介词+关系代词（in which/for whom/of which）。介词由先行词或从句动词的搭配决定，如 stage in which、reason for which、the person for whom；介词提前时关系代词只能用 which（指物）或 whom（指人），不能用 that，且介词后不能再重复代词。",
+     "trans": "这种安排指向一个中间阶段，在这个阶段，局部神经元汇集信号并相互调节，然后才产生反应。"
+    }
+   ],
+   "imit": {
+    "q": "请用关系副词 where 引导定语从句的句式翻译：图书馆位于校园中心，学生们可以在那里安静地学习。",
+    "ans": "The library sits at the centre of the campus, where students can study quietly."
+   },
+   "wc": 444
+  },
+  {
+   "topic": "环境",
+   "title": "Deep Water Finds a Faster Way Back",
+   "source": "Nature",
+   "sdate": "2026-12-16",
+   "en": [
+    "The deep ocean is often treated as a vault. Heat and carbon produced by human activity sink into cold, dark water and, as is widely known, are expected to stay there for a very long time. That slow circulation helps regulate the climate, because warmth and carbon kept far below the surface cannot quickly return to the air. A study published in Nature on 16 December, however, suggests that some deep water finds a much faster way back.",
+    "The evidence comes from an experiment begun decades ago. In 1996, researchers released 115 kilograms of an inert chemical tracer about four kilometres below the surface, between Brazil and Angola. Because the substance does not occur naturally in that water, any later detection would show where the marked water had travelled. It was, in effect, a label attached to a small part of the abyssal ocean.",
+    "Decades later, the tracer could still be detected. Some of the marked water had risen by about two kilometres, which challenges the common assumption that deep water needs centuries or even thousands of years to return to the surface. The water had not waited for a slow, even rise through the whole ocean; somewhere along its journey, it had been lifted far more quickly.",
+    "The likely explanation lies in the shape of the seabed. Rough topography, including the rift and fracture zones of the Mid-Atlantic, can act as a shortcut for deep Antarctic water. Instead of spreading smoothly, currents are forced over ridges and through gaps, mixing and rising as they go. Such upwelling does not empty the deep ocean at once, but it creates routes along which cold water can ascend faster than simple models predict.",
+    "Messias and Mercier, the authors of the Nature paper, argue that these routes matter for how the Earth regulates its climate. If heat and carbon stored at depth can return to the surface sooner than expected, then the deep ocean is a less permanent sink than many calculations assume. The timing matters: carbon brought back quickly can affect the atmosphere within human timescales, rather than in a distant future.",
+    "The study does not mean that the deep ocean has stopped protecting us, nor that all deep water rises at the same speed. It means that the map of return journeys is more uneven, and more dependent on underwater mountains and cracks, than a simple picture suggests. To predict future climate, scientists will need to follow not only how much heat and carbon go down, but also how fast some of it can come back up."
+   ],
+   "trans": [
+    "深海常被视为一个保险库。人类活动产生的热量和碳沉入寒冷黑暗的水中，而且众所周知，人们预计它们会在那里停留很长时间。这种缓慢的环流有助于调节气候，因为远离表层的热量和碳无法迅速回到空气中。然而，12月16日发表在《自然》上的一项研究表明，一些深层水找到了快得多的返回之路。",
+    "证据来自几十年前开始的一项实验。1996年，研究人员在巴西与安哥拉之间、约4公里深处释放了115公斤惰性化学示踪剂。由于这种物质在那片水域中不会自然出现，之后任何检测结果都能显示被标记的水流到了哪里。实际上，它是贴在深海一小部分水体上的标签。",
+    "数十年后，示踪剂仍可被检测到。部分被标记的水体已上升约2公里，这挑战了深海水需要数百年甚至数千年才能返回表层的普遍假设。这些水并没有等待在整个海洋中缓慢均匀地上升；在旅程的某个地方，它被快得多地抬升了。",
+    "可能的解释在于海底的形状。包括中大西洋裂谷带和断裂带在内的粗糙地形，可以成为深层南极水的捷径。水流不是平滑扩散，而是被迫越过海岭、穿过缺口，在流动中混合并上升。这种上升流不会一下子排空深海，但它创造了冷水能够比简单模型预测更快上升的路径。",
+    "《自然》论文的作者 Messias 和 Mercier 认为，这些路径对地球如何调节气候很重要。如果储存在深处的热量和碳能比预期更早返回表层，那么深海作为汇的永久性就低于许多计算的假设。时间很重要：快速带回的碳能在人类的时间尺度内影响大气，而不是在遥远的未来。",
+    "这项研究并不意味着深海已停止保护我们，也不意味着所有深层水都以相同速度上升。它意味着，返回旅程的地图比简单图景所显示的更不均匀，也更依赖海底山脉和裂缝。要预测未来气候，科学家不仅需要追踪有多少热量和碳沉下去，还需要追踪其中一些能多快再升上来。"
+   ],
+   "vocab": [
+    {
+     "word": "tracer",
+     "ipa": "ˈtreɪsə(r)",
+     "main": "示踪剂，示踪物",
+     "syn": "marker",
+     "tag": "超纲词"
+    },
+    {
+     "word": "inert",
+     "ipa": "ɪˈnɜːt",
+     "main": "惰性的，不活泼的；adj. 无生气的",
+     "syn": "inactive",
+     "tag": "超纲词"
+    },
+    {
+     "word": "abyssal",
+     "ipa": "əˈbɪsl",
+     "main": "深海的，深渊的",
+     "syn": "deep-sea",
+     "tag": "超纲词"
+    },
+    {
+     "word": "sink",
+     "ipa": "sɪŋk",
+     "main": "汇，吸收源；v. 下沉；n. 水槽",
+     "syn": "store",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "fracture",
+     "ipa": "ˈfræktʃə(r)",
+     "main": "断裂带，裂缝；v. 断裂",
+     "syn": "crack",
+     "tag": "超纲词"
+    },
+    {
+     "word": "circulation",
+     "ipa": "ˌsɜːkjəˈleɪʃn",
+     "main": "环流，循环；n. 流通量",
+     "syn": "flow",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "upwelling",
+     "ipa": "ˈʌpwelɪŋ",
+     "main": "上升流（深层水上涌）",
+     "syn": "upward flow",
+     "tag": "超纲词"
+    },
+    {
+     "word": "topography",
+     "ipa": "təˈpɒgrəfi",
+     "main": "地形，地貌",
+     "syn": "terrain",
+     "tag": "超纲词"
+    }
+   ],
+   "long": [
+    {
+     "sent": "Heat and carbon produced by human activity sink into cold, dark water and, as is widely known, are expected to stay there for a very long time.",
+     "structure": "主干是 Heat and carbon... sink into cold, dark water and are expected to stay there；produced by human activity 是过去分词短语作定语修饰 Heat and carbon；as is widely known 是 as 引导的非限制性定语从句，插入主干中，as 作主语指代整件事。",
+     "grammar": "主练点29：as 引导定语从句（as is known / such…as）。as 可指代整个主句作非限制性定语从句，位置灵活，可置于句首、句中或句末，如 as is widely known、as we expected；such/the same…as 中 as 作主语或宾语，构成限制性定语从句。",
+     "trans": "人类活动产生的热量和碳沉入寒冷黑暗的水中，而且众所周知，人们预计它们会在那里停留很长时间。"
+    },
+    {
+     "sent": "Some of the marked water had risen by about two kilometres, which challenges the common assumption that deep water needs centuries or even thousands of years to return to the surface.",
+     "structure": "主干是 Some of the marked water had risen by about two kilometres；which challenges the common assumption 是非限制性定语从句，which 指代前面整个主句所述事实；that deep water needs centuries... 是同位语从句，说明 assumption 的内容。",
+     "grammar": "主练点30：which 指代整个主句的非限制性用法。which 引导非限制性定语从句时可指代前面整个句子，相当于 and this/that，谓语用单数，如 ..., which challenges...；须用逗号与主句隔开，不能用 that 替代。",
+     "trans": "部分被标记的水体已上升约2公里，这挑战了深海水需要数百年甚至数千年才能返回表层的普遍假设。"
+    }
+   ],
+   "imit": {
+    "q": "请用 as is known 一类 as 引导定语从句的句式翻译：众所周知，森林能吸收二氧化碳并保护土壤。",
+    "ans": "As is widely known, forests absorb carbon dioxide and protect the soil."
+   },
+   "wc": 426
+  },
+  {
+   "en": [
+    "In Kirkcudbright, in south-west Scotland, a primary school that served its community for more than 160 years has found a second life. Johnston Primary was built in the mid-19th century with money from a bequest by a wealthy local merchant. For generations it was a place of lessons and playground noise. Then the school closed, and the familiar building was left without a purpose. A building like that is more than bricks and stone: it holds the memory of generations of children, teachers and families who passed through its doors.",
+    "The Kirkcudbright Development Trust was formed in 2015. While the building stood empty for about a decade after the school closed, it grew increasingly dilapidated, until the trust bought it from the council for just £1 through a community asset transfer. Since then, about £3.2 million has been invested in transforming the site. What had been a shuttered landmark became a project owned by, and intended for, the local community.",
+    "Today several groups share the building. Among them is a planetarium, an idea the late Andrew Ward was first to conceive, which impressed Catherine Heymans, Scotland's Astronomer Royal. A kindergarten, a pottery studio and a distillery also operate there. Together, the groups based in the old school directly or indirectly support dozens of jobs, turning classrooms that once taught children into workplaces for adults. In a small town, dozens of jobs supported directly or indirectly can make a real difference to families deciding whether they can afford to stay.",
+    "The former P6 and P7 classrooms are now home to Dark Art Distillery, which employs about six people to make gin and an agave spirit that cannot be called tequila. Fiona Marsh has run Wee Pottery there since 2022, in a room where a blackboard still reads, 'Tuesday 9 February 2010, the last day.' The date is a quiet reminder of the building's former life, even as new work goes on around it.",
+    "In a cost-of-living crisis, when money is tight and empty public buildings can become burdens, the return on that initial £1 looks impressive. A school paid for by one man's bequest in the 1800s is serving Kirkcudbright again, not through lessons alone but by housing a planetarium, a kindergarten, makers and a distillery. Its rooms have changed their purpose, yet in an important sense the building is doing what it was always meant to do: serving the community around it. The story also shows what a community asset transfer can do when local people are given control of a building they value, rather than watching it decay behind closed doors. The £1 price was only the beginning; the real investment was the £3.2 million, and the work, that followed."
+   ],
+   "imit": {
+    "ans": "The money they spent on repairs transformed the building.",
+    "q": "请用省略关系代词作宾语的定语从句翻译：他们花在修复上的钱改变了这座建筑。"
+   },
+   "long": [
+    {
+     "grammar": "主练点31：定语从句的省略与先行词间隔。关系代词在从句中作宾语时可省略，如 an idea (that) Ward was first to conceive 中 that 是 conceive 的宾语，故可省；作主语时不可省。先行词与定语从句被同位语、插入成分隔开时，先找被修饰的名词，再看从句缺什么成分：本句 which 从句与先行词 planetarium 之间隔着 an idea... 同位语，阅读时要跳过插入部分回找先行词。",
+     "sent": "Among them is a planetarium, an idea the late Andrew Ward was first to conceive, which impressed Catherine Heymans, Scotland's Astronomer Royal.",
+     "structure": "主干是 Among them is a planetarium（地点状语前置引起的倒装）；an idea... 是 planetarium 的同位语，idea 后省略了作 conceive 宾语的关系代词 that，完整说法是 an idea that the late Andrew Ward was first to conceive；which impressed... 是非限制性定语从句，隔着同位语回指前面的 planetarium/idea；Scotland's Astronomer Royal 是 Catherine Heymans 的同位语。",
+     "trans": "其中有一座天文馆，这是已故 Andrew Ward 最早构想出的主意，曾令苏格兰皇家天文学家 Catherine Heymans 印象深刻。"
+    },
+    {
+     "grammar": "主练点32：时间状语从句。when 表时间点或时段，while 强调主从句动作同时持续（从句多用持续性动词或进行时），as 表“随着/当……时”且常含伴随变化，before/after 表先后，until 表“直到……才/为止”。时态呼应：叙述过去事件时主从句多同用过去时，如本句 stood/grew/bought/closed 均为过去时；谈将来时，时间状语从句用现在时表将来，如 I will wait until he comes。",
+     "sent": "While the building stood empty for about a decade after the school closed, it grew increasingly dilapidated, until the trust bought it from the council for just £1 through a community asset transfer.",
+     "structure": "主干是 it grew increasingly dilapidated；句首 While the building stood empty... 是时间状语从句，其中 after the school closed 又是嵌套的时间状语从句；句末 until the trust bought it... 是 until 引导的时间状语从句，表示主句状态持续到的终点。",
+     "trans": "学校关闭后，这座建筑空置了约十年，其间日渐破败，直到该信托通过社区资产转让，以仅1英镑的价格从议会手中买下它。"
+    }
+   ],
+   "sdate": "2026-12-27",
+   "source": "BBC",
+   "title": "The £1 School That Came Back to Life",
+   "topic": "教育与社区",
+   "trans": [
+    "在苏格兰西南部的 Kirkcudbright，一所为社区服务了160多年的小学获得了新生。Johnston Primary 建于19世纪中叶，资金来自当地一位富商的遗赠。几代人以来，这里一直是上课和操场喧闹声的地方。后来学校关闭，这座熟悉的建筑失去了用途。 这样的建筑不只是砖石：它承载着几代孩子、教师和家庭走过其大门的记忆。",
+    "Kirkcudbright Development Trust 成立于2015年。学校关闭后，这座建筑空置了约十年，其间日渐破败，直到该信托通过社区资产转让，以仅1英镑的价格从议会手中买下它。此后，约320万英镑被投入改造这一场所。这座曾经关闭的地标建筑，变成了一个由当地社区拥有、也为当地社区服务的项目。",
+    "如今，多个团体共用这座建筑。其中有一座天文馆，这是已故 Andrew Ward 最早构想出的主意，曾令苏格兰皇家天文学家 Catherine Heymans 印象深刻。一所幼儿园、一间陶艺工作室和一家酿酒厂也在那里运营。这些位于旧校舍内的团体共同直接或间接支撑着数十个岗位，把曾经教育孩子的教室变成了成年人的工作场所。 在一座小镇，直接或间接受支撑的数十个岗位，能对决定自己是否负担得起留下来的家庭产生真正的影响。",
+    "原来的 P6 和 P7 教室如今是 Dark Art Distillery 的所在地，它雇用了约六人，酿造金酒和一种不能称为龙舌兰酒（tequila）的龙舌兰烈酒。Fiona Marsh 自2022年起在那里经营 Wee Pottery，她所在的房间里，一块黑板上仍写着“2010年2月9日星期二，最后一天”。这个日期静静地提醒人们这座建筑的过去，尽管新的工作正在它周围进行。",
+    "在生活成本危机中，当资金紧张、空置的公共建筑可能成为负担时，那最初1英镑的回报显得令人印象深刻。一所由一个人在19世纪以遗赠出资建成的学校，正在再次服务 Kirkcudbright——不仅仅通过课程，而是容纳了一座天文馆、一所幼儿园、创作者和一家酿酒厂。它的房间改变了用途，但在重要意义上，这座建筑正在做它一直被期望做的事：服务周围的社区。 这个故事也表明，当当地人获得一座他们珍视的建筑的控制权、而不是眼看着它在紧闭的大门后衰败时，社区资产转让能发挥什么作用。1英镑的价格只是开始；真正的投入是随后而来的320万英镑和付出。"
+   ],
+   "vocab": [
+    {
+     "ipa": "bɪˈkwest",
+     "main": "遗赠，遗赠的财物",
+     "syn": "legacy",
+     "tag": "超纲词",
+     "word": "bequest"
+    },
+    {
+     "ipa": "dɪˈlæpɪdeɪtɪd",
+     "main": "破败的，失修的",
+     "syn": "run-down",
+     "tag": "超纲词",
+     "word": "dilapidated"
+    },
+    {
+     "ipa": "ˈʃʌtəd",
+     "main": "关闭的，停业的；adj. 装有百叶窗的",
+     "syn": "closed",
+     "tag": "超纲词",
+     "word": "shuttered"
+    },
+    {
+     "ipa": "ˌplænɪˈteəriəm",
+     "main": "天文馆",
+     "syn": "astronomy centre",
+     "tag": "超纲词",
+     "word": "planetarium"
+    },
+    {
+     "ipa": "kənˈsiːv",
+     "main": "构想出，想出；v. 怀孕；认为，设想",
+     "syn": "devise",
+     "tag": "六级词汇",
+     "word": "conceive"
+    },
+    {
+     "ipa": "dɪˈstɪləri",
+     "main": "酿酒厂，蒸馏酒厂",
+     "syn": "spirits maker",
+     "tag": "超纲词",
+     "word": "distillery"
+    },
+    {
+     "ipa": "dʒɪn",
+     "main": "杜松子酒，金酒；n. 陷阱；轧棉机",
+     "syn": "spirit",
+     "tag": "超纲词",
+     "word": "gin"
+    },
+    {
+     "ipa": "əˈgɑːvi",
+     "main": "龙舌兰（植物）",
+     "syn": "succulent",
+     "tag": "超纲词",
+     "word": "agave"
+    }
+   ],
+   "wc": 451
+  },
+  {
+   "en": [
+    "Adults in the United Kingdom spend an average of about four hours and 30 minutes a day online on personal devices, according to Ofcom figures from May 2025. For Lisa McCabe, a pottery teacher in Northern Ireland, some of that time comes late at night. In bed, she browses the work of other potters, meaning to look for only a few minutes. Unless she makes a conscious decision to stop, those few minutes can stretch to an hour.",
+    "The BBC visited Corranny Forest Pottery, in the south of County Fermanagh, where McCabe teaches. When she feels anxious or overwhelmed, she goes to the studio, since pushing open the door quiets the noise in her head and touching clay noticeably changes her mood. It is a sensation, she says, that a smartphone cannot give her. Looking at other people's work on a screen and making something with her own hands feel, to her, like opposite experiences.",
+    "That contrast lies behind Autumn Unplugged, a Northern Ireland tourism initiative that encourages people to be mindful about screen time and to arrange it consciously. Instead of demanding total abstinence, it promotes real-world experiences such as birdwatching and pottery workshops. The idea is to plan when to unplug and when to disconnect from a device, rather than letting the device decide how the day unfolds.",
+    "Research offers some support for cutting back, but not a simple verdict. An analysis of 32 randomised experiments involving 5,544 people, published in SSM – Mental Health, found that groups who reduced their social media use reported, on average, a small rise in wellbeing. The increase was statistically significant, yet effect sizes varied. Participants were about 23 years old on average, and 70% were women, so the findings may not describe everyone equally well.",
+    "Another analysis, this time of temporarily giving up social media, found no significant change in mood or life satisfaction. Nor can evidence about social media simply be extended to every activity on a screen, from reading on a phone to video calls with family. Giving up completely for a short period, reducing use over time, and swapping scrolling for a workshop are different changes, and they may not have the same effects.",
+    "For McCabe, the value of the studio is immediate and personal: clay changes how she feels in a way a phone does not. For the rest of us, the research suggests a more modest lesson. We need not treat every minute online as harmful, but as long as our devices decide how long we stay, a few minutes before bed may quietly become an hour."
+   ],
+   "imit": {
+    "ans": "Unless you make a conscious decision to stop, a few minutes of browsing before bed can become an hour.",
+    "q": "请用 unless 引导条件状语从句翻译：除非你有意识地决定停下来，睡前几分钟的浏览可能变成一小时。"
+   },
+   "long": [
+    {
+     "grammar": "主练点33：条件状语从句。if 表一般条件；unless 表“除非”，相当于 if not，从句中不再加否定；provided (that) 表“只要/倘若”，语气较正式，常强调前提条件；as long as 表“只要”，强调条件持续成立。真实条件句中，从句用现在时表将来，主句可用 will/can/may 或祈使句，如本句从句 makes（现在时）+ 主句 can stretch。",
+     "sent": "Unless she makes a conscious decision to stop, those few minutes can stretch to an hour.",
+     "structure": "主干是 those few minutes can stretch to an hour；句首 Unless she makes a conscious decision to stop 是条件状语从句，unless 相当于 if...not；to stop 是不定式作 decision 的定语，说明决定的内容。",
+     "trans": "除非她有意识地决定停下来，否则这几分钟可能拉长到一小时。"
+    },
+    {
+     "grammar": "主练点34：原因状语从句。because 语气最强，回答 why，常位于主句之后、也可位于句首强调；since 表已知或显而易见的原因，语气较弱，多位于句首或主句后补充说明，如本句 since 从句解释去工作室的理由；as 语气最弱，表双方都知道的原因；now that 表“既然”，强调新出现的情况、引出推论。because 不能与 so 连用，since/as 从句一般不单独回答 why 提问。",
+     "sent": "When she feels anxious or overwhelmed, she goes to the studio, since pushing open the door quiets the noise in her head and touching clay noticeably changes her mood.",
+     "structure": "主干是 she goes to the studio；句首 When she feels anxious or overwhelmed 是时间状语从句；since pushing open the door... 是原因状语从句，其中 pushing open the door 与 touching clay 两个动名词短语并列作主语，谓语分别为 quiets 与 changes。",
+     "trans": "当她感到焦虑或不堪重负时，她会去工作室，因为推开门能让她脑中的嘈杂安静下来，而触摸黏土会明显改变她的情绪。"
+    }
+   ],
+   "sdate": "2026-12-27",
+   "source": "BBC",
+   "title": "Putting the Phone Down, Picking Up the Clay",
+   "topic": "心理健康",
+   "trans": [
+    "根据 Ofcom 2025年5月的数据，英国成年人平均每天在个人设备上上网约4小时30分钟。对北爱尔兰陶艺教师 Lisa McCabe 来说，其中一些时间是在深夜。躺在床上，她浏览其他陶艺家的作品，本想只看几分钟。除非她有意识地决定停下来，否则这几分钟可能拉长到一小时。",
+    "BBC 探访了位于 Fermanagh 郡南部的 Corranny Forest Pottery，McCabe 在那里授课。当她感到焦虑或不堪重负时，她会去工作室，因为推开门能让她脑中的嘈杂安静下来，而触摸黏土会明显改变她的情绪。她说，那是一种智能手机无法给她的感觉。在她看来，在屏幕上看别人的作品和用自己的双手制作东西，是截然相反的体验。",
+    "这种对比正是 Autumn Unplugged 背后的理念，这是北爱尔兰的一项旅游倡议，鼓励人们有意识地对待屏幕时间，并主动安排它。它不要求完全戒断，而是推广观鸟和陶艺工作坊等真实世界的体验。其想法是计划何时放下设备、何时与设备断开连接，而不是让设备决定一天如何展开。",
+    "研究为减少使用提供了一些支持，但结论并不简单。一项发表在《SSM – Mental Health》上、对32项随机实验、共5544人的分析发现，减少社交媒体使用的组别平均报告幸福感小幅上升。这一上升具有统计显著性，但效应大小不一。参与者平均约23岁，70%为女性，因此研究结果可能并不能同等程度地描述所有人。",
+    "另一项关于暂时放弃社交媒体的分析，未发现情绪和生活满意度的显著变化。关于社交媒体的证据也不能简单推广到屏幕上的每一种活动，从用手机阅读到与家人视频通话。短期完全放弃、逐渐减少使用、以及用工作坊代替刷手机，是不同的改变，它们可能不会产生相同的效果。",
+    "对 McCabe 来说，工作室的价值是即时而个人的：黏土改变她感受的方式，是手机做不到的。对我们其他人来说，研究提示了一个更温和的道理。我们不必把上网的每一分钟都视为有害，但只要由设备决定我们停留多久，睡前的几分钟就可能悄悄变成一小时。"
+   ],
+   "vocab": [
+    {
+     "ipa": "ˈkɒnʃəs",
+     "main": "有意识的，自觉的；adj. 神志清醒的；意识到的",
+     "syn": "deliberate",
+     "tag": "六级词汇",
+     "word": "conscious"
+    },
+    {
+     "ipa": "senˈseɪʃn",
+     "main": "感觉，知觉；n. 轰动，引起轰动的人或事",
+     "syn": "feeling",
+     "tag": "六级词汇",
+     "word": "sensation"
+    },
+    {
+     "ipa": "skriːn",
+     "main": "屏幕；n. 屏风，掩护；v. 筛选；放映",
+     "syn": "display",
+     "tag": "六级词汇",
+     "word": "screen"
+    },
+    {
+     "ipa": "ˈmaɪndfl",
+     "main": "留心的，有意识的；adj. 顾及的",
+     "syn": "attentive",
+     "tag": "超纲词",
+     "word": "mindful"
+    },
+    {
+     "ipa": "ˈæbstɪnəns",
+     "main": "戒断，节制；n. 禁欲，戒酒",
+     "syn": "avoidance",
+     "tag": "超纲词",
+     "word": "abstinence"
+    },
+    {
+     "ipa": "ˈbɜːdwɒtʃɪŋ",
+     "main": "观鸟",
+     "syn": "birding",
+     "tag": "超纲词",
+     "word": "birdwatching"
+    },
+    {
+     "ipa": "ˌʌnˈplʌg",
+     "main": "暂时远离电子设备，断网休息；v. 拔掉……的插头",
+     "syn": "disconnect",
+     "tag": "超纲词",
+     "word": "unplug"
+    },
+    {
+     "ipa": "ˌdɪskəˈnekt",
+     "main": "断开连接，脱离；v. 切断（电源等）",
+     "syn": "detach",
+     "tag": "超纲词",
+     "word": "disconnect"
+    }
+   ],
+   "wc": 431
+  },
+  {
+   "en": [
+    "What would people do all day if artificial intelligence and robots ended scarcity, and work was no longer indispensable? That is the question explored in The Economist's holiday double issue of 19 December. It is not a forecast that jobs will vanish tomorrow, but a thought experiment about a world in which machines can produce enough.",
+    "The first answer is that many people do not want such a future. In polling cited by the magazine, 65% of Americans said they disliked the idea of a workless future, while only 20% favoured it. That may sound surprising, given how often people complain about their bosses and meetings. Yet most people, the magazine notes, enjoy their work. A job can provide purpose, prestige and company, as well as a wage.",
+    "To imagine what might happen, the magazine looks at two places where work is already, for some, optional. In Qatar, natural-gas wealth guarantees citizens comfortable posts and incomes, and many can take life at a leisurely pace, while arduous work is largely done by migrants. In San Francisco, by contrast, some technology workers are rich enough to retire tomorrow, yet still work twelve hours a day, six days a week. One place suggests that idleness can be pleasant when it is secure; the other, that ambition and status can keep people at their desks long after necessity has gone.",
+    "Most people would choose something between those extremes. A workless world need not become an aristocracy of people competing for rank and sneering at one another. It might look more like a comfortable retirement, in which meaning is found through volunteering, crafts, sport, choirs and faith. Work would have to be redesigned so that people could still earn respect and meet others, even if machines produced almost everything they needed. The search for fulfilment would not disappear; it would simply move elsewhere.",
+    "The danger lies in the journey, not the destination. While many Qataris can take life at a leisurely pace, technology workers in San Francisco often choose long hours because their wealth already protects them from risk. For everyone else, a transition faster than any before it, combined with uneven gains, could bring serious social strain. If the rewards of automation flow to a few owners while others lose income and standing, redistribution becomes a political problem, not merely an economic one.",
+    "Status, too, would change. When machines can make ordinary goods cheaply, prestige may shift towards things artificial intelligence cannot easily produce: human attention, originality, trust, care and being present in a place. That would not end competition, but it might change what people compete for. People do not only work to survive; they work to belong, to be recognised and to fill their days with a story. Remove necessity, and those needs remain."
+   ],
+   "imit": {
+    "ans": "The school extended the library's opening hours so that students could also study quietly in the evening.",
+    "q": "请用 so that 目的状语从句翻译：学校延长了图书馆的开放时间，以便学生晚上也能安静地学习。"
+   },
+   "long": [
+    {
+     "grammar": "主练点35：目的与结果状语从句。so that 引导目的状语从句时常与 can/could、may/might 等情态动词连用，意为「以便、为了」；so…that 与 such…that 则多表示结果，意为「如此……以致于」。判断时看逻辑：本句讲的是重新设计所要达到的目的，故用 so that。",
+     "sent": "Work would have to be redesigned so that people could still earn respect and meet others, even if machines produced almost everything they needed.",
+     "structure": "主干是 Work would have to be redesigned；so that people could still earn respect and meet others 是目的状语从句，说明重新设计工作的目的；even if machines produced almost everything they needed 是让步状语从句，其中 they needed 是省略关系词的定语从句修饰 everything。",
+     "trans": "工作将需要被重新设计，以便即使机器生产了人们所需的几乎一切，人们仍能赢得尊重并与他人相聚。"
+    },
+    {
+     "grammar": "主练点36：让步状语从句。although/though 意为「虽然」，even if 意为「即使」，while 在此处不表时间而表对比让步，意为「而、尽管」，常用于对照两种情形；让步从句在前时主句不用 but 连接。",
+     "sent": "While many Qataris can take life at a leisurely pace, technology workers in San Francisco often choose long hours because their wealth already protects them from risk.",
+     "structure": "主干是 technology workers in San Francisco often choose long hours；句首 While many Qataris can take life at a leisurely pace 是 while 引导的让步/对比状语从句；because their wealth already protects them from risk 是原因状语从句。",
+     "trans": "当许多卡塔尔人可以悠闲度日时，旧金山的科技从业者却常选择长时间工作，因为他们的财富已使他们免于风险。"
+    }
+   ],
+   "sdate": "2026-12-19",
+   "source": "The Economist",
+   "title": "If Work Became Optional, Would Life Feel Empty?",
+   "topic": "经济与职场",
+   "trans": [
+    "如果人工智能和机器人终结了稀缺，工作不再不可或缺，人们整天会做什么？这正是《经济学人》12月19日假期合刊探讨的问题。这并不是预言工作明天就会消失，而是一个思想实验：当机器能够生产足够多的东西时，会怎样。",
+    "第一个答案是，许多人并不想要这样的未来。杂志引用的民调显示，65%的美国人表示不喜欢无工作的未来，仅20%赞成。考虑到人们常常抱怨老板和会议，这听起来或许令人惊讶。然而杂志指出，大多数人其实享受自己的工作。一份工作除了工资，还能带来目的、声望和陪伴。",
+    "为了想象可能发生什么，杂志考察了两个对某些人而言工作已经可有可无的地方。在卡塔尔，天然气财富保障公民拥有舒适的岗位和收入，许多人可以悠闲度日，而艰苦工作主要由移民承担。相比之下，在旧金山，一些科技从业者富到明天就可以退休，却仍然每天工作12小时、每周工作六天。一个地方表明，当闲散有保障时，它可以是愉快的；另一个地方则表明，在必要性消失很久之后，雄心和地位仍能让人留在办公桌前。",
+    "大多数人可能选择介于这两个极端之间的生活。无工作的世界未必会变成人们竞逐等级、彼此轻蔑的贵族社会。它可能更像舒适的退休生活，人们在志愿服务、手工艺、运动、合唱与信仰中寻找意义。工作将需要被重新设计，以便即使机器生产了人们所需的几乎一切，人们仍能赢得尊重并与他人相聚。对满足感的追求不会消失，只会转移到别处。",
+    "危险与其说在目的地，不如说在旅途之中。当许多卡塔尔人可以悠闲度日时，旧金山的科技从业者却常选择长时间工作，因为他们的财富已使他们免于风险。对其他所有人而言，一场比以往任何转型都更快的变革，加上收益分配不均，可能带来严重的社会紧张。如果自动化的回报流向少数所有者，而其他人失去收入和地位，重新分配就会成为政治问题，而不仅仅是经济问题。",
+    "地位也会改变。当机器能廉价生产普通商品时，声望可能转向人工智能不易生产的东西：人的关注、原创性、信任、关怀，以及身处某地的在场感。这不会终结竞争，但可能改变人们竞争的对象。人们工作不只是为了生存；他们工作是为了归属、为了被认可、为了用一个故事填满自己的日子。去掉必要性，这些需求依然存在。"
+   ],
+   "vocab": [
+    {
+     "ipa": "ɪndɪˈspensəbl",
+     "main": "不可或缺的，必不可少的",
+     "syn": "essential",
+     "tag": "六级词汇",
+     "word": "indispensable"
+    },
+    {
+     "ipa": "preˈstiːʒ",
+     "main": "声望，地位",
+     "syn": "status",
+     "tag": "超纲词",
+     "word": "prestige"
+    },
+    {
+     "ipa": "ˈleʒəli",
+     "main": "悠闲的，从容的；adv. 悠闲地",
+     "syn": "unhurried",
+     "tag": "超纲词",
+     "word": "leisurely"
+    },
+    {
+     "ipa": "ˈɑːdjuəs",
+     "main": "艰苦费力的；adj. 陡峭难行的",
+     "syn": "strenuous",
+     "tag": "超纲词",
+     "word": "arduous"
+    },
+    {
+     "ipa": "ˈaɪdlnəs",
+     "main": "无所事事，闲散；n. 懒惰",
+     "syn": "inactivity",
+     "tag": "超纲词",
+     "word": "idleness"
+    },
+    {
+     "ipa": "ˌærɪˈstɒkrəsi",
+     "main": "贵族阶层；n. 贵族统治",
+     "syn": "nobility",
+     "tag": "超纲词",
+     "word": "aristocracy"
+    },
+    {
+     "ipa": "fʊlˈfɪlmənt",
+     "main": "满足感，成就感；n. 履行，实现",
+     "syn": "satisfaction",
+     "tag": "超纲词",
+     "word": "fulfilment"
+    },
+    {
+     "ipa": "ˌriːdɪstrɪˈbjuːʃn",
+     "main": "重新分配；n. 再分布",
+     "syn": "reallocation",
+     "tag": "超纲词",
+     "word": "redistribution"
+    }
+   ],
+   "wc": 463
+  },
+  {
+   "en": [
+    "Chinese cuisine, understood as the knowledge and practices through which Chinese people prepare and enjoy food, has been inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity. The decision was made during the 21st session of the Intergovernmental Committee for the Safeguarding of the Intangible Cultural Heritage, held in Xiamen, Fujian province, from 30 November to 5 December 2026. It was the first time China had hosted the session, which drew more than 2,000 participants from 128 countries. For a practice so familiar that it can seem ordinary, the recognition asks a simple question: what exactly has been recognised, a set of dishes, or a way of life?",
+    "The answer is the second. What has been inscribed is not a single dish, nor one isolated technique, but a complete system of knowledge and practice. It can encompass the selection of ingredients, their processing and combination, the methods by which they are cooked, and the sharing and enjoyment of food with others. A recipe can be written down in a few lines, but the judgement behind it is harder to capture. When to add salt, how fiercely a pan should be heated, and how a meal should be paced for guests are matters learned by watching, tasting and being corrected. Heritage, in this sense, lives as much in hands and habits as in written records.",
+    "The techniques themselves form a wide repertoire. They include pickling, fermenting, curing and air-drying, as well as stir-frying, steaming and stewing. Each method answers a practical problem: how to preserve food, how to make tough ingredients tender, how to draw flavour from what a season offers, or how to feed many people from a shared table. Yet technique is never only technical. Fermentation requires patience, steaming rewards restraint, and a quick stir-fry demands preparation before the heat is lit. A cook must therefore plan, wait and act at the right moment. The more carefully a cook balances the five flavours, the more clearly a dish expresses the character of its place and season.",
+    "That balance is central to the philosophy behind the listing. Chinese cuisine embodies harmony between human beings and nature, respect for the seasons, and the blending of five flavours: sour, sweet, bitter, pungent and salty. None is meant simply to dominate the others. A sharp note may be softened, richness may be lifted by acidity, and salt may make sweetness more vivid rather than less. The palate is thus trained to notice proportion. Food is also expected to provide nourishment, and in everyday thinking the line between eating well and keeping well is not sharply drawn; ingredients may be chosen with medicinal as well as culinary qualities in mind. Pleasure and care sit at the same table.",
+    "China now has 46 elements inscribed on UNESCO's intangible cultural heritage lists and its register of good safeguarding practices, more than any other country. The new inscription follows an earlier food-related success: in November 2022, traditional tea processing techniques and associated social practices in China were added to the Representative List. Tea and cuisine together suggest that what is being protected is not only craftsmanship but sociability, the rituals by which people receive guests, mark festivals, honour elders and keep family memory alive. A cup or a bowl can carry relationships that no museum label can fully explain.",
+    "At the Xiamen session, that living quality was visible in a queue. Wu Qiyun, a fourth-generation inheritor of Shaxian snacks, prepared snacks for delegates from different countries, and people lined up to taste them. He has made such snacks for 38 years. His presence made an abstract decision concrete. Behind a small, quickly eaten snack stand decades of repetition, a family line of teaching, and the mastery that comes from doing a familiar thing well thousands of times. Delegates were not only reading about heritage in documents; they were holding it, smelling it and eating it while it was still warm.",
+    "Such scenes also show why bearers matter. A tradition survives when someone can still perform it, explain it and teach it to another person. Books and videos can record steps, but they cannot always transmit the feel of dough, the sound of oil at the right temperature, or the moment when a broth has had enough seasoning. In a family kitchen, children learn by standing close, and a good cook seasons a dish as if listening to a conversation, adding a little, tasting, and then deciding what should come next. That kind of knowledge is fragile precisely because it is embodied. If the chain of teaching breaks, later generations may inherit a name without the practice that gave it meaning.",
+    "China has built legal and policy support around such transmission. Its Intangible Cultural Heritage Law took effect in 2011, giving safeguarding a statutory basis. In September 2026, the Ministry of Culture and Tourism released a plan for the protection and transmission of intangible cultural heritage during the 15th Five-Year Plan period, from 2026 to 2030. The plan sets out work in six areas, including stronger protection of individual elements, better training of inheritors, the use of digital technology, and the creation of new scenarios in which heritage can be encountered. The emphasis on training inheritors is especially important, because recognition alone cannot cook, teach or pass on a skill.",
+    "Digital tools can help, but they also pose a question of balance. A database can preserve a technique, a livestream can introduce a snack to viewers far away, and a virtual exhibition can explain why seasonal eating matters. Yet wherever Chinese communities have settled, kitchens have become places where memory is kept alive through ordinary meals, not only through displays. The risk is that heritage becomes a performance detached from daily life, impressive to watch but no longer practised at home. The opportunity is the opposite: new scenarios may invite younger people to learn, provided they lead back to real kitchens and real teachers rather than replacing them.",
+    "The inscription therefore honours something both grand and everyday. It recognises that choosing ingredients, combining flavours, cooking with care and sharing food are cultural acts, shaped by nature, season, family and place. It also places a responsibility on the present. Lists can draw attention, laws can provide support, and plans can train inheritors, but a cuisine remains alive only when people continue to cook it, argue about it, adapt it and sit down together to eat. That, finally, is the most convincing form of safeguarding: not freezing Chinese food in the past, but keeping its knowledge in use, one meal at a time."
+   ],
+   "imit": {
+    "ans": "The more often you speak English aloud, the more confidently you will speak it.",
+    "q": "请用 the more…the more… 比较句式翻译：你越常开口说英语，就会说得越自信。"
+   },
+   "long": [
+    {
+     "grammar": "主练点37：比较状语从句。the + 比较级…，the + 比较级… 意为「越……，越……」，表示两个程度同步变化；as…as 表示同级比较，than 引导比较从句时注意省略与主句重复的成分。本句用 the more carefully…the more clearly… 强调调味越仔细、地方与时令特色越清晰。",
+     "sent": "The more carefully a cook balances the five flavours, the more clearly a dish expresses the character of its place and season.",
+     "structure": "全句由 the more...the more... 构成比较状语结构：前半 The more carefully a cook balances the five flavours 是比较从句，后半 the more clearly a dish expresses... 是主句；carefully 与 clearly 分别修饰 balances 与 expresses，the character of its place and season 作 expresses 的宾语。",
+     "trans": "厨师越仔细地调和五味，一道菜就越清晰地表达其地方与时令的特色。"
+    },
+    {
+     "grammar": "主练点38：方式状语从句。as 意为「按照……方式」，as if/as though 意为「仿佛、好像」，其后可用虚拟语气或省略为分词短语；the way 后接定语从句也可表方式。本句用 as if listening 把调味比作倾听对话，形象说明边尝边调整的方式。",
+     "sent": "In a family kitchen, children learn by standing close, and a good cook seasons a dish as if listening to a conversation, adding a little, tasting, and then deciding what should come next.",
+     "structure": "主干为并列句：children learn by standing close 与 a good cook seasons a dish 并列；as if listening to a conversation 是方式状语从句的省略形式（as if he/she were listening）；adding a little, tasting, and then deciding... 是三个并列的现在分词短语作伴随状语，其中 what should come next 是 deciding 的宾语从句。",
+     "trans": "在家庭厨房里，孩子们站在近旁学习，一位好厨师调味时仿佛在倾听一场对话：加一点，尝一尝，然后决定接下来该放什么。"
+    },
+    {
+     "grammar": "主练点39：地点状语从句。where 引导地点状语从句意为「在……的地方」，wherever 意为「无论在哪里」，强调地点上的让步；注意与修饰名词的 where 定语从句区分，本句中两者同时出现：wherever 引导状语从句，where 引导定语从句修饰 places。",
+     "sent": "Yet wherever Chinese communities have settled, kitchens have become places where memory is kept alive through ordinary meals, not only through displays.",
+     "structure": "主干是 kitchens have become places；句首 wherever Chinese communities have settled 是地点状语从句，意为「无论在哪里」；where memory is kept alive through ordinary meals 是定语从句修饰 places，not only through displays 与 through ordinary meals 形成对照。",
+     "trans": "然而，无论中国人社群在哪里定居，厨房都已成为通过日常餐食、而不仅通过展示来维系记忆的地方。"
+    }
+   ],
+   "sdate": "2026-12-07",
+   "source": "中国日报英文版",
+   "title": "A Whole Way of Eating Joins the Heritage List",
+   "topic": "传统文化",
+   "trans": [
+    "中国菜，即中国人备制与享用食物的知识与实践，已被列入联合国教科文组织人类非物质文化遗产代表作名录。这一决定于2026年11月30日至12月5日在福建厦门举行的保护非物质文化遗产政府间委员会第21届会议期间作出。这是中国首次主办该会议，会议吸引了128个国家的2000多人参加。对于一种熟悉到似乎平常的实践，这一认可提出了一个简单的问题：被认可的究竟是一组菜肴，还是一种生活方式？",
+    "答案是后者。被列入的不是某道菜，也不是某种孤立的技艺，而是涵盖食材选择、加工、搭配、烹饪方法及分享享用食物的完整知识实践体系。一份食谱可以用几行字写下来，但其背后的判断更难捕捉。何时加盐、锅应烧到多热、一餐应如何为客人安排节奏，都是通过观看、品尝和被纠正而学会的。从这个意义上说，遗产既活在双手和习惯中，也活在文字记录里。",
+    "这些技艺本身构成了一个宽广的体系，包括腌制、发酵、风干等保存方法，以及炒、蒸、炖等烹饪方法。每种方法都回应一个实际问题：如何保存食物，如何使坚韧的食材变嫩，如何从时令所给予的东西中引出风味，或如何让许多人共享一桌饭菜。然而技艺从来不只是技术。发酵需要耐心，蒸讲究克制，快速的炒则要求在点火前做好准备。因此厨师必须计划、等待，并在恰当的时刻行动。厨师越仔细地调和五味，一道菜就越清晰地表达其地方与时令的特色。",
+    "这种平衡是列入名录背后理念的核心。中国菜体现天人和谐、顺应时令，以及酸、甜、苦、辣、咸五味调和。任何一味都不应简单地压倒其他味道。尖锐的味道可以被柔化，浓郁可以被酸味提升，盐可以让甜味更鲜明而不是更弱。味觉由此被训练去留意比例。食物也被期待提供营养，在日常观念中，吃得好与保持健康之间的界线并不分明；选择食材时，人们可能同时考虑其药用与烹饪品质。愉悦与关怀坐在同一张桌旁。",
+    "中国现有46项列入教科文组织非物质文化遗产名录与优秀实践名册，为各国之最。这一新列入项目紧随此前一项与食物有关的成功：2022年11月，中国传统制茶技艺及相关习俗已列入代表作名录。茶与菜共同表明，被保护的不仅是手艺，还有社交性，即人们接待客人、庆祝节日、敬重长辈和维系家庭记忆的仪式。一杯茶或一碗饭所承载的关系，是任何博物馆标签都无法完全解释的。",
+    "在厦门会议上，这种活态品质在一支队伍中可见。沙县小吃第四代传人吴其云为各国代表制作小吃，人们排起长队品尝。他做小吃已有38年。他的出现使一项抽象的决定变得具体。一份小小的、很快吃完的小吃背后，是数十年的重复、一条家庭传授的脉络，以及把熟悉之事做好成千上万次所带来的精通。代表们不只是在文件中阅读遗产；他们正拿着它、闻着它，并在它还温热时吃下它。",
+    "这样的场景也说明了传承者为何重要。一项传统得以存续，是因为有人仍能表演它、解释它并把它教给另一个人。书籍和视频可以记录步骤，却不总能传递面团的手感、油温恰当时的声音，或一锅汤调味已足够的那一刻。在家庭厨房里，孩子们站在近旁学习，一位好厨师调味时仿佛在倾听一场对话：加一点，尝一尝，然后决定接下来该放什么。这种知识正因为它体现在身体中而脆弱。如果传授的链条断裂，后代可能只继承一个名称，而失去赋予它意义的实践。",
+    "中国已为这种传承建立了法律与政策支持。《非物质文化遗产法》于2011年生效，为保护提供了法律依据。2026年9月，文化和旅游部发布了「十五五」时期（2026至2030年）非物质文化遗产保护传承规划。规划提出六方面工作，包括加强单项保护、改进传承人培养、运用数字技术、创造能与遗产相遇的新场景等。对传承人培养的强调尤为重要，因为认可本身不能烹饪、教学或传授技艺。",
+    "数字工具可以有所帮助，但也提出平衡的问题。数据库可以保存一种技艺，直播可以向远方的观众介绍一种小吃，虚拟展览可以解释顺应时令饮食为何重要。然而，无论中国人社群在哪里定居，厨房都已成为通过日常餐食、而不仅通过展示来维系记忆的地方。风险在于遗产变成脱离日常生活的表演，看起来令人印象深刻，却不再在家里实践。机会则恰恰相反：新场景可能吸引年轻人学习，前提是它们把人带回真实的厨房和真实的老师身边，而不是取代他们。",
+    "因此，这一列入既致敬宏大之事，也致敬日常之事。它认可选择食材、搭配风味、用心烹饪和分享食物都是文化行为，由自然、时令、家庭与地方塑造。它也给当下带来责任。名录可以吸引关注，法律可以提供支持，规划可以培养传承人，但一种菜系只有当人们继续烹饪它、争论它、改编它并坐在一起吃它时，才保持活态。这最终是最有说服力的保护形式：不是把中国食物冻结在过去，而是让它的知识在使用中存续，一餐一餐地延续。"
+   ],
+   "vocab": [
+    {
+     "ipa": "ɪnˈkʌmpəs",
+     "main": "涵盖，包括；v. 包围",
+     "syn": "include",
+     "tag": "六级词汇",
+     "word": "encompass"
+    },
+    {
+     "ipa": "ˈpɪklɪŋ",
+     "main": "腌制",
+     "syn": "preserving in brine",
+     "tag": "超纲词",
+     "word": "pickling"
+    },
+    {
+     "ipa": "ˈkjʊərɪŋ",
+     "main": "腌制、风干等保存处理",
+     "syn": "preserving",
+     "tag": "超纲词",
+     "word": "curing"
+    },
+    {
+     "ipa": "ˈpælət",
+     "main": "味觉，口味偏好；n. 上腭",
+     "syn": "taste",
+     "tag": "超纲词",
+     "word": "palate"
+    },
+    {
+     "ipa": "ˈnʌrɪʃmənt",
+     "main": "营养，滋养；n. 食物",
+     "syn": "nutrition",
+     "tag": "超纲词",
+     "word": "nourishment"
+    },
+    {
+     "ipa": "məˈdɪsɪnl",
+     "main": "药用的，养生的；adj. 医疗的",
+     "syn": "healing",
+     "tag": "超纲词",
+     "word": "medicinal"
+    },
+    {
+     "ipa": "ˈmɑːstəri",
+     "main": "精通，技艺造诣；n. 控制，支配",
+     "syn": "expertise",
+     "tag": "超纲词",
+     "word": "mastery"
+    },
+    {
+     "ipa": "ˈbeərə",
+     "main": "传承者，承载者；n. 送信人，持票人",
+     "syn": "carrier",
+     "tag": "超纲词",
+     "word": "bearer"
+    }
+   ],
+   "wc": 1096
+  }
+ ]
+}

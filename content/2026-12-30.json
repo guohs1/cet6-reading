@@ -1,0 +1,606 @@
+{
+ "date": "2026-12-30",
+ "n": 6,
+ "total_vocab": 48,
+ "pages": 13,
+ "pdf": "2026-12-30.pdf",
+ "trial": false,
+ "articles": [
+  {
+   "topic": "科技",
+   "title": "Newborn Naked Mole-Rats Can Breathe Through Their Skin",
+   "source": "Nature",
+   "sdate": "2026-12-17",
+   "en": [
+    "Naked mole-rats are already famous for their wrinkled, almost hairless bodies and their life in crowded underground colonies. Now researchers have found another surprising trait: newborn pups can breathe partly through their skin. This cutaneous breathing does not replace the work of the lungs, but in the first days of life it makes a measurable contribution to taking in oxygen and getting rid of carbon dioxide.",
+    "To test the idea, a team led by Yvonne Dzal at the University of the Fraser Valley placed newborn, juvenile and adult animals in a special chamber. The device was designed so that gas exchange through the skin could be measured separately from gas exchange through the lungs. That separation mattered, because simply watching an animal breathe cannot show which route the gases have taken.",
+    "When breathing in ordinary air, newborn naked mole-rats took in an average of 6.5% of their oxygen through the skin and released 9.5% of their carbon dioxide in the same way. In some individuals, nearly a quarter of the oxygen came through the skin. Adults were very different: they gained little oxygen through the skin, although about 3% of their carbon dioxide still left the body by that route, so they did not exhale entirely through the lungs.",
+    "The advantage disappeared when oxygen became scarce. Once the oxygen level in the chamber was lowered to 8%, skin uptake in newborns stopped. The result suggests that cutaneous exchange helps under normal conditions but cannot rescue a pup when the surrounding air contains too little oxygen. It also raises a question about the humid tunnels where these rodents normally live, because the experiments used dry air. In moist burrow air, gases might move across the skin more easily, so the real contribution underground could be larger than the laboratory figures.",
+    "Biology offers a plausible explanation. A newborn is tiny, its skin is thin, and it has a high surface-area-to-volume ratio, meaning that a relatively large area of skin serves a very small body. Those features favour diffusion, the passive movement of gases from where they are more concentrated to where they are less concentrated. As the animal grows, the ratio falls and the skin becomes a less effective breathing surface. If a human newborn were as thin-skinned and small as a naked mole-rat pup, a noticeable share of its oxygen might also cross the skin, but human skin is far less suited to such exchange. The finding therefore does not point to a hidden human ability; instead, it shows how an unusual body plan can turn the skin into a part-time breathing organ, at least before growth and low-oxygen conditions, or hypoxia, close that route."
+   ],
+   "trans": [
+    "裸鼹鼠早已以皱巴巴、几乎无毛的身体和在拥挤地下群落中的生活而闻名。如今研究人员发现了另一个令人惊讶的特征：新生幼崽可以部分通过皮肤呼吸。这种皮肤呼吸并不能取代肺的工作，但在生命最初几天，它对吸入氧气和排出二氧化碳有可测量的贡献。",
+    "为了验证这一想法，弗雷泽河谷大学 Yvonne Dzal 带领的团队将新生、幼年和成年动物放入一个特殊舱室。该装置的设计使皮肤气体交换可以与肺气体交换分开测量。这种分离很重要，因为仅仅观察动物呼吸无法显示气体走了哪条路径。",
+    "在普通空气中呼吸时，新生裸鼹鼠平均有 6.5% 的氧气经皮肤吸入，并以同样方式释放 9.5% 的二氧化碳。在一些个体中，近四分之一的氧气经皮肤而来。成年个体则很不同：它们经皮肤获得的氧气很少，尽管约 3% 的二氧化碳仍经该路径离开身体，所以它们并非完全通过肺呼气。",
+    "当氧气变得稀缺时，这一优势消失了。一旦舱内氧气水平降至 8%，新生儿经皮肤摄取氧气便停止。结果表明，皮肤交换在正常条件下有帮助，但当周围空气含氧太少时，它无法挽救幼崽。这也引发了关于这些啮齿动物通常生活的潮湿隧道的问题，因为实验使用的是干空气。在潮湿的洞穴空气中，气体可能更容易穿过皮肤，因此地下真实贡献可能大于实验室数据。",
+    "生物学提供了一个合理的解释。新生儿很小，皮肤薄，表面积与体积之比高，意味着相对较大的皮肤面积服务于很小的身体。这些特征有利于扩散，即气体从浓度较高处向浓度较低处的被动移动。随着动物长大，该比率下降，皮肤作为呼吸表面的效率降低。如果人类新生儿像裸鼹鼠幼崽一样皮肤薄、体型小，其氧气中可观的一部分也可能穿过皮肤，但人类皮肤远不适合这种交换。因此，这一发现并不指向人类隐藏的能力；相反，它表明不寻常的身体结构如何使皮肤成为兼职呼吸器官，至少在生长和低氧条件即缺氧关闭这条路径之前如此。"
+   ],
+   "vocab": [
+    {
+     "word": "newborn",
+     "ipa": "/ˈnjuːbɔːn/",
+     "main": "新生的；n. 新生儿",
+     "syn": "newly born",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "cutaneous",
+     "ipa": "/kjuːˈteɪniəs/",
+     "main": "皮肤的；经皮肤的",
+     "syn": "skin-related",
+     "tag": "超纲词"
+    },
+    {
+     "word": "juvenile",
+     "ipa": "/ˈdʒuːvənaɪl/",
+     "main": "幼年的；n. 青少年；幼体",
+     "syn": "young",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "exhale",
+     "ipa": "/eksˈheɪl/",
+     "main": "呼出（气体）；v. 呼气",
+     "syn": "breathe out",
+     "tag": "超纲词"
+    },
+    {
+     "word": "humid",
+     "ipa": "/ˈhjuːmɪd/",
+     "main": "潮湿的（空气）",
+     "syn": "moist",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "rodent",
+     "ipa": "/ˈrəʊdənt/",
+     "main": "啮齿动物",
+     "syn": "gnawing mammal",
+     "tag": "超纲词"
+    },
+    {
+     "word": "diffusion",
+     "ipa": "/dɪˈfjuːʒən/",
+     "main": "扩散；传播",
+     "syn": "spreading",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "hypoxia",
+     "ipa": "/haɪˈpɒksiə/",
+     "main": "缺氧；低氧状态",
+     "syn": "oxygen deficiency",
+     "tag": "超纲词"
+    }
+   ],
+   "long": [
+    {
+     "sent": "When breathing in ordinary air, newborn naked mole-rats took in an average of 6.5% of their oxygen through the skin and released 9.5% of their carbon dioxide in the same way.",
+     "structure": "主干为 newborn naked mole-rats took in ... and released ...，两个谓语并列；句首 When breathing in ordinary air 是时间状语从句的省略形式，省略了与主句相同的主语和 be 动词，完整形式可理解为 When they were breathing in ordinary air。",
+     "grammar": "主练点40：状语从句省略。当状语从句主语与主句主语一致且从句含 be 动词时，可省略从句主语和 be，保留 when/while/once + doing，如 when breathing；if possible、where necessary 则省略主语和 be 后保留形容词。",
+     "trans": "在普通空气中呼吸时，新生裸鼹鼠平均有 6.5% 的氧气经皮肤吸入，并以同样方式释放 9.5% 的二氧化碳。"
+    },
+    {
+     "sent": "If a human newborn were as thin-skinned and small as a naked mole-rat pup, a noticeable share of its oxygen might also cross the skin, but human skin is far less suited to such exchange.",
+     "structure": "If 条件从句用 were 表示与现在事实相反的假设；主句 a noticeable share ... might also cross the skin 用 might + 动词原形表示假想结果；but 后为转折分句，说明现实情况。",
+     "grammar": "主练点41：与现在事实相反的虚拟语气。条件从句用一般过去时（be 动词多用 were），主句用 would/could/might + 动词原形，如 If ... were ..., ... might ...。",
+     "trans": "如果人类新生儿像裸鼹鼠幼崽一样皮肤薄、体型小，其氧气中可观的一部分也可能穿过皮肤，但人类皮肤远不适合这种交换。"
+    }
+   ],
+   "imit": {
+    "q": "用与现在事实相反的虚拟语气（If ... were ..., ... would/might ...）翻译：如果一座城市的公园面积像它的停车场一样大，夏季气温可能会低一些。",
+    "ans": "If a city's parks were as large as its car parks, summer temperatures might be a little lower."
+   },
+   "wc": 444
+  },
+  {
+   "topic": "环境",
+   "title": "Rivers Reveal a Global Map of Antibiotic Resistance",
+   "source": "Nature",
+   "sdate": "2026-12-08",
+   "en": [
+    "Rivers and lakes carry more than water. They also carry genes that can make bacteria resistant to antibiotics, and a global survey now shows how widespread those genes have become. Guangdong Wang of Northwest A&F University and colleagues analysed more than 4,000 samples, 4,128 in total, collected from rivers and lakes in 42 countries and regions. The scale of the dataset allowed the team to compare patterns across continents rather than treating each polluted site as an isolated case.",
+    "The results were striking. Resistance genes linked to beta-lactam drugs, a family that includes penicillin, appeared in 79% of samples. Genes associated with polymyxin, a drug often kept for difficult infections, were found in 65%. Such figures do not mean that four fifths of the world's waterways are making people ill. A gene is a piece of DNA; its presence shows that resistance can circulate in the environment, not that a particular pathogen has infected anyone.",
+    "To work out where the genes were coming from, the researchers used machine learning to trace likely sources. Two stood out: aquaculture, the farming of fish and other aquatic animals, and sewage from hospitals and cities. Farms can release drug residues, uneaten feed and animal waste into nearby water, while urban systems may discharge treated or untreated wastewater that still contains resistant bacteria. The estimated share of the resistance burden in rivers linked to aquaculture rose from 11% in 2012 to 40% in 2020, a change that points to the rapid growth of fish farming and to weak controls in some places.",
+    "If regulators had controlled drug use in fish farms more strictly a decade ago, aquaculture would not have become such a large contributor to resistance in rivers by 2020. That counterfactual cannot be tested directly, but it highlights the cost of delay: once resistance genes spread through water, sediment and wild animals, removing them is far harder than preventing their release. Such contamination is therefore not only a farm problem or a hospital problem; it connects food production, public health and ecosystems in a single flow.",
+    "The authors argue that rivers can serve as an early-warning system. Regular sampling would show where resistance is rising before clinics see more treatment failures, giving governments time to inspect farms, improve sewage treatment and restrict the most important drugs. If river monitoring were to expand to more farming regions, health agencies would gain an earlier warning of resistance spreading toward people. The survey's message is not that every river is dangerous, but that the world's waterways already record our drug use, and reading that record early may help keep lifesaving medicines effective."
+   ],
+   "trans": [
+    "河流和湖泊承载的不只是水。它们还携带着能使细菌对抗生素产生耐药性的基因，一项全球调查如今显示这些基因已多么普遍。西北农林科技大学的 Guangdong Wang 及同事分析了 4000 多份样本，总计 4128 份，采自 42 个国家和地区的河流湖泊。数据集的规模使团队能够跨大洲比较模式，而不是把每个污染地点当作孤立案例。",
+    "结果引人注目。与 β-内酰胺类药物（包括青霉素在内的一类）相关的耐药基因出现在 79% 的样本中。与多黏菌素（一种常留给难治感染的药物）相关的基因见于 65% 的样本。这样的数字并不意味着全球五分之四的水道正在使人生病。基因是一段 DNA；它的存在表明耐药性可在环境中传播，并不表示某个病原体已感染任何人。",
+    "为了弄清基因来自哪里，研究人员用机器学习追溯可能来源。两个来源突出：水产养殖，即鱼类和其他水生动物的养殖，以及医院和城市污水。养殖场可将药物残留、未吃完的饲料和动物废物排入附近水体，而城市系统可能排放仍含耐药细菌的处理或未处理废水。估计河流耐药负担中与水产养殖相关的份额从 2012 年的 11% 升至 2020 年的 40%，这一变化指向鱼类养殖的快速增长和一些地方管控薄弱。",
+    "如果监管者十年前更严格地控制鱼类养殖场的药物使用，水产养殖到 2020 年就不会成为河流耐药性的如此大来源。这一反事实无法直接检验，但它凸显了拖延的代价：一旦耐药基因通过水、沉积物和野生动物传播，清除它们远比防止其释放困难。因此污染不只是养殖场问题或医院问题；它将食品生产、公共卫生和生态系统连接在同一水流中。",
+    "作者认为河流可作为早期预警系统。定期采样将在临床看到更多治疗失败之前显示耐药性在哪里上升，给政府时间检查养殖场、改善污水处理并限制最重要的药物。如果河流监测扩展到更多养殖地区，卫生机构将更早得到耐药性向人群传播的警告。调查的信息不是每条河流都危险，而是全球水道已经记录了我们的药物使用，及早读取这一记录可能有助于保持救命药物的有效性。"
+   ],
+   "vocab": [
+    {
+     "word": "beta-lactam",
+     "ipa": "/ˈbiːtə ˈlæktæm/",
+     "main": "β-内酰胺类的（抗生素）",
+     "syn": "penicillin-family",
+     "tag": "超纲词"
+    },
+    {
+     "word": "penicillin",
+     "ipa": "/ˌpenɪˈsɪlɪn/",
+     "main": "青霉素",
+     "syn": "antibiotic drug",
+     "tag": "超纲词"
+    },
+    {
+     "word": "polymyxin",
+     "ipa": "/ˌpɒliˈmɪksɪn/",
+     "main": "多黏菌素",
+     "syn": "last-resort antibiotic",
+     "tag": "超纲词"
+    },
+    {
+     "word": "pathogen",
+     "ipa": "/ˈpæθədʒən/",
+     "main": "病原体；致病微生物",
+     "syn": "disease-causing microbe",
+     "tag": "超纲词"
+    },
+    {
+     "word": "aquatic",
+     "ipa": "/əˈkwætɪk/",
+     "main": "水生的；水中的",
+     "syn": "water-dwelling",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "discharge",
+     "ipa": "/dɪsˈtʃɑːdʒ/",
+     "main": "排放；v. 释放；n. 排放物；出院",
+     "syn": "release",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "contamination",
+     "ipa": "/kənˌtæmɪˈneɪʃən/",
+     "main": "污染",
+     "syn": "pollution",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "bacteria",
+     "ipa": "/bækˈtɪəriə/",
+     "main": "细菌（复数）",
+     "syn": "microbes",
+     "tag": "六级词汇"
+    }
+   ],
+   "long": [
+    {
+     "sent": "If regulators had controlled drug use in fish farms more strictly a decade ago, aquaculture would not have become such a large contributor to resistance in rivers by 2020.",
+     "structure": "If 条件从句 had controlled 指向过去未实现的假设；主句 would not have become 表示过去本不会发生的结果；a decade ago 与 by 2020 限定时间。",
+     "grammar": "主练点42：与过去事实相反的虚拟语气。条件从句用 had + 过去分词，主句用 would/could/might have + 过去分词，如 If ... had done ..., ... would have done ...。",
+     "trans": "如果监管者十年前更严格地控制鱼类养殖场的药物使用，水产养殖到 2020 年就不会成为河流耐药性的如此大来源。"
+    },
+    {
+     "sent": "If river monitoring were to expand to more farming regions, health agencies would gain an earlier warning of resistance spreading toward people.",
+     "structure": "If 条件从句 were to expand 表示将来不太可能或假想的情形；主句 would gain 表示假想结果；spreading toward people 为现在分词短语修饰 resistance。",
+     "grammar": "主练点43：与将来事实相反及混合虚拟。将来假设可用 If ... were to do / should do ..., ... would ...；混合虚拟则条件与结果时间不一致，如过去条件配现在结果。",
+     "trans": "如果河流监测扩展到更多养殖地区，卫生机构将更早得到耐药性向人群传播的警告。"
+    }
+   ],
+   "imit": {
+    "q": "用与过去事实相反的虚拟语气（If ... had done ..., ... would have done ...）翻译：如果那家工厂去年安装了更好的过滤设备，它就不会把那么多污染物排入湖中。",
+    "ans": "If the factory had installed better filters last year, it would not have discharged so many pollutants into the lake."
+   },
+   "wc": 436
+  },
+  {
+   "topic": "心理健康",
+   "title": "A Ban in Search of Evidence",
+   "source": "The Guardian",
+   "sdate": "2026-11-18",
+   "en": [
+    "Britain plans to restrict social media use by children under 16 from spring 2027, a policy that has moved faster than the science behind it. Ministers argue that compulsive checking, late-night doomscrolling and exposure to upsetting material can damage sleep and mood. Critics reply that the prevalence of serious harm, and the exact role of platforms in causing it, remain disputed. Both sides may soon have better evidence, although not before the rules are due to begin.",
+    "The charity Wellcome is providing £9.3 million to ten research teams that will follow more than 300,000 teenagers before and after the change. The studies will examine mental health, sleep and physical activity, rather than simply asking whether screen time has fallen. Some participants will wear a wristband that records movement and rest, while others will complete questionnaires or keep diaries. Family consent will matter, because the value of the work depends on honest reporting over time, not on a single snapshot taken in the excitement of the rollout.",
+    "Other teams will ask where online life goes when familiar apps are closed. Harmful content might move to smaller sites, private chats or borrowed accounts, turning an apparently clear rule into a search for a loophole. A ban that is not enforceable in practice could push activity out of sight without making teenagers safer. Researchers will therefore look for displacement as carefully as improvement, and they will study parents and children together, since family habits may shape whether limits work at home.",
+    "One project, SMART Schools+, will involve 800 pupils in 16 schools. It will test whether support in the classroom helps pupils manage phones, friendships and pressure from peers when access changes. Researchers suggest that schools should prepare pupils for the change well before the rollout begins, rather than treating the first week as an experiment. Many parents wish that the evidence were already available, so that families could plan with confidence instead of guessing.",
+    "For now, this is an announcement of funding and research design, not a set of final results. No team can yet say whether the restriction will improve wellbeing, merely shift problems elsewhere, or create new tensions between teenagers and adults. That uncertainty is precisely why the studies matter. Policy has gone first; careful measurement must now catch up, and ministers should be ready to adjust the rules if the evidence points in an unexpected direction."
+   ],
+   "trans": [
+    "英国计划自2027年春季起限制16岁以下儿童使用社交媒体，这项政策推进的速度快于其背后的科学依据。部长们认为，强迫性地反复查看、深夜不停刷负面内容，以及接触令人不安的材料，都会损害睡眠和情绪。批评者则回应说，严重伤害的普遍程度，以及平台在造成伤害中的确切作用，仍存在争议。双方也许很快就能获得更好的证据，尽管不会赶在规则开始实施之前。",
+    "慈善机构Wellcome出资930万英镑，支持10个研究团队在政策变化前后追踪30多万名青少年。这些研究将考察心理健康、睡眠和身体活动，而不只是询问屏幕时间是否减少。一些参与者将佩戴记录活动与休息的腕带，另一些人则填写问卷或写日记。家庭的同意十分重要，因为这项工作的价值取决于长期诚实的报告，而不是政策推出时的兴奋之中拍下的一张单一快照。",
+    "其他团队将追问：当熟悉的应用被关闭后，网络生活会转移到哪里。有害内容可能转移到更小的网站、私人聊天或借来的账号上，使一条看似明确的规则变成一场寻找漏洞的游戏。一项在实践中无法执行的禁令，可能把活动推到看不见的地方，却不能让青少年更安全。因此，研究人员将同样仔细地寻找转移现象和改善迹象，并将父母与孩子放在一起研究，因为家庭习惯可能决定限制在家里是否奏效。",
+    "其中一个项目SMART Schools+将涉及16所学校的800名学生。它将检验，当使用权限发生变化时，课堂上的支持是否有助于学生管理手机、友谊和同伴压力。研究人员建议，学校应在政策推出之前就让学生做好准备，而不是把第一周当作一场实验。许多家长希望证据现在已经摆在面前，这样家庭就能满怀信心地做计划，而不是靠猜测。",
+    "目前，这只是一项关于资助和研究设计的宣布，而不是一组最终结果。还没有哪个团队能说清，这项限制究竟会改善幸福感，只是把问题转移到别处，还是会在青少年与成年人之间制造新的紧张关系。这种不确定性正是这些研究重要的原因。政策已经先行一步；细致的测量现在必须跟上，如果证据指向出人意料的方向，部长们应准备好调整规则。"
+   ],
+   "vocab": [
+    {
+     "word": "compulsive",
+     "ipa": "/kəmˈpʌlsɪv/",
+     "main": "强迫性的、难以自控的；adj. 令人欲罢不能的",
+     "syn": "uncontrollable",
+     "tag": "超纲词"
+    },
+    {
+     "word": "doomscrolling",
+     "ipa": "/ˈduːmˌskrəʊlɪŋ/",
+     "main": "不停刷负面新闻或内容的行为",
+     "syn": "endless negative scrolling",
+     "tag": "超纲词"
+    },
+    {
+     "word": "prevalence",
+     "ipa": "/ˈprevələns/",
+     "main": "普遍程度、流行率",
+     "syn": "frequency",
+     "tag": "超纲词"
+    },
+    {
+     "word": "wristband",
+     "ipa": "/ˈrɪstbænd/",
+     "main": "腕带（此处指可穿戴监测腕带）；n. 手环",
+     "syn": "wearable band",
+     "tag": "超纲词"
+    },
+    {
+     "word": "borrowed",
+     "ipa": "ˈbɒrəʊd",
+     "main": "借来的（账号等）；adj. 借用的",
+     "syn": "lent",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "rollout",
+     "ipa": "/ˈrəʊlaʊt/",
+     "main": "（新政策的）推出、实施；n. 新产品发布",
+     "syn": "introduction",
+     "tag": "超纲词"
+    },
+    {
+     "word": "loophole",
+     "ipa": "/ˈluːphəʊl/",
+     "main": "（法规、规则等的）漏洞",
+     "syn": "gap",
+     "tag": "超纲词"
+    },
+    {
+     "word": "enforceable",
+     "ipa": "/ɪnˈfɔːsəbəl/",
+     "main": "可执行的、可强制落实的",
+     "syn": "binding",
+     "tag": "超纲词"
+    }
+   ],
+   "long": [
+    {
+     "sent": "Researchers suggest that schools should prepare pupils for the change well before the rollout begins, rather than treating the first week as an experiment.",
+     "structure": "主干为 Researchers suggest that...，that 引导宾语从句作 suggest 的宾语；从句主语 schools，谓语 should prepare，宾语 pupils，for the change 为介词短语作状语；well before the rollout begins 为时间状语，其中 before 引导时间状语从句；rather than treating... 为介词短语构成的对比成分，treating 为动名词。",
+     "grammar": "主练点44：suggest/demand/insist/recommend 等表示建议、要求、坚持的动词后接宾语从句时，从句谓语用 should+动词原形（should 可省略）的虚拟语气，如 suggest that schools should prepare...；注意 suggest 作「表明」讲时不用虚拟。",
+     "trans": "研究人员建议，学校应在政策推出之前就让学生做好准备，而不是把第一周当作一场实验。"
+    },
+    {
+     "sent": "Many parents wish that the evidence were already available, so that families could plan with confidence instead of guessing.",
+     "structure": "主干为 Many parents wish that...，that 引导宾语从句；从句中 the evidence 为主语，were 为系动词，available 为表语，already 为状语；so that families could plan... 为目的状语从句，instead of guessing 为介词短语作状语，与 plan 构成对比。",
+     "grammar": "主练点45：wish 后接宾语从句表示与现在事实相反的愿望时，从句谓语用过去式，be 动词一律用 were，如 wish that the evidence were available；表示对过去的遗憾用 had done，对将来的愿望用 would/could do。as if、would rather 后也有类似虚拟用法。",
+     "trans": "许多家长希望证据现在已经摆在面前，这样家庭就能满怀信心地做计划，而不是靠猜测。"
+    }
+   ],
+   "imit": {
+    "q": "用 suggest that ... should ...（建议某人做某事，从句用 should+动词原形）的句式翻译：研究人员建议，学校应在禁令实施前与家长沟通。",
+    "ans": "Researchers suggest that schools should communicate with parents before the ban takes effect."
+   },
+   "wc": 397
+  },
+  {
+   "topic": "经济与职场",
+   "title": "The Office, Part-Time",
+   "source": "The Economist",
+   "sdate": "2026-12-08",
+   "en": [
+    "In In Person, economists Natalia Emanuel and Emma Harrington ask a deceptively simple question: what is an office for? Their answer is neither a return to five days at a desk nor a permanent retreat to the kitchen table. In the United States, working from home accounted for about 7 per cent of paid workdays in 2019 and now accounts for roughly 25 per cent. A change of that size, they argue, deserves design rather than slogans from the boardroom.",
+    "Remote work can raise the amount people produce. Without a commute, employees may start earlier, finish later and turn every deliverable around quickly. Yet quantity is not the same as quality. Analysis of a large bank in 2025 found that analysts who spent a few days each week in the office made profit forecasts 15 per cent more accurately than fully remote colleagues. Such synchronous discussion may help people test assumptions, notice errors and hear the hesitation behind a confident number.",
+    "The costs fall unevenly. Senior engineers working at home may write more code themselves, but they review less code written by younger colleagues. For an intern or a new graduate, that missing feedback can slow learning and weaken confidence. Informal gossip and corridor conversation also carry useful knowledge, although they can harden into a clique that favours those who happen to be present. Managers who reward visibility risk favouritism, even when they believe they are rewarding commitment.",
+    "It is high time that companies stopped treating location as a loyalty test and started judging arrangements by results. Rarely does a single policy suit every job, every team and every stage of a career. Some tasks need quiet concentration; others need rapid argument, shared equipment or the trust built by working side by side. Counting every keystroke is a poor substitute for judging whether the work is good, timely and useful to customers.",
+    "Hybrid work, in which employees spend part of the week at home and part in the office, is especially valuable for parents and disabled workers. It can reduce exhausting travel without cutting people off from colleagues. Emanuel and Harrington therefore favour a combined pattern, with office days used deliberately for training, discussion and review. The office still matters, but its purpose has changed: it is a tool for collaboration, not proof that work is happening."
+   ],
+   "trans": [
+    "在《In Person》一书中，经济学家Natalia Emanuel与Emma Harrington提出了一个看似简单的问题：办公室究竟是用来做什么的？她们的答案既不是回到每周五天坐在办公桌前，也不是永久退守到餐桌边。在美国，居家办公2019年约占带薪工作日的7%，如今约占25%。她们认为，如此规模的变化需要精心设计，而不是来自董事会会议室的口号。",
+    "远程办公可以增加人们的产出量。没有通勤，员工可能更早开始、更晚结束，并迅速完成每一项交付成果。然而，数量不等于质量。对一家大银行2025年的分析发现，每周在办公室待几天的分析师，其盈利预测的准确率比全远程的同事高15%。这种同步讨论有助于人们检验假设、发现错误，并听出一个自信数字背后的犹豫。",
+    "代价的分布并不均匀。资深工程师居家时可能自己写更多代码，却较少评审年轻同事写的代码。对实习生或刚毕业的人来说，缺失的反馈会拖慢学习、削弱信心。非正式的闲谈和走廊里的交谈也传递着有用的知识，尽管它们可能固化成一个偏袒在场者的小圈子。奖励「看得见」的管理者有偏袒之嫌，即便他们自以为奖励的是投入程度。",
+    "企业早就该停止把办公地点当作忠诚度测试，转而根据结果来评判工作安排了。很少有一种政策能适合每一份工作、每一个团队和职业生涯的每一个阶段。有些任务需要安静专注，另一些则需要快速辩论、共享设备，或并肩工作建立起来的信任。数清每一次击键，远不如判断工作是否出色、及时、对客户有用。",
+    "混合办公——员工一周中部分时间在家、部分时间在办公室——对父母和残障员工尤其宝贵。它能减少令人疲惫的通勤，又不切断人们与同事的联系。因此，Emanuel与Harrington主张组合模式，把到岗的日子有意识地用于培训、讨论和评审。办公室依然重要，但它的用途已经改变：它是协作的工具，而不是工作正在发生的证明。"
+   ],
+   "vocab": [
+    {
+     "word": "boardroom",
+     "ipa": "/ˈbɔːdruːm/",
+     "main": "董事会会议室；n. 董事会（成员）",
+     "syn": "directors' room",
+     "tag": "超纲词"
+    },
+    {
+     "word": "deliverable",
+     "ipa": "/dɪˈlɪvərəbəl/",
+     "main": "交付成果、可交付的工作成果；adj. 可交付的",
+     "syn": "output",
+     "tag": "超纲词"
+    },
+    {
+     "word": "synchronous",
+     "ipa": "/ˈsɪŋkrənəs/",
+     "main": "同步的、同时发生的",
+     "syn": "simultaneous",
+     "tag": "超纲词"
+    },
+    {
+     "word": "intern",
+     "ipa": "/ˈɪntɜːn/",
+     "main": "实习生；v. 拘禁、扣押",
+     "syn": "trainee",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "gossip",
+     "ipa": "/ˈgɒsɪp/",
+     "main": "闲谈、流言蜚语；v. 闲聊、说闲话",
+     "syn": "rumour",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "clique",
+     "ipa": "/kliːk/",
+     "main": "小圈子、小集团",
+     "syn": "in-group",
+     "tag": "超纲词"
+    },
+    {
+     "word": "favouritism",
+     "ipa": "/ˈfeɪvərɪtɪzəm/",
+     "main": "偏袒、偏心",
+     "syn": "partiality",
+     "tag": "超纲词"
+    },
+    {
+     "word": "keystroke",
+     "ipa": "/ˈkiːstrəʊk/",
+     "main": "击键、按键动作",
+     "syn": "key press",
+     "tag": "超纲词"
+    }
+   ],
+   "long": [
+    {
+     "sent": "It is high time that companies stopped treating location as a loyalty test and started judging arrangements by results.",
+     "structure": "It is high time that... 为固定句型，that 引导从句；从句主语 companies，谓语为并列的 stopped 与 started，分别接动名词短语 treating location as a loyalty test 与 judging arrangements by results 作宾语；by results 为方式状语。",
+     "grammar": "主练点46：It is (high) time that... 表示「早就该做某事了」，从句谓语用过去式（或 should+原形），如 It is high time that companies stopped...；lest、for fear that 后接从句时谓语用 should+原形，表示「以免、唯恐」。",
+     "trans": "企业早就该停止把办公地点当作忠诚度测试，转而根据结果来评判工作安排了。"
+    },
+    {
+     "sent": "Rarely does a single policy suit every job, every team and every stage of a career.",
+     "structure": "否定副词 Rarely 置于句首，句子部分倒装：助动词 does 提前到主语 a single policy 之前，谓语动词 suit 用原形；every job, every team and every stage of a career 为并列宾语。",
+     "grammar": "主练点47：Never、Rarely、Seldom、Not until 等否定副词或短语置于句首时，主句须部分倒装，即把助动词/情态动词/be 动词提到主语前，如 Rarely does a policy suit...；Not until 引导时间状语时，倒装发生在主句，如 Not until then did he realise...。",
+     "trans": "很少有一种政策能适合每一份工作、每一个团队和职业生涯的每一个阶段。"
+    }
+   ],
+   "imit": {
+    "q": "用 Rarely does/can ...（否定副词置句首、部分倒装）的句式翻译：管理者很少能仅靠出勤情况判断工作质量。",
+    "ans": "Rarely can managers judge the quality of work by attendance alone."
+   },
+   "wc": 387
+  },
+  {
+   "topic": "传统文化",
+   "title": "A Village That Sings in Many Voices",
+   "source": "China Daily",
+   "sdate": "2026-12-25",
+   "en": [
+    "Nestled among green mountains in Liping County, Guizhou Province, Zhaoxing Dong Village is a settlement of wooden stilt houses rising above streams and rice fields. Its five drum towers, each built with mortise and tenon joints and not a single nail, stand at the heart of neighbourhood life. Under their layered roofs, residents meet, elders settle disputes, and festivals begin. The towers are therefore far more than landmarks: they are the living rooms of a community that has kept its language, dress and music alive for centuries.",
+    "That life was on full display during the Dong New Year, which fell in early December in 2026. A colourful procession wound through the lanes to celebrate the harvest, honour ancestors and bring families back together. Teams in festive dress carried fruit and glutinous rice while the sound of the lusheng, a reed pipe, filled the air. Embroidered cloth and silver ornament caught the winter light, turning the street into a moving exhibition of Dong embroidery and silverwork. Listed as national intangible cultural heritage in 2011, the Dong New Year remains both a solemn rite and a joyful homecoming.",
+    "When the procession ended, villagers joined hands for duoye, a circle dance performed without musical accompaniment, its steps guided only by singing. The same unaccompanied tradition reaches its height in the Dong Grand Song, a polyphonic form in which several vocal parts weave together with neither conductor nor instruments. To an outsider the music may sound spontaneous, yet every entry and harmony is learned through years of listening. In 2009 the Grand Song was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity, a recognition that helped introduce this mountain music to audiences far beyond Guizhou.",
+    "Visitors are now arriving in growing numbers. In 2025 the village received more than 1.51 million visits, and the number of overseas visitors rose by 94.25 per cent year on year. Such an influx brings income, but it also raises a familiar question: how can a living village welcome guests without turning its customs into a performance staged only for cameras? Local support for handicrafts and cultural and creative products, together with vocational training, is intended to keep skills and earnings in residents' hands. Visitors can try batik themselves, learning how wax, cloth and dye become pattern.",
+    "Only when the five drum towers light up at dusk does the whole village seem to gather around a single heartbeat. The drum towers hold the community together, and so do the songs that rise from its squares after dark. If Zhaoxing can keep that balance—opening its doors while keeping its rituals rooted in daily life—it may offer a model for other villages facing the same hopeful, difficult choice."
+   ],
+   "trans": [
+    "肇兴侗寨位于贵州省黎平县群山环抱之中，是一座木质吊脚楼临溪而建、俯瞰稻田的村寨。它的五座鼓楼全部采用榫卯结构、不用一根钉子，矗立在社区生活的中心。在层层叠起的楼顶之下，居民聚会、长者调解纠纷、节庆由此开启。因此，鼓楼远不只是地标：它们是一个数百年来守护着自身语言、服饰与音乐的社区的客厅。",
+    "这种生活在侗年期间得到充分展现，2026 年的侗年落在 12 月初。一支色彩斑斓的巡游队伍蜿蜒穿过小巷，庆祝丰收、祭奠祖先，也让家人重新团聚。身着盛装的队伍抬着水果和糯米，芦笙——一种簧管乐器——的声音弥漫空中。绣布与银饰在冬日阳光下闪耀，把街道变成一场流动的侗绣与银饰展览。侗年于 2011 年列入国家级非物质文化遗产名录，至今仍既是一场庄重的仪式，也是一次欢乐的归家。",
+    "巡游结束后，村民手拉手跳起多耶——一种没有乐器伴奏、步伐只由歌声引领的围圈舞蹈。同样的无伴奏传统在侗族大歌中达到高峰：这是一种多声部形式，几个声部交织在一起，既没有指挥，也没有乐器。对外人来说，这音乐听起来或许即兴随意，但每一次进入与每一个和声都是多年聆听学来的。2009 年，侗族大歌列入联合国教科文组织《人类非物质文化遗产代表作名录》，这一认可帮助这种山地音乐走向了贵州之外的听众。",
+    "如今，游客正越来越多地到来。2025 年，该村接待游客逾 151 万人次，海外游客数量同比增长 94.25%。这样的涌入带来了收入，却也提出一个熟悉的问题：一个活生生的村寨如何迎客，而不把自己的习俗变成只为镜头上演的表演？当地对手工艺与文创产品的扶持，加上职业培训，旨在让技艺和收入留在居民自己手中。游客可以亲自体验蜡染，了解蜡、布与染料如何变成图案。",
+    "只有当五座鼓楼在暮色中亮起时，整个村寨才仿佛围绕着同一个心跳聚集起来。鼓楼把社区凝聚在一起，入夜后从广场上升起的歌声也是如此。如果肇兴能保持这种平衡——敞开大门，同时让仪式扎根于日常生活——它或许能为其他面临同样充满希望又艰难抉择的村寨提供一个范例。"
+   ],
+   "vocab": [
+    {
+     "word": "mortise",
+     "ipa": "/ˈmɔːtɪs/",
+     "main": "榫眼；n. 榫槽",
+     "syn": "socket",
+     "tag": "超纲词"
+    },
+    {
+     "word": "tenon",
+     "ipa": "/ˈtenən/",
+     "main": "榫头",
+     "syn": "peg",
+     "tag": "超纲词"
+    },
+    {
+     "word": "procession",
+     "ipa": "/prəˈseʃn/",
+     "main": "巡游队伍；n. 行列、队列",
+     "syn": "parade",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "solemn",
+     "ipa": "/ˈsɒləm/",
+     "main": "庄重的；adj. 严肃的、郑重的",
+     "syn": "dignified",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "unaccompanied",
+     "ipa": "/ˌʌnəˈkʌmpənid/",
+     "main": "无伴奏的；adj. 无人陪伴的",
+     "syn": "without accompaniment",
+     "tag": "超纲词"
+    },
+    {
+     "word": "polyphonic",
+     "ipa": "/ˌpɒliˈfɒnɪk/",
+     "main": "多声部的",
+     "syn": "many-voiced",
+     "tag": "超纲词"
+    },
+    {
+     "word": "influx",
+     "ipa": "/ˈɪnflʌks/",
+     "main": "（游客等）涌入；n. 大量流入",
+     "syn": "inflow",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "batik",
+     "ipa": "/bəˈtiːk/",
+     "main": "蜡染；n. 蜡染布",
+     "syn": "wax-resist dyeing",
+     "tag": "超纲词"
+    }
+   ],
+   "long": [
+    {
+     "sent": "Only when the five drum towers light up at dusk does the whole village seem to gather around a single heartbeat.",
+     "structure": "主干为 does the whole village seem to gather around a single heartbeat；句首 Only when the five drum towers light up at dusk 是 only+时间状语从句，置于句首引起主句部分倒装，助动词 does 提前到主语 the whole village 之前，谓语动词用原形 seem；to gather... 为不定式短语作 seem 的补足成分。",
+     "grammar": "主练点48：only+状语置句首部分倒装。only 修饰的状语（副词、介词短语或状语从句）放句首强调时，主句须部分倒装：助动词/情态动词/be 动词提前，主语其后，实义动词用原形。注意 only 修饰主语时不倒装。",
+     "trans": "只有当五座鼓楼在暮色中亮起时，整个村寨才仿佛围绕着同一个心跳聚集起来。"
+    },
+    {
+     "sent": "The drum towers hold the community together, and so do the songs that rise from its squares after dark.",
+     "structure": "并列句：前分句主干 The drum towers hold the community together；后分句 and so do the songs... 中 so 表「也」，引起部分倒装，助动词 do 提前；that rise from its squares after dark 是定语从句修饰 the songs，that 作主语。",
+     "grammar": "主练点49：so/neither/nor 表「也」的倒装。肯定句后用 so+助动词/be/情态动词+主语表「……也一样」；否定句后用 neither/nor+助动词+主语表「……也不」。助动词须与前句时态、动词类型呼应；so it is（表赞同）不倒装，须区分。",
+     "trans": "鼓楼把社区凝聚在一起，入夜后从广场上升起的歌声也是如此。"
+    }
+   ],
+   "imit": {
+    "q": "用 only+状语置句首的部分倒装句式翻译：只有当游客亲手体验蜡染时，他们才能真正理解这门手艺背后的耐心。",
+    "ans": "Only when visitors try batik with their own hands can they truly understand the patience behind the craft."
+   },
+   "wc": 451
+  },
+  {
+   "topic": "社会文化",
+   "title": "Saving Scotland's Darkest Skies",
+   "source": "The Guardian",
+   "sdate": "2026-12-26",
+   "en": [
+    "Astronomers are backing a plan to create Britain's largest dark sky reserve in the Scottish Highlands, a protected area of night that would cover about three per cent of Scotland's land. At its heart would lie a core zone of roughly 4,000 square kilometres free from light pollution, home to only about 12,000 residents. This would not be one neat block on a map. Instead, the reserve would thread through the north-west Highlands, linking scattered settlements in each glen with high, empty peaks where the sky still belongs to the stars. Above the scattered glens and peaks of the north-west Highlands lies a darkness so complete that the Milky Way can be seen with the naked eye.",
+    "That simple test—can an unaided eye pick out our own galaxy?—is central to the application. To win certification from DarkSky International, the campaign must prove that the Milky Way is visible to the naked eye, and its leader, Mark Washer, has been collecting scientific measurements of sky brightness to make the case. The need is not hard to explain. Around a third of the world's population can no longer see the Milky Way from home, because artificial light has washed the stars from the sky above towns and cities. A reserve in the Highlands would protect one of the last places in Britain where that ancient sight remains ordinary.",
+    "Scotland, however, offers darkness on a seasonal schedule. In winter its nights are long, and from late September to March the observing season is at its best, with hours in which the sky can turn truly black. In summer the opposite is true: the sun never sinks far enough below the horizon, so there is no true astronomical night, only a long, pale twilight. Even at the zenith, the point directly overhead, a faint glow can linger. For astronomers this rhythm is familiar, and for visitors it is a useful reminder that a dark sky is not a product that can be switched on; it is a gift of latitude, weather and time of year.",
+    "The contrast can be felt much closer to a city. On the edge of Edinburgh, the embankment of the Whiteadder Reservoir blocks the capital's lights, and from that sheltered shore the Milky Way and even Saturn can be seen. If such a view survives within reach of a capital city, supporters argue, then the far emptier Highlands deserve protection before development slowly brightens them. Catherine Heymans, Astronomer Royal for Scotland and a professor at the University of Edinburgh, has lent her support to the proposal. Her backing matters because it frames the reserve not as a hobby for telescope owners, but as a matter of science, education and public access to wonder.",
+    "Scotland is not starting from nothing. Galloway Forest Park and other certified dark sky places have already shown that a designation can draw visitors, guide lighting choices and give local communities a shared identity. If the Highland application proceeds smoothly, formal recognition could come within two years. Yet the title itself is not the prize. It is the darkness itself that the campaigners are trying to protect, not merely a view for visitors on clear nights. A certificate can be framed on a wall; darkness must be defended every evening, in every decision about a new road, a harbour light or a single unshielded fixture.",
+    "In practice, a reserve would work less by banning light than by asking better questions about it. New developments would be expected to show that their lighting is necessary, directed downwards and no brighter than the task requires. Existing lights could be audited street by street, so that a village hall, a pier or a farmyard keeps the light it needs while losing the spill that serves nobody. Supporters also imagine schools and visitor centres using the darkness as a classroom, teaching children to read constellations their grandparents knew by heart. Guided walks in the observing season could bring income to small communities at the quietest time of year, when hotels and cafes most need guests. None of these ideas requires the Highlands to become a museum. They require only that darkness be treated as an asset in planning decisions, weighed alongside roads, housing and jobs rather than noticed only after it has gone. That shift in habit, repeated across many small choices, is what would keep the core zone dark long after the first certificate is awarded.",
+    "That defence is ecological as well as astronomical. Many species time their lives by night: moths navigate and feed after dark, bats hunt along hedgerows and riverbanks, and owls depend on darkness to move unseen. Artificial glare can confuse these rhythms, drawing insects towards lamps, fragmenting habitats and changing the balance between predator and prey. A dark sky reserve therefore asks a wider question than where telescopes should point. It asks how much light a landscape actually needs, and whether brightness has become a habit rather than a tool. In glens where only a few houses stand, careful lighting can keep people safe without flooding the hillsides.",
+    "The same question reaches into human health and community life. Bright light late at night can disturb sleep, while well-designed lighting—shielded, warm in colour and dimmed when streets are empty—can serve residents without spilling into bedrooms and fields. Good governance here is practical rather than romantic: councils, businesses and households agreeing where light is needed, how strong it should be and when it can be turned down. The proposed reserve does offer something increasingly rare in Britain: a night sky untouched by artificial glare. But its deeper promise is a model of restraint, showing that modern comfort and a star-filled sky need not be enemies.",
+    "None of this means freezing the Highlands in the past. The 12,000 people who live inside the proposed area need jobs, housing, transport and safe streets, and a reserve that ignored those needs would fail the very communities it claims to celebrate. The challenge is to grow without glowing: to welcome visitors who come for the stars, support local businesses, and still leave the night dark enough for the Milky Way to arch overhead. If Scotland can manage that balance, its largest dark sky reserve will be more than a line on a map. It will be proof that darkness, once treated as emptiness, is in fact a form of wealth worth keeping."
+   ],
+   "trans": [
+    "天文学家支持在苏格兰高地创建英国最大的暗夜保护区，这片受保护的夜空将覆盖约苏格兰陆地面积的 3%。其核心区约 4000 平方公里、没有光污染，仅约 1.2 万居民生活其中。这不会是地图上整整齐齐的一整块。相反，保护区将穿行于西北高地，把每个峡谷中分散的定居点与高耸空旷、夜空仍属于星辰的山峰连接起来。在西北高地分散的峡谷与山峰之上，是一片如此完整的黑暗，以至于肉眼就能看见银河。",
+    "这个简单的检验——未经辅助的眼睛能否辨认出我们自己的星系？——是申请的核心。要获得 DarkSky International 的认证，申请方必须证明肉眼可见银河，牵头者 Mark Washer 一直在收集天空亮度的科学测量数据来支撑申请。必要性不难解释。全球约三分之一人口在家中已看不见银河，因为人造光已把城镇上空的星辰冲刷殆尽。高地的保护区将守护英国最后几个这种古老景象仍属寻常的地方之一。",
+    "然而，苏格兰的黑暗是按季节供给的。冬季夜长，从 9 月底到 3 月是观测季的最佳时段，有数小时天空能变得真正漆黑。夏季则恰恰相反：太阳沉不到地平线以下足够深处，因此没有真正的「天文夜」，只有漫长而苍白的暮光。即使在天顶——即正头顶那一点——微弱的光晕也可能久久不散。对天文学家来说，这种节奏并不陌生；对游客来说，它有益地提醒人们：暗夜不是可以打开开关的产品，而是纬度、天气与时节的馈赠。",
+    "这种反差在离城市近得多的地方也能感受到。在爱丁堡边缘，Whiteadder 水库的堤岸挡住了首府的灯光，从那片有遮蔽的岸边可以看见银河，甚至土星。支持者认为，如果在首都触手可及之处这样的景象尚能存续，那么远为空旷的高地就更值得在开发慢慢照亮它们之前得到保护。苏格兰皇家天文学家、爱丁堡大学教授 Catherine Heymans 已表示支持这一提议。她的支持之所以重要，是因为它把保护区定位为不只是望远镜爱好者的嗜好，而是关乎科学、教育与公众亲近奇迹的机会。",
+    "苏格兰并非从零开始。Galloway Forest Park 等已获认证的暗夜地已经证明，一项认定可以吸引游客、引导照明选择，并给当地社区一种共同身份。如果高地申请顺利推进，正式认可可能在两年内到来。然而称号本身不是奖品。活动倡导者试图保护的是黑暗本身，而不仅仅是晴夜里供游客观赏的一幅景色。证书可以装框挂在墙上；黑暗却必须在每个夜晚、在关于一条新路、一盏港灯或一个未加遮罩的灯具的每一个决定中加以捍卫。",
+    "在实践中，保护区的运作与其说是禁止灯光，不如说是对灯光提出更好的问题。新建项目将被要求证明其照明是必要的、朝下照射的，且亮度不超过任务所需。现有灯光可以逐街审查，使村礼堂、码头或农场院落保留所需的光，同时去掉对谁都没用的溢散光。支持者还设想学校与游客中心把黑暗当作课堂，教孩子辨认祖辈烂熟于心的星座。观测季的导览徒步可以在一年中最冷清的时节为小社区带来收入，那正是酒店与咖啡馆最需要客人的时候。这些想法都不要求高地变成一座博物馆。它们只要求在规划决策中把黑暗视为一项资产，与道路、住房和就业一同权衡，而不是等它消失后才被注意到。这种习惯的转变，在许多小选择中反复出现，才是让核心区在首张证书颁发之后长久保持黑暗的关键。",
+    "这种捍卫既是生态的，也是天文的。许多物种以夜晚安排生活：飞蛾在黑暗后导航觅食，蝙蝠沿树篱与河岸捕猎，猫头鹰依靠黑暗无声移动。人造眩光会扰乱这些节奏，把昆虫引向灯火、切割栖息地、改变捕食者与猎物之间的平衡。因此，暗夜保护区提出的问题比望远镜该指向何处更宽广。它追问一片土地究竟需要多少光，以及明亮是否已成为一种习惯而非工具。在只有几户人家的峡谷里，精心设计的照明可以保障人们安全，而不淹没山坡。",
+    "同样的问题延伸到人类健康与社区生活。深夜的强光会扰乱睡眠，而设计良好的照明——加遮罩、色温暖、在街道空无一人时调暗——可以服务居民，而不溢入卧室与田野。这里的良好治理是实际的而非浪漫的：议会、企业与家庭商定哪里需要光、强度应为多少、何时可以调低。拟建的保护区确实提供了一种在英国日益稀有的东西：一片未被人工眩光触及的夜空。但它更深层的承诺是一种克制的范例，表明现代舒适与繁星满天不必互为敌人。",
+    "这一切并不意味着把高地冻结在过去。生活在拟建区域内的 1.2 万人需要工作、住房、交通与安全的街道，一个忽视这些需求的保护区将辜负它声称要颂扬的社区。挑战在于在不发光的情况下发展：欢迎为星辰而来的游客，支持本地企业，同时仍让夜晚足够黑暗，使银河能横跨头顶。如果苏格兰能实现这种平衡，它最大的暗夜保护区将不只是地图上的一条线。它将证明：黑暗曾被视为空无，实际上却是一种值得守护的财富。"
+   ],
+   "vocab": [
+    {
+     "word": "glen",
+     "ipa": "/glen/",
+     "main": "峡谷、幽谷",
+     "syn": "valley",
+     "tag": "超纲词"
+    },
+    {
+     "word": "unaided",
+     "ipa": "ʌnˈeɪdɪd",
+     "main": "无辅助的，肉眼的（unaided eye 肉眼）",
+     "syn": "unassisted",
+     "tag": "超纲词"
+    },
+    {
+     "word": "unshielded",
+     "ipa": "ʌnˈʃiːldɪd",
+     "main": "无遮光罩的，未遮蔽的",
+     "syn": "uncovered",
+     "tag": "超纲词"
+    },
+    {
+     "word": "zenith",
+     "ipa": "/ˈzenɪθ/",
+     "main": "天顶；n. 顶峰、极盛时期",
+     "syn": "peak",
+     "tag": "超纲词"
+    },
+    {
+     "word": "designation",
+     "ipa": "/ˌdezɪgˈneɪʃn/",
+     "main": "认定、称号；n. 指定、任命",
+     "syn": "status",
+     "tag": "超纲词"
+    },
+    {
+     "word": "fixture",
+     "ipa": "/ˈfɪkstʃər/",
+     "main": "灯具、固定装置；n. 固定设施、（体育）赛程",
+     "syn": "fitting",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "ecological",
+     "ipa": "/ˌiːkəˈlɒdʒɪkl/",
+     "main": "生态的、生态学的",
+     "syn": "environmental",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "glare",
+     "ipa": "/gleər/",
+     "main": "眩光、刺眼的光；n. 怒视；v. 怒目而视、发出刺眼光",
+     "syn": "dazzle",
+     "tag": "六级词汇"
+    }
+   ],
+   "long": [
+    {
+     "sent": "Above the scattered glens and peaks of the north-west Highlands lies a darkness so complete that the Milky Way can be seen with the naked eye.",
+     "structure": "完全倒装句：地点状语 Above the scattered glens and peaks of the north-west Highlands 置于句首，谓语 lies 在主语 a darkness 之前；so complete that... 为 so...that 结果状语从句，修饰 darkness 的程度；with the naked eye 表方式。",
+     "grammar": "主练点50：完全倒装。地点/方向状语（介词短语或 here/there 等副词）置句首时，谓语动词（多为不及物动词 lie/stand/sit/come 等）整体提前到主语之前，主语为名词时倒装、为代词时不倒装；There be 句型亦属此类。",
+     "trans": "在西北高地分散的峡谷与山峰之上，是一片如此完整的黑暗，以至于肉眼就能看见银河。"
+    },
+    {
+     "sent": "It is the darkness itself that the campaigners are trying to protect, not merely a view for visitors on clear nights.",
+     "structure": "强调句：It is + 被强调成分 the darkness itself + that + 其余部分 the campaigners are trying to protect；not merely a view... 与 the darkness itself 构成对照，that 在从句中作 protect 的宾语；itself 为反身代词作同位强调。",
+     "grammar": "主练点51：强调句 It is/was ... that ...。可强调主语、宾语或状语（不能强调谓语），去掉 It is...that 后句子仍完整；强调人时可用 who；被强调成分为时间/地点状语时仍用 that，不用 when/where。",
+     "trans": "活动倡导者试图保护的是黑暗本身，而不仅仅是晴夜里供游客观赏的一幅景色。"
+    },
+    {
+     "sent": "The proposed reserve does offer something increasingly rare in Britain: a night sky untouched by artificial glare.",
+     "structure": "主干 The proposed reserve does offer something...；does 置于实义动词 offer 之前起强调作用，offer 后接宾语 something，increasingly rare in Britain 为形容词短语后置修饰 something；冒号后 a night sky untouched by artificial glare 是同位语，untouched... 为过去分词短语后置定语。",
+     "grammar": "主练点52：强调助动词 do 与反身代词/副词强调。肯定句中在谓语动词前加 do/does/did（随主语与时态变化）+动词原形表「确实、真的」；另可用反身代词作同位语（如 the darkness itself）或 very、indeed 等副词加强语气。",
+     "trans": "拟建的保护区确实提供了一种在英国日益稀有的东西：一片未被人工眩光触及的夜空。"
+    }
+   ],
+   "imit": {
+    "q": "用 It is/was ... that ... 强调句句式翻译：正是苏格兰漫长的冬夜，使得这片高地成为观测银河的理想之地。",
+    "ans": "It is Scotland's long winter nights that make this highland an ideal place to observe the Milky Way."
+   },
+   "wc": 1061
+  }
+ ]
+}
