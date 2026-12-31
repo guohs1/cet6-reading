@@ -1,5 +1,64 @@
 [
  {
+  "date": "2026-12-31",
+  "n": 6,
+  "total_vocab": 48,
+  "pages": 13,
+  "pdf": "2026-12-31.pdf",
+  "trial": false,
+  "articles": [
+   {
+    "topic": "科技",
+    "title": "1.5 Trillion Dots: Drawing a Map of Our Galaxy",
+    "wc": 440,
+    "source": "BBC",
+    "sdate": "2026-12-03",
+    "vocab": 8
+   },
+   {
+    "topic": "环境",
+    "title": "How Humpback Whales Keep Cool in Warm Seas",
+    "wc": 439,
+    "source": "Nature",
+    "sdate": "2026-12-11",
+    "vocab": 8
+   },
+   {
+    "topic": "教育",
+    "title": "What City Children Learn When They Help Raise a Cow",
+    "wc": 399,
+    "source": "BBC",
+    "sdate": "2026-12-30",
+    "vocab": 8
+   },
+   {
+    "topic": "心理健康",
+    "title": "Nostalgia Is Everywhere — but Living in the Past Hurts",
+    "wc": 395,
+    "source": "The Guardian",
+    "sdate": "2026-12-20",
+    "vocab": 8
+   },
+   {
+    "topic": "经济与职场",
+    "title": "Laid Off for AI, Yet Still Betting on Tech",
+    "wc": 490,
+    "source": "The Guardian",
+    "sdate": "2026-12-16",
+    "vocab": 8
+   },
+   {
+    "topic": "社会文化",
+    "title": "The Analogue Era: Choosing a Slower, Offline Life",
+    "wc": 1078,
+    "source": "The Guardian",
+    "sdate": "2026-12-15",
+    "vocab": 8
+   }
+  ],
+  "series": "A"
+ },
+ {
   "date": "2026-12-30",
   "n": 6,
   "total_vocab": 48,

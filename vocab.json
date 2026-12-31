@@ -76758,5 +76758,773 @@
   "source": [
    "阅读精练"
   ]
+ },
+ {
+  "word": "celestial",
+  "ipa": "səˈlestiəl",
+  "main": "天空的，天体的；adj. 天国的，神圣的",
+  "syn": "heavenly",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "1.5 Trillion Dots: Drawing a Map of Our Galaxy"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "cartography",
+  "ipa": "kɑːˈtɒgrəfi",
+  "main": "地图绘制，制图学",
+  "syn": "map-making",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "1.5 Trillion Dots: Drawing a Map of Our Galaxy"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "luminosity",
+  "ipa": "ˌluːmɪˈnɒsəti",
+  "main": "光度，发光强度；n. 明亮，清晰",
+  "syn": "brightness",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "1.5 Trillion Dots: Drawing a Map of Our Galaxy"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "parallax",
+  "ipa": "ˈpærəlæks",
+  "main": "视差（从不同位置看同一物体时的表观位移）",
+  "syn": "apparent shift",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "1.5 Trillion Dots: Drawing a Map of Our Galaxy"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "stellar",
+  "ipa": "ˈstelə(r)",
+  "main": "恒星的，星的；adj. 出色的，杰出的",
+  "syn": "starry",
+  "tag": "六级词汇",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "1.5 Trillion Dots: Drawing a Map of Our Galaxy"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "bulge",
+  "ipa": "bʌldʒ",
+  "main": "凸起，隆起部分；v. 凸出，胀起",
+  "syn": "swelling",
+  "tag": "六级词汇",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "1.5 Trillion Dots: Drawing a Map of Our Galaxy"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "spiral",
+  "ipa": "ˈspaɪrəl",
+  "main": "螺旋形的；n. 螺旋，螺旋线；v. 盘旋上升",
+  "syn": "coiled",
+  "tag": "六级词汇",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "1.5 Trillion Dots: Drawing a Map of Our Galaxy"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "nebula",
+  "ipa": "ˈnebjələ",
+  "main": "星云（气体和尘埃构成的云团）",
+  "syn": "gas cloud",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "1.5 Trillion Dots: Drawing a Map of Our Galaxy"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "humpback",
+  "ipa": "ˈhʌmpbæk",
+  "main": "座头鲸；n. 驼背",
+  "syn": "humpback whale",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "How Humpback Whales Keep Cool in Warm Seas"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "blubber",
+  "ipa": "ˈblʌbə(r)",
+  "main": "鲸脂（鲸等动物皮下的厚脂肪层）；v. 哭哭啼啼地说",
+  "syn": "whale fat",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "How Humpback Whales Keep Cool in Warm Seas"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "flipper",
+  "ipa": "ˈflɪpə(r)",
+  "main": "（海豹、鲸等的）鳍肢，鳍状肢",
+  "syn": "paddle-like limb",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "How Humpback Whales Keep Cool in Warm Seas"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "fluke",
+  "ipa": "fluːk",
+  "main": "（鲸的）尾鳍；n. 侥幸，意外好运",
+  "syn": "tail lobe",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "How Humpback Whales Keep Cool in Warm Seas"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "radiator",
+  "ipa": "ˈreɪdieɪtə(r)",
+  "main": "散热器，暖气片；n. 辐射体",
+  "syn": "heat panel",
+  "tag": "六级词汇",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "How Humpback Whales Keep Cool in Warm Seas"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "appendage",
+  "ipa": "əˈpendɪdʒ",
+  "main": "附肢，附属物（身体的突出部分）",
+  "syn": "limb",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "How Humpback Whales Keep Cool in Warm Seas"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "dissipate",
+  "ipa": "ˈdɪsɪpeɪt",
+  "main": "消散，散发；v. 挥霍，浪费",
+  "syn": "disperse",
+  "tag": "六级词汇",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "How Humpback Whales Keep Cool in Warm Seas"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "equator",
+  "ipa": "ɪˈkweɪtə(r)",
+  "main": "赤道",
+  "syn": "equatorial line",
+  "tag": "六级词汇",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "How Humpback Whales Keep Cool in Warm Seas"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "dairy",
+  "ipa": "ˈdeəri",
+  "main": "乳品的，奶牛的；n. 乳品店，奶场",
+  "syn": "milk",
+  "tag": "六级词汇",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "What City Children Learn When They Help Raise a Cow"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "fodder",
+  "ipa": "ˈfɒdə",
+  "main": "饲料，草料",
+  "syn": "feed",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "What City Children Learn When They Help Raise a Cow"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "calf",
+  "ipa": "kɑːf",
+  "main": "牛犊，幼崽；n. 小腿肚",
+  "syn": "youngster",
+  "tag": "六级词汇",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "What City Children Learn When They Help Raise a Cow"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "husbandry",
+  "ipa": "ˈhʌzbəndri",
+  "main": "畜牧业，饲养业；n. 节俭，管理",
+  "syn": "farming",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "What City Children Learn When They Help Raise a Cow"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "chore",
+  "ipa": "tʃɔː",
+  "main": "日常杂务，琐事",
+  "syn": "task",
+  "tag": "六级词汇",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "What City Children Learn When They Help Raise a Cow"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "wholesome",
+  "ipa": "ˈhəʊlsəm",
+  "main": "有益健康的，健全的",
+  "syn": "healthy",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "What City Children Learn When They Help Raise a Cow"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "empathy",
+  "ipa": "ˈempəθi",
+  "main": "共情，同理心",
+  "syn": "understanding",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "What City Children Learn When They Help Raise a Cow"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "nutritious",
+  "ipa": "njuˈtrɪʃəs",
+  "main": "有营养的，滋养的",
+  "syn": "nourishing",
+  "tag": "六级词汇",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "What City Children Learn When They Help Raise a Cow"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "reminisce",
+  "ipa": "ˌremɪˈnɪs",
+  "main": "追忆，缅怀往事",
+  "syn": "remember",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "Nostalgia Is Everywhere — but Living in the Past Hurts"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "bittersweet",
+  "ipa": "ˌbɪtəˈswiːt",
+  "main": "苦乐参半的，又苦又甜的",
+  "syn": "mixed",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "Nostalgia Is Everywhere — but Living in the Past Hurts"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "recollection",
+  "ipa": "ˌrekəˈlekʃn",
+  "main": "回忆，记忆",
+  "syn": "memory",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "Nostalgia Is Everywhere — but Living in the Past Hurts"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "sentimental",
+  "ipa": "ˌsentɪˈmentl",
+  "main": "感伤的，多愁善感的",
+  "syn": "emotional",
+  "tag": "六级词汇",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "Nostalgia Is Everywhere — but Living in the Past Hurts"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "dwell",
+  "ipa": "dwel",
+  "main": "沉溺于，细想（dwell on）；v. 居住",
+  "syn": "linger",
+  "tag": "六级词汇",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "Nostalgia Is Everywhere — but Living in the Past Hurts"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "bygone",
+  "ipa": "ˈbaɪgɒn",
+  "main": "逝去的，过去的",
+  "syn": "past",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "Nostalgia Is Everywhere — but Living in the Past Hurts"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "wistful",
+  "ipa": "ˈwɪstfl",
+  "main": "惆怅的，渴望的",
+  "syn": "yearning",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "Nostalgia Is Everywhere — but Living in the Past Hurts"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "melancholy",
+  "ipa": "ˈmelənkəli",
+  "main": "忧郁，愁绪；adj. 忧郁的",
+  "syn": "sadness",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "Nostalgia Is Everywhere — but Living in the Past Hurts"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "resentment",
+  "ipa": "rɪˈzentmənt",
+  "main": "怨恨，愤懑；n. 怨恨",
+  "syn": "bitterness",
+  "tag": "六级词汇",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "Laid Off for AI, Yet Still Betting on Tech"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "generative",
+  "ipa": "ˈdʒenərətɪv",
+  "main": "生成式的；adj. 能生产的",
+  "syn": "productive",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "Laid Off for AI, Yet Still Betting on Tech"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "cynicism",
+  "ipa": "ˈsɪnɪsɪzəm",
+  "main": "犬儒式的怀疑，玩世不恭；n. 犬儒主义",
+  "syn": "scepticism",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "Laid Off for AI, Yet Still Betting on Tech"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "pivot",
+  "ipa": "ˈpɪvət",
+  "main": "转型，转向；v. 以……为中心旋转；n. 支点，枢纽",
+  "syn": "shift direction",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "Laid Off for AI, Yet Still Betting on Tech"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "employable",
+  "ipa": "ɪmˈplɔɪəbl",
+  "main": "可雇佣的，有受雇能力的",
+  "syn": "hireable",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "Laid Off for AI, Yet Still Betting on Tech"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "reskill",
+  "ipa": "ˌriːˈskɪl",
+  "main": "学习新技能，接受再培训；v. 使掌握新技能",
+  "syn": "retrain",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "Laid Off for AI, Yet Still Betting on Tech"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "redeploy",
+  "ipa": "ˌriːdɪˈplɔɪ",
+  "main": "重新调配，重新部署；v. 调动（人员或资源）",
+  "syn": "reassign",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "Laid Off for AI, Yet Still Betting on Tech"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "augment",
+  "ipa": "ɔːgˈment",
+  "main": "增强，扩充；v. 增加，扩大",
+  "syn": "enhance",
+  "tag": "六级词汇",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "Laid Off for AI, Yet Still Betting on Tech"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "analogue",
+  "ipa": "ˈænəlɒg",
+  "main": "模拟的（非数字的）；n. 类似物",
+  "syn": "non-digital",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "The Analogue Era: Choosing a Slower, Offline Life"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "inconvenience",
+  "ipa": "ˌɪnkənˈviːniəns",
+  "main": "不便，麻烦；n. 不便之处",
+  "syn": "hassle",
+  "tag": "六级词汇",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "The Analogue Era: Choosing a Slower, Offline Life"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "stationery",
+  "ipa": "ˈsteɪʃənəri",
+  "main": "文具；n. 信纸",
+  "syn": "writing materials",
+  "tag": "六级词汇",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "The Analogue Era: Choosing a Slower, Offline Life"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "journaling",
+  "ipa": "ˈdʒɜːnəlɪŋ",
+  "main": "写日记，记日志；n. 日记写作",
+  "syn": "diary-keeping",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "The Analogue Era: Choosing a Slower, Offline Life"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "vinyl",
+  "ipa": "ˈvaɪnl",
+  "main": "黑胶唱片；n. 乙烯基塑料",
+  "syn": "record",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "The Analogue Era: Choosing a Slower, Offline Life"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "cassette",
+  "ipa": "kəˈset",
+  "main": "磁带，盒式磁带；n. 暗盒",
+  "syn": "tape",
+  "tag": "超纲词",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "The Analogue Era: Choosing a Slower, Offline Life"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "clutter",
+  "ipa": "ˈklʌtər",
+  "main": "杂物，凌乱；v. 使凌乱",
+  "syn": "mess",
+  "tag": "六级词汇",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "The Analogue Era: Choosing a Slower, Offline Life"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
+ },
+ {
+  "word": "intentional",
+  "ipa": "ɪnˈtenʃənl",
+  "main": "有意的，故意的；adj. 有目的的",
+  "syn": "deliberate",
+  "tag": "六级词汇",
+  "from": [
+   {
+    "date": "2026-12-31",
+    "title": "The Analogue Era: Choosing a Slower, Offline Life"
+   }
+  ],
+  "source": [
+   "阅读精练"
+  ]
  }
 ]

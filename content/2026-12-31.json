@@ -1,0 +1,616 @@
+{
+ "date": "2026-12-31",
+ "n": 6,
+ "total_vocab": 48,
+ "pages": 13,
+ "pdf": "2026-12-31.pdf",
+ "trial": false,
+ "articles": [
+  {
+   "topic": "科技",
+   "title": "1.5 Trillion Dots: Drawing a Map of Our Galaxy",
+   "source": "BBC",
+   "sdate": "2026-12-03",
+   "en": [
+    "Look up on a clear, dark night and the Milky Way appears as a pale band across the sky. It is beautiful, but it is also misleading. We live inside the galaxy we are trying to picture, so its stars overlap in our view like lights seen through fog. Turning that flat band into a true map, with depth and shape, is a problem of celestial cartography on the largest possible scale.",
+    "The Gaia telescope has now given that problem a striking answer: a map built from 1.5 trillion dots of light. Each dot marks light that has been measured and placed, rather than simply admired. Put together, the dots do more than decorate a chart. They allow the galaxy to be read as a structure, with crowded regions, emptier spaces and patterns that no single night of looking upward could reveal.",
+    "The map — built dot by dot from measured positions in the sky — turns a familiar band of light into a structure with depth, shape and pattern. That change matters because a picture of brightness alone can deceive. A bright patch might contain a few stars of great luminosity nearby, or a far larger number of dimmer stars at a great distance. Without distance, the two look deceptively alike.",
+    "Gaia, a telescope devoted to measuring the sky with extreme care, helps separate those possibilities. In principle, astronomers use parallax, the tiny apparent shift of a nearby object when it is viewed from different positions, to judge how far away it lies. The nearer the object, the larger the shift. Applied patiently to enormous numbers of stars, such measurement gives each dot a place in three dimensions instead of a place only on a flat page.",
+    "With places come shapes. A stellar map can show how stars gather into a flattened disc, how they thicken towards a central bulge, and how they trace the sweeping curve of a spiral arm. It can also set bright stars against the glow of a nebula, a cloud of gas and dust, and remind us that a galaxy is not made of stars alone. The dark gaps are part of the story too, because dust can hide what lies behind it.",
+    "There is a quiet lesson in the number itself. One and a half trillion is too large to imagine, yet the method is almost humble: measure, place, repeat. No single dot explains the Milky Way. Meaning appears only when the dots are allowed to accumulate, until a cosmic neighbourhood that once seemed like a ribbon of light becomes a place with an inside, an outside and a geography of its own."
+   ],
+   "trans": [
+    "在晴朗无月的夜晚抬头望去，银河看起来像横贯天空的一条苍白光带。它很美，却也容易误导人。我们生活在自己试图描绘的星系内部，因此它的恒星在我们的视野中相互重叠，如同透过雾气看到的灯光。把那条扁平的光带变成一幅有深度和形状的真正地图，是最大尺度上的天体测绘问题。",
+    "盖亚望远镜如今为这个问题给出了一个引人注目的答案：一幅由1.5万亿个光点构成的地图。每一个光点都标记着一份已被测量并定位的光，而不只是供人欣赏。把这些光点放在一起，它们所做的远不止装饰一张图。它们让银河可以被当作一种结构来解读，其中有拥挤的区域、较空旷的空间，以及任何一个夜晚的仰望都无法揭示的图案。",
+    "这幅地图——由天空中测得的位置逐个光点构建而成——把一条熟悉的光带变成了一个有深度、形状和图案的结构。这一转变很重要，因为只看亮度的图景会骗人。一块明亮的区域可能包含附近几颗光度极高的恒星，也可能包含远处数量多得多的较暗恒星。没有距离，这两者看起来会骗人地相似。",
+    "盖亚——一台致力于极其细致地测量天空的望远镜——有助于区分这些可能性。原则上，天文学家利用视差，即附近天体从不同位置观看时微小的表观位移，来判断它有多远。物体越近，位移越大。把这种测量耐心地用于数量庞大的恒星，就能让每个光点在三维空间中拥有一个位置，而不只是在一张平面上占一个位置。",
+    "有了位置，就有了形状。一幅恒星地图可以显示恒星如何聚集成一个扁平的圆盘，如何向中央的核球变厚，又如何勾勒出旋臂舒展的曲线。它还可以把明亮的恒星衬在星云——一片气体和尘埃云——的光辉之前，提醒我们星系并不只由恒星构成。黑暗的空缺也是故事的一部分，因为尘埃会遮住其后面的东西。",
+    "这个数字本身蕴含着一个安静的道理。1.5万亿大得难以想象，然而方法却近乎谦逊：测量、定位、重复。没有哪一个光点能解释银河。只有当光点不断累积，意义才会显现，直到这个曾经像一条光带似的宇宙邻里，变成一个有内部、有外部、也有自身地理格局的地方。"
+   ],
+   "vocab": [
+    {
+     "word": "celestial",
+     "ipa": "səˈlestiəl",
+     "main": "天空的，天体的；adj. 天国的，神圣的",
+     "syn": "heavenly",
+     "tag": "超纲词"
+    },
+    {
+     "word": "cartography",
+     "ipa": "kɑːˈtɒgrəfi",
+     "main": "地图绘制，制图学",
+     "syn": "map-making",
+     "tag": "超纲词"
+    },
+    {
+     "word": "luminosity",
+     "ipa": "ˌluːmɪˈnɒsəti",
+     "main": "光度，发光强度；n. 明亮，清晰",
+     "syn": "brightness",
+     "tag": "超纲词"
+    },
+    {
+     "word": "parallax",
+     "ipa": "ˈpærəlæks",
+     "main": "视差（从不同位置看同一物体时的表观位移）",
+     "syn": "apparent shift",
+     "tag": "超纲词"
+    },
+    {
+     "word": "stellar",
+     "ipa": "ˈstelə(r)",
+     "main": "恒星的，星的；adj. 出色的，杰出的",
+     "syn": "starry",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "bulge",
+     "ipa": "bʌldʒ",
+     "main": "凸起，隆起部分；v. 凸出，胀起",
+     "syn": "swelling",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "spiral",
+     "ipa": "ˈspaɪrəl",
+     "main": "螺旋形的；n. 螺旋，螺旋线；v. 盘旋上升",
+     "syn": "coiled",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "nebula",
+     "ipa": "ˈnebjələ",
+     "main": "星云（气体和尘埃构成的云团）",
+     "syn": "gas cloud",
+     "tag": "超纲词"
+    }
+   ],
+   "long": [
+    {
+     "sent": "The map — built dot by dot from measured positions in the sky — turns a familiar band of light into a structure with depth, shape and pattern.",
+     "structure": "主干是 The map turns a familiar band of light into a structure（turn...into... 把……变成……）；两个破折号之间的 built dot by dot from measured positions in the sky 是插入成分，built 为过去分词短语，补充说明地图的构建方式；句末 with depth, shape and pattern 是介词短语作后置定语，修饰 structure。阅读时可先跳过插入语抓住主干，再回头看插入部分。",
+     "grammar": "主练点53：插入语（破折号/逗号插入成分的识别与跳读）。插入语是插进句子中间、与主干无语法依附关系的补充成分，常由一对破折号、一对逗号或括号隔开。识别方法是先找主谓宾主干，把成对标点之间的部分暂时拿掉，若句子仍完整，那部分多半就是插入语；跳读它不影响理解主干，需要细节时再补读。本句拿掉破折号内成分后 The map turns...into a structure 依然完整。",
+     "trans": "这幅地图——由天空中测得的位置逐个光点构建而成——把一条熟悉的光带变成了一个有深度、形状和图案的结构。"
+    },
+    {
+     "sent": "Gaia, a telescope devoted to measuring the sky with extreme care, helps separate those possibilities.",
+     "structure": "主干是 Gaia helps separate those possibilities（help 后接省略 to 的不定式 separate）；Gaia 之后、逗号之间的 a telescope devoted to measuring the sky with extreme care 是同位语短语，中心词是 telescope，devoted to measuring... 是过去分词短语修饰 telescope，说明盖亚是什么；with extreme care 是介词短语作状语。",
+     "grammar": "主练点54：同位语与同位语短语（名词后解释说明成分）。同位语是紧跟在名词之后、用另一个名词或名词短语对它作解释说明的成分，两者指同一事物，常以逗号隔开，如本句 a telescope... 解释 Gaia。判断时看它能否与前面的名词互换、删去后主干是否仍完整；它与定语从句的区别在于同位语本身是名词性成分，不含谓语动词（devoted 是分词而非谓语）。",
+     "trans": "盖亚——一台致力于极其细致地测量天空的望远镜——有助于区分这些可能性。"
+    }
+   ],
+   "imit": {
+    "q": "请用「主语 + 破折号插入语 + 谓语」的句式翻译：这座桥——由当地工人在一个冬天里建成——连接着河两岸的两个村庄。",
+    "ans": "The bridge — built by local workers in a single winter — connects the two villages on opposite banks of the river."
+   },
+   "wc": 440
+  },
+  {
+   "topic": "环境",
+   "title": "How Humpback Whales Keep Cool in Warm Seas",
+   "source": "Nature",
+   "sdate": "2026-12-11",
+   "en": [
+    "A humpback whale is built for cold water. Its body is wrapped in blubber, a thick layer of fat that holds in warmth, and its great size helps it store energy for long journeys. Yet every year these whales travel between icy feeding grounds and warm tropical seas, facing a temperature difference that can reach about 30°C. In water that warm, the very insulation that protects them in the cold becomes a problem: how do they avoid getting too hot?",
+    "Part of the answer, it turns out, lies in the parts of the body that look least like a blanket. A humpback has an unusually large flipper on each side, and a broad tail that ends in two pointed lobes called a fluke. For years these were discussed mainly as tools for swimming and steering. New research suggests they also work rather like the panels of a radiator, giving body heat a way out.",
+    "In the warm waters around Hawaii, the flippers on a humpback whale act less like paddles for swimming than like panels for releasing heat. That picture comes from photographs taken by drones, nearly 6,000 whales in all, studied across the journey between Hawaii and Alaska. From above, researchers could compare the size of each animal with the size of its flippers and tail, and ask how much of its skin those surfaces provide.",
+    "The numbers are striking. Together, the flippers and tail make up only part of the body, yet they account for about 80 per cent of the heat lost through the skin. In other words, most of the cooling is done by two appendage surfaces rather than by the great rounded body between them. A whale does not need to shed its coat of fat; it can open, in effect, a pair of windows and let warmth dissipate through them.",
+    "The flippers and tail, broad and thin compared with the body, are well suited to that task. A broad surface meets more water, and a thin one puts warm blood closer to the sea outside, so heat can pass out instead of being trapped. Near the equator, where the water offers little relief, such surfaces may be the difference between comfort and dangerous overheating during the breeding season.",
+    "Seen this way, the humpback's shape tells two stories at once. The fat body is a storehouse for the cold north, while the great fins are an escape route for heat in the tropics. Migration, then, is not only a journey between places. It is also a journey between temperatures, and the whale carries the equipment for both ends of it on a single body."
+   ],
+   "trans": [
+    "座头鲸是为寒冷水域而生的。它的身体裹着鲸脂——一层厚厚的脂肪，能锁住热量——庞大的体型也有助于它为长途旅行储存能量。然而，这些鲸每年都在冰冷的觅食地与温暖的热带海域之间往返，面临的温差可达约30°C。在那样温暖的水里，那层在寒冷中保护它们的隔热层反而成了问题：它们如何避免过热？",
+    "原来，答案的一部分就藏在身体上最不像毯子的部位。座头鲸身体两侧各有一片异常大的鳍肢，还有一条宽大的尾巴，尾端是两片尖尖的叶，称为尾鳍。多年来，人们谈论它们时主要把它们看作游泳和转向的工具。新研究表明，它们的作用也颇像散热器的面板，为体热提供一条出路。",
+    "在夏威夷周围的温暖水域，座头鲸身上的鳍肢与其说是游泳的桨，不如说是释放热量的面板。这一图景来自无人机拍摄的照片，照片中共有近6000头鲸，研究覆盖了夏威夷与阿拉斯加之间的旅程。从上方，研究人员可以把每头鲸的体型与其鳍肢和尾巴的大小作比较，并追问这些表面占其皮肤的多少。",
+    "数字十分惊人。鳍肢和尾巴加在一起只占身体的一部分，却占了经皮肤散失热量的约80%。换句话说，大部分降温是由两个附肢表面完成的，而不是由它们之间那庞大浑圆的身体完成的。鲸不需要脱掉它的脂肪外衣；它实际上可以打开一对窗户，让热量通过它们散发出去。",
+    "鳍肢和尾巴与身体相比宽而薄，很适合这项任务。宽大的表面接触到更多的水，薄的表面则让温暖的血液更靠近外面的海水，于是热量可以传出去，而不是被困住。在赤道附近，海水几乎提供不了凉意，在繁殖季节，这样的表面可能就是舒适与危险过热之间的区别所在。",
+    "这样看来，座头鲸的体形同时讲述着两个故事。肥厚的身体是为寒冷北方准备的仓库，巨大的鳍则是热带地区热量的逃生通道。因此，迁徙不只是地点之间的旅程，也是温度之间的旅程，而鲸把应对两端的装备都带在同一副身体上。"
+   ],
+   "vocab": [
+    {
+     "word": "humpback",
+     "ipa": "ˈhʌmpbæk",
+     "main": "座头鲸；n. 驼背",
+     "syn": "humpback whale",
+     "tag": "超纲词"
+    },
+    {
+     "word": "blubber",
+     "ipa": "ˈblʌbə(r)",
+     "main": "鲸脂（鲸等动物皮下的厚脂肪层）；v. 哭哭啼啼地说",
+     "syn": "whale fat",
+     "tag": "超纲词"
+    },
+    {
+     "word": "flipper",
+     "ipa": "ˈflɪpə(r)",
+     "main": "（海豹、鲸等的）鳍肢，鳍状肢",
+     "syn": "paddle-like limb",
+     "tag": "超纲词"
+    },
+    {
+     "word": "fluke",
+     "ipa": "fluːk",
+     "main": "（鲸的）尾鳍；n. 侥幸，意外好运",
+     "syn": "tail lobe",
+     "tag": "超纲词"
+    },
+    {
+     "word": "radiator",
+     "ipa": "ˈreɪdieɪtə(r)",
+     "main": "散热器，暖气片；n. 辐射体",
+     "syn": "heat panel",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "appendage",
+     "ipa": "əˈpendɪdʒ",
+     "main": "附肢，附属物（身体的突出部分）",
+     "syn": "limb",
+     "tag": "超纲词"
+    },
+    {
+     "word": "dissipate",
+     "ipa": "ˈdɪsɪpeɪt",
+     "main": "消散，散发；v. 挥霍，浪费",
+     "syn": "disperse",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "equator",
+     "ipa": "ɪˈkweɪtə(r)",
+     "main": "赤道",
+     "syn": "equatorial line",
+     "tag": "六级词汇"
+    }
+   ],
+   "long": [
+    {
+     "sent": "In the warm waters around Hawaii, the flippers on a humpback whale act less like paddles for swimming than like panels for releasing heat.",
+     "structure": "主干是 the flippers act less like paddles...than like panels...（less...than... 与其说……不如说……）；句首 In the warm waters around Hawaii 是介词短语作地点状语，修饰 act，说明动作发生的场所；flippers 后的 on a humpback whale 是介词短语作后置定语，修饰 flippers，说明是哪里的鳍肢；for swimming 与 for releasing heat 分别修饰 paddles 和 panels，表用途。",
+     "grammar": "主练点55：介词短语作后置定语与状语的区分。介词短语紧跟名词、回答「哪一个/什么样的」时作后置定语，如 flippers on a humpback whale；它修饰动词、回答「在哪里/何时/如何」时作状语，如句首 In the warm waters... 修饰 act。区分方法：看它依附的对象——能随名词一起被替换、删去后名词所指变模糊的是定语；可移到句首或句末而不改变所指、删去后只是少了背景信息的是状语。本句句首短语可移至句末，on 短语则必须紧贴 flippers。",
+     "trans": "在夏威夷周围的温暖水域，座头鲸身上的鳍肢与其说是游泳的桨，不如说是释放热量的面板。"
+    },
+    {
+     "sent": "The flippers and tail, broad and thin compared with the body, are well suited to that task.",
+     "structure": "主干是 The flippers and tail are well suited to that task（be suited to 适合）；两个逗号之间的 broad and thin compared with the body 是形容词短语后置，中心是并列形容词 broad and thin，compared with the body 是过去分词短语补充比较对象，整段补充说明主语的特征；删去它主干仍完整。",
+     "grammar": "主练点56：形容词短语后置作定语/状语。单个形容词通常放在名词前，但形容词带上补语构成短语后（如 broad and thin compared with the body），就必须后置，放在所修饰名词之后、常以逗号隔开，相当于省略了 which are 的定语从句；当它补充说明主语状态、带一点原因或伴随意味时，也可理解为状语。阅读时把它还原为「主语是……的」即可，如本句即鳍肢和尾巴宽而薄。注意不要把后置形容词短语误认作谓语，本句真正的谓语是 are suited。",
+     "trans": "鳍肢和尾巴与身体相比宽而薄，很适合这项任务。"
+    }
+   ],
+   "imit": {
+    "q": "请用「名词 + 逗号 + 形容词短语后置 + 谓语」的句式翻译：这条小路，雨后又湿又滑，通向山顶的一座小庙。",
+    "ans": "The path, wet and slippery after the rain, leads to a small temple at the top of the hill."
+   },
+   "wc": 439
+  },
+  {
+   "topic": "教育",
+   "title": "What City Children Learn When They Help Raise a Cow",
+   "source": "BBC",
+   "sdate": "2026-12-30",
+   "en": [
+    "For many city children, food arrives as if by magic: milk in a carton, cheese in a packet, vegetables washed and wrapped under bright supermarket lights. The journey before that moment is easy to forget. A school farm programme tries to close the gap by giving pupils regular work with animals, including a dairy cow that they help to feed, brush and observe over the school term.",
+    "The work is deliberately ordinary. Pupils arrive early to check water, carry fodder, clean the stall and record how much the animal has eaten. A calf may be shy at first, then bold enough to nudge a sleeve in search of food. Such small encounters turn husbandry from a word in a textbook into a daily chore that cannot be postponed because an animal is hungry now, not after the next lesson.",
+    "Teachers say the change is often clearest at the lunch table. Children who once pushed food aside begin to ask where it came from, how far it travelled and whose hands prepared it. A lesson that only mentions farms in a textbook can leave food looking clean and distant, whereas a morning spent cleaning a stall makes the work behind a meal impossible to ignore. They even start to notice waste, because throwing away a wholesome meal feels different after they have seen the time and care that feeding people requires.",
+    "The point is not to turn every pupil into a farmer. It is to build empathy for animals and for the people who raise them, and to make abstract questions about land, weather and price feel concrete. When rain turns the yard to mud, pupils understand why a dry path matters. When the cow eats less on a hot day, they learn that a nutritious diet for people begins long before cooking, with soil, grass, water and patient attention to another living creature.",
+    "One teacher puts it simply: \"I don't think that a child who has fed a calf through a cold morning will ever look at a carton of milk in quite the same way again.\" That may be the real harvest of the programme. The children still live in the city and still buy food from shops, but the carton is no longer anonymous. Behind it they can picture an animal, a field and a person rising early to do work that most of us rarely see."
+   ],
+   "trans": [
+    "对许多城市孩子来说，食物仿佛凭空而来：纸盒里的牛奶、包装袋里的奶酪、超市明亮灯光下洗净包好的蔬菜。那一刻之前的旅程很容易被遗忘。学校农场项目试图弥合这一差距，让学生定期参与照料动物，包括一头他们在学期里帮忙喂食、梳理和观察的奶牛。",
+    "这项工作特意安排得平凡日常。学生早早到校检查饮水、搬运饲料、清理牛栏，并记录动物吃了多少。牛犊起初可能害羞，后来却大胆到用头蹭袖子找食物。这样的小小相遇，把畜牧从课本里的一个词变成了每天的杂务，它不能推迟，因为动物现在就饿了，而不是等到下一节课之后。",
+    "老师们说，变化往往在午餐桌上最明显。曾经把食物推到一边的孩子开始追问食物从哪里来、走了多远、经谁的手准备。只在课本里提及农场的课程，会让食物显得干净而遥远，而花一个上午清理牛栏，则使一餐背后的劳动无法被忽视。他们甚至开始留意浪费，因为在见识了喂养人们所需的时间与用心之后，扔掉一顿有益健康的食物，感觉就不一样了。",
+    "其目的不是把每个学生都变成农民，而是培养对动物以及饲养它们的人的共情，并让关于土地、天气和价格的抽象问题变得具体。当雨水把院子变成泥潭，学生就明白干燥的道路为何重要。当奶牛在炎热的日子里吃得少了，他们便懂得，人们的营养饮食远在烹饪之前就已开始，始于土壤、青草、水，以及对另一个生命耐心的照料。",
+    "一位老师说得很简单：“我认为，一个在寒冷清晨喂过牛犊的孩子，再也不会以完全相同的方式看待一盒牛奶了。”这或许正是该项目真正的收获。孩子们仍住在城市、仍从商店买食物，但那盒牛奶不再是匿名的。在它背后，他们能想象出一头动物、一片田野，和一个早起做着我们大多数人很少看见的工作的人。"
+   ],
+   "vocab": [
+    {
+     "word": "dairy",
+     "ipa": "ˈdeəri",
+     "main": "乳品的，奶牛的；n. 乳品店，奶场",
+     "syn": "milk",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "fodder",
+     "ipa": "ˈfɒdə",
+     "main": "饲料，草料",
+     "syn": "feed",
+     "tag": "超纲词"
+    },
+    {
+     "word": "calf",
+     "ipa": "kɑːf",
+     "main": "牛犊，幼崽；n. 小腿肚",
+     "syn": "youngster",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "husbandry",
+     "ipa": "ˈhʌzbəndri",
+     "main": "畜牧业，饲养业；n. 节俭，管理",
+     "syn": "farming",
+     "tag": "超纲词"
+    },
+    {
+     "word": "chore",
+     "ipa": "tʃɔː",
+     "main": "日常杂务，琐事",
+     "syn": "task",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "wholesome",
+     "ipa": "ˈhəʊlsəm",
+     "main": "有益健康的，健全的",
+     "syn": "healthy",
+     "tag": "超纲词"
+    },
+    {
+     "word": "empathy",
+     "ipa": "ˈempəθi",
+     "main": "共情，同理心",
+     "syn": "understanding",
+     "tag": "超纲词"
+    },
+    {
+     "word": "nutritious",
+     "ipa": "njuˈtrɪʃəs",
+     "main": "有营养的，滋养的",
+     "syn": "nourishing",
+     "tag": "六级词汇"
+    }
+   ],
+   "long": [
+    {
+     "sent": "A lesson that only mentions farms in a textbook can leave food looking clean and distant, whereas a morning spent cleaning a stall makes the work behind a meal impossible to ignore.",
+     "structure": "主句为 A lesson ... can leave food looking clean and distant，that 引导定语从句修饰 lesson；whereas 引导对比状语从句，spent cleaning a stall 为过去分词短语作后置定语修饰 morning，makes ... impossible to ignore 为 make+宾语+宾补结构。",
+     "grammar": "主练点57：副词 only 的位置决定句意——only 紧贴 mentions，强调「仅仅提及」农场；若把 only 挪到 lesson 前或 textbook 前，限定对象随之改变。even、just 同理，位置不同，焦点不同。",
+     "trans": "只在课本里提及农场的课程，会让食物显得干净而遥远，而花一个上午清理牛栏，则使一餐背后的劳动无法被忽视。"
+    },
+    {
+     "sent": "I don't think that a child who has fed a calf through a cold morning will ever look at a carton of milk in quite the same way again.",
+     "structure": "主句 I don't think 后接 that 宾语从句；从句主语 a child 由 who 引导的定语从句修饰，谓语为 will ... look at，ever 与否定呼应。",
+     "grammar": "主练点58：否定转移——形式上否定的是 think，实际上否定的是 that 从句的内容，即「我认为……不会再……」；双重否定如 not uncommon 则以两次否定表达委婉肯定。think、believe、suppose 等动词后接宾语从句时否定常前移。",
+     "trans": "我认为，一个在寒冷清晨喂过牛犊的孩子，再也不会以完全相同的方式看待一盒牛奶了。"
+    }
+   ],
+   "imit": {
+    "q": "用「I don't think that ... will ever ... again」句式仿写：我认为，一个亲手种过蔬菜的人，再也不会轻易浪费食物了。",
+    "ans": "I don't think that a person who has grown vegetables with their own hands will ever waste food lightly again."
+   },
+   "wc": 399
+  },
+  {
+   "topic": "心理健康",
+   "title": "Nostalgia Is Everywhere — but Living in the Past Hurts",
+   "source": "The Guardian",
+   "sdate": "2026-12-20",
+   "en": [
+    "Old songs, faded photographs, the theme tune of a childhood programme: nostalgia seems to be in fashion. Shops sell clothes that copy earlier decades, and social media happily reminds us what we were doing years ago. To reminisce can feel warm and safe, especially when the present is uncertain. Yet the same feeling that comforts us on one evening can leave us strangely unhappy on the next.",
+    "Part of the pleasure is bittersweet. A recollection of a family kitchen or a school playground brings back people we loved, but it also reminds us that the moment has gone. Psychologists often describe this mixture as useful rather than harmful: remembering where we came from can steady our sense of who we are, and a sentimental story shared with friends can make the present feel less lonely. The past, visited briefly, can be a source of strength.",
+    "The trouble begins when a visit becomes a residence. If we dwell on bygone days for hours, comparing every new job, friendship or city with an idealised version of what came before, the present will always lose. Memory is a selective editor; it keeps the laughter and quietly drops the boredom, the quarrels and the long waits. A wistful mood is harmless, but a life organised around regret leaves little room for curiosity about what might still happen.",
+    "Not all nostalgia is escapist, and none of it is wholly innocent either: neither the warm recollection nor the melancholy that follows it tells the whole story on its own. The question is what the feeling does next. Does it send us back to the present with gratitude and energy, or does it persuade us that the best part of life is already over? The first is a resource; the second is a trap, and the difference often lies in how long we stay and what we do afterwards.",
+    "A healthy memory is no more a home than a photograph is a room; it is not so much a place to live as a lamp to carry into darker weeks. We can enjoy the old song, tell the story and feel the ache, then close the album and cook dinner, call a friend or plan something new. Nostalgia earns its place not by replacing the present, but by reminding us that we have lived through change before and can do so again."
+   ],
+   "trans": [
+    "老歌、褪色的照片、童年节目的主题曲：怀旧似乎正成为风尚。商店出售模仿早前年代的服装，社交媒体也乐于提醒我们多年前在做什么。追忆往事会让人感到温暖而安全，尤其当当下充满不确定时。然而，同一个夜晚安慰我们的感受，到了下一个夜晚却可能让我们莫名地不快乐。",
+    "这种愉悦的一部分是苦乐参半的。对家庭厨房或学校操场的回忆带回我们爱过的人，但也提醒我们那一刻已经逝去。心理学家常把这种混合感受描述为有益而非有害：记住我们从何而来，能稳固我们对自己是谁的认识，而与朋友分享一个感伤的故事，能让当下不那么孤单。短暂造访过去，可以成为力量的源泉。",
+    "麻烦始于造访变成定居。如果我们数小时沉溺于逝去的岁月，把每一份新工作、每一段友谊或每一座城市都与理想化的从前相比较，当下将永远落败。记忆是一位有选择性的编辑；它保留笑声，悄悄删去无聊、争吵和漫长的等待。惆怅的情绪无害，但围绕悔恨组织的生活，几乎不给对未来可能发生之事的好奇留空间。",
+    "并非所有怀旧都是逃避现实，也没有哪一种怀旧是完全无辜的：温暖的回忆和随之而来的忧郁，单凭任何一方都讲不出完整的故事。问题在于这种感受接下来会做什么。它是让我们带着感激与活力回到当下，还是说服我们人生最好的部分已经结束？前者是资源，后者是陷阱，区别往往在于我们停留多久、之后做什么。",
+    "健康的记忆并不比照片更像一个家，正如照片不是房间；它与其说是一个居住之地，不如说是一盏带进阴暗日子的灯。我们可以欣赏老歌、讲述故事、感受酸楚，然后合上相册做晚饭、给朋友打电话或计划一些新事。怀旧赢得其位置，不是靠取代当下，而是靠提醒我们：我们曾经经历过变化，也能再次做到。"
+   ],
+   "vocab": [
+    {
+     "word": "reminisce",
+     "ipa": "ˌremɪˈnɪs",
+     "main": "追忆，缅怀往事",
+     "syn": "remember",
+     "tag": "超纲词"
+    },
+    {
+     "word": "bittersweet",
+     "ipa": "ˌbɪtəˈswiːt",
+     "main": "苦乐参半的，又苦又甜的",
+     "syn": "mixed",
+     "tag": "超纲词"
+    },
+    {
+     "word": "recollection",
+     "ipa": "ˌrekəˈlekʃn",
+     "main": "回忆，记忆",
+     "syn": "memory",
+     "tag": "超纲词"
+    },
+    {
+     "word": "sentimental",
+     "ipa": "ˌsentɪˈmentl",
+     "main": "感伤的，多愁善感的",
+     "syn": "emotional",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "dwell",
+     "ipa": "dwel",
+     "main": "沉溺于，细想（dwell on）；v. 居住",
+     "syn": "linger",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "bygone",
+     "ipa": "ˈbaɪgɒn",
+     "main": "逝去的，过去的",
+     "syn": "past",
+     "tag": "超纲词"
+    },
+    {
+     "word": "wistful",
+     "ipa": "ˈwɪstfl",
+     "main": "惆怅的，渴望的",
+     "syn": "yearning",
+     "tag": "超纲词"
+    },
+    {
+     "word": "melancholy",
+     "ipa": "ˈmelənkəli",
+     "main": "忧郁，愁绪；adj. 忧郁的",
+     "syn": "sadness",
+     "tag": "超纲词"
+    }
+   ],
+   "long": [
+    {
+     "sent": "Not all nostalgia is escapist, and none of it is wholly innocent either: neither the warm recollection nor the melancholy that follows it tells the whole story on its own.",
+     "structure": "冒号前为并列句：Not all nostalgia is escapist 与 none of it is wholly innocent either；冒号后 neither ... nor ... 连接两个主语，谓语 tells 与就近的 melancholy 一致，that 引导定语从句修饰 melancholy。",
+     "grammar": "主练点59：部分否定与全部否定——not all 表示「并非全部」（部分否定），none 表示「没有一个」（全部否定），neither ... nor ... 表示「两者都不」；切勿把 not all 误读为全部否定。",
+     "trans": "并非所有怀旧都是逃避现实，也没有哪一种怀旧是完全无辜的：温暖的回忆和随之而来的忧郁，单凭任何一方都讲不出完整的故事。"
+    },
+    {
+     "sent": "A healthy memory is no more a home than a photograph is a room; it is not so much a place to live as a lamp to carry into darker weeks.",
+     "structure": "分号连接两个分句：前句 no more ... than ... 比较 memory 与 photograph；后句 not so much A as B 构成对比，to live、to carry 为不定式分别修饰 place 与 lamp。",
+     "grammar": "主练点60：比较结构进阶——no more ... than ... 意为「和……一样不……」（双重否定式比较），not so much A as B 意为「与其说是 A，不如说是 B」；与 more ... than 的普通比较相比，二者重在否定前项、肯定后项。",
+     "trans": "健康的记忆并不比照片更像一个家，正如照片不是房间；它与其说是一个居住之地，不如说是一盏带进阴暗日子的灯。"
+    }
+   ],
+   "imit": {
+    "q": "用「not so much A as B」句式仿写：这张旧照片与其说是一件装饰品，不如说是一扇通往童年的窗。",
+    "ans": "This old photograph is not so much a decoration as a window into childhood."
+   },
+   "wc": 395
+  },
+  {
+   "topic": "经济与职场",
+   "title": "Laid Off for AI, Yet Still Betting on Tech",
+   "source": "The Guardian",
+   "sdate": "2026-12-16",
+   "en": [
+    "For many technology workers, the strangest part of losing a job in the age of artificial intelligence is not the goodbye. It is the message that follows. A company announces that roles will disappear in the name of efficiency, then, sometimes in the same breath, promises to spend heavily on the very systems said to make those roles unnecessary. The contradiction can sting, yet it has not turned every displaced employee against the industry that let them go.",
+    "Some teams now spend three times as much on computing power as they once spent on office space, while the money set aside to retrain people has risen by only a small fraction. That imbalance explains much of the resentment online. Workers do not necessarily doubt that generative tools can draft, summarise and code. They doubt whether savings are being shared, and whether a decision described as technological was in fact driven by costs, fashion or pressure from investors.",
+    "Many displaced workers find it hard to believe that a company can plead poverty in one meeting and promise an artificial future in the next, and it is precisely that contradiction that feeds cynicism. Critics call the practice AI-washing: attaching the label of intelligence to ordinary cuts to make them sound bold, not cheap. Managers reply that businesses must pivot before rivals do, and that standing still can cost far more jobs later.",
+    "Between those arguments sit people trying to remain employable. Some reskill in data, security or product design, hoping to move closer to the decisions that machines cannot easily make. Others are redeploy candidates inside their own firms, transferred to support, training or quality roles where human judgement still matters. A smaller number leave altogether, choosing teaching, health care or a trade because they want work whose value need not be re-argued every quarter.",
+    "That is why optimism and anger appear in the same interview. A former engineer may criticise her old employer and still urge her children to learn computing. A designer may mourn a team that was broken up, yet spend his evenings building a small product with the tools that helped to replace him. Their faith is not blind. It is a judgement that the technology is real, even if some corporate stories about it are not, and that skills used to augment people will outlast slogans used to excuse cuts.",
+    "The healthiest response is neither to worship the new tools nor to treat every layoff as proof they are useless. It is to ask plainer questions. Which tasks have genuinely changed? Who is being trained, and for what? How much of the gain goes to customers, shareholders and the staff who remain? Technology will keep reshaping work, but the terms of that change are still chosen by people. Those who have lost jobs in its name may understand that better than anyone, which is why so many of them, remarkably, still want a place in its future."
+   ],
+   "trans": [
+    "对许多科技工作者来说，在人工智能时代失去工作，最奇怪的部分并不是告别本身，而是随之而来的信息。一家公司宣布某些岗位将以效率之名消失，然后，有时就在同一口气里，承诺大举投入据说使这些岗位变得多余的系统。这种矛盾会刺痛人心，然而它并没有让每一位被裁员工都转而反对抛弃他们的行业。",
+    "有些团队如今在计算能力上的花费是过去办公空间花费的三倍，而用于再培训员工的资金只增加了很小一部分。这种不平衡解释了员工休息室和网络论坛中的许多怨气。员工并不一定怀疑生成式工具能起草、总结和写代码。他们怀疑的是，节省下来的钱是否被分享，以及一个被描述为技术性的决定，实际上是否由成本、潮流或投资者的压力驱动。",
+    "许多被裁员工觉得很难相信，一家公司能在一场会议上哭穷，在下一场会议上又承诺一个人工智能的未来，而正是这种矛盾助长了犬儒式的怀疑。批评者称这种做法为“AI 粉饰”：给普通的削减贴上智能的标签，使其听起来大胆，而不仅仅是廉价。管理者回应说，企业必须在竞争对手之前转型，停滞不前日后可能让更多人丢掉工作。",
+    "在这两种争论之间，是努力保持可雇佣性的人们。有些人在数据、安全或产品设计方面学习新技能，希望更接近机器难以做出的决策。另一些人是公司内部可重新调配的人选，被转到支持、培训或质量岗位，在那里人的判断仍然重要。还有少数人彻底离开，选择教学、医疗或一门手艺，不是因为他们讨厌技术，而是因为他们想要一份其价值不必每个季度重新争论的工作。",
+    "这就是为什么乐观和愤怒常常出现在同一次采访中。一位前工程师可能批评她以前的雇主，却仍劝孩子学习计算机。一位设计师可能为被拆散的团队感到悲伤，却在晚上用那些曾帮助取代他的工具开发一个小产品。他们的信心并不盲目。这是一种判断：技术是真实的，即使企业关于它的某些故事并非如此；用来增强人的技能，将比用来为裁员开脱的口号更持久。",
+    "因此，最健康的回应既不是崇拜新工具，也不是把每一次裁员都当作它们无用的证据，而是提出更朴素的问题。哪些任务真正改变了？谁在接受培训，又是为了什么？收益中有多少流向客户、股东和留下的员工？技术将继续重塑工作，但这种变化的条件仍由人来选择。那些以它的名义失去工作的人可能比任何人都更理解这一点，这也是为什么他们中这么多人，令人惊讶地，仍然想在它的未来中占有一席之地。"
+   ],
+   "vocab": [
+    {
+     "word": "resentment",
+     "ipa": "rɪˈzentmənt",
+     "main": "怨恨，愤懑；n. 怨恨",
+     "syn": "bitterness",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "generative",
+     "ipa": "ˈdʒenərətɪv",
+     "main": "生成式的；adj. 能生产的",
+     "syn": "productive",
+     "tag": "超纲词"
+    },
+    {
+     "word": "cynicism",
+     "ipa": "ˈsɪnɪsɪzəm",
+     "main": "犬儒式的怀疑，玩世不恭；n. 犬儒主义",
+     "syn": "scepticism",
+     "tag": "超纲词"
+    },
+    {
+     "word": "pivot",
+     "ipa": "ˈpɪvət",
+     "main": "转型，转向；v. 以……为中心旋转；n. 支点，枢纽",
+     "syn": "shift direction",
+     "tag": "超纲词"
+    },
+    {
+     "word": "employable",
+     "ipa": "ɪmˈplɔɪəbl",
+     "main": "可雇佣的，有受雇能力的",
+     "syn": "hireable",
+     "tag": "超纲词"
+    },
+    {
+     "word": "reskill",
+     "ipa": "ˌriːˈskɪl",
+     "main": "学习新技能，接受再培训；v. 使掌握新技能",
+     "syn": "retrain",
+     "tag": "超纲词"
+    },
+    {
+     "word": "redeploy",
+     "ipa": "ˌriːdɪˈplɔɪ",
+     "main": "重新调配，重新部署；v. 调动（人员或资源）",
+     "syn": "reassign",
+     "tag": "超纲词"
+    },
+    {
+     "word": "augment",
+     "ipa": "ɔːgˈment",
+     "main": "增强，扩充；v. 增加，扩大",
+     "syn": "enhance",
+     "tag": "六级词汇"
+    }
+   ],
+   "long": [
+    {
+     "sent": "Some teams now spend three times as much on computing power as they once spent on office space, while the money set aside to retrain people has risen by only a small fraction.",
+     "structure": "主干为 Some teams now spend three times as much on computing power as they once spent on office space；while 引导对比状语从句；从句主语 the money 后接过去分词短语 set aside to retrain people 作后置定语，谓语 has risen，by only a small fraction 表示增加的幅度。",
+     "grammar": "主练点61：倍数与数量表达。three times as much ... as ... 表示“是……的三倍”，as much 修饰不可数概念的量；rise by + 数量表示净增量，区别于 rise to（升至）。",
+     "trans": "有些团队如今在计算能力上的花费是过去办公空间花费的三倍，而用于再培训员工的资金只增加了很小一部分。"
+    },
+    {
+     "sent": "Many displaced workers find it hard to believe that a company can plead poverty in one meeting and promise an artificial future in the next, and it is precisely that contradiction that feeds cynicism.",
+     "structure": "and 连接两个并列分句。前一分句主干 Many displaced workers find it hard to believe that...，it 为形式宾语，真正的宾语是 to believe that...，that 从句中 can plead 与（can）promise 并列；后一分句 it is precisely that contradiction that feeds cynicism 为强调句，强调主语 that contradiction。",
+     "grammar": "主练点62：形式宾语与形式主语 it 汇总。find it + adj. + to do 中 it 作形式宾语、动词不定式为真宾语；it is ... that ... 强调结构中的 it 无实义。注意与形式主语 It is hard to believe that...（it 代替 to believe...）区分。",
+     "trans": "许多被裁员工觉得很难相信，一家公司能在一场会议上哭穷，在下一场会议上又承诺一个人工智能的未来，而正是这种矛盾助长了犬儒式的怀疑。"
+    }
+   ],
+   "imit": {
+    "q": "用形式宾语结构仿写：许多毕业生觉得很难相信，一份工作会因为一个软件更新就在一夜之间消失。（find it hard to believe that ...）",
+    "ans": "Many graduates find it hard to believe that a job could disappear overnight because of a software update."
+   },
+   "wc": 490
+  },
+  {
+   "topic": "社会文化",
+   "title": "The Analogue Era: Choosing a Slower, Offline Life",
+   "source": "The Guardian",
+   "sdate": "2026-12-15",
+   "en": [
+    "It begins, often, with a small act of refusal. A phone is left in another room during dinner. A notebook is bought instead of a new app. A camera that uses film, with all its waiting and uncertainty, is carried on holiday while the sharper lens in a pocket stays unused. None of these choices will change the world, and that is rather the point. They are private attempts to recover a kind of attention that modern devices are designed, with great skill, to divide.",
+    "Call it the analogue era, if a name is needed. The phrase does not mean that people are abandoning technology, any more than eating at home means abandoning restaurants. It describes a growing taste for objects and habits that do one thing at a time: paper diaries, vinyl records, cassette tapes, printed photographs, board games, letters, watches that merely tell the time. In a culture of endless feeds, limitation itself has begun to feel like a luxury, and inconvenience, once the enemy of progress, is being reconsidered as a form of protection.",
+    "The stationery shop is one place where the change is easy to see. Shelves that once served schoolchildren now attract adults who speak about pens the way earlier generations spoke about cameras. Journaling, once a private habit associated with teenagers and diarists, has become a morning ritual for people who want their first thoughts of the day to belong to them rather than to a screen. The page does not refresh. It does not suggest a related page. It waits, blank and slightly demanding, until a hand decides what matters enough to write down.",
+    "That slowness is not simply nostalgia, although nostalgia is certainly part of the appeal. Older objects carry the memory of a time before every pause was filled, and they flatter their owners with a sense of taste. Yet many of the people buying film cameras or mechanical keyboards are too young to remember a world without smartphones. What they miss is not a past they lived through but a pace they have only imagined: one in which a photograph could not be checked at once, a song could not be skipped without effort, and a message could wait until evening without causing alarm.",
+    "There remains, beneath the novelty, a simple wish for hours that cannot be refreshed, searched or sold, and there are moments when even a short walk without headphones can feel like a small holiday from being measured. The wish is understandable. Work now arrives through the same glowing rectangle as friendship, news, entertainment and shopping, so the mind is rarely allowed to finish one thing before another begins to glow. Digital fatigue is not only tired eyes. It is the feeling that every experience must be captured, compared and answered, preferably at once.",
+    "The number of people who describe themselves as tired of being reachable is growing, even though a number of the tools they abandon were designed to make life easier. That sentence contains the puzzle. The tools did make life easier, in the narrow sense that tasks became faster and choices became wider. But ease has a cost when it removes every natural stopping point. A book ends. A record must be turned over. A letter takes days. A feed, by contrast, is built to continue, and a person who enters it for five minutes may surface an hour later wondering where the evening went.",
+    "So the new habits are best understood as fences rather than escapes. People set offline hours after work, keep phones outside bedrooms, or choose a simple handset for weekends. Families revive the board game not because cardboard is superior to a console, but because everyone must look at the same table and accept the same rules. Friends meet in cafes where laptops are unwelcome, rediscovering the mild awkwardness of conversation that cannot be paused. Even clutter, that old enemy of the tidy home, can look different when shelves of books and records record a life rather than merely storing files.",
+    "They write by hand to remember, read on paper to linger, and walk without headphones to hear the street again. Each choice is small, but together they form a different theory of a good day. It says that memory improves when the hand slows down, that pleasure deepens when it cannot be summoned instantly, and that boredom is not always a failure to be corrected. Boredom, in fact, may be where the mind does some of its quietest work, turning over a problem, inventing a story, or simply noticing the weather change outside a train window.",
+    "None of this requires a purist rejection of the digital world. The same person who develops film may edit the scans online; the diarist may photograph a page to share it; the record collector may stream music while travelling. The point is intentional use rather than automatic use. A tool chosen for a purpose feels different from a tool that chooses the purpose for you. That distinction, modest as it sounds, is the heart of the analogue turn: not old against new, but deliberate against default, presence against mere availability.",
+    "There is also a social pleasure in things that cannot be personalised. A printed newspaper offers the same front page to every reader, a radio programme gathers strangers around the same hour, and a well-thumbed library book carries traces of hands that held it before. Digital services, for all their convenience, tend to show each of us a slightly different world, arranged to keep us looking. Shared objects do the opposite. They give people something in common to argue about, lend, lose and find again. In an age that promises everything tailored to the individual, that common ground can feel surprisingly generous, even democratic, because it reminds us that a culture is not only consumed alone but made together, slowly, in public.",
+    "Whether the fashion lasts is almost beside the point. Fashions rarely do, and shops will happily sell slowness back to us at a premium if we let them. What may last is the lesson underneath the objects. Attention is not an infinite resource to be spent by whoever shouts loudest; it is the material from which a life is made. To protect some of it with paper, film, music that must be handled, or an evening deliberately left unrecorded is not to flee the present. It is to insist, quietly, that the present belongs to the people living it."
+   ],
+   "trans": [
+    "它往往始于一个小小的拒绝举动。晚餐时手机被留在另一个房间。买一本笔记本，而不是一个新的应用。一台使用胶片的相机，带着它所有的等待和不确定性，被带去度假，而口袋里更锐利的镜头却闲置不用。这些选择都不会改变世界，而这恰恰是关键所在。它们是私人的尝试，试图找回一种现代设备以高超技巧旨在分散的注意力。",
+    "如果需要一个名字，就称它为模拟时代吧。这个说法并不意味着人们正在抛弃技术，正如在家吃饭并不意味着抛弃餐馆。它描述了一种日益增长的对一次只做一件事的物品和习惯的喜爱：纸质日记、黑胶唱片、磁带、打印的照片、桌游、信件、只是报时的手表。在一个无尽信息流的文化中，限制本身开始感觉像一种奢侈，而不便，这个曾经进步的敌人，正在被重新考虑为一种保护形式。",
+    "文具店是很容易看到这种变化的地方。曾经服务于学童的货架如今吸引着成年人，他们谈论钢笔的方式就像上一代人谈论相机一样。写日记，这个曾经与青少年和日记作者联系在一起的私人习惯，已成为人们的晨间仪式，他们希望一天的最初想法属于自己，而不是属于屏幕。页面不会刷新。它不会推荐一个相关的页面。它等待着，空白而略带要求，直到一只手决定什么值得写下来。",
+    "那种缓慢不仅仅是怀旧，尽管怀旧肯定是吸引力的一部分。旧物品承载着对一个每段停顿都被填满之前的时光的记忆，并以一种品味感取悦其主人。然而，许多购买胶片相机或机械键盘的人太年轻，记不起没有智能手机的世界。他们怀念的不是他们经历过的过去，而是一种他们只想象过的节奏：在那种节奏中，照片不能立即查看，歌曲不能不费力地跳过，信息可以等到晚上而不会引起惊慌。",
+    "在新奇之下，仍然存在着一个简单的愿望：拥有不能被刷新、搜索或出售的时光；也有这样的时刻，即使一次不戴耳机的短途散步，也能感觉像一次小小的假期，摆脱被衡量。这个愿望是可以理解的。如今工作通过与友谊、新闻、娱乐和购物相同的发光矩形到来，所以头脑很少被允许完成一件事，另一件事就开始发光。数字疲劳不仅仅是眼睛疲劳。它是一种感觉：每一次体验都必须被捕捉、比较和回应，最好是立刻。",
+    "把自己描述为厌倦了随时可被联系到的人的数量正在增长，尽管他们放弃的许多工具原本是为使生活更轻松而设计的。这句话包含了这个谜题。这些工具确实使生活更轻松了，在任务变得更快、选择变得更广的狭义上。但当便利移除了每一个自然的停止点时，它是有代价的。一本书会结束。一张唱片必须翻面。一封信需要几天。相比之下，信息流是为持续而建的，一个进入它五分钟的人可能会在一小时后浮出水面，想知道晚上去哪儿了。",
+    "因此，新习惯最好被理解为篱笆而不是逃避。人们设定下班后的离线时段，把手机放在卧室外，或在周末选择一部简单的手机。家庭重新玩起桌游，不是因为纸板优于游戏机，而是因为每个人都必须看着同一张桌子，接受同样的规则。朋友们在不欢迎笔记本电脑的咖啡馆见面，重新发现无法暂停的对话带来的轻微尴尬。即使是杂物，那个整洁家居的老敌人，当书架和唱片记录着一种生活而不仅仅是存储文件时，也会看起来不同。",
+    "他们用手写来记住，在纸上阅读来逗留，不戴耳机散步来再次听到街道。每个选择都很小，但它们一起形成了一种不同的美好一天的理论。它说，当手慢下来时记忆会改善，当快乐不能被立即召唤时它会加深，无聊并不总是需要纠正的失败。事实上，无聊可能是头脑做一些最安静工作的地方，思考一个问题，编造一个故事，或者只是注意到火车窗外天气的变化。",
+    "这一切都不需要纯粹主义地拒绝数字世界。同一个冲洗胶片的人可能会在线编辑扫描件；写日记的人可能会拍下一页来分享；唱片收藏家可能会在旅行时流媒体播放音乐。关键是有意使用而不是自动使用。一个为目的而选择的工具，感觉不同于一个为你选择目的的工具。这种区别，虽然听起来 modest，却是模拟转向的核心：不是旧对新，而是深思熟虑对默认，在场对仅仅可用。",
+    "在不能被个性化的事物中，也存在一种社交乐趣。一份印刷报纸向每位读者提供同样的头版，一个广播节目把陌生人聚集在同一时刻，一本被翻得发旧的图书馆书籍承载着之前握过它的手的痕迹。数字服务，尽管方便，往往向我们每个人展示一个略有不同的世界，安排得让我们一直看下去。共享物品则相反。它们给人们提供共同的东西去争论、出借、丢失和再找到。在一个承诺一切都为个人量身定制的时代，这种共同基础会感觉出人意料地慷慨，甚至民主，因为它提醒我们，文化不仅仅是独自消费的，而是一起慢慢地、在公共场合创造的。",
+    "这种时尚是否持续几乎无关紧要。时尚很少持续，如果我们让商店这样做，它们会乐意以溢价把缓慢卖回给我们。可能持续的是物品之下的教训。注意力不是一种由喊得最响的人来花费的无限资源；它是构成生活的材料。用纸、胶片、必须用手处理的音乐，或一个故意不记录的夜晚来保护其中的一部分，不是逃离现在。而是安静地坚持，现在属于生活在其中的人们。"
+   ],
+   "vocab": [
+    {
+     "word": "analogue",
+     "ipa": "ˈænəlɒg",
+     "main": "模拟的（非数字的）；n. 类似物",
+     "syn": "non-digital",
+     "tag": "超纲词"
+    },
+    {
+     "word": "inconvenience",
+     "ipa": "ˌɪnkənˈviːniəns",
+     "main": "不便，麻烦；n. 不便之处",
+     "syn": "hassle",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "stationery",
+     "ipa": "ˈsteɪʃənəri",
+     "main": "文具；n. 信纸",
+     "syn": "writing materials",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "journaling",
+     "ipa": "ˈdʒɜːnəlɪŋ",
+     "main": "写日记，记日志；n. 日记写作",
+     "syn": "diary-keeping",
+     "tag": "超纲词"
+    },
+    {
+     "word": "vinyl",
+     "ipa": "ˈvaɪnl",
+     "main": "黑胶唱片；n. 乙烯基塑料",
+     "syn": "record",
+     "tag": "超纲词"
+    },
+    {
+     "word": "cassette",
+     "ipa": "kəˈset",
+     "main": "磁带，盒式磁带；n. 暗盒",
+     "syn": "tape",
+     "tag": "超纲词"
+    },
+    {
+     "word": "clutter",
+     "ipa": "ˈklʌtər",
+     "main": "杂物，凌乱；v. 使凌乱",
+     "syn": "mess",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "intentional",
+     "ipa": "ɪnˈtenʃənl",
+     "main": "有意的，故意的；adj. 有目的的",
+     "syn": "deliberate",
+     "tag": "六级词汇"
+    }
+   ],
+   "long": [
+    {
+     "sent": "There remains, beneath the novelty, a simple wish for hours that cannot be refreshed, searched or sold, and there are moments when even a short walk without headphones can feel like a small holiday from being measured.",
+     "structure": "and 连接两个 there be 结构。前一分句 There remains ... a simple wish...，remains 为不及物动词作谓语，真正主语 a simple wish 后置，beneath the novelty 为插入的介词短语，that 定语从句修饰 hours；后一分句 there are moments when...，when 引导定语从句修饰 moments。",
+     "grammar": "主练点63：There be 变体与主谓一致。there remain / there exist / there lie 等不及物动词可替代 be，谓语与真正主语（后置名词）一致：wish 为单数用 remains，moments 为复数用 are。",
+     "trans": "在新奇之下，仍然存在着一个简单的愿望：拥有不能被刷新、搜索或出售的时光；也有这样的时刻，即使一次不戴耳机的短途散步，也能感觉像一次小小的假期，摆脱被衡量。"
+    },
+    {
+     "sent": "The number of people who describe themselves as tired of being reachable is growing, even though a number of the tools they abandon were designed to make life easier.",
+     "structure": "主句主语 The number of people...，who 定语从句修饰 people，谓语 is growing；even though 引导让步状语从句，主语 a number of the tools，they abandon 为省略关系代词的定语从句修饰 tools，谓语 were designed。",
+     "grammar": "主练点64：主谓一致进阶。the number of + 复数名词作主语时谓语用单数（强调数量本身）；a number of + 复数名词意为“许多”，谓语用复数。二者对比是考试高频陷阱。",
+     "trans": "把自己描述为厌倦了随时可被联系到的人的数量正在增长，尽管他们放弃的许多工具原本是为使生活更轻松而设计的。"
+    },
+    {
+     "sent": "They write by hand to remember, read on paper to linger, and walk without headphones to hear the street again.",
+     "structure": "主语 They 后接三个并列谓语：write by hand、read on paper、walk without headphones，每个谓语后各跟一个目的状语不定式 to remember / to linger / to hear the street again，形式整齐对应。",
+     "grammar": "主练点65：并列与平行结构。并列成分须保持同一语法形式：三个动词原形 + 介词短语 + to do 目的状语逐项对应；写作中改动任一项形式都会破坏平行，如误写 reading on paper。",
+     "trans": "他们用手写来记住，在纸上阅读来逗留，不戴耳机散步来再次听到街道。"
+    }
+   ],
+   "imit": {
+    "q": "用平行结构仿写：她关掉通知来专注，合上电脑来休息，并走到户外去呼吸新鲜空气。（... to ..., ... to ..., and ... to ...）",
+    "ans": "She turns off notifications to focus, closes her laptop to rest, and walks outside to breathe fresh air."
+   },
+   "wc": 1078
+  }
+ ]
+}
