@@ -1,0 +1,710 @@
+{
+ "date": "2027-01-01",
+ "n": 6,
+ "total_vocab": 48,
+ "pages": 17,
+ "pdf": "2027-01-01.pdf",
+ "trial": false,
+ "articles": [
+  {
+   "topic": "环境",
+   "title": "Przewalski's horses settling into new home",
+   "source": "China Daily",
+   "sdate": "2026-12-28",
+   "url": "https://www.chinadaily.com.cn/a/202612/28/WS6b31b883e4b03ebf851a4a9e.html",
+   "en": [
+    "Amid desert poplar groves, tamarisk and saxaul scrub, 10 prime-age Przewalski's horses are roaming and exploring their new home in the Ebinur Lake Wetland National Nature Reserve in the Xinjiang Uygur autonomous region. The reserve offers the horses unfrozen spring water and a variety of forage. After a brief period of adaptive observation, they are scheduled to be released into the wild the following spring.",
+    "The horses are divided into two family units, each comprising one male and four females, temporarily living in two 20-hectare paddocks at the reserve's Kekebasitao area. About a month ago, they were moved from the Xinjiang Tianshan Wildlife Park in Urumqi, where they had been kept in semi-free-ranging conditions to improve their ability to adapt to the wild.",
+    "This transfer marks the first use of the Ebinur Lake reserve as a rewilding and release habitat, expanding the species' protection range in Xinjiang from the Gobi Desert of the Kalamaili Mountains on the eastern edge of the Junggar Basin to the saline-alkali lakeside desert along Ebinur Lake on the basin's southwestern edge.",
+    "Przewalski's horse is the only surviving wild horse species worldwide, with 33 pairs of chromosomes, one pair more than the domestic horse. A flagship species of the desert ecosystem, it is under first-class State protection.",
+    "According to Turghunjan, the selection of the Kekebasitao site took into account vegetation conditions, water availability, landscape openness, intensity of human activity and monitoring difficulty. An expert panel assessed that the area has abundant vegetation, open views and relatively low monitoring difficulty, making it suitable for release.",
+    "Ebinur Lake is one of the largest saltwater lakes in Xinjiang. Historically part of the native range of Przewalski's horse, the area has an interlocking mosaic of desert steppe, saxaul-covered desert and lakeshore mudflats, creating a distinctive desert-wetland habitat complex. The paddocks are located about three kilometers from the lake.",
+    "\"Simply put, the underlying principle is not to put all your eggs in one basket,\" he said. The ecological carrying capacity of the Kalamaili Mountains Ungulate Wildlife Nature Reserve is limited. Provided that the Przewalski's horse population there is sufficient and its recovery is ensured, they are looking for other areas across the wider Junggar desert regions to release wild horses and establish more geographically independent populations.",
+    "According to Yang, site selection prioritized nature reserves, where little human disturbance leaves room for population growth, and patrol and management are guaranteed. At the Ebinur Lake reserve, abundant water and diverse forage — sufficient biomass and higher habitat heterogeneity — offer relatively safe conditions for the attempt.",
+    "He said they will conduct research and monitoring to assess how the horses adapt at Kekebasitao and what problems they face — and whether these can be solved through human intervention or stem from inherent shortcomings of the reserve that cannot be compensated for."
+   ],
+   "trans": [
+    "在沙漠胡杨林、柽柳和梭梭灌丛之间，10匹壮年普氏野马正在新疆维吾尔自治区艾比湖湿地国家级自然保护区里漫步，探索它们的新家。保护区为野马提供不结冰的泉水和多种草料。经过一段短暂的适应性观察后，它们计划于次年春天被放归野外。",
+    "这些野马被分成两个家庭单元，每个单元由一匹雄马和四匹雌马组成，暂时生活在保护区克克巴斯陶区域的两块20公顷围场里。大约一个月前，它们从乌鲁木齐的新疆天山野生动物园迁来，此前一直饲养在半散养环境中，以提高它们适应野外的能力。",
+    "此次转移标志着艾比湖保护区首次被用作野化放归栖息地，使该物种在新疆的保护范围从准噶尔盆地东缘卡拉麦里山的戈壁沙漠，扩展到盆地西南缘艾比湖沿岸的盐碱湖滨沙漠。",
+    "普氏野马是世界上唯一现存的野马物种，有33对染色体，比家马多一对。作为沙漠生态系统的旗舰物种，它受到国家一级保护。",
+    "据图尔洪江介绍，克克巴斯陶地点的选择考虑了植被状况、水源可得性、景观开阔度、人类活动强度和监测难度。专家组评估认为，该区域植被丰富、视野开阔、监测难度相对较低，适合放归。",
+    "艾比湖是新疆最大的咸水湖之一。历史上这里是普氏野马原生分布区的一部分，该地区有荒漠草原、梭梭覆盖的沙漠和湖岸泥滩交错构成的镶嵌格局，形成了独特的荒漠—湿地栖息地复合体。围场距湖约三公里。",
+    "他说：“简单来说，背后的原则就是不要把所有鸡蛋放在一个篮子里。”卡拉麦里山有蹄类野生动物自然保护区的生态承载力有限。只要那里的普氏野马种群数量充足、恢复得到保障，他们就在更广阔的准噶尔沙漠地区寻找其他区域放归野马，建立更多地理上独立的种群。",
+    "据杨维康介绍，选址优先考虑自然保护区，那里人类干扰少，为种群增长留有空间，巡护和管理也有保障。在艾比湖保护区，充足的水源和多样的草料——足够的生物量和较高的栖息地异质性——为这次尝试提供了相对安全的条件。",
+    "他说，他们将开展研究和监测，评估野马在克克巴斯陶的适应情况和面临的问题——以及这些问题是可以通过人为干预解决，还是源于保护区固有的、无法弥补的缺陷。"
+   ],
+   "vocab": [
+    {
+     "word": "ungulate",
+     "ipa": "/ˈʌŋgjələt/",
+     "tag": "超纲词",
+     "main": "n. 有蹄类动物（文中指保护区名称中的有蹄类野生动物）",
+     "syn": "hoofed mammal"
+    },
+    {
+     "word": "paddock",
+     "ipa": "/ˈpædək/",
+     "tag": "超纲词",
+     "main": "n. （马匹等的）围场，小牧场",
+     "syn": "enclosure"
+    },
+    {
+     "word": "chromosome",
+     "ipa": "/ˈkrəʊməsəʊm/",
+     "tag": "超纲词",
+     "main": "n. 染色体",
+     "syn": "hereditary unit"
+    },
+    {
+     "word": "forage",
+     "ipa": "/ˈfɒrɪdʒ/",
+     "tag": "超纲词",
+     "main": "n. 草料，饲料；v. 觅食，搜寻食物",
+     "syn": "fodder"
+    },
+    {
+     "word": "saline",
+     "ipa": "/ˈseɪlaɪn/",
+     "tag": "超纲词",
+     "main": "adj. 含盐的，盐碱的（文中 saline-alkali 盐碱的）",
+     "syn": "salty"
+    },
+    {
+     "word": "biomass",
+     "ipa": "/ˈbaɪəʊmæs/",
+     "tag": "超纲词",
+     "main": "n. 生物量（某一区域内生物的总量）",
+     "syn": "living matter"
+    },
+    {
+     "word": "stem",
+     "ipa": "/stem/",
+     "tag": "六级词汇",
+     "main": "v. 源于，来自（stem from）；n. 茎，干",
+     "syn": "originate"
+    },
+    {
+     "word": "prioritize",
+     "ipa": "/praɪˈɒrətaɪz/",
+     "tag": "六级词汇",
+     "main": "v. 优先考虑，优先处理（文中 site selection prioritized nature reserves 选址优先考虑自然保护区）",
+     "syn": "give priority to"
+    }
+   ],
+   "long": [
+    {
+     "sent": "He said they will conduct research and monitoring to assess how the horses adapt at Kekebasitao and what problems they face — and whether these can be solved through human intervention or stem from inherent shortcomings of the reserve that cannot be compensated for.",
+     "structure": "主句 He said 后接省略 that 的宾语从句 they will conduct research and monitoring；不定式 to assess... 作目的状语，其宾语由 how...、what... 两个名词性从句并列充当，破折号后 and whether... 与前两者并列，构成 assess 的第三个宾语从句。whether 从句内部主语 these 共用两个并列谓语 can be solved 与 stem，句末 that cannot be compensated for 是定语从句，修饰 shortcomings。",
+     "grammar": "主练点66：并列连词进阶（not only…but also / either…or / neither…nor）。本句是 whether…or 结构，whether 引导名词性从句表示“是……还是……”，or 连接两个并列谓语 can be solved 和 stem from，提出两种互斥的可能。注意 or 前后成分须平行：can be solved through... 与 stem from... 都是谓语部分。同类进阶结构还有 either…or（二选一）、neither…nor（两者都不）、not only…but also（递进），使用时前后成分词性与结构要对称。",
+     "trans": "他说，他们将开展研究和监测，评估野马在克克巴斯陶的适应情况和面临的问题——以及这些问题是可以通过人为干预解决，还是源于保护区固有的、无法弥补的缺陷。"
+    },
+    {
+     "sent": "Przewalski's horse is the only surviving wild horse species worldwide, with 33 pairs of chromosomes, one pair more than the domestic horse.",
+     "structure": "主干为 Przewalski's horse is the only surviving wild horse species worldwide；with 33 pairs of chromosomes 是介词短语作补充说明；one pair more than the domestic horse 是对 33 pairs 的进一步补充，其中 than 后只保留比较对象 the domestic horse，谓语被省略。",
+     "grammar": "主练点67：省略（主语/谓语/不定式 to 的省略与替代）。比较结构中 than 后常省略与前面重复的成分：one pair more than the domestic horse 完整形式是 one pair more than the domestic horse has（比家马所拥有的多一对），has 因可从上下文补出而省略。阅读时遇到 than 后只有名词，先试着补出被省略的谓语（如 has / does / is），句意立刻清楚；写作中这种省略能避免重复，但被省略部分必须能明确还原。",
+     "trans": "普氏野马是世界上唯一现存的野马物种，有33对染色体，比家马多一对。"
+    }
+   ],
+   "imit": {
+    "q": "用 whether…or 结构仿写（whether 引导名词性从句，or 连接两个并列谓语）：我们需要弄清，学生睡眠不足是可以通过推迟上课时间来改善，还是源于作业安排本身的缺陷。",
+    "ans": "We need to find out whether students' lack of sleep can be addressed by starting classes later or stems from shortcomings in how homework is arranged."
+   },
+   "wc": 467
+  },
+  {
+   "topic": "心理健康",
+   "title": "A matter of time and mind",
+   "source": "China Daily",
+   "sdate": "2026-12-26",
+   "url": "https://www.chinadaily.com.cn/a/202612/26/WS6b2f472be4b03ebf851a4889.html",
+   "en": [
+    "At the Adolescent Mental Health (Lifestyle Intervention) Clinic of Hangzhou Seventh People's Hospital in Zhejiang province, a model called the Seven-Time Model is helping teenagers reset their daily routines and improve their physical and mental well-being.",
+    "The model divides the 24 hours of a day into seven categories: sleep, exercise, focus, nature engagement, connection, reflection, and introspection. How to rebuild daily rhythms and make better use of the 24 hours has become a key concern in promoting adolescent mental health, experts say.",
+    "When young patients visit the clinic, they are asked to rate each category for the past two weeks on a scale of 1 to 10, explaining the reasons behind their scores. Doctors then offer practical advice on adjusting their routines to improve their mental well-being.",
+    "A 17-year-old high school student surnamed Chen rates his sleep time just 1, saying he often cannot fall asleep until 1 or 2 am. He gives his exercise time a 2. His only physical activity is the short walk from his classroom to the canteen. He often skips physical education classes and gets little exercise.",
+    "Now, he takes a half-hour walk in a nearby park after school and goes to bed at 10:30 pm. After two weeks, he rates his sleep and exercise at 5 and 4, respectively. He says he feels more alert during the day and much more relaxed overall.",
+    "\"Sleep helps restore energy, exercise activates the body, focus lets us engage deeply with tasks, nature engagement brings us into contact with the real world, connection provides relational support, reflection helps us notice our present state, and introspection builds self-understanding,\" explains Luo.",
+    "The core idea is to identify imbalances in daily life and take practical steps to address them. These might include walking with classmates after school, playing basketball outdoors, or finding someone they feel safe with. They can decide whether to spend time together or simply talk.",
+    "\"The model is not a diagnostic tool; it is a tool for rhythm awareness and relational dialogue,\" says Luo.",
+    "A low score does not automatically indicate illness. Instead, it may point to disrupted routines, depleted energy or a lack of self-awareness.",
+    "\"What we are facing is not merely a prevalence of emotional disorders, but a mental health crisis stemming from imbalanced time structures,\" he adds.",
+    "According to the World Health Organization, one in seven people aged 10-19 globally lives with a mental disorder. Anxiety disorders affect an estimated 4.1 percent of those aged 10 to 14 and 5.3 percent of those aged 15 to 19.",
+    "In its 2020 Helping Adolescents Thrive (HAT) guidelines, the WHO stresses that adolescent mental health efforts should not be limited to treating illness after it emerges. Instead, preventive and promotive interventions should be integrated into health and education systems and delivered across schools, families and communities."
+   ],
+   "trans": [
+    "在浙江省杭州市第七人民医院青少年心理健康（生活方式干预）门诊，一个名为“七时模型”的模式正在帮助青少年重新设定日常作息，改善身心健康。",
+    "该模型把一天24小时分为七类：睡眠、运动、专注、亲近自然、连接、反思和内省。专家表示，如何重建日常节律、更好地利用这24小时，已成为促进青少年心理健康的关键关切。",
+    "年轻患者到门诊时，会被要求按1到10分给过去两周的每一类时间打分，并说明打分背后的原因。然后医生会就调整作息、改善心理健康给出切实可行的建议。",
+    "一名17岁的高中生小陈给自己的睡眠时间只打了1分，说他常常要到凌晨1点或2点才能睡着。他给运动时间打2分。他唯一的身体活动是从教室走到食堂的那一小段路。他经常逃体育课，很少运动。",
+    "现在，他放学后在附近公园散步半小时，晚上10点半上床。两周后，他给睡眠和运动分别打了5分和4分。他说自己白天感觉更清醒，整体也放松了很多。",
+    "罗红解释说：“睡眠帮助恢复精力，运动激活身体，专注让我们深入投入任务，亲近自然让我们与真实世界接触，连接提供关系上的支持，反思帮助我们觉察当下状态，内省则建立自我理解。”",
+    "核心理念是识别日常生活中的失衡，并采取实际步骤加以解决。这些步骤可以包括放学后和同学散步、在户外打篮球，或找到一个让自己感到安全的人。他们可以决定是一起消磨时光，还是简单聊聊。",
+    "罗红说：“这个模型不是诊断工具，而是用于节律觉察和关系对话的工具。”",
+    "低分并不自动意味着生病。相反，它可能指向作息被打乱、精力耗竭或缺乏自我觉察。",
+    "他补充说：“我们面对的不仅仅是情绪障碍的高发，而是一场源于时间结构失衡的心理健康危机。”",
+    "据世界卫生组织，全球10至19岁人群中，每七人就有一人患有精神障碍。焦虑障碍影响约4.1%的10至14岁人群和5.3%的15至19岁人群。",
+    "世卫组织在其2020年《帮助青少年茁壮成长》（HAT）指南中强调，青少年心理健康工作不应局限于疾病出现后再治疗。相反，预防性和促进性干预应融入卫生与教育系统，并在学校、家庭和社区中推行。"
+   ],
+   "vocab": [
+    {
+     "word": "introspection",
+     "ipa": "/ˌɪntrəˈspekʃn/",
+     "tag": "超纲词",
+     "main": "n. 内省，反省",
+     "syn": "self-examination"
+    },
+    {
+     "word": "promotive",
+     "ipa": "/prəˈməʊtɪv/",
+     "tag": "超纲词",
+     "main": "adj. 促进健康的，增进的（文中 promotive interventions 促进性干预）",
+     "syn": "health-promoting"
+    },
+    {
+     "word": "preventive",
+     "ipa": "/prɪˈventɪv/",
+     "tag": "六级词汇",
+     "main": "adj. 预防性的，防止的",
+     "syn": "precautionary"
+    },
+    {
+     "word": "imbalance",
+     "ipa": "/ɪmˈbæləns/",
+     "tag": "六级词汇",
+     "main": "n. 失衡，不平衡",
+     "syn": "unevenness"
+    },
+    {
+     "word": "deplete",
+     "ipa": "/dɪˈpliːt/",
+     "tag": "六级词汇",
+     "main": "v. 耗尽，使枯竭（文中 depleted energy 精力耗竭）",
+     "syn": "exhaust"
+    },
+    {
+     "word": "automatically",
+     "ipa": "/ˌɔːtəˈmætɪkli/",
+     "tag": "六级词汇",
+     "main": "adv. 必然地（文中 does not automatically indicate 并非必然意味着）；adv. 自动地",
+     "syn": "necessarily"
+    },
+    {
+     "word": "relational",
+     "ipa": "/rɪˈleɪʃənl/",
+     "tag": "超纲词",
+     "main": "adj. 关系的，人际的",
+     "syn": "interpersonal"
+    },
+    {
+     "word": "reset",
+     "ipa": "/ˌriːˈset/",
+     "tag": "六级词汇",
+     "main": "v. 重新设定，重置（文中 reset their daily routines 重新设定日常作息）",
+     "syn": "readjust"
+    }
+   ],
+   "long": [
+    {
+     "sent": "Instead, it may point to disrupted routines, depleted energy or a lack of self-awareness.",
+     "structure": "Instead 置于句首作关联副词，承接上一句 A low score does not automatically indicate illness 并形成转折；主干为 it may point to...，介词 to 后接三个并列宾语 disrupted routines、depleted energy 和 a lack of self-awareness，由 or 连接最后一项。",
+     "grammar": "主练点68：关联副词衔接（however / therefore / moreover / nevertheless）。Instead 是关联副词，表示“相反、取而代之”，用来否定前句的推断并给出替代解释，常置于句首并加逗号。同类词各表一种逻辑：however/nevertheless 表转折让步，therefore 表因果结果，moreover 表递进补充。阅读时先看句首关联副词，就能预判本句与前句的逻辑关系；写作中它们是段落衔接的路标，但不能像连词那样直接连接两个分句，需用句号或分号分隔。",
+     "trans": "相反，它可能指向作息被打乱、精力耗竭或缺乏自我觉察。"
+    },
+    {
+     "sent": "In its 2020 Helping Adolescents Thrive (HAT) guidelines, the WHO stresses that adolescent mental health efforts should not be limited to treating illness after it emerges.",
+     "structure": "句首 In its 2020...guidelines 是介词短语作状语；主干为 the WHO stresses that...，that 引导宾语从句，主语为 adolescent mental health efforts，谓语 should not be limited to treating illness；after it emerges 是时间状语从句，修饰 treating。句中两个代词指代不同：its 指 the WHO，it 指 illness。",
+     "grammar": "主练点69：代词指代追踪（it/they/this/that 在长句中指谁）。追踪方法是：先看单复数与所有格形式，再看语义搭配。本句 its 是所有格，出现在 guidelines 前，只能指下文的 the WHO（指南的发布者）；after it emerges 中 it 是单数主语，能“出现（emerge）”的是 illness，而不是复数的 efforts。长句中每遇到 it/they/this，先停一下在前文找最近的、单复数相符且语义通顺的名词，避免把指代张冠李戴。",
+     "trans": "世卫组织在其2020年《帮助青少年茁壮成长》（HAT）指南中强调，青少年心理健康工作不应局限于疾病出现后再治疗。"
+    }
+   ],
+   "imit": {
+    "q": "用 Instead 句首转折仿写（先否定一种推断，再用 Instead 给出替代解释）：偶尔熬夜并不必然说明作息已经失控；相反，它可能只是提醒我们最近压力过大。",
+    "ans": "Occasionally staying up late does not necessarily mean one's routine is out of control. Instead, it may simply point to a recent period of excessive pressure."
+   },
+   "wc": 468
+  },
+  {
+   "en": [
+    "Xiao Song, president of Siemens Greater China, said that the company is running pilot deployments of partners' humanoid robots at its Nanjing factory for pick-and-place and loading tasks. Siemens has also opened six real production scenarios across five of its factories in China, enabling Chinese embodied intelligence partners to test and refine their robots' performance on actual shop floors.",
+    "Chinese companies are taking robots into settings ranging from cafes to inspection sites. On Nov 11, Star Plus Legend opened its first Pandabot Cafe in Hong Kong's Tsim Sha Tsui, where a robotic arm makes coffee and a humanoid robot dances with customers. The company also worked with Unitree Robotics to develop the Uni-Doggie robotic quadruped, for which Adata Technology has placed an order for 1,000 units.",
+    "Shanghai startup CyberPartner equips robotic dogs with sensors and software for inspection tasks. Jin Chengsi, co-founder and chief operating officer of CyberPartner, said the robots can carry gas detectors or infrared cameras, depending on the job, and transmit images to employees working remotely. The company has tested the robots at a Shanghai Customs site, where they moved through narrow gaps between shipping containers and entered the containers for inspection.",
+    "Aridge, a flying car developer in Xpeng Group's ecosystem, demonstrated its Land Aircraft Carrier with a flight along Bali's idyllic coastline on Dec 3. Qiu Mingquan, vice-president of Aridge, told China Daily that the trip has attracted inquiries about purchases and distribution rights. He pointed to passenger transfers, freight transport and sightseeing as potential uses in Indonesia.",
+    "Qiu said Aridge would work with local regulators to identify where the aircraft could operate before taking orders in new markets. In China, the Land Aircraft Carrier's flight module is awaiting a final decision on its type certification. In 2027, the company plans to continue product development and certification work, adapt its aircraft to specific uses and prepare for commercial deliveries. Its separate A868 prototype completed a test in November in which it transitioned from vertical takeoff to high-speed forward flight.",
+    "Looking ahead to 2027, Qiu said he is confident about China's low-altitude economy, in part because aircraft developers can draw on suppliers, technologies and engineering talent from the country's new energy vehicle industry. He sees opportunities in passenger flights at designated sites, freight routes where time savings can justify the cost, and emergency response, including firefighting and rescue. He expects commercial use to expand gradually as operators gain experience and collect safety data.",
+    "Joe Ngai, chairman of McKinsey Greater China, said China's market scale, supply chains and pace of innovation are difficult to replicate. He said multinationals can work with local partners to develop products in China for global markets and identified manufacturing AI and overseas expansion by makers of robots for specific applications as areas to watch in 2027."
+   ],
+   "imit": {
+    "ans": "He identified telemedicine and overseas expansion by makers of robots for elderly care as areas to watch next year.",
+    "q": "仿照第2条长难句 identified ... as areas to watch 的句式，写一句英文：他指出，远程医疗和老年护理机器人的海外扩张是明年值得关注的领域。"
+   },
+   "long": [
+    {
+     "grammar": "主练点70：冠词与限定词在长名词短语中的作用。six、five 是数量限定词，先框定名词短语的范围；five of its factories 中 of 短语从其工厂总量中取五家，its 回指 Siemens；their robots' performance 中所有格 their 与 robots' 层层限定 performance，说明是谁的机器人的性能。读长名词短语先抓限定词，弄清数量、归属与特指对象，再读中心名词，就不会把修饰成分误当主干。",
+     "sent": "Siemens has also opened six real production scenarios across five of its factories in China, enabling Chinese embodied intelligence partners to test and refine their robots' performance on actual shop floors.",
+     "structure": "主干为 Siemens has opened six real production scenarios；across five of its factories in China 为介词短语作地点状语；enabling... 为现在分词短语作结果状语，其逻辑主语是前面整件事，内含 test and refine 两个并列不定式，宾语是 their robots' performance。",
+     "trans": "西门子还在其在华五家工厂中开放了六个真实生产场景，使中国具身智能合作伙伴能够在实际车间测试和改进其机器人的性能。"
+    },
+    {
+     "grammar": "主练点71：名词短语层层修饰拆解、中心词定位。overseas expansion by makers of robots for specific applications 中中心词是 expansion，overseas 是前置修饰，by makers... 是后置修饰说明扩张主体，of robots 再限定 makers，for specific applications 又限定 robots。拆解时从中心词 expansion 出发，逐层问谁扩张、造什么的厂商、用于什么应用，整串修饰便各归其位。",
+     "sent": "He said multinationals can work with local partners to develop products in China for global markets and identified manufacturing AI and overseas expansion by makers of robots for specific applications as areas to watch in 2027.",
+     "structure": "主干为 He said (that) ...，宾语从句内有两个并列谓语 can work 与 identified；identified 的宾语是 manufacturing AI and overseas expansion...，as areas to watch in 2027 为宾语补足语；by makers of robots for specific applications 修饰 expansion。",
+     "trans": "他说，跨国公司可以与本地伙伴合作，在中国开发面向全球市场的产品，并指出制造业人工智能以及特定应用机器人制造商的海外扩张是2027年值得关注的领域。"
+    }
+   ],
+   "sdate": "2026-12-14",
+   "source": "China Daily",
+   "title": "Innovative tech being tested across real-world scenarios",
+   "topic": "科技",
+   "trans": [
+    "西门子大中华区总裁肖松表示，公司正在其南京工厂试点部署合作伙伴的人形机器人，用于抓取放置和装载任务。西门子还在其在华五家工厂中开放了六个真实生产场景，使中国具身智能合作伙伴能够在实际车间测试和改进其机器人的性能。",
+    "中国公司正把机器人带入从咖啡馆到巡检场所等各种场景。11月11日，巨星传奇在香港尖沙咀开设了首家 Pandabot 咖啡馆，店内机械臂制作咖啡，人形机器人与顾客共舞。该公司还与宇树科技合作开发了 Uni-Doggie 机器四足机器人，威刚科技已订购1000台。",
+    "上海初创公司 CyberPartner 为机器狗配备传感器和软件，用于巡检任务。CyberPartner 联合创始人兼首席运营官金承思表示，机器人可根据工作需要携带气体探测器或红外摄像头，并把图像传输给远程工作的员工。该公司已在上海海关一处场所测试这些机器人，它们穿过集装箱之间的狭窄缝隙，并进入集装箱内部巡检。",
+    "小鹏集团生态中的飞行汽车开发商 Aridge 于12月3日沿巴厘岛风景如画的海岸线飞行，演示了其陆地航母。Aridge 副总裁邱明全告诉《中国日报》，此次飞行已吸引有关购买和经销权的咨询。他指出，乘客接送、货物运输和观光是其在印度尼西亚的潜在用途。",
+    "邱明全表示，Aridge 将与当地监管机构合作，确定飞行器可运行的区域，然后再在新市场接受订单。在中国，陆地航母的飞行模块正等待型号合格证的最终决定。2027年，该公司计划继续产品开发和取证工作，使飞行器适应具体用途，并为商业交付做准备。其另一款 A868 原型机于11月完成了一次测试，从垂直起飞过渡到高速前飞。",
+    "展望2027年，邱明全表示，他对中国低空经济有信心，部分原因是飞行器开发商可以利用该国新能源汽车产业的供应商、技术和工程人才。他认为机会存在于指定地点的客运飞行、节省时间足以抵偿成本的货运航线，以及包括消防和救援在内的应急响应。他预计，随着运营商积累经验并收集安全数据，商业应用将逐步扩大。",
+    "麦肯锡大中华区主席倪以理表示，中国的市场规模、供应链和创新速度难以复制。他说，跨国公司可以与本地伙伴合作，在中国开发面向全球市场的产品，并指出制造业人工智能以及特定应用机器人制造商的海外扩张是2027年值得关注的领域。"
+   ],
+   "url": "https://www.chinadaily.com.cn/a/202612/14/WS6b1f5835e4b03ebf851a20df.html",
+   "vocab": [
+    {
+     "ipa": "dɪˈplɔɪmənt",
+     "main": "部署，投入使用（文中指试点部署机器人）；n. 调动，部署",
+     "syn": "rollout",
+     "tag": "超纲词",
+     "word": "deployment"
+    },
+    {
+     "ipa": "ˈkwɒdrʊped",
+     "main": "四足机器人（文中指机器狗类产品）；n. 四足动物",
+     "syn": "four-legged robot",
+     "tag": "超纲词",
+     "word": "quadruped"
+    },
+    {
+     "word": "freight",
+     "ipa": "freɪt",
+     "tag": "六级词汇",
+     "main": "货运，货物运输（文中指货运运输用途）；n. 运费",
+     "syn": "cargo transport"
+    },
+    {
+     "ipa": "ɪˈdɪlɪk",
+     "main": "田园诗般的，风景如画的（文中修饰巴厘岛海岸线）",
+     "syn": "picturesque",
+     "tag": "超纲词",
+     "word": "idyllic"
+    },
+    {
+     "ipa": "ˈprəʊtətaɪp",
+     "main": "原型机（文中指 A868 试验机型）；n. 原型，雏形",
+     "syn": "test model",
+     "tag": "超纲词",
+     "word": "prototype"
+    },
+    {
+     "word": "sightseeing",
+     "ipa": "ˈsaɪtˌsiːɪŋ",
+     "tag": "六级词汇",
+     "main": "观光，游览（文中指观光飞行用途）",
+     "syn": "touring"
+    },
+    {
+     "ipa": "ˈdezɪgneɪtɪd",
+     "main": "指定的（文中指定点飞行场地）；adj. 被任命的",
+     "syn": "specified",
+     "tag": "六级词汇",
+     "word": "designated"
+    },
+    {
+     "ipa": "ˈreplɪkeɪt",
+     "main": "复制，重现（文中指难以复制中国的规模与速度）",
+     "syn": "duplicate",
+     "tag": "超纲词",
+     "word": "replicate"
+    }
+   ],
+   "wc": 463
+  },
+  {
+   "en": [
+    "China will place greater emphasis on stabilizing employment and raising household incomes in 2027, as policymakers seek to strengthen domestic demand and sustain a recovery in consumption, with economists saying more secure jobs and predictable income prospects will be essential to unlocking household spending.",
+    "The recent annual Central Economic Work Conference underscored the importance of giving priority to the strategies of expanding domestic demand and putting employment first in 2027. It also called for increasing the share of labor remuneration in primary distribution and raising the share of household income in national income distribution, signaling a stronger focus on improving the foundations of consumption.",
+    "Cheng said the meeting has explicitly listed strengthening employment-first policies as a separate priority in its macroeconomic agenda, reflecting the growing importance of jobs to the overall policy framework. For households, confidence in spending depends on stable labor income, while businesses need predictable orders and appropriate financing costs to expand investment and recruitment, he said.",
+    "To strengthen the link between income and spending, the meeting called for measures to raise household incomes through high-quality development, stabilize and expand employment, and improve job quality. It also highlighted the need to safeguard employment among key groups, particularly college graduates and migrant workers, while making better use of the job-creating capacity of small and micro businesses and the services sector.",
+    "The meeting also called for appropriately raising basic pension benefits for urban and rural residents and pensions for retirees. Cheng said stronger employment in services will generate additional labor income, while improved social security will ease households' concerns about future expenses and help reinforce a virtuous cycle between employment and consumption.",
+    "Yu also noted that policymakers had broadened their attention beyond college graduates and migrant workers to include concerns related to outsourcing. On consumption, he expects near-term measures to remain targeted rather than broad-based. Potential steps include optimizing consumer trade-in subsidies, appropriately raising basic pensions, providing one-off living allowances to vulnerable groups before the end of the year, and introducing more support for elderly care and childbirth.",
+    "Lu added that better coordination between fiscal and monetary policies would be another channel for supporting domestic demand. He expects policymakers to extend interest subsidy programs covering consumer loans, service-related business loans, loans to small and medium-sized enterprises, and equipment upgrades.",
+    "Risk control and maintaining stability are likely to remain central policy considerations in 2027. While policymakers have left room for flexibility in supporting domestic demand, the meeting also gave greater prominence to stabilizing capital markets and the property sector, Tilton said."
+   ],
+   "imit": {
+    "ans": "The city will place greater emphasis on supporting small businesses next year, as policymakers seek to create more jobs.",
+    "q": "仿照第1条长难句 will place greater emphasis on ... as ... 的句式，写一句英文：该市明年将更加重视扶持小企业，因为决策者力求创造更多就业。"
+   },
+   "long": [
+    {
+     "grammar": "主练点72：长句主干定位——找谓语、划从句边界。先找主句谓语 will place，确认主干是中国将更重视稳定就业与提高收入；再以 as 划出原因从句边界，with...saying 划出伴随成分，避免把 policymakers、economists 误认作主句主语。谓语定主干、连接词划边界，是拆一切长句的第一步。",
+     "sent": "China will place greater emphasis on stabilizing employment and raising household incomes in 2027, as policymakers seek to strengthen domestic demand and sustain a recovery in consumption, with economists saying more secure jobs and predictable income prospects will be essential to unlocking household spending.",
+     "structure": "主干为 China will place greater emphasis on stabilizing employment and raising household incomes；as policymakers seek to... 为原因状语从句，内含 strengthen 与 sustain 两个并列不定式；with economists saying... 为 with 复合结构作伴随状语，saying 后接省略 that 的宾语从句。",
+     "trans": "2027年，中国将更加重视稳定就业和提高居民收入，因为决策者力求增强内需、延续消费复苏；经济学家表示，更有保障的就业和可预期的收入前景，将是释放家庭消费的关键。"
+    },
+    {
+     "grammar": "主练点73：从句套从句。引述成分 he said 统领整句内容，其内部主句讲家庭消费信心，while 从句再套一层讲企业的需求，while 从句里又嵌不定式短语表目的。读这类句子要分层：先剥离 he said，再分清主句与 while 从句各讲谁，最后处理从句内部的修饰，层次不乱，意思自明。",
+     "sent": "For households, confidence in spending depends on stable labor income, while businesses need predictable orders and appropriate financing costs to expand investment and recruitment, he said.",
+     "structure": "全句是 he said 的引述内容：主句为 confidence in spending depends on stable labor income，while businesses need... 为对比状语从句，内含 to expand investment and recruitment 目的状语；句末 he said 为插入的引述成分，For households 是话题状语。",
+     "trans": "他说，对家庭而言，消费信心取决于稳定的劳动收入，而企业需要可预期的订单和适当的融资成本来扩大投资和招聘。"
+    }
+   ],
+   "sdate": "2026-12-16",
+   "source": "China Daily",
+   "title": "Job creation, stabilizing growth focus in 2027",
+   "topic": "经济与职场",
+   "trans": [
+    "2027年，中国将更加重视稳定就业和提高居民收入，因为决策者力求增强内需、延续消费复苏；经济学家表示，更有保障的就业和可预期的收入前景，将是释放家庭消费的关键。",
+    "近日召开的年度中央经济工作会议强调了2027年优先实施扩大内需和就业优先战略的重要性。会议还要求提高劳动报酬在初次分配中的比重，提高居民收入在国民收入分配中的比重，显示出对夯实消费基础的更强关注。",
+    "程实表示，会议已明确将加强就业优先政策单列为其宏观经济议程中的一项优先事项，反映出就业在整体政策框架中的重要性日益上升。他说，对家庭而言，消费信心取决于稳定的劳动收入，而企业需要可预期的订单和适当的融资成本来扩大投资和招聘。",
+    "为加强收入与消费之间的联系，会议要求采取措施，通过高质量发展提高居民收入，稳定和扩大就业，并提升就业质量。会议还强调要保障重点群体就业，特别是高校毕业生和农民工，同时更好发挥小微企业和服务业创造就业的能力。",
+    "会议还要求适当提高城乡居民基础养老金和退休人员养老金。程实表示，服务业就业走强将产生更多劳动收入，而社会保障改善将缓解家庭对未来支出的担忧，并有助于强化就业与消费之间的良性循环。",
+    "余向荣还指出，决策者的关注已从高校毕业生和农民工扩大到与外包相关的问题。在消费方面，他预计近期措施仍将保持针对性，而非全面铺开。潜在举措包括优化消费品以旧换新补贴、适当提高基础养老金、年底前向困难群体发放一次性生活补助，以及加大对养老和生育的支持。",
+    "陆挺补充说，财政政策与货币政策之间更好的协调将是支持内需的另一渠道。他预计决策者将延续贴息计划，覆盖消费贷款、服务业经营贷款、中小企业贷款和设备更新。",
+    "风险防控和维护稳定可能仍是2027年政策的核心考量。蒂尔顿表示，尽管决策者为支持内需留有灵活空间，会议也更加突出稳定资本市场和房地产行业。"
+   ],
+   "url": "https://www.chinadaily.com.cn/a/202612/16/WS6b21e734e4b03ebf851a2807.html",
+   "vocab": [
+    {
+     "word": "stabilize",
+     "ipa": "ˈsteɪbəlaɪz",
+     "tag": "六级词汇",
+     "main": "使稳定，稳住（文中指稳定和扩大就业）；v. 保持稳定",
+     "syn": "steady"
+    },
+    {
+     "word": "prospects",
+     "ipa": "ˈprɒspekts",
+     "tag": "六级词汇",
+     "main": "前景，展望（文中指可预期的收入前景）；n. 可能性",
+     "syn": "outlook"
+    },
+    {
+     "ipa": "ɪkˈsplɪsɪtli",
+     "main": "明确地（文中指明确单列为优先事项）",
+     "syn": "clearly",
+     "tag": "六级词汇",
+     "word": "explicitly"
+    },
+    {
+     "ipa": "ˌmækroʊˌiːkəˈnɒmɪk",
+     "main": "宏观经济的（文中修饰政策议程）",
+     "syn": "economy-wide",
+     "tag": "超纲词",
+     "word": "macroeconomic"
+    },
+    {
+     "word": "broad-based",
+     "ipa": "ˌbrɔːdˈbeɪst",
+     "tag": "超纲词",
+     "main": "广泛的，大范围的（文中指大范围刺激）",
+     "syn": "wide-ranging"
+    },
+    {
+     "word": "one-off",
+     "ipa": "ˌwʌnˈɒf",
+     "tag": "超纲词",
+     "main": "一次性的（文中指一次性生活补贴）",
+     "syn": "single"
+    },
+    {
+     "word": "prominence",
+     "ipa": "ˈprɒmɪnəns",
+     "tag": "超纲词",
+     "main": "重要地位，突出（文中指就业优先政策地位提升）；n. 显著",
+     "syn": "importance"
+    },
+    {
+     "ipa": "ˈvɜːtʃuəs",
+     "main": "良性的（文中修饰就业与消费的循环）；adj. 有美德的",
+     "syn": "beneficial",
+     "tag": "超纲词",
+     "word": "virtuous"
+    }
+   ],
+   "wc": 420
+  },
+  {
+   "en": [
+    "Dressed in bright red costumes and delicately ornamented headdresses, students from a primary school in Beijing brought a splash of color to the stage with their performance of bao hua ming (naming flowers), an excerpt from the classic Pingju opera Hua Wei Mei, in mid-December in Beijing.",
+    "The performance by 10-year-old Chen Xiaoyue and her classmates was among the highlights of an intangible cultural heritage showcase on Dec 20, which presented the achievements of schools across China in integrating intangible cultural heritage into education.",
+    "Organized by CCTV.com, with support from the Ministry of Culture and Tourism's intangible cultural heritage department, the showcase presented 50 representative cases selected from more than 1,400 submissions nationwide. They cover educational institutions from kindergartens to universities and demonstrate a range of approaches to heritage education.",
+    "These include school-based courses, after-school clubs, performances, workshops, and hands-on learning. Some schools invite inheritors of intangible cultural heritage to teach alongside teachers, while others develop courses tailored to students' ages and learning stages.",
+    "Cai Ke, a professor at Minzu University of China and vice-dean of its School of Education, says heritage education should be integrated into how students learn, rather than treated as additional content squeezed into an already crowded timetable.",
+    "Drawing on his review of national college entrance examination Chinese-language papers from 2022 to 2026, Cai said cultural heritage has appeared across reading, classical Chinese, language application, and writing questions. Topics ranged from archaeology and historical research to digital museums and traditional construction techniques.",
+    "He says the questions reflected a broader shift in educational priorities, from memorizing information to evaluating evidence, applying knowledge in practical contexts, and making reasoned judgments.",
+    "He identifies several obstacles to meaningful integration, including limited classroom time, a tendency to add heritage-related materials without connecting them to existing subjects, and insufficient coordination among schoolteachers, heritage professionals and inheritors.",
+    "For Song Weijun, deputy editor-in-chief of CCTV.com, the cases show why sustained behind-the-scenes work matters as much as the performances presented to an audience.",
+    "\"Behind a stage performance lasting just a few minutes, there are often years of curriculum development and teacher training at a school,\" Song says.",
+    "Song adds that the showcase brought together not only performances by students at different educational levels, but also examples of how heritage is taught in schools, from live classroom demonstrations to practical learning activities.",
+    "Integrating intangible cultural heritage into education can help young people deepen their understanding of traditional Chinese culture while developing aesthetic awareness, artistic expression and creativity, says an official with the Ministry of Culture and Tourism at the showcase. The ministry's intangible cultural heritage department plans to work with education authorities to promote a combination of general heritage courses, specialized courses and practical study programs."
+   ],
+   "imit": {
+    "ans": "Behind the applause lasting just a few minutes on stage, there are often years of early-morning training by the dancers.",
+    "q": "用“Behind a ... lasting just ..., there are often years of ...”句式仿写：舞台上只持续几分钟的掌声背后，往往是舞者多年的清晨训练。"
+   },
+   "long": [
+    {
+     "grammar": "主练点74：非谓语与从句混合的长句。拆这类句子先找有限动词定主干（said、has appeared），再把非谓语短语（Drawing on...）挂回主语，确认它修饰谁、表什么关系（依据/伴随）；最后处理从句（此处为省略 that 的宾语从句）。非谓语没有时态和人称，不能误当谓语；draw on 是固定搭配，意为“利用、依据”。",
+     "sent": "Drawing on his review of national college entrance examination Chinese-language papers from 2022 to 2026, Cai said cultural heritage has appeared across reading, classical Chinese, language application, and writing questions.",
+     "structure": "主干是 Cai said (that) ...，said 后省略 that，引导宾语从句 cultural heritage has appeared across ... questions。句首 Drawing on his review of ... papers from 2022 to 2026 是现在分词短语作状语，逻辑主语与主句主语 Cai 一致，说明得出结论的依据；宾语从句中 across 后并列四类试题，介词 across 表“贯穿于、遍及”。",
+     "trans": "蔡克基于对2022年至2026年全国高考语文试卷的梳理指出，文化遗产已出现在阅读、文言文、语言运用和写作等各类试题中。"
+    },
+    {
+     "grammar": "主练点75：倒装+插入+从句叠加（此处重点练 there be 倒装与前置状语）。there be 句中 there 不作主语，动词与 be 后名词短语保持数的一致；状语 Behind... 前置是为先铺背景、后揭“背后之物”，阅读时先跳到 there are 抓核心，再回头看前置状语。lasting... 是非谓语后置定语，相当于 which lasts...，切勿误认为谓语。",
+     "sent": "\"Behind a stage performance lasting just a few minutes, there are often years of curriculum development and teacher training at a school,\" Song says.",
+     "structure": "引语内部是 there be 结构：there are often years of curriculum development and teacher training at a school，真正主语是 years of ... training，are 与复数主语一致。句首 Behind a stage performance 是介词短语作地点/背景状语前置，其中 lasting just a few minutes 是现在分词短语作后置定语修饰 performance。引语外 Song says 为引述主句。",
+     "trans": "宋伟军说：“一场只持续几分钟的舞台演出背后，往往是一所学校多年的课程开发和教师培训。”"
+    }
+   ],
+   "sdate": "2026-12-26",
+   "source": "China Daily",
+   "title": "Leveraging classrooms to pass on heritage",
+   "topic": "教育",
+   "trans": [
+    "北京一所小学的学生身着鲜红戏服、头戴精美头饰，12月中旬在北京表演了经典评剧《花为媒》选段《报花名》，为舞台增添了一抹亮色。",
+    "10岁的陈晓悦和同学们表演的节目，是12月20日一场非物质文化遗产展示活动的亮点之一；该活动呈现了全国各地学校将非遗融入教育的成果。",
+    "该展示活动由央视网主办，得到文化和旅游部非物质文化遗产司支持，共呈现50个代表性案例，这些案例从全国1400多份申报材料中选出，涵盖从幼儿园到大学的各类教育机构，展示了多种多样的非遗教育方式。",
+    "这些方式包括校本课程、课后社团、演出、工作坊和实践学习。一些学校邀请非遗传承人到校与教师共同授课，另一些学校则开发适合学生年龄和学习阶段的课程。",
+    "中央民族大学教授、教育学院副院长蔡克表示，非遗教育应融入学生的学习方式之中，而不是被当作硬塞进本已拥挤的课表里的额外内容。",
+    "蔡克基于对2022年至2026年全国高考语文试卷的梳理指出，文化遗产已出现在阅读、文言文、语言运用和写作等各类试题中，话题从考古与历史研究延伸到数字博物馆和传统建筑技艺。",
+    "他说，这些试题反映了教育重点的更广泛转变：从记忆信息转向评估证据、在实际情境中运用知识，以及作出有理有据的判断。",
+    "他指出了实现有意义融合的几个障碍，包括课堂时间有限、倾向于添加与非遗相关的材料却不与现有学科相联系，以及学校教师、非遗专业人员和传承人之间协调不足。",
+    "对央视网副总编辑宋伟军而言，这些案例说明了为什么持续的幕后工作与呈现给观众的演出同样重要。",
+    "宋伟军说：“一场只持续几分钟的舞台演出背后，往往是一所学校多年的课程开发和教师培训。”",
+    "宋伟军补充说，该展示活动不仅汇集了不同教育阶段学生的演出，还呈现了学校教授非遗的多种方式，从现场课堂教学演示到实践学习活动，不一而足。",
+    "文化和旅游部一位官员在展示活动上表示，将非遗融入教育，有助于年轻人加深对中华传统文化的理解，同时培养审美意识、艺术表达能力和创造力。该部非遗司计划与教育部门合作，推广通识非遗课程、专门课程与实践研学项目相结合的模式。"
+   ],
+   "url": "https://www.chinadaily.com.cn/a/202612/26/WS6b2f4270e4b03ebf851a487e.html",
+   "vocab": [
+    {
+     "word": "squeezed",
+     "ipa": "skwiːzd",
+     "tag": "六级词汇",
+     "main": "被硬挤进的（文中指被塞进已拥挤的课表）；v. 挤压，榨取",
+     "syn": "forced in"
+    },
+    {
+     "word": "headdress",
+     "ipa": "ˈhedˌdres",
+     "tag": "超纲词",
+     "main": "头饰",
+     "syn": "headwear"
+    },
+    {
+     "word": "submission",
+     "ipa": "səbˈmɪʃn",
+     "tag": "六级词汇",
+     "main": "提交的申报材料/案例；n. 提交，屈服",
+     "syn": "entry"
+    },
+    {
+     "word": "hands-on",
+     "ipa": "ˌhændzˈɒn",
+     "tag": "六级词汇",
+     "main": "亲身实践的，动手的",
+     "syn": "practical"
+    },
+    {
+     "word": "insufficient",
+     "ipa": "ˌɪnsəˈfɪʃnt",
+     "tag": "六级词汇",
+     "main": "不足的，不够的",
+     "syn": "inadequate"
+    },
+    {
+     "word": "archaeology",
+     "ipa": "ˌɑːkiˈɒlədʒi",
+     "tag": "超纲词",
+     "main": "考古学",
+     "syn": "ancient-history study"
+    },
+    {
+     "word": "aesthetic",
+     "ipa": "iːsˈθetɪk",
+     "tag": "超纲词",
+     "main": "审美的，美学的；adj. 有美感的",
+     "syn": "artistic"
+    },
+    {
+     "word": "specialized",
+     "ipa": "ˈspeʃəlaɪzd",
+     "tag": "六级词汇",
+     "main": "专门的，专业化的；v. 专攻",
+     "syn": "dedicated"
+    }
+   ],
+   "wc": 450
+  },
+  {
+   "en": [
+    "With seven of its culinary traditions newly recognized by UNESCO as intangible cultural heritage, Shanxi is bringing its distinctive cuisine to a wider global audience.",
+    "At the 21st session of the UNESCO Intergovernmental Committee for the Safeguarding of the Intangible Cultural Heritage on Dec 1 in Xiamen, Fujian province, Chinese cuisine was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity.",
+    "The inscription, officially titled \"Chinese Cuisine: Knowledge and Practices of the Chinese People Regarding the Preparation and Enjoyment of Food\", encompasses 82 items from various regions of the country and covers a wide range of gastronomic traditions — from selecting, processing and combining ingredients to cooking and sharing meals.",
+    "Among the seven items from the North China province are Shanxi's signature noodle-making techniques for longxu lamian and daoxiaomian.",
+    "Longxu lamian, which literally means hand-pulled dragon whisker noodles, is mainly served at birthday celebrations and other auspicious occasions. Through repeated pulling, the dough is stretched into exceptionally fine, long strands. Chefs typically require several years of training to master the technique.",
+    "Daoxiaomian, or knife-cut noodles, is an emblem of Shanxi cuisine. With a history dating back to the Yuan Dynasty (1271-1368), the dish is a testament to the region's rich culinary heritage. It is such a popular staple that almost every household in Shanxi knows how to prepare at least a simple version. More elaborate variations, however, require exquisite craftsmanship and sophisticated techniques that elevate the dish into a culinary art form.",
+    "In Shanxi, culinary pleasures extend far beyond the seven items recognized by UNESCO. They can be found in household kitchens, at street-corner eateries or on street vendors' carts.",
+    "Early on Dec 6, Qingheyuan, a restaurant on the city's Kangning Street, was nearly full. Diners sat around the tables, eating or waiting for their meals while watching chefs prepare a traditional breakfast dish called tounao in the open kitchen.",
+    "Amid the aromas of yellow wine and cooked mutton, the chefs placed mutton, yam and lotus root slices into bowls of thick soup. Servers swiftly delivered the bowls to diners.",
+    "The secret behind its popularity lies in the broth, known as \"eight treasures soup\" because it is made of eight nutritious ingredients.",
+    "Wang Hemao, a master chef at Qingheyuan, said that a taste of home can be found in dishes prepared in household kitchens or served at street-corner eateries, whether simple or elaborate.",
+    "\"For Shanxi people, the significance of food goes beyond taste buds,\" Wang said. \"It's a memory associated with people's growth, a nostalgic attachment to their home and hometown.\"",
+    "In Shanxi, culinary craftsmanship is not merely about pleasing the palate but creating an experience that engages multiple senses.",
+    "During an intangible cultural heritage promotion event in Taiyuan on Nov 13, Wang Zhanglong, a provincial-level inheritor of Shanxi's knife-cut noodle-making craft, staged a breathtaking demonstration of the province's signature culinary art.",
+    "He made his entrance on a unicycle, balancing a plate of dough on his head. With deft movements, he sliced the dough into thin pieces that flew in graceful arcs into a pot of boiling water.",
+    "As the performance concluded, Wang told the audience: \"I'm trying to give a new expression to this traditional craft with innovative forms, to make sure this culinary art can be tastable, sensible and enjoyable.\"",
+    "Wang Zhanglong has worked in the trade for more than three decades, mastering the techniques behind various wheat-based foods, including knife-cut noodles and hand-pulled dragon whisker noodles. He has set several records in the industry. On one occasion, he pulled a single piece of dough into 16,384 strands of noodles, each as thin as a human hair.",
+    "Wang Zhanglong regards introducing Shanxi's distinctive culinary art to the world as his mission.",
+    "Over the past few decades, he has traveled to more than 70 cities in over 30 countries, demonstrating Shanxi's noodle-making techniques to international audiences.",
+    "Like Wang Zhanglong, many Shanxi chefs and entrepreneurs are promoting the province's culinary culture around the world.",
+    "Wei Junjun, an inheritor of Datong's daoxiaomian craft, led a team of chefs to the media center of the 2026 APEC Economic Leaders' Meeting, held in November in Shenzhen, Guangdong province, to serve journalists from around the world.",
+    "\"The number shows the international recognition of Shanxi food,\" Wei said. \"This kind of recognition gives us a stronger sense of responsibility — we will do a better job to bring the authentic Shanxi flavor to the world.\"",
+    "More than 8,000 kilometers from Shanxi, near the famed Notre-Dame Cathedral in Paris, a Chinese restaurant called Kongfu Pate draws crowds of diners every day, eager to sample Shanxi's knife-cut noodles.",
+    "The origins of the eatery trace back to early 2020, when owner Guo Zhanglong's mother-in-law, Sun Shenglin, traveled from Datong, Shanxi, to the French capital.",
+    "Skilled in the art of making knife-cut noodles, she prepared a batch for friends, instantly winning them over. Short videos helped spread the word, and what began as a suburban market stall evolved into a festival food truck and eventually a permanent restaurant.",
+    "For local diners, Sun's noodle-making technique is a mesmerizing spectacle. With swift movements of her blade, she sends thin slices of dough flying precisely into a pot of boiling water.",
+    "\"Keeping the original taste of Shanxi, our noodles are still favored by many,\" Guo said. \"That means there are no borders among foodies.\"",
+    "As the dish reaches new markets, some adaptation is inevitable, but its authentic flavor and cultural essence must be preserved, Guo said.",
+    "Explaining the cultural significance of Shanxi cuisine, Guo said: \"A bowl of noodles is not just food. It represents respect, understanding and inclusiveness.\"",
+    "Back in Shanxi, numerous culinary artisans are dedicating themselves to passing down the province's centuries-old traditions to future generations.",
+    "Wang Yanfang, an inheritor of Shanxi's scissors-cut noodle-making craft, now devotes much of her time and energy to training young practitioners rather than running a profitable business.",
+    "Wang Liqun, head of the Department of Shanxi Cuisine at Shanxi Economics and Trade School, previously worked as a master chef specializing in Shanxi cuisine.",
+    "He began teaching at the school about 30 years ago. Over the decades, he has shared his skills, experience and insights with thousands of students at the school and beyond.",
+    "\"In our school, hands-on training and the teaching of the cultural essence of Shanxi cuisine are both highlighted,\" Wang Liqun said. \"While preserving the traditional skills, we also encourage students to innovate, aiming to promote the local cuisine to more diners throughout the country and the world.\"",
+    "Beyond the school, Wang has trained more than 1,000 chefs for catering businesses and urban and rural communities. He has also held training classes for more than 300 prison inmates in Shanxi, hoping to equip them with vocational skills that will help them earn a living after their release."
+   ],
+   "imit": {
+    "ans": "While preserving the traditional recipes, we also encourage young chefs to innovate, aiming to bring local flavors to more diners.",
+    "q": "用“While preserving ..., we also encourage ... to ..., aiming to ...”句式仿写：在保留传统配方的同时，我们也鼓励年轻厨师创新，旨在把地方风味带给更多食客。"
+   },
+   "long": [
+    {
+     "grammar": "主练点76：学术/外刊名词化表达还原。inscription（←inscribe 列入）、preparation（←prepare 制作）、enjoyment（←enjoy 享用）、knowledge/practices 都是把动作/过程压缩成名词。还原法：把名词变回动词并补出施事——the Chinese people prepare and enjoy food；Chinese cuisine was inscribed。名词化让一句装下大量信息，阅读时先还原“谁做什么”，主干立刻变清楚。",
+     "sent": "The inscription, officially titled \"Chinese Cuisine: Knowledge and Practices of the Chinese People Regarding the Preparation and Enjoyment of Food\", encompasses 82 items from various regions of the country and covers a wide range of gastronomic traditions — from selecting, processing and combining ingredients to cooking and sharing meals.",
+     "structure": "主干是 The inscription encompasses 82 items ... and covers a wide range of gastronomic traditions，encompasses 与 covers 为并列谓语。officially titled \"...\" 是过去分词短语作插入式后置定语，修饰 inscription；破折号后 from selecting, processing and combining ingredients to cooking and sharing meals 是介词短语，补充说明 traditions 的范围，from...to... 两端均为动名词短语。",
+     "trans": "这一列入项目正式名称为“中国菜：中国人关于食物制作与享用的知识和实践”，涵盖全国各地的82个项目，涉及广泛的美食传统——从食材的挑选、加工与搭配，到烹饪与分享餐食。"
+    },
+    {
+     "grammar": "主练点77：被动+名词化+介词短语堆叠的新闻句。新闻句常把时间、地点、场合等背景用介词短语堆在句首/句末，并用被动（was inscribed，施事 UNESCO 省略）突出受事。拆法：先跳过句首介词短语找到“主语+被动谓语”（Chinese cuisine was inscribed），再把每个介词短语逐个挂回它修饰的对象；safeguarding 是动名词名词化，还原为 safeguard（保护）。",
+     "sent": "At the 21st session of the UNESCO Intergovernmental Committee for the Safeguarding of the Intangible Cultural Heritage on Dec 1 in Xiamen, Fujian province, Chinese cuisine was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity.",
+     "structure": "主干是 Chinese cuisine was inscribed on the UNESCO Representative List...，was inscribed 为一般过去时被动语态。句首 At the 21st session of ... Committee for the Safeguarding of ... Heritage on Dec 1 in Xiamen, Fujian province 是层层嵌套的介词短语作状语，依次交代场合（at the session）、所属（of the Committee）、目的（for the Safeguarding...）、时间（on Dec 1）与地点（in Xiamen）；句末 of the Intangible Cultural Heritage of Humanity 继续后置修饰 List。",
+     "trans": "12月1日，在福建厦门举行的联合国教科文组织保护非物质文化遗产政府间委员会第21届会议上，中国菜被列入联合国教科文组织《人类非物质文化遗产代表作名录》。"
+    },
+    {
+     "grammar": "主练点78：全真模拟整句拆解。按考试步骤走：①找有限动词定主干——只有 encourage 是谓语，preserving、aiming、to innovate、to promote 都是非谓语；②划从句——While 引导状语从句且省略主语；③认搭配——encourage sb. to do、aim to do；④理逻辑——“保留传统”的同时“鼓励创新”，最终“推广美食”。整句信息分三层：背景（While...）、行动（encourage...）、目的（aiming...）。",
+     "sent": "While preserving the traditional skills, we also encourage students to innovate, aiming to promote the local cuisine to more diners throughout the country and the world.",
+     "structure": "主干是 we also encourage students to innovate，其中 encourage sb. to do sth. 为“鼓励某人做某事”，to innovate 是宾语补足语。句首 While preserving the traditional skills 是省略主语和 be 动词的状语从句，完整形式为 While we are preserving...，表让步/伴随；句末 aiming to promote the local cuisine to more diners... 是现在分词短语作状语，表目的/结果，throughout the country and the world 表范围。",
+     "trans": "在保留传统技能的同时，我们也鼓励学生创新，旨在将地方美食推广给全国乃至全世界更多的食客。"
+    }
+   ],
+   "sdate": "2026-12-18",
+   "source": "China Daily",
+   "title": "Shanxi serves up its emblematic dishes and rich meals to the world",
+   "topic": "传统文化",
+   "trans": [
+    "山西有七项烹饪传统新近被联合国教科文组织认定为非物质文化遗产，如今正把其独具特色的美食带给更广泛的全球受众。",
+    "12月1日，在福建厦门举行的联合国教科文组织保护非物质文化遗产政府间委员会第21届会议上，中国菜被列入联合国教科文组织《人类非物质文化遗产代表作名录》。",
+    "这一列入项目正式名称为“中国菜：中国人关于食物制作与享用的知识和实践”，涵盖全国各地的82个项目，涉及广泛的美食传统——从食材的挑选、加工与搭配，到烹饪与分享餐食。",
+    "这七个山西项目中，包括山西标志性的龙须拉面和刀削面制作技艺。",
+    "龙须拉面，字面意思即手工拉制的“龙须”面，主要在生日庆典和其他吉祥场合食用。面团经反复拉抻，被拉成极细、极长的面条。厨师通常需要数年训练才能掌握这项技艺。",
+    "刀削面是山西美食的象征。这道菜的历史可追溯到元朝（1271—1368年），是该地区丰富烹饪遗产的明证。它是如此受欢迎的主食，以至于山西几乎家家户户都知道如何制作至少一个简易版本。然而，更讲究的做法需要精湛的工艺和复杂的技艺，从而将这道菜提升为一种烹饪艺术。",
+    "在山西，烹饪之乐远远不止于被联合国教科文组织认定的这七个项目。在家庭厨房、街角小吃店或街头摊贩的推车上，都能找到它。",
+    "12月6日清晨，位于该市康宁街的清和元餐厅几乎坐满。食客围坐在桌边，一边吃饭或等餐，一边观看厨师在开放式厨房里制作传统早餐“头脑”。",
+    "在黄酒和熟羊肉的香气中，厨师将羊肉、山药和藕片放入一碗碗浓汤中。服务员迅速将汤碗端给食客。",
+    "它受欢迎的秘诀在于汤底，因由八种营养食材制成，被称为“八珍汤”。",
+    "清和元的大厨王和茂说，家的味道可以在家庭厨房制作的菜肴中、也可以在街角小吃店供应的菜肴中找到，无论简单还是讲究。",
+    "“对山西人来说，食物的意义超越了味蕾，”王和茂说，“它是与人的成长相连的记忆，是对家和故乡的眷恋。”",
+    "在山西，烹饪工艺不仅仅是取悦味觉，更是创造一种调动多种感官的体验。",
+    "11月13日，在太原一场非物质文化遗产推广活动上，山西刀削面制作技艺省级传承人王张龙上演了一场令人惊叹的山西标志性烹饪艺术演示。",
+    "他骑着独轮车登场，头顶一盘面团。凭借灵巧的动作，他将面团削成薄片，薄片划出优美的弧线，飞入一锅沸水中。",
+    "表演结束时，王张龙对观众说：“我正努力以创新的形式赋予这门传统技艺新的表达，让这门烹饪艺术可品尝、可感知、可享受。”",
+    "王张龙从事这一行已有三十多年，掌握了刀削面、龙须拉面等各种面食背后的技艺。他在业内创下多项纪录。有一次，他将一块面团拉成16384根面条，每根都细如发丝。",
+    "王张龙把将山西独具特色的烹饪艺术介绍给世界视为自己的使命。",
+    "过去几十年里，他走遍30多个国家的70多座城市，向国际受众演示山西的面条制作技艺。",
+    "和王张龙一样，许多山西厨师和企业家正在世界各地推广山西的饮食文化。",
+    "大同刀削面技艺传承人魏俊俊带领一队厨师，前往2026年APEC经济领导人会议新闻中心，为来自世界各地的记者供餐；该会议于11月在广东深圳举行。",
+    "“这个数字显示了国际社会对山西美食的认可，”魏俊俊说，“这种认可给了我们更强的责任感——我们会做得更好，把正宗的山西风味带给全世界。”",
+    "在距山西8000多公里外、巴黎著名的巴黎圣母院附近，一家中餐馆“功夫派特”（Kongfu Pate）每天吸引大批食客，他们渴望品尝山西刀削面。",
+    "这家餐馆的源头可追溯到2020年初，当时店主郭张龙的岳母孙胜林从山西大同来到法国首都。",
+    "孙胜林擅长制作刀削面，她为朋友做了一批面，立刻赢得了他们的青睐。短视频帮助传播了口碑，一个最初的郊区市场摊位逐渐发展成节庆餐车，最终成为一家固定餐馆。",
+    "对当地食客来说，孙胜林的制面技艺是一场令人着迷的表演。她挥刀动作迅捷，将一片片面片精准地送入一锅沸水中。",
+    "“保持山西的原汁原味，我们的面条依然受到许多人喜爱，”郭张龙说，“这意味着美食爱好者之间没有国界。”",
+    "郭张龙说，随着这道菜进入新市场，一些适应调整不可避免，但其正宗风味和文化精髓必须保留。",
+    "在阐释山西美食的文化意义时，郭张龙说：“一碗面不仅仅是食物。它代表着尊重、理解和包容。”",
+    "回到山西，众多烹饪匠人正致力于将该省数百年的传统传给后代。",
+    "山西剪刀面制作技艺传承人王艳芳，如今将大量时间和精力用于培训年轻从业者，而不是经营一家盈利的企业。",
+    "山西经济贸易学校晋菜系主任王力群，此前曾是一名专攻山西菜的大厨。",
+    "他大约30年前开始在该校任教。几十年来，他与校内及校外的数千名学生分享了自己的技能、经验和见解。",
+    "“在我们学校，实践训练和山西美食文化精髓的教学都受到重视，”王力群说，“在保留传统技能的同时，我们也鼓励学生创新，旨在将地方美食推广给全国乃至全世界更多的食客。”",
+    "在学校之外，王力群已为餐饮企业以及城乡社区培训了1000多名厨师。他还为山西300多名服刑人员举办了培训班，希望让他们掌握职业技能，帮助他们在获释后谋生。"
+   ],
+   "url": "https://epaper.chinadaily.com.cn/a/202612/18/WS6b248257e4b07a432ddcb243.html",
+   "vocab": [
+    {
+     "ipa": "ˈesns",
+     "main": "精髓，本质",
+     "syn": "core",
+     "tag": "超纲词",
+     "word": "essence"
+    },
+    {
+     "ipa": "ˌgæstrəˈnɒmɪk",
+     "main": "美食的，烹饪的",
+     "syn": "culinary",
+     "tag": "超纲词",
+     "word": "gastronomic"
+    },
+    {
+     "ipa": "ɔːˈspɪʃəs",
+     "main": "吉祥的，吉利的",
+     "syn": "favorable",
+     "tag": "超纲词",
+     "word": "auspicious"
+    },
+    {
+     "ipa": "ˈtestəmənt",
+     "main": "明证，证明；n. 遗嘱",
+     "syn": "evidence",
+     "tag": "超纲词",
+     "word": "testament"
+    },
+    {
+     "ipa": "ɪkˈskwɪzɪt",
+     "main": "精湛的，精美的；adj. 敏锐的，强烈的",
+     "syn": "refined",
+     "tag": "超纲词",
+     "word": "exquisite"
+    },
+    {
+     "ipa": "deft",
+     "main": "灵巧的，熟练的",
+     "syn": "skillful",
+     "tag": "超纲词",
+     "word": "deft"
+    },
+    {
+     "ipa": "ˈmezməraɪzɪŋ",
+     "main": "令人着迷的，极具吸引力的",
+     "syn": "captivating",
+     "tag": "超纲词",
+     "word": "mesmerizing"
+    },
+    {
+     "ipa": "ɪnˈkluːsɪvnəs",
+     "main": "包容（性）",
+     "syn": "openness",
+     "tag": "超纲词",
+     "word": "inclusiveness"
+    }
+   ],
+   "wc": 1128
+  }
+ ]
+}

@@ -1,5 +1,70 @@
 [
  {
+  "date": "2027-01-01",
+  "n": 6,
+  "total_vocab": 48,
+  "pages": 17,
+  "pdf": "2027-01-01.pdf",
+  "trial": false,
+  "articles": [
+   {
+    "topic": "环境",
+    "title": "Przewalski's horses settling into new home",
+    "wc": 467,
+    "source": "China Daily",
+    "sdate": "2026-12-28",
+    "vocab": 8,
+    "url": "https://www.chinadaily.com.cn/a/202612/28/WS6b31b883e4b03ebf851a4a9e.html"
+   },
+   {
+    "topic": "心理健康",
+    "title": "A matter of time and mind",
+    "wc": 468,
+    "source": "China Daily",
+    "sdate": "2026-12-26",
+    "vocab": 8,
+    "url": "https://www.chinadaily.com.cn/a/202612/26/WS6b2f472be4b03ebf851a4889.html"
+   },
+   {
+    "topic": "科技",
+    "title": "Innovative tech being tested across real-world scenarios",
+    "wc": 463,
+    "source": "China Daily",
+    "sdate": "2026-12-14",
+    "vocab": 8,
+    "url": "https://www.chinadaily.com.cn/a/202612/14/WS6b1f5835e4b03ebf851a20df.html"
+   },
+   {
+    "topic": "经济与职场",
+    "title": "Job creation, stabilizing growth focus in 2027",
+    "wc": 420,
+    "source": "China Daily",
+    "sdate": "2026-12-16",
+    "vocab": 8,
+    "url": "https://www.chinadaily.com.cn/a/202612/16/WS6b21e734e4b03ebf851a2807.html"
+   },
+   {
+    "topic": "教育",
+    "title": "Leveraging classrooms to pass on heritage",
+    "wc": 450,
+    "source": "China Daily",
+    "sdate": "2026-12-26",
+    "vocab": 8,
+    "url": "https://www.chinadaily.com.cn/a/202612/26/WS6b2f4270e4b03ebf851a487e.html"
+   },
+   {
+    "topic": "传统文化",
+    "title": "Shanxi serves up its emblematic dishes and rich meals to the world",
+    "wc": 1128,
+    "source": "China Daily",
+    "sdate": "2026-12-18",
+    "vocab": 8,
+    "url": "https://epaper.chinadaily.com.cn/a/202612/18/WS6b248257e4b07a432ddcb243.html"
+   }
+  ],
+  "series": "A"
+ },
+ {
   "date": "2026-12-31",
   "n": 6,
   "total_vocab": 48,

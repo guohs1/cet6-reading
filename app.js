@@ -735,6 +735,14 @@
       (m.format === 'long' ? ' · 长篇快速阅读' : '') +
       (m.kind === 'original_inspired' ? ' · 原创改编练习文' : '') +
       (speechSupported ? ' · 双击英文单词可发音' : '')));
+    if (m.url) {
+      var urlLine = el('div', 'reader-src');
+      var urlLink = document.createElement('a');
+      urlLink.href = m.url; urlLink.target = '_blank'; urlLink.rel = 'noopener';
+      urlLink.textContent = '原文：' + m.url;
+      urlLine.appendChild(urlLink);
+      headEl.appendChild(urlLine);
+    }
     renderCheckin();
     bodyEl.innerHTML = '<p class="empty">加载中…</p>';
     tabsEl.innerHTML = '';
