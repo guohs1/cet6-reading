@@ -67,22 +67,76 @@ function applySkin(name,announce){
 $$('[data-skin-btn]').forEach(b=>b.onclick=()=>applySkin(b.dataset.skinBtn,true));
 applySkin(load(LS.skin,'cream'));
 function toast(m){const t=$('#toast');t.textContent=m;t.hidden=false;requestAnimationFrame(()=>t.classList.add('show'));clearTimeout(t._h);t._h=setTimeout(()=>{t.classList.remove('show');setTimeout(()=>t.hidden=true,300)},1900)}
-let enVoice=null,dictAudio=null;
+let enVoice=null,curAudio=null,speakSeq=0;
 function pickVoice(){try{const vs=speechSynthesis.getVoices();enVoice=vs.find(v=>/^en[-_]US/i.test(v.lang)&&/google|samantha|zira|aria/i.test(v.name))||vs.find(v=>/^en[-_]US/i.test(v.lang))||vs.find(v=>/^en/i.test(v.lang))||null}catch{}}
 try{pickVoice();speechSynthesis.onvoiceschanged=pickVoice}catch{}
-function speak(w,audioUrl){
+/* 发音提速：真人音频直链（有道美音）+ 预加载缓存 + 按下即播。
+   旧版全靠 TTS：首次合成/选声慢、语速又慢。音频文件只有几 KB，
+   预加载命中时点下即出声；未命中时与 TTS 竞速，音频 700ms 内没出声就先用 TTS 兜底。 */
+const audioCache=new Map(); // 清洗后词 -> HTMLAudioElement（已预加载）
+function speakText(w){return String(w).replace(/[’‘]/g,"'")
+  .replace(/\([^)]*\)/g,' ').replace(/\.\.\./g,' ')
+  .split('/')[0].replace(/\b(sb|sth)\b/gi,' ')
+  .replace(/[^A-Za-z' -]/g,' ').replace(/\s+/g,' ').trim()}
+const audioUrlFor=t=>'https://dict.youdao.com/dictvoice?audio='+encodeURIComponent(t)+'&type=2';
+function preloadAudio(w){
+  const t=speakText(w);if(!t||audioCache.has(t))return audioCache.get(t);
+  if(audioCache.size>160){const k=audioCache.keys().next().value;audioCache.delete(k)} // 防无限涨
+  const a=new Audio();a.preload='auto';a.src=audioUrlFor(t);
+  audioCache.set(t,a);return a;
+}
+function preloadMany(words,delay=0){ // 分批预加载，避免一口气几百个请求
+  [...new Set((words||[]).map(x=>typeof x==='string'?x:x?.w).filter(Boolean))].slice(0,40)
+    .forEach((w,i)=>setTimeout(()=>preloadAudio(w),delay+i*60));
+}
+function stopSpeak(){
   try{speechSynthesis.cancel()}catch{}
-  if(dictAudio){try{dictAudio.pause();dictAudio.currentTime=0}catch{}}
-  if(audioUrl){
-    dictAudio=new Audio(audioUrl);dictAudio.preload='auto';dictAudio.playbackRate=1.08;
-    dictAudio.play().catch(()=>speak(w));return;
-  }
+  if(curAudio){try{curAudio.pause();curAudio.currentTime=0}catch{}curAudio=null}
+}
+function ttsSpeak(t){
   try{
-    const u=new SpeechSynthesisUtterance(w);u.lang='en-US';u.rate=1.05;u.pitch=1;
+    const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=1.1;u.pitch=1;
     if(enVoice)u.voice=enVoice;
     speechSynthesis.speak(u);
   }catch{toast('当前浏览器不支持发音')}
 }
+function speak(w,audioUrl){
+  const t=speakText(w);if(!t)return;
+  const seq=++speakSeq;stopSpeak(); // 连点直接切换，不排队
+  const a=audioUrl?Object.assign(new Audio(audioUrl),{preload:'auto'}):preloadAudio(t);
+  curAudio=a;a.playbackRate=1.12; // 真人音频再提一点速
+  try{a.currentTime=0}catch{}
+  let started=false;
+  a.onplaying=()=>{started=true};
+  const fallback=setTimeout(()=>{ // 音频迟迟不出声（弱网/接口慢）→ TTS 兜底，不干等
+    if(seq===speakSeq&&!started){try{a.pause()}catch{}if(curAudio===a)curAudio=null;ttsSpeak(t)}
+  },700);
+  a.addEventListener('playing',()=>clearTimeout(fallback),{once:true});
+  a.addEventListener('loadedmetadata',()=>{ // 有道对个别短语返回120B空音频，时长异常就切TTS
+    if(seq===speakSeq&&a.duration&&a.duration<0.25){clearTimeout(fallback);try{a.pause()}catch{}ttsSpeak(t)}
+  },{once:true});
+  a.play().catch(()=>{clearTimeout(fallback);if(seq===speakSeq)ttsSpeak(t)});
+}
+/* 按下即播（不等 click 抬起）+ 悬停/触摸预取：列表、闪卡、默写、词典发音按钮统一走这里 */
+document.addEventListener('pointerdown',e=>{
+  const b=e.target.closest('[data-act="speak"],#flashSpeak,#dictSpeak,.dict-speak-btn,#dictSpeakOnly');
+  if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.id==='flashSpeak'){deck[cardIdx]&&speak(deck[cardIdx].w)}
+  else if(b.id==='dictSpeak'){dictDeck[dictIdx]&&speak(dictDeck[dictIdx].w)}
+  else if(b.classList.contains('dict-speak-btn'))speak(b.dataset.word,b.dataset.audio||undefined);
+  else if(b.id==='dictSpeakOnly')speak(b.dataset.word||'');
+  else{const tr=b.closest('tr');if(tr)speak(tr.dataset.w)}
+  b._spokeAt=Date.now();
+},true);
+document.addEventListener('click',e=>{ // 吞掉 pointerdown 已播过的那次 click，防重播；键盘回车(detail=0)照常走原 handler
+  const b=e.target.closest?.('[data-act="speak"],#flashSpeak,#dictSpeak,.dict-speak-btn,#dictSpeakOnly');
+  if(b&&e.detail>0&&Date.now()-(b._spokeAt||0)<600){e.preventDefault();e.stopPropagation()}
+},true);
+document.addEventListener('pointerover',e=>{
+  const b=e.target.closest?.('[data-act="speak"]');if(!b)return;
+  const tr=b.closest('tr');if(tr)preloadAudio(tr.dataset.w);
+},{passive:true});
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function showView(name){
   $$('.view').forEach(v=>v.classList.toggle('active',v.id==='view-'+name));
@@ -151,6 +205,7 @@ function openUnit(bi,ui){
     $('#unitTbody').innerHTML=list.map(rowHtml).join('');
   });
   $('#unitTbody').innerHTML=entries.map(rowHtml).join('');
+  preloadMany(entries.slice(0,40)); // 进单元就预加载前40词音频，点音标即出声
   showView('unit');
 }
 function rowHtml(w){
@@ -198,6 +253,7 @@ function showCard(){
   $('#flashNext').textContent=`${w.book} · ${w.unit}${w.section?' · '+w.section:''} · `+(s?`复习等级 ${Math.min(s.level,6)}/6 · 下次复习 ${s.due}`:'新词');
   $('#cardCounter').textContent=`${deckLabel} · 第 ${cardIdx+1} / ${deck.length} 张`;
   $('#cardBar').style.width=(cardIdx/deck.length*100)+'%';
+  preloadMany(deck.slice(cardIdx,cardIdx+4)); // 当前+下3张闪卡音频预加载
   $('#sessionInfo').textContent=session.done?`本轮 ${session.done} 张：认识 ${session.yes} · 模糊 ${session.mid} · 不认识 ${session.no}`:'';
 }
 function grade(g){ // 0不认识 1模糊 2认识
@@ -244,6 +300,7 @@ function showDict(){
   $('#dictTr').textContent=w.t;$('#dictPhon').textContent=w.p?`/${w.p}/`:'';
   const inp=$('#dictInput');inp.value='';inp.className='';inp.disabled=false;inp.focus();
   $('#dictFeedback').textContent='';$('#dictNext').hidden=true;
+  preloadMany(dictDeck.slice(dictIdx,dictIdx+3));
 }
 function checkDict(){
   const w=dictDeck[dictIdx];if(!w)return;
@@ -298,7 +355,7 @@ async function lookup(qRaw){
   if(localList.length){
     box.innerHTML=localList.map(w=>entryHtml({word:w.w,phonetic:w.p,zh:w.t,
       src:`本地词库 · ${w.book} ${w.unit}${w.section?' · '+w.section:''}`,meanings:[]},keyOf(w))).join('');
-    bindEntries(box);return;
+    bindEntries(box);preloadMany(localList);return;
   }
   const cache=load(LS.dictCache,{});
   if(cache[q]){box.innerHTML=entryHtml(cache[q],dictKey(q));bindEntries(box);return}
@@ -330,7 +387,7 @@ async function lookup(qRaw){
   }catch{
     box.innerHTML=`<div class="dict-entry"><h3>${esc(q)}</h3>
       <p class="zh">本地词库没有这个词，在线词典也没查到（可能拼写有误或网络/API 暂时不可用）。</p>
-      <p><button class="btn small ghost" id="dictSpeakOnly">🔊 听发音</button>
+      <p><button class="btn small ghost" id="dictSpeakOnly" data-word="${esc(q)}">🔊 听发音</button>
       <button class="btn small" id="dictAddOnly">☆ 加入生词本</button></p></div>`;
     $('#dictSpeakOnly').onclick=()=>speak(q);
     $('#dictAddOnly').onclick=()=>{fav.add(dictKey(q));persist();toast('已加入生词本')};
