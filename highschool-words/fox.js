@@ -59,6 +59,22 @@ document.addEventListener('keydown',function(e){var v=document.getElementById('v
  if(!v||!v.classList.contains('active'))return;
  if(e.key==='ArrowRight')gradeReact(2);else if(e.key==='ArrowLeft')gradeReact(0);else if(e.key==='ArrowDown')gradeReact(1);});
 ['pointerdown','keydown','scroll'].forEach(function(ev){document.addEventListener(ev,function(){if(!root.classList.contains('sleeping'))wake();},{passive:true});});
+
+/* 待机小动作循环：明显但不抢内容，睡觉/拖拽/互动时暂停 */
+var idleActs=['idle-hop','idle-stretch','idle-spin','idle-sway'];
+function idleLoop(){
+ setTimeout(function(){
+  var busy=root.classList.contains('sleeping')||root.classList.contains('dragging')||/act-/.test(root.className)||foxState!=='idle';
+  if(!busy){
+   var cls=pick(idleActs);
+   root.classList.add(cls);
+   if(cls==='idle-hop'||cls==='idle-spin')particles(['✦','★'],3);
+   setTimeout(function(){root.classList.remove(cls);},1300);
+  }
+  idleLoop();
+ },3600+Math.random()*2600);
+}
+idleLoop();
 wake();setTimeout(function(){say('我是陪背小狐狸，点点我试试 ✦',3600);particles(['✦','★'],5);},900);
 window.__fox={say:say,act:act,quiz:quiz,tap:onTap,gradeReact:gradeReact,setState:setState,state:function(){return foxState;}};
 })();
