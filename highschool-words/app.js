@@ -37,10 +37,14 @@ applyTheme(load(LS.theme,'light'));
 $('#themeBtn').onclick=()=>applyTheme(document.documentElement.dataset.theme==='dark'?'light':'dark');
 let fontScale=Math.min(1.4,Math.max(.85,Number(load(LS.fontScale,1))||1));
 function applyFontScale(){document.documentElement.style.setProperty('--word-scale',fontScale);save(LS.fontScale,fontScale);
-  $('#fontMinus').disabled=fontScale<=.86;$('#fontPlus').disabled=fontScale>=1.39;}
-$('#fontMinus').onclick=()=>{fontScale=Math.max(.85,+(fontScale-.1).toFixed(2));applyFontScale();toast('字体 '+Math.round(fontScale*100)+'%')};
-$('#fontReset').onclick=()=>{fontScale=1;applyFontScale();toast('字体 100%')};
-$('#fontPlus').onclick=()=>{fontScale=Math.min(1.4,+(fontScale+.1).toFixed(2));applyFontScale();toast('字体 '+Math.round(fontScale*100)+'%')};
+  $$('[data-font="minus"]').forEach(b=>b.disabled=fontScale<=.86);
+  $$('[data-font="plus"]').forEach(b=>b.disabled=fontScale>=1.39);}
+$$('[data-font]').forEach(b=>b.onclick=()=>{
+  if(b.dataset.font==='minus')fontScale=Math.max(.85,+(fontScale-.1).toFixed(2));
+  else if(b.dataset.font==='plus')fontScale=Math.min(1.4,+(fontScale+.1).toFixed(2));
+  else fontScale=1;
+  applyFontScale();toast('字体 '+Math.round(fontScale*100)+'%');
+});
 applyFontScale();
 function toast(m){const t=$('#toast');t.textContent=m;t.hidden=false;requestAnimationFrame(()=>t.classList.add('show'));clearTimeout(t._h);t._h=setTimeout(()=>{t.classList.remove('show');setTimeout(()=>t.hidden=true,300)},1900)}
 let enVoice=null,dictAudio=null;

@@ -268,7 +268,7 @@ html[data-theme="dark"] .btn.ghost{color:var(--gold);background:var(--navy2)}
 .font-size-ctrl button+button{border-left:1.5px dashed var(--line)}
 .font-size-ctrl button:hover{background:var(--pink-soft)}
 .font-size-ctrl button:disabled{opacity:.35;cursor:not-allowed}
-#fontMinus{font-size:13px}#fontReset{font-size:15px}#fontPlus{font-size:18px}
+[data-font=minus]{font-size:13px}[data-font=reset]{font-size:15px}[data-font=plus]{font-size:18px}
 .w-word,.flash-word,.dict-entry h3,.hero-search input,.dict-row input{font-family:var(--font-dict);letter-spacing:0}
 .w-word{font-size:calc(22px*var(--word-scale));font-weight:700;color:var(--word-ink)}
 .w-phon,.flash-phon,.dict-phon,.dict-entry .phon{font-family:var(--font-ipa);letter-spacing:0;color:var(--phon-ink);font-weight:600}
@@ -305,3 +305,8 @@ html[data-theme="dark"] .btn.ghost{color:var(--gold);background:var(--navy2)}
 .trio-card span{display:block;font-weight:800;font-size:17px}
 .trio-card small{display:block;color:var(--phon-ink);font-weight:700;margin-top:3px}
 @media(max-width:720px){.trio{gap:9px}.trio-card{padding:9px 6px 12px;border-radius:22px}.trio-card span{font-size:14px}.trio-card small{font-size:11.5px}}
+
+.font-size-ctrl.prominent{width:max-content;margin:0 0 14px;background:var(--cream)}
+.font-size-label{font-size:13px;font-weight:800;color:var(--heading);padding:0 4px 0 12px}
+.card-top .font-size-ctrl.prominent{margin:0 10px 0 0}
+.card-top{flex-wrap:wrap;gap:8px}
