@@ -43,9 +43,21 @@ $('#fontReset').onclick=()=>{fontScale=1;applyFontScale();toast('字体 100%')};
 $('#fontPlus').onclick=()=>{fontScale=Math.min(1.4,+(fontScale+.1).toFixed(2));applyFontScale();toast('字体 '+Math.round(fontScale*100)+'%')};
 applyFontScale();
 function toast(m){const t=$('#toast');t.textContent=m;t.hidden=false;requestAnimationFrame(()=>t.classList.add('show'));clearTimeout(t._h);t._h=setTimeout(()=>{t.classList.remove('show');setTimeout(()=>t.hidden=true,300)},1900)}
+let enVoice=null,dictAudio=null;
+function pickVoice(){try{const vs=speechSynthesis.getVoices();enVoice=vs.find(v=>/^en[-_]US/i.test(v.lang)&&/google|samantha|zira|aria/i.test(v.name))||vs.find(v=>/^en[-_]US/i.test(v.lang))||vs.find(v=>/^en/i.test(v.lang))||null}catch{}}
+try{pickVoice();speechSynthesis.onvoiceschanged=pickVoice}catch{}
 function speak(w,audioUrl){
-  if(audioUrl){new Audio(audioUrl).play().catch(()=>speak(w));return}
-  try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(w);u.lang='en-US';u.rate=.85;speechSynthesis.speak(u)}catch{toast('当前浏览器不支持发音')}
+  try{speechSynthesis.cancel()}catch{}
+  if(dictAudio){try{dictAudio.pause();dictAudio.currentTime=0}catch{}}
+  if(audioUrl){
+    dictAudio=new Audio(audioUrl);dictAudio.preload='auto';dictAudio.playbackRate=1.08;
+    dictAudio.play().catch(()=>speak(w));return;
+  }
+  try{
+    const u=new SpeechSynthesisUtterance(w);u.lang='en-US';u.rate=1.05;u.pitch=1;
+    if(enVoice)u.voice=enVoice;
+    speechSynthesis.speak(u);
+  }catch{toast('当前浏览器不支持发音')}
 }
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function showView(name){
