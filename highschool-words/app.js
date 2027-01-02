@@ -1,6 +1,6 @@
 'use strict';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const LS={fav:'hsw2-fav',srs:'hsw2-srs',days:'hsw2-days',theme:'hsw2-theme',dictCache:'hsw2-dict-cache'};
+const LS={fav:'hsw2-fav',srs:'hsw2-srs',days:'hsw2-days',theme:'hsw2-theme',dictCache:'hsw2-dict-cache',fontScale:'hsw2-font-scale'};
 const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
 const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
 let WORDS=[],BY_KEY=new Map(),BY_WORD=new Map(),BOOKS=[];
@@ -35,6 +35,13 @@ let dictDeck=[],dictIdx=0,dictScore={ok:0,total:0};
 function applyTheme(t){document.documentElement.dataset.theme=t;$('#themeBtn').textContent=t==='dark'?'☀️':'🌙';save(LS.theme,t)}
 applyTheme(load(LS.theme,'light'));
 $('#themeBtn').onclick=()=>applyTheme(document.documentElement.dataset.theme==='dark'?'light':'dark');
+let fontScale=Math.min(1.4,Math.max(.85,Number(load(LS.fontScale,1))||1));
+function applyFontScale(){document.documentElement.style.setProperty('--word-scale',fontScale);save(LS.fontScale,fontScale);
+  $('#fontMinus').disabled=fontScale<=.86;$('#fontPlus').disabled=fontScale>=1.39;}
+$('#fontMinus').onclick=()=>{fontScale=Math.max(.85,+(fontScale-.1).toFixed(2));applyFontScale();toast('字体 '+Math.round(fontScale*100)+'%')};
+$('#fontReset').onclick=()=>{fontScale=1;applyFontScale();toast('字体 100%')};
+$('#fontPlus').onclick=()=>{fontScale=Math.min(1.4,+(fontScale+.1).toFixed(2));applyFontScale();toast('字体 '+Math.round(fontScale*100)+'%')};
+applyFontScale();
 function toast(m){const t=$('#toast');t.textContent=m;t.hidden=false;requestAnimationFrame(()=>t.classList.add('show'));clearTimeout(t._h);t._h=setTimeout(()=>{t.classList.remove('show');setTimeout(()=>t.hidden=true,300)},1900)}
 function speak(w,audioUrl){
   if(audioUrl){new Audio(audioUrl).play().catch(()=>speak(w));return}
