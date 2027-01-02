@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>高中英语单词 · 北师大版全7册</title>
 <meta name="description" content="北师大版高中英语词汇：7册21单元，闪卡、艾宾浩斯复习、默写、生词本">
+<script>try{var _sk=JSON.parse(localStorage.getItem('hsw2-skin')||'"cream"');if(['cream','star','mint'].includes(_sk))document.documentElement.dataset.skin=_sk}catch(e){}</script>
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="fox.css">
 </head>
@@ -32,8 +33,14 @@
       <span class="petal p1"></span><span class="petal p2"></span><span class="petal p3"></span>
       <span class="deco d1">✦</span><span class="deco d2">★</span><span class="deco d3">✿</span>
       <div class="mascot" aria-hidden="true">
-        <img class="mascot-img" data-asset="girl-wordcard" alt="原创成年女性动漫立绘抱着单词书">
-        <div class="mascot-bubble">陪你背完 7 册呀 ✦</div>
+        <img class="mascot-img" id="heroMascot" data-asset="girl-wordcard" alt="单词卡少女主题角色">
+        <div class="mascot-bubble" id="mascotBubble">陪你背完 7 册呀 ✦</div>
+      </div>
+      <div class="skin-switch" role="group" aria-label="主题风格切换">
+        <span class="skin-switch-label">主题</span>
+        <button type="button" class="skin-btn active" data-skin-btn="cream" aria-pressed="true" title="奶油金 · 单词卡少女"><img data-asset="girl-wordcard" alt=""><span>奶油金</span></button>
+        <button type="button" class="skin-btn" data-skin-btn="star" aria-pressed="false" title="星空蓝紫 · 星空书少女"><img data-asset="girl-starbook" alt=""><span>星空</span></button>
+        <button type="button" class="skin-btn" data-skin-btn="mint" aria-pressed="false" title="薄荷清新 · 奖杯少女"><img data-asset="girl-trophy" alt=""><span>薄荷</span></button>
       </div>
       <p class="eyebrow">北师大版 · 全 7 册 · 21 单元</p>
       <h1 class="font-display">把<span class="hl">单词</span>，<br>一册一册背完。</h1>
@@ -53,11 +60,6 @@
       <p class="streak" id="streakText"></p>
     </div>
     
-    <div class="trio" aria-label="三位陪背角色">
-      <button class="trio-card" data-go="home"><img data-asset="girl-wordcard" alt="单词卡少女"><span>单词卡少女</span><small>陪你背新词</small></button>
-      <button class="trio-card" data-view-go="fav"><img data-asset="girl-starbook" alt="星空单词书少女"><span>星空书少女</span><small>守着生词本</small></button>
-      <button class="trio-card" data-view-go="stats"><img data-asset="girl-trophy" alt="奖杯少女"><span>奖杯少女</span><small>为进度喝彩</small></button>
-    </div>
     <h2 class="section-title font-display">七册词汇</h2>
     <div class="book-grid" id="bookGrid"></div>
     <p class="source-note">词表按《北师大版高中英语词汇表（全7册）》图片版逐词识别整理：7册×3单元，共2124词，含音标、词性、释义与教材页码。</p>
@@ -147,12 +149,12 @@
     <div class="table-wrap"><table class="word-table">
       <thead><tr><th>单词</th><th>音标</th><th>释义</th><th class="col-act">操作</th></tr></thead>
       <tbody id="favTbody"></tbody></table></div>
-    <div class="empty" id="favEmpty" hidden><img class="empty-img" data-asset="girl-starbook" alt="原创二次元少女捧着星空单词书"><p>生词本还是空的，背词时点「不认识」或 ☆ 收藏会自动收进来。</p></div>
+    <div class="empty" id="favEmpty" hidden><img class="empty-img theme-mascot-img" data-asset="girl-wordcard" alt="当前主题角色"><p>生词本还是空的，背词时点「不认识」或 ☆ 收藏会自动收进来。</p></div>
   </section>
 
   <!-- 进度 -->
   <section id="view-stats" class="view">
-    <div class="achieve-banner"><img data-asset="girl-trophy" alt="原创二次元少女举起金色奖杯">
+    <div class="achieve-banner"><img class="theme-mascot-img" data-asset="girl-wordcard" alt="当前主题角色">
       <div><h2 class="section-title font-display">学习进度</h2><p class="muted">每背完一单元，就离奖杯近一步 ✦</p></div></div>
     <div class="stat-grid" id="statGrid"></div>
     <h3 class="sub-title">未来 7 天复习排期（艾宾浩斯）</h3>

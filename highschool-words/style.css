@@ -297,16 +297,81 @@ html[data-theme="dark"] .btn.ghost{color:var(--gold);background:var(--navy2)}
 }
 
 
-/* 三角色显眼展示（首页三卡，手机三列可见） */
-.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:22px 0 4px}
-.trio-card{border:3px solid var(--gold);background:var(--card);border-radius:28px;padding:14px 12px 16px;cursor:pointer;font:inherit;color:var(--heading);box-shadow:var(--shadow);transition:transform .22s cubic-bezier(.34,1.6,.4,1);text-align:center}
-.trio-card:hover{transform:translateY(-5px) rotate(-.6deg)}
-.trio-card img{width:100%;max-width:170px;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:999px 999px 22px 22px;border:3px solid var(--gold);display:block;margin:0 auto 10px}
-.trio-card span{display:block;font-weight:800;font-size:17px}
-.trio-card small{display:block;color:var(--phon-ink);font-weight:700;margin-top:3px}
-@media(max-width:720px){.trio{gap:9px}.trio-card{padding:9px 6px 12px;border-radius:22px}.trio-card span{font-size:14px}.trio-card small{font-size:11.5px}}
 
 .font-size-ctrl.prominent{width:max-content;margin:0 0 14px;background:var(--cream)}
 .font-size-label{font-size:13px;font-weight:800;color:var(--heading);padding:0 4px 0 12px}
 .card-top .font-size-ctrl.prominent{margin:0 10px 0 0}
 .card-top{flex-wrap:wrap;gap:8px}
+
+/* ===== 三种主题风格（角色=主题）：cream 奶油金 / star 星空蓝紫 / mint 薄荷清新 =====
+   与深色模式正交：data-skin 选主题，data-theme 选明暗；三主题均保证文字高对比 */
+:root{--hl:#8a6d2f;--primary2:#4a3f8f;--on-primary:#f7ead0;--gold-light:#e6cf9f;--muted:#5f5980}
+html[data-skin="cream"]{--hl:#8a6d2f;--primary2:#4a3f8f;--on-primary:#f7ead0;--pink-deep:#5f47b8;--accent:#5f47b8}
+html[data-skin="star"]{
+  --ink:#2b2a55;--heading:#1e1c4e;--muted:#454272;--word-ink:#1b1947;--phon-ink:#3a3770;--tr-ink:#29265c;
+  --pink:#a5b4fc;--pink-deep:#3f35a3;--pink-soft:#e3e6ff;--cream:#e7e9ff;--peach:#c9a86a;
+  --sky:#5b8def;--sky-soft:#dfeaff;--mint:#6fd3c0;--mint-soft:#e0f5ef;--lav:#8b7cf0;--lav-soft:#e9e4ff;
+  --gold:#c9a86a;--gold-deep:#75581a;--gold-light:#e8d29e;--navy:#141432;--navy2:#2e2a6e;--primary2:#5748c9;--on-primary:#f0eaff;--hl:#3f35a3;
+  --card:#fbfbff;--line:#c0c6ee;--mist:#eceeff;--accent:#4c3fc0;
+  --shadow:0 2px 0 #c0c6ee,0 12px 24px -12px rgb(30 28 78/.30);
+  --shadow-lg:0 3px 0 #a5aee4,0 24px 40px -16px rgb(30 28 78/.42);
+}
+html[data-skin="mint"]{
+  --ink:#173f36;--heading:#0d332b;--muted:#3a5f54;--word-ink:#0b2f2a;--phon-ink:#2f554b;--tr-ink:#143c33;
+  --pink:#8fd8c0;--pink-deep:#0a5c52;--pink-soft:#dcf3e8;--cream:#e2f6ec;--peach:#c8a86b;
+  --sky:#38b6a5;--sky-soft:#dff6f1;--mint:#34c99a;--mint-soft:#dcf7ec;--lav:#7bc8a4;--lav-soft:#e4f5ec;
+  --gold:#c8a86b;--gold-deep:#75581a;--gold-light:#e8d29e;--navy:#082622;--navy2:#0f5a4f;--primary2:#14957c;--on-primary:#eafff5;--hl:#0a5c52;
+  --card:#fdfffc;--line:#b9dfcf;--mist:#eaf7f0;--accent:#0f766e;
+  --shadow:0 2px 0 #b9dfcf,0 12px 24px -12px rgb(13 51 43/.26);
+  --shadow-lg:0 3px 0 #93c9b2,0 24px 40px -16px rgb(13 51 43/.38);
+}
+html[data-skin="star"][data-theme="dark"]{
+  --ink:#eceaff;--heading:#f6f3ff;--muted:#cfcbf2;--word-ink:#fff8e1;--phon-ink:#dcd8ff;--tr-ink:#f0ecff;
+  --pink:#a5b4fc;--pink-deep:#c9bfff;--pink-soft:#2c2a63;--cream:#26265c;--peach:#d9bd85;
+  --sky:#7dd3fc;--sky-soft:#1d3350;--mint:#8fe8cc;--mint-soft:#173d33;--lav:#c4a7f5;--lav-soft:#31265a;
+  --gold:#d9bd85;--gold-deep:#ecd7a4;--navy:#0b0b22;--navy2:#3a3491;--primary2:#5b4bc4;--on-primary:#f4f0ff;--hl:#d9c8ff;
+  --card:#1d1d45;--line:#4a4a94;--mist:#0f0f2c;--accent:#c9bfff;
+}
+html[data-skin="mint"][data-theme="dark"]{
+  --ink:#e8f8f1;--heading:#f4fff9;--muted:#c2e6d8;--word-ink:#f6fff9;--phon-ink:#d2f0e2;--tr-ink:#ecfff5;
+  --pink:#6ee7c8;--pink-deep:#8df0d2;--pink-soft:#1d4a40;--cream:#1c443b;--peach:#d9bd85;
+  --sky:#5eead4;--sky-soft:#123c3a;--mint:#6ee7b7;--mint-soft:#123f31;--lav:#a7f3d0;--lav-soft:#1d4a40;
+  --gold:#d9bd85;--gold-deep:#ecd7a4;--navy:#061d19;--navy2:#17705f;--primary2:#1a9c80;--on-primary:#f0fff7;--hl:#8df0d2;
+  --card:#15362f;--line:#33705f;--mist:#0b241f;--accent:#8df0d2;
+}
+html[data-skin="cream"][data-theme="dark"]{--hl:#e8d29e;--primary2:#5748c9;--on-primary:#f7ead0}
+/* 主题化主按钮/选中态/hero（覆盖写死的蓝紫渐变与金字） */
+.btn.primary,.nav-btn.active,.chip.active,.eyebrow,.toast,.cal-day.done,.brand-mark{
+  background:linear-gradient(135deg,var(--navy2),var(--primary2));color:var(--on-primary)}
+.btn.primary:hover{color:var(--on-primary)}
+.eyebrow{color:var(--on-primary)}
+.unit-btn .u-prog{background:var(--navy2);color:var(--on-primary)}
+.hero h1 .hl{color:var(--hl)}
+.btn.ghost{color:var(--heading)}
+.btn.ghost:hover{background:var(--pink-soft);color:var(--heading)}
+html[data-theme="dark"] .btn.ghost{color:var(--on-primary);background:var(--navy2)}
+.state-tag.new{color:var(--pink-deep)}
+.dict-entry .src{background:var(--navy2);color:var(--on-primary)}
+.progress-bar{background:repeating-linear-gradient(45deg,var(--gold) 0 12px,var(--gold-light) 12px 24px)}
+html[data-skin="star"] .hero{background:linear-gradient(150deg,#dfe3ff,#fbfbff 48%,#e9e4ff)}
+html[data-skin="mint"] .hero{background:linear-gradient(150deg,#dcf5e9,#fdfffc 48%,#dff6f1)}
+html[data-skin="star"][data-theme="dark"] .hero{background:linear-gradient(150deg,#2c2a6e,#141432 60%,#1d2a52)}
+html[data-skin="mint"][data-theme="dark"] .hero{background:linear-gradient(150deg,#1d4a40,#0b241f 60%,#123c3a)}
+.hero,.book-card,.today-card,.table-wrap,.flash-face,.dict-card,.dict-entry,.stat-card{transition:background .3s,border-color .3s,color .3s}
+/* 主题切换：带角色小头像的胶囊按钮，流式排版不遮内容 */
+.skin-switch{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 18px;position:relative;z-index:3}
+.skin-switch-label{font-size:13px;font-weight:800;color:var(--heading);letter-spacing:.12em}
+.skin-btn{display:inline-flex;align-items:center;gap:8px;border:2.5px solid var(--line);background:var(--card);color:var(--heading);
+  font:inherit;font-weight:800;font-size:14px;border-radius:999px;padding:4px 14px 4px 4px;min-height:44px;cursor:pointer;
+  box-shadow:0 2px 0 var(--line);transition:all .18s cubic-bezier(.34,1.6,.4,1)}
+.skin-btn img{width:34px;height:34px;border-radius:50%;object-fit:cover;object-position:top;border:2px solid var(--gold);display:block}
+.skin-btn:hover{transform:translateY(-2px) rotate(-.5deg);border-color:var(--gold)}
+.skin-btn.active{background:linear-gradient(135deg,var(--navy2),var(--primary2));color:var(--on-primary);border-color:var(--gold);box-shadow:0 3px 0 var(--navy)}
+.skin-btn.active img{border-color:var(--on-primary)}
+.skin-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media(max-width:720px){
+  .skin-switch{max-width:calc(100% - 118px);gap:6px}
+  .skin-switch-label{display:none}
+  .skin-btn{font-size:12.5px;padding:3px 10px 3px 3px;min-height:40px}
+  .skin-btn img{width:28px;height:28px}
+}

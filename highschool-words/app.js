@@ -1,6 +1,6 @@
 'use strict';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const LS={fav:'hsw2-fav',srs:'hsw2-srs',days:'hsw2-days',theme:'hsw2-theme',dictCache:'hsw2-dict-cache',fontScale:'hsw2-font-scale'};
+const LS={fav:'hsw2-fav',srs:'hsw2-srs',days:'hsw2-days',theme:'hsw2-theme',dictCache:'hsw2-dict-cache',fontScale:'hsw2-font-scale',skin:'hsw2-skin'};
 const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
 const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
 let WORDS=[],BY_KEY=new Map(),BY_WORD=new Map(),BOOKS=[];
@@ -46,6 +46,26 @@ $$('[data-font]').forEach(b=>b.onclick=()=>{
   applyFontScale();toast('字体 '+Math.round(fontScale*100)+'%');
 });
 applyFontScale();
+
+/* 三种主题风格：每个角色对应一种主题，切换整站配色 + hero 角色 */
+const SKINS={
+  cream:{asset:'girl-wordcard',name:'奶油金',bubble:'陪你背完 7 册呀 ✦',alt:'单词卡少女主题角色'},
+  star:{asset:'girl-starbook',name:'星空蓝紫',bubble:'星空下背词，也很浪漫 ✦',alt:'星空书少女主题角色'},
+  mint:{asset:'girl-trophy',name:'薄荷清新',bubble:'背完这一册，奖杯是你的 ✦',alt:'奖杯少女主题角色'}
+};
+function assetUrl(key){return (window.HW_ASSETS&&window.HW_ASSETS[key])||('assets/'+key+'.webp')}
+function applySkin(name,announce){
+  if(!SKINS[name])name='cream';
+  document.documentElement.dataset.skin=name;save(LS.skin,name);
+  const sk=SKINS[name],url=assetUrl(sk.asset);
+  const hero=$('#heroMascot');if(hero){hero.src=url;hero.alt=sk.alt}
+  const bubble=$('#mascotBubble');if(bubble)bubble.textContent=sk.bubble;
+  $$('.theme-mascot-img').forEach(im=>{im.src=url;im.alt=sk.alt});
+  $$('[data-skin-btn]').forEach(b=>{const on=b.dataset.skinBtn===name;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on?'true':'false')});
+  if(announce)toast('已切换「'+sk.name+'」主题');
+}
+$$('[data-skin-btn]').forEach(b=>b.onclick=()=>applySkin(b.dataset.skinBtn,true));
+applySkin(load(LS.skin,'cream'));
 function toast(m){const t=$('#toast');t.textContent=m;t.hidden=false;requestAnimationFrame(()=>t.classList.add('show'));clearTimeout(t._h);t._h=setTimeout(()=>{t.classList.remove('show');setTimeout(()=>t.hidden=true,300)},1900)}
 let enVoice=null,dictAudio=null;
 function pickVoice(){try{const vs=speechSynthesis.getVoices();enVoice=vs.find(v=>/^en[-_]US/i.test(v.lang)&&/google|samantha|zira|aria/i.test(v.name))||vs.find(v=>/^en[-_]US/i.test(v.lang))||vs.find(v=>/^en/i.test(v.lang))||null}catch{}}
