@@ -69,7 +69,7 @@ function showView(name){
   if(name==='stats')renderStats();
 }
 $$('.nav-btn').forEach(b=>b.onclick=()=>showView(b.dataset.view));
-document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g)showView(g.dataset.go)});
+document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g)showView(g.dataset.go);const vg=e.target.closest('[data-view-go]');if(vg)showView(vg.dataset.viewGo)});
 
 function persist(){save(LS.fav,[...fav]);save(LS.srs,srs);$('#favBadge').textContent=fav.size}
 function markToday(){const days=load(LS.days,[]);if(!days.includes(todayStr())){days.push(todayStr());save(LS.days,days)}}
