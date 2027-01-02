@@ -236,6 +236,10 @@
     { id: 'checkin', icon: '🔥', name: '学习打卡', nameEn: 'Check-ins', desc: '读完打卡，看看连续坚持了几天', descEn: 'Check in after reading and keep your streak',
       numId: 'mod-checkin-num', num: '',
       action: function () { goView('wordbook'); } },
+    { id: 'highschool', icon: '🦊', name: '高中英语单词', nameEn: 'High-school words',
+      desc: '北师大版全7册 2124词：闪卡、默写、词典与小狐狸陪伴', descEn: 'BNU edition, 7 books, 2124 words: flashcards, dictation, dictionary',
+      num: '7册 21单元 · 开始背词 →', numEn: '7 books · 21 units →',
+      action: function () { location.href = 'highschool-words/'; } },
     { id: 'more', icon: '✨', name: '更多学科', nameEn: 'More subjects', placeholder: true,
       desc: '数学、物理等学科正在规划中', descEn: 'Maths, physics and more are being planned', num: '敬请期待', numEn: 'Coming soon',
       action: function () { showToast('更多学科正在规划中，以后会在这里出现～'); } }

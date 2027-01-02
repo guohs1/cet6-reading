@@ -1,0 +1,35 @@
+/* 陪伴小狐狸 fox.css —— 动漫风立绘版，独立文件 */
+#foxCompanion{position:fixed;right:10px;bottom:10px;z-index:999;width:118px;height:118px;touch-action:none;user-select:none;-webkit-user-select:none;cursor:pointer;font-family:inherit;-webkit-tap-highlight-color:transparent}
+#foxCompanion .fox-stage{position:absolute;inset:0;animation:foxBreathe 2.8s ease-in-out infinite;transform-origin:50% 92%}
+#foxCompanion .fox-img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transform:scale(.94);transition:opacity .22s ease,transform .28s cubic-bezier(.34,1.56,.64,1);pointer-events:none;filter:drop-shadow(0 8px 14px rgba(140,84,20,.30))}
+#foxCompanion .fox-img.active{opacity:1;transform:scale(1)}
+#foxCompanion.sleeping .fox-stage{animation-duration:4.6s}
+#foxCompanion .fox-zzz{position:absolute;right:6px;top:-6px;font-size:15px;color:#8a7bd8;opacity:0;pointer-events:none;font-weight:700;z-index:2}
+#foxCompanion.sleeping .fox-zzz{animation:foxZzz 2.4s ease-in-out infinite}
+#foxCompanion.act-jump .fox-stage{animation:foxJump .62s cubic-bezier(.34,1.56,.64,1)}
+#foxCompanion.act-spin .fox-stage{animation:foxSpin .72s cubic-bezier(.34,1.3,.64,1)}
+#foxCompanion.act-roll .fox-stage{animation:foxRoll .85s ease-in-out}
+#foxCompanion.act-shy .fox-stage{animation:foxShy .8s ease-in-out}
+#foxCompanion.act-happy .fox-stage{animation:foxHappy .7s ease-in-out}
+#foxCompanion.act-sad .fox-stage{animation:foxSad .8s ease-in-out}
+#foxCompanion.dragging{cursor:grabbing}
+#foxCompanion.dragging .fox-stage{animation:foxWiggle .4s ease-in-out infinite}
+.fox-bubble{position:absolute;right:100px;bottom:84px;width:max-content;max-width:230px;background:#fffdf4;color:#5b4636;border:2px solid #d3bc8e;border-radius:16px 16px 4px 16px;padding:9px 12px;font-size:14px;line-height:1.5;box-shadow:0 8px 22px rgba(120,90,40,.18);opacity:0;transform:translateY(8px) scale(.92);transform-origin:bottom right;transition:.28s cubic-bezier(.34,1.56,.64,1);pointer-events:none;z-index:3}
+.fox-bubble.show{opacity:1;transform:none;pointer-events:auto}
+.fox-bubble .fox-quiz-opts{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}
+.fox-bubble .fox-quiz-opts button{border:1.5px solid #d3bc8e;background:#fdf6e3;color:#5b4636;border-radius:999px;padding:3px 11px;font-size:13px;cursor:pointer}
+.fox-bubble .fox-quiz-opts button:hover{background:#f7e8c3}
+.fox-particle{position:absolute;left:50%;top:30%;pointer-events:none;font-size:16px;animation:foxParticle .95s ease-out forwards;z-index:2}
+html[data-theme="dark"] .fox-bubble,body.dark .fox-bubble{background:#23264d;color:#f3ead2;border-color:#c9a86a}
+@keyframes foxBreathe{0%,100%{transform:scale(1,1) rotate(-.6deg)}50%{transform:scale(1.015,.985) rotate(.6deg) translateY(1.5px)}}
+@keyframes foxJump{0%{transform:translateY(0)}35%{transform:translateY(-30px) scale(.96,1.05)}65%{transform:translateY(0) scale(1.06,.9)}100%{transform:none}}
+@keyframes foxSpin{0%{transform:rotate(0) translateY(0)}50%{transform:rotate(180deg) translateY(-16px)}100%{transform:rotate(360deg)}}
+@keyframes foxRoll{0%{transform:rotate(0)}100%{transform:rotate(-360deg) translateX(-6px)}}
+@keyframes foxShy{0%,100%{transform:rotate(0)}30%{transform:rotate(-7deg) translateY(3px)}65%{transform:rotate(6deg) translateY(3px)}}
+@keyframes foxHappy{0%,100%{transform:translateY(0)}30%{transform:translateY(-14px) rotate(-4deg)}60%{transform:translateY(-8px) rotate(4deg)}}
+@keyframes foxSad{0%,100%{transform:rotate(0)}40%{transform:rotate(-5deg) translateY(4px)}}
+@keyframes foxWiggle{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+@keyframes foxParticle{0%{opacity:1;transform:translate(-50%,0) scale(.7)}100%{opacity:0;transform:translate(calc(-50% + var(--dx,0px)),-62px) scale(1.25) rotate(24deg)}}
+@keyframes foxZzz{0%{opacity:0;transform:translateY(6px) scale(.7)}40%{opacity:1}100%{opacity:0;transform:translateY(-16px) scale(1.15)}}
+@media(max-width:480px){#foxCompanion{width:98px;height:98px;right:6px;bottom:6px}.fox-bubble{right:84px;bottom:70px;max-width:190px;font-size:13px}}
+@media(prefers-reduced-motion:reduce){#foxCompanion *{animation-duration:.01s!important}}

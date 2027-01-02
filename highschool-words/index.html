@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>高中英语单词 · 北师大版全7册</title>
+<meta name="description" content="北师大版高中英语词汇：7册21单元，闪卡、艾宾浩斯复习、默写、生词本">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="fox.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../"><span class="brand-mark">溪</span><span>溪寒 · 英语</span></a>
+    <nav class="top-nav">
+      <button data-view="home" class="nav-btn active">首页</button>
+      <button data-view="dict" class="nav-btn">词典</button>
+      <button data-view="fav" class="nav-btn">生词本 <span class="badge" id="favBadge">0</span></button>
+      <button data-view="stats" class="nav-btn">进度</button>
+    </nav>
+    <button id="themeBtn" class="icon-btn" aria-label="深色模式">🌙</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- 首页 -->
+  <section id="view-home" class="view active">
+    <div class="hero contours">
+      <span class="petal p1"></span><span class="petal p2"></span><span class="petal p3"></span>
+      <span class="deco d1">✦</span><span class="deco d2">★</span><span class="deco d3">✿</span>
+      <div class="mascot" aria-hidden="true">
+        <img class="mascot-img" data-asset="girl-wordcard" alt="原创成年女性动漫立绘抱着单词书">
+        <div class="mascot-bubble">陪你背完 7 册呀 ✦</div>
+      </div>
+      <p class="eyebrow">北师大版 · 全 7 册 · 21 单元</p>
+      <h1 class="font-display">把<span class="hl">单词</span>，<br>一册一册背完。</h1>
+      <p class="hero-sub"><span id="totalCount">…</span> 个高考大纲词 · 闪卡记忆 · 艾宾浩斯复习 · 默写检验</p>
+      <div class="hero-search">
+        <span>🔍</span>
+        <input id="homeSearch" type="search" placeholder="搜单词或中文，如 abandon / 放弃" autocomplete="off">
+      </div>
+      <div class="today-card">
+        <div>
+          <p class="today-title">今日任务</p>
+          <p class="today-desc" id="todayDesc">加载中…</p>
+          <div class="progress-track"><div id="todayBar" class="progress-bar"></div></div>
+        </div>
+        <button class="btn primary" id="startToday">开始学习 →</button>
+      </div>
+      <p class="streak" id="streakText"></p>
+    </div>
+    <h2 class="section-title font-display">七册词汇</h2>
+    <div class="book-grid" id="bookGrid"></div>
+    <p class="source-note">词表按《北师大版高中英语词汇表（全7册）》图片版逐词识别整理：7册×3单元，共2124词，含音标、词性、释义与教材页码。</p>
+  </section>
+
+  <!-- 单元 -->
+  <section id="view-unit" class="view">
+    <p class="crumb"><button class="link-btn" data-go="home">首页</button> › <span id="unitCrumb"></span></p>
+    <div class="unit-head">
+      <div><h2 class="font-display" id="unitTitle"></h2><p class="muted" id="unitMeta"></p></div>
+      <div class="unit-actions">
+        <button class="btn primary" id="unitFlash">闪卡背词</button>
+        <button class="btn ghost" id="unitDictation">默写模式</button>
+      </div>
+    </div>
+    <div class="chips" id="sectionChips"></div>
+    <div class="table-wrap"><table class="word-table">
+      <thead><tr><th>单词</th><th>音标</th><th>释义</th><th class="col-act">操作</th></tr></thead>
+      <tbody id="unitTbody"></tbody>
+    </table></div>
+  </section>
+
+  <!-- 闪卡 -->
+  <section id="view-cards" class="view">
+    <p class="crumb"><button class="link-btn" data-go="home">首页</button> › <span id="cardCrumb">闪卡</span></p>
+    <div class="card-top"><span class="muted" id="cardCounter"></span><span class="spacer"></span>
+      <button class="btn small ghost" id="exitCards">退出</button></div>
+    <div class="progress-track slim"><div id="cardBar" class="progress-bar"></div></div>
+    <div class="flash-scene">
+      <div class="flash-card" id="flashCard" tabindex="0">
+        <div class="flash-face front">
+          <p class="flash-word" id="flashWord">…</p>
+          <p class="flash-phon" id="flashPhon"></p>
+          <button class="btn small ghost" id="flashSpeak">🔊 发音</button>
+          <p class="flash-hint">点击翻面看释义 · 空格翻面 · ← 不认识 ↓ 模糊 → 认识</p>
+        </div>
+        <div class="flash-face back">
+          <p class="flash-word small" id="flashWordBack"></p>
+          <p class="flash-tr" id="flashTr"></p>
+          <p class="flash-next" id="flashNext"></p>
+        </div>
+      </div>
+    </div>
+    <div class="grade-row">
+      <button class="btn grade no" id="gradeNo">✗ 不认识</button>
+      <button class="btn grade mid" id="gradeMid">~ 模糊</button>
+      <button class="btn grade yes" id="gradeYes">✓ 认识</button>
+    </div>
+    <p class="muted center" id="sessionInfo"></p>
+  </section>
+
+  <!-- 默写 -->
+  <section id="view-dictation" class="view">
+    <p class="crumb"><button class="link-btn" data-go="home">首页</button> › 默写</p>
+    <div class="dict-card">
+      <p class="muted" id="dictCounter"></p>
+      <p class="dict-tr" id="dictTr">…</p>
+      <p class="dict-phon" id="dictPhon"></p>
+      <div class="dict-row">
+        <input id="dictInput" type="text" placeholder="拼写这个单词" autocomplete="off" autocapitalize="none">
+        <button class="btn primary" id="dictCheck">检查</button>
+        <button class="btn ghost" id="dictSpeak">🔊</button>
+      </div>
+      <p class="dict-feedback" id="dictFeedback"></p>
+      <button class="btn ghost" id="dictNext" hidden>下一个 →</button>
+    </div>
+  </section>
+
+  <!-- 词典 -->
+  <section id="view-dict" class="view">
+    <h2 class="section-title font-display">词典搜词</h2>
+    <div class="hero-search standalone"><span>🔍</span>
+      <input id="dictSearch" type="search" placeholder="输入任意英文单词或中文" autocomplete="off"></div>
+    <p class="muted" id="dictHint">先查本地高中词库，查不到自动调在线词典（含词性/英文释义/例句/真人发音）。</p>
+    <div id="dictResult"></div>
+  </section>
+
+  <!-- 生词本 -->
+  <section id="view-fav" class="view">
+    <div class="unit-head"><h2 class="section-title font-display">生词本</h2>
+      <div class="unit-actions">
+        <button class="btn primary" id="favFlash">闪卡复习</button>
+        <button class="btn ghost" id="exportFav">导出</button>
+        <button class="btn ghost danger-text" id="clearFav">清空</button>
+      </div></div>
+    <div class="table-wrap"><table class="word-table">
+      <thead><tr><th>单词</th><th>音标</th><th>释义</th><th class="col-act">操作</th></tr></thead>
+      <tbody id="favTbody"></tbody></table></div>
+    <div class="empty" id="favEmpty" hidden><img class="empty-img" data-asset="girl-starbook" alt="原创二次元少女捧着星空单词书"><p>生词本还是空的，背词时点「不认识」或 ☆ 收藏会自动收进来。</p></div>
+  </section>
+
+  <!-- 进度 -->
+  <section id="view-stats" class="view">
+    <div class="achieve-banner"><img data-asset="girl-trophy" alt="原创二次元少女举起金色奖杯">
+      <div><h2 class="section-title font-display">学习进度</h2><p class="muted">每背完一单元，就离奖杯近一步 ✦</p></div></div>
+    <div class="stat-grid" id="statGrid"></div>
+    <h3 class="sub-title">未来 7 天复习排期（艾宾浩斯）</h3>
+    <div class="schedule" id="schedule"></div>
+    <h3 class="sub-title">打卡日历（近 28 天）</h3>
+    <div class="calendar" id="calendar"></div>
+  </section>
+
+  <footer class="foot">
+    <p>数据来源：北师大版全7册词汇表图片版（2124词）· 词典兜底 ECDICT（MIT）· 进度保存在本机浏览器</p>
+    <p>Made by Xiaoqi</p>
+  </footer>
+</main>
+<div id="toast" class="toast" hidden></div>
+<div id="foxCompanion" title="陪背小狐狸"></div>
+<script src="assets-data.js"></script>
+<script src="app.js"></script>
+<script src="fox.js"></script>
+</body>
+</html>
