@@ -1,0 +1,692 @@
+{
+ "date": "2027-01-02",
+ "n": 6,
+ "total_vocab": 48,
+ "pages": 15,
+ "pdf": "2027-01-02.pdf",
+ "trial": false,
+ "articles": [
+  {
+   "topic": "科技",
+   "title": "Improved standards eyed for humanoid robots",
+   "source": "China Daily",
+   "sdate": "2026-12-19",
+   "url": "https://www.chinadaily.com.cn/a/202612/19/WS6b25c1a2e4b03ebf851a342c.html",
+   "en": [
+    "China plans to develop at least 100 key standards for humanoid robots by 2028, seeking to build on its manufacturing lead to compete with the United States for the next generation of industrial automation.",
+    "The Ministry of Industry and Information Technology and eight other government authorities released guidelines on Friday calling for the establishment of a comprehensive standards framework on humanoid robots by 2028, covering areas from artificial intelligence models and core components to safety and ethics. The plan also aims to include more than 200 companies and institutions to promote and implement the standards by 2028.",
+    "A day earlier, the State Administration for Market Regulation, China's market regulator, announced a national standard that will give each robot a unique 20-character identification code, paving the way for greater accountability as the machines enter factories, businesses and homes.",
+    "The identification code will comprise five characters identifying the manufacturer, seven describing the product and six representing its serial number. The remaining two characters will be reserved for future extensions and verification.",
+    "The standard calls for the code to be stored digitally and displayed in both human-readable and machine-readable formats. It must also appear on the robot itself, its outer packaging and accompanying documentation.",
+    "The regulator said the \"one robot, one code\" system would enable individual machines to be precisely identified and help ensure accountability for product quality as the industry grows.",
+    "Yin Chengxin, head of the development planning department at the secretariat of the MIIT's Standardization Technical Committee on Humanoid and Embodied Intelligence, said that common standards for mechanical and electrical connections and for testing performance could help suppliers mass-produce parts and reduce costs.",
+    "According to market consultancy IDC, Chinese manufacturers accounted for more than 95 percent of global humanoid robot shipments in the first half of 2026. But 69 percent of shipments were still for research, education, performances, exhibitions, and government data collection centers, down from 83.8 percent in 2025.",
+    "The International Organization for Standardization has also approved a Chinese proposal to develop an international standard for humanoid robot datasets. The project is now at the committee draft stage. The draft sets out quality, security and privacy requirements for datasets used to train, validate and test AI models for humanoid robots.",
+    "Wang Xingxing, founder of China's Unitree Robotics, said: \"For a robotic hand, picking up a bottle of water and picking up a small part pose completely different challenges. More efforts should be made to test robots on identical tasks to compare speed, success rates and consistency.\"",
+    "The US National Institute of Standards and Technology has also proposed benchmark tests to assess how well humanoids handle objects while moving and coordinate their movements in tight spaces."
+   ],
+   "trans": [
+    "中国计划到2028年制定至少100项人形机器人关键标准，力求凭借其制造业领先地位，与美国竞争下一代工业自动化。",
+    "工业和信息化部等八个政府部门周五发布指导意见，呼吁到2028年建立全面的人形机器人标准框架，涵盖从人工智能模型、核心部件到安全与伦理等领域。该计划还旨在到2028年让200多家企业和机构参与推广和实施这些标准。",
+    "一天前，中国的市场监管机构国家市场监督管理总局宣布了一项国家标准，将为每台机器人赋予一个由20个字符组成的唯一识别代码，为机器进入工厂、企业和家庭时加强责任追溯铺平道路。",
+    "该识别代码将由五位标识制造商的字符、七位描述产品的字符和六位代表其序列号的字符组成。剩下的两个字符将预留用于未来扩展和验证。",
+    "该标准要求代码以数字形式存储，并以人类可读和机器可读两种格式显示。它还必须出现在机器人本身、其外包装和随附文件上。",
+    "监管机构表示，“一机一码”系统将使单台机器能够被精确识别，并有助于在行业发展过程中确保产品质量责任。",
+    "工信部人形机器人与具身智能标准化技术委员会秘书处发展规划部负责人尹成鑫表示，机械与电气连接以及性能测试的通用标准，可以帮助供应商批量生产零部件并降低成本。",
+    "据市场咨询机构IDC的数据，2026年上半年，中国制造商占全球人形机器人出货量的95%以上。但69%的出货仍用于研究、教育、表演、展览和政府数据采集中心，低于2025年的83.8%。",
+    "国际标准化组织还批准了中国关于制定人形机器人数据集国际标准的提案。该项目目前处于委员会草案阶段。草案规定了用于训练、验证和测试人形机器人人工智能模型的数据集在质量、安全和隐私方面的要求。",
+    "中国宇树科技创始人王兴兴说：“对一只机械手来说，拿起一瓶水和拿起一个小零件是完全不同的挑战。应该付出更多努力，让机器人在相同任务上接受测试，以比较速度、成功率和一致性。”",
+    "美国国家标准与技术研究院也提出了基准测试，以评估人形机器人在移动时处理物体的能力，以及在狭窄空间中协调动作的能力。"
+   ],
+   "vocab": [
+    {
+     "word": "identification",
+     "ipa": "/aɪˌdentɪfɪˈkeɪʃn/",
+     "main": "n. 识别，辨认（文中指识别代码）；n. 身份证明",
+     "syn": "recognition",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "comprise",
+     "ipa": "/kəmˈpraɪz/",
+     "main": "v. 由……组成，包括",
+     "syn": "consist of",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "serial",
+     "ipa": "/ˈsɪəriəl/",
+     "main": "adj. 序列的，编号的（文中指序列号）；n. 连续剧，连载小说",
+     "syn": "sequential",
+     "tag": "超纲词"
+    },
+    {
+     "word": "accompanying",
+     "ipa": "/əˈkʌmpəniɪŋ/",
+     "main": "adj. 随附的，伴随的",
+     "syn": "attached",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "documentation",
+     "ipa": "/ˌdɒkjumenˈteɪʃn/",
+     "main": "n. 文件，文档（文中指随附文件）",
+     "syn": "documents",
+     "tag": "超纲词"
+    },
+    {
+     "word": "secretariat",
+     "ipa": "/ˌsekrəˈteəriət/",
+     "main": "n. 秘书处",
+     "syn": "administrative office",
+     "tag": "超纲词"
+    },
+    {
+     "word": "extensions",
+     "ipa": "/ɪkˈstenʃnz/",
+     "main": "n. 扩展，延伸（文中指预留的扩展字符位）",
+     "syn": "expansions",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "packaging",
+     "ipa": "/ˈpækɪdʒɪŋ/",
+     "main": "n. 包装（文中指机器人外包装）",
+     "syn": "wrapping",
+     "tag": "六级词汇"
+    }
+   ],
+   "long": [
+    {
+     "sent": "China plans to develop at least 100 key standards for humanoid robots by 2028, seeking to build on its manufacturing lead to compete with the United States for the next generation of industrial automation.",
+     "structure": "主句 China plans to develop at least 100 key standards for humanoid robots by 2028，主语 China、谓语 plans、不定式 to develop... 作宾语，by 2028 为时间状语；逗号后 seeking to build on... 是现在分词短语作伴随状语，其中 to compete with the United States for... 表目的，for the next generation of industrial automation 说明竞争的对象。",
+     "grammar": "主练点1：一般现在时表客观事实/习惯与现在进行时表当前趋势。plans 是一般现在时，报道的是现行计划这一客观事实，不强调此刻正在发生的动作；若要强调当前正在推进的趋势，则用现在进行时，如 The industry is growing（行业正在增长）。判断关键：一般现在时陈述事实、计划与规律，现在进行时突出当下阶段正在展开的变化。",
+     "trans": "中国计划到2028年制定至少100项人形机器人关键标准，力求凭借其制造业领先地位，与美国竞争下一代工业自动化。"
+    },
+    {
+     "sent": "The International Organization for Standardization has also approved a Chinese proposal to develop an international standard for humanoid robot datasets.",
+     "structure": "主句 The International Organization for Standardization has also approved a Chinese proposal，主语为组织名、谓语 has approved 为现在完成时、宾语 a Chinese proposal；不定式 to develop an international standard for humanoid robot datasets 作后置定语，说明提案的内容，for... 说明标准的对象。",
+     "grammar": "主练点2：现在完成时（have done）与过去时的时间界限。has approved 不带具体过去时间，强调批准已完成、项目随之进入草案阶段，结果与现在有关；对比前文 released guidelines on Friday、announced a national standard 用一般过去时，因为都带明确的过去时间（on Friday、a day earlier）。带明确过去时间只能用过去时，不能用现在完成时。",
+     "trans": "国际标准化组织还批准了中国关于制定人形机器人数据集国际标准的提案。"
+    }
+   ],
+   "imit": {
+    "q": "用一般现在时表计划、并用 seeking to… 分词短语表伴随目的仿写：这所大学计划到2030年开设至少20门人工智能课程，力求凭借其工程学科优势，与顶尖院校竞争下一代人才。",
+    "ans": "The university plans to offer at least 20 artificial intelligence courses by 2030, seeking to build on its strength in engineering to compete with top institutions for the next generation of talent."
+   },
+   "wc": 445
+  },
+  {
+   "topic": "环境",
+   "title": "A restored Qilihai is teeming with life",
+   "source": "China Daily",
+   "sdate": "2026-12-07",
+   "url": "https://www.chinadailyhk.com/hk/article/643850",
+   "en": [
+    "Despite the scaled-down team, they recently managed to record impressive numbers: 7,400 Oriental storks, over 3,800 Eurasian spoonbills, four red-crowned cranes, over 270 white-naped cranes, 460 grey cranes, more than 900 swans and 75,000 Baikal teals.",
+    "The red-crowned crane is a national first-class protected wildlife species. It is considered a \"flagship species\" for indicating the health of wetland ecosystems, Han said.",
+    "The sighting of red-crowned cranes in Qilihai in October, after a nearly 20-year absence, was hailed as a significant development. It signified that the continuous and systematic ecological restoration efforts have improved the water quality, mudflat conditions, and food resources in Qilihai Wetland to a level that can support the survival needs of the red-crowned cranes during their migratory stopovers, according to the local media.",
+    "\"Don't be fooled by the current abundance of birdlife. There was a time when this place almost said goodbye to its avian visitors,\" Han said.",
+    "The Qilihai Wetland, located on the East Asian-Australasian Flyway, is a crucial stopover and wintering site for migratory birds. However, in the 1990s, the area faced severe degradation due to silted channels and reduced rainfall. The number of visiting birds plummeted, and human activities like aquaculture and tourism flourished, further threatening the fragile ecosystem.",
+    "Recognizing its vital ecological role, local authorities initiated a series of restoration projects in 2017. These efforts included water diversion and reed bed restoration, which significantly improved the wetland's ecological health. The protected area expanded to 233.49 sq km, becoming a beacon of biodiversity with over 700 species and a vegetation coverage rate of more than 85 percent, according to a Xinhua News Agency report.",
+    "In 2024, the Qilihai Wetland management committee introduced an efficient, precise monitoring system, incorporating drones to oversee the vast and inaccessible areas.",
+    "These aerial \"patrollers\" provided real-time data on soil, air, and temperature conditions, enhancing the conservation efforts. Surveillance cameras, infrared cameras and voice-print collectors have also been set up in the reserve.",
+    "With the support of the smart monitoring system, the reserve can record between 500,000 and 600,000 migratory birds passing through annually, according to figures from the wetland management committee.",
+    "The number of bird species has increased from 182 decades ago to 313 at present.",
+    "Among these are 19 species of national first-class protected animals, such as the Oriental stork, white-naped crane, and red-crowned crane, and 52 species of national second-class protected animals, including the Eurasian spoonbill, grey crane, and whooper swan.",
+    "Each migration season, about 4,000 to 5,000 Oriental storks pass through the wetland, accounting for nearly half of its global population. Rare bird species such as the reed parrotbill, which had disappeared for many years, have also returned to settle in the area."
+   ],
+   "trans": [
+    "尽管团队规模缩小，他们最近仍记录到了惊人的数量：7400只东方白鹳、3800多只白琵鹭、4只丹顶鹤、270多只白枕鹤、460只灰鹤、900多只天鹅和75000只花脸鸭。",
+    "韩克武说，丹顶鹤是国家一级保护野生动物，被认为是表明湿地生态系统健康状况的“旗舰物种”。",
+    "10月在七里海发现丹顶鹤——这是近20年来首次出现——被誉为一项重大进展。据当地媒体报道，这表明持续、系统的生态修复工作已将七里海湿地的水质、滩涂条件和食物资源改善到能够满足丹顶鹤迁徙停歇期间生存需求的水平。",
+    "韩克武说：“不要被现在鸟类众多的景象迷惑。曾经有一段时间，这个地方几乎与它的鸟类访客告别了。”",
+    "七里海湿地位于东亚—澳大利西亚迁飞路线上，是候鸟重要的停歇地和越冬地。然而在20世纪90年代，由于河道淤积和降雨减少，该地区面临严重退化。来访鸟类数量骤降，水产养殖和旅游等人类活动却兴旺起来，进一步威胁着脆弱的生态系统。",
+    "认识到其至关重要的生态作用，当地政府于2017年启动了一系列修复项目。这些工作包括引水和芦苇床修复，显著改善了湿地的生态健康。据新华社报道，保护区面积扩大到233.49平方公里，成为生物多样性的典范，拥有700多个物种，植被覆盖率超过85%。",
+    "2024年，七里海湿地管理委员会引入了一套高效、精确的监测系统，利用无人机巡查广阔而难以进入的区域。",
+    "这些空中“巡逻员”提供土壤、空气和温度状况的实时数据，加强了保护工作。保护区内还安装了监控摄像头、红外摄像头和声纹采集器。",
+    "据湿地管理委员会的数据，在智能监测系统的支持下，保护区每年可记录50万至60万只途经的候鸟。",
+    "鸟类物种数量已从几十年前的182种增加到目前的313种。",
+    "其中有19种国家一级保护动物，如东方白鹳、白枕鹤和丹顶鹤；52种国家二级保护动物，包括白琵鹭、灰鹤和大天鹅。",
+    "每个迁徙季，约有4000至5000只东方白鹳途经这片湿地，接近其全球种群数量的一半。像震旦鸦雀这样消失多年的稀有鸟类，也已回来在此定居。"
+   ],
+   "vocab": [
+    {
+     "word": "plummeted",
+     "ipa": "/ˈplʌmɪtɪd/",
+     "main": "v. 骤降，急剧下降",
+     "syn": "dropped sharply",
+     "tag": "超纲词"
+    },
+    {
+     "word": "beacon",
+     "ipa": "/ˈbiːkən/",
+     "main": "n. 灯塔，典范（文中指生物多样性的典范）",
+     "syn": "model example",
+     "tag": "超纲词"
+    },
+    {
+     "word": "spoonbill",
+     "ipa": "/ˈspuːnbɪl/",
+     "main": "n. 琵鹭（文中指白琵鹭）",
+     "syn": "wading bird",
+     "tag": "超纲词"
+    },
+    {
+     "word": "avian",
+     "ipa": "/ˈeɪviən/",
+     "main": "adj. 鸟类的",
+     "syn": "bird-related",
+     "tag": "超纲词"
+    },
+    {
+     "word": "silted",
+     "ipa": "/ˈsɪltɪd/",
+     "main": "adj. 淤积的，淤塞的",
+     "syn": "clogged with sediment",
+     "tag": "超纲词"
+    },
+    {
+     "word": "diversion",
+     "ipa": "/daɪˈvɜːʃn/",
+     "main": "n. 引水，分流（文中指引水工程）；n. 娱乐，消遣",
+     "syn": "redirection",
+     "tag": "超纲词"
+    },
+    {
+     "word": "inaccessible",
+     "ipa": "/ˌɪnækˈsesəbl/",
+     "main": "adj. 难以进入的，无法到达的",
+     "syn": "unreachable",
+     "tag": "六级词汇"
+    },
+    {
+     "word": "parrotbill",
+     "ipa": "/ˈpærətbɪl/",
+     "main": "n. 鸦雀（文中指震旦鸦雀）",
+     "syn": "small songbird",
+     "tag": "超纲词"
+    }
+   ],
+   "long": [
+    {
+     "sent": "The Qilihai Wetland, located on the East Asian-Australasian Flyway, is a crucial stopover and wintering site for migratory birds.",
+     "structure": "主干 The Qilihai Wetland is a crucial stopover and wintering site；两逗号之间 located on the East Asian-Australasian Flyway 为插入的过去分词短语，修饰主语；for migratory birds 说明 site 的服务对象。",
+     "grammar": "主练点14：过去分词作定语与状语（被动/完成）。located 与 wetland 是被动关系（湿地被定位/位于迁徙路线上），故用过去分词而非现在分词 locating；它相当于 which is located on... 的省略。判断分词先看与被修饰词是主动还是被动：主动用 -ing，被动/完成用过去分词。本期点3现在完成进行时在6篇原文中无 have/has been doing 承载句，按规矩顺延下一期，不硬编。",
+     "trans": "七里海湿地位于东亚—澳大利西亚迁飞路线上，是候鸟重要的中途停歇地和越冬地。"
+    },
+    {
+     "sent": "Rare bird species such as the reed parrotbill, which had disappeared for many years, have also returned to settle in the area.",
+     "structure": "主句 Rare bird species... have also returned to settle in the area，主语 species、谓语 have returned、不定式 to settle... 表目的；such as the reed parrotbill 作举例插入；which had disappeared for many years 是非限制性定语从句，which 指代 reed parrotbill，had disappeared 为过去完成时。",
+     "grammar": "主练点4：过去完成时（had done）表过去的过去。had disappeared 发生在 have returned（回来定居）之前：震旦鸦雀先消失多年、后来才回来，两个过去动作有先后时，较早的用 had done，较晚的用过去时或现在完成时。for many years 说明消失状态持续的时间长度。",
+     "trans": "像震旦鸦雀这样消失多年的稀有鸟类，也已回来在此定居。"
+    }
+   ],
+   "imit": {
+    "q": "用 which had done 过去完成时表“过去的过去”仿写：像雪豹这样消失多年的稀有动物，也已回来在这片山区定居。",
+    "ans": "Rare animals such as the snow leopard, which had disappeared for many years, have also returned to settle in these mountains."
+   },
+   "wc": 447
+  },
+  {
+   "en": [
+    "China's two-day national postgraduate entrance examination for 2027 will be held across the country this weekend, with 3.47 million registered candidates — a modest increase of 40,000 that ends a three-year decline.",
+    "According to data from the Ministry of Education, the number of candidates peaked at 4.74 million in 2023 before falling for three straight years.",
+    "Zhang Duanhong, director of the education policy research center at Tongji University in Shanghai, described the latest figure as \"a natural readjustment\". It is not that young people no longer want postgraduate education; candidates are simply weighing their options much more carefully, he told the Shanghai Observer news agency.",
+    "Application data from top universities reveals divergent popularity across disciplines, with students' choices closely aligned with national development priorities.",
+    "Beijing University of Posts and Telecommunications reported a 16.6 percent year-on-year increase in applicants. Communications, computer science, electronics engineering, artificial intelligence and cyberspace security remain the most sought-after majors, said Chen Wei, director of the university's admissions office for academic affairs.",
+    "\"Candidates are orienting themselves toward national strategies, including the digital economy drive, building China's cyberspace strength and achieving technological self-sufficiency. Talented young people want to contribute to breakthroughs in core technologies,\" Chen told China Daily.",
+    "The university has added an interdisciplinary program in low-altitude technology and engineering aimed at the low-altitude economy — a strategic emerging sector, he said.",
+    "The curriculum covers low-altitude communication networking, navigation perception and low-altitude management and security, aiming to cultivate versatile talent for unmanned, intelligent and network-oriented industrial demands, Chen said, adding that the new program has already drawn noticeable interest among prospective applicants.",
+    "At Renmin University of China in Beijing, the total number of applications rose to 22,000, up 6.3 percent year-on-year. Law, finance, accounting, business administration and public administration each attracted more than 1,000 applicants, the Beijing-based university said.",
+    "New graduate majors include education, data science, engineering management, cultural industry studies, publishing, and population health management — all designed to serve national strategies in their respective fields, it added.",
+    "Across Shanghai's higher-education institutions, professional master's degree programs are being expanded. Interdisciplinary approaches, hands-on practice and AI integration have become key themes in graduate program design, according to the Shanghai Observer.",
+    "University of Shanghai for Science and Technology has rolled out majors in integrated circuit engineering, AI, and low-altitude technology and engineering. Other schools have launched two-year engineering master's programs with enterprise-embedded training, allowing students to replace traditional dissertations with industrial project outcomes."
+   ],
+   "imit": {
+    "ans": "The national English speech contest will be held next Saturday, with 500 students registered.",
+    "q": "仿照第1条长难句 will be held ... this weekend, with ... 的句式，写一句英文：全国英语演讲比赛将于下周六举行，共有500名学生报名。"
+   },
+   "long": [
+    {
+     "grammar": "主练点5：将来时多种表达。本句 will be held 是 will + 动词原形的将来时（此处叠加被动），陈述已安排的将来事件；注意与 be going to（打算/有迹象）、be about to（马上）、现在进行时表已定安排、一般现在时表时刻表等将来表达的区别，考试新闻中 will 最常见，this weekend 是明确的将来时间标志。",
+     "sent": "China's two-day national postgraduate entrance examination for 2027 will be held across the country this weekend, with 3.47 million registered candidates — a modest increase of 40,000 that ends a three-year decline.",
+     "structure": "主干为 examination will be held across the country this weekend；with 3.47 million registered candidates 为 with 复合结构作伴随状语，破折号后 a modest increase of 40,000 是对考生人数变化的同位说明，that ends a three-year decline 为定语从句修饰 increase。",
+     "trans": "2027年全国硕士研究生招生考试将于本周末在全国举行，为期两天，共有347万名考生报名——比上年小幅增加4万人，结束了连续三年的下降。"
+    },
+    {
+     "grammar": "主练点6：被动语态。are being expanded 是现在进行时的被动语态（be being + 过去分词），表示此刻正在进行的被动动作；被动语态的基本式是 be + 过去分词，时态变化落在 be 上，如 will be held、has been expanded，阅读时先认出 be 的形式就能判定时态，再看主语是动作的承受者而非发出者。",
+     "sent": "Across Shanghai's higher-education institutions, professional master's degree programs are being expanded.",
+     "structure": "主干为 programs are being expanded；Across Shanghai's higher-education institutions 为介词短语作地点范围状语，professional master's degree 作定语修饰 programs，句中没有施动者，强调项目本身正在被扩招这一状态。",
+     "trans": "在上海各高等院校，专业硕士学位项目正在扩招。"
+    }
+   ],
+   "sdate": "2026-12-19",
+   "source": "China Daily",
+   "title": "Postgraduate entry exam sign-ups rise",
+   "topic": "教育",
+   "trans": [
+    "2027年全国硕士研究生招生考试将于本周末在全国举行，为期两天，共有347万名考生报名——比上年小幅增加4万人，结束了连续三年的下降。",
+    "教育部数据显示，考生人数在2023年达到474万人的峰值，此后连续三年下降。",
+    "上海同济大学教育政策研究中心主任张端鸿将最新数字形容为“自然的再调整”。他告诉《上海观察》新闻机构，并非年轻人不再想读研究生，而是考生只是在更加仔细地权衡自己的选择。",
+    "顶尖大学的报考数据显示，各学科受欢迎程度出现分化，学生的选择与国家发展重点密切契合。",
+    "北京邮电大学报告称，报考人数同比增长16.6%。该校教务处招生办公室主任陈伟表示，通信、计算机科学、电子工程、人工智能和网络空间安全仍是最受追捧的专业。",
+    "陈伟告诉《中国日报》：“考生正把自身方向对准国家战略，包括数字经济建设、建设网络强国和实现科技自立自强。有才华的年轻人希望为核心技术突破作出贡献。”",
+    "他说，该校新增了面向低空经济这一战略性新兴产业的低空技术与工程跨学科专业。",
+    "陈伟说，该课程涵盖低空通信组网、导航感知以及低空管理与安全，旨在培养适应无人化、智能化、网络化产业需求的复合型人才；他还补充说，新专业已经吸引了准考生的明显关注。",
+    "在北京的中国人民大学，报考总人数升至2.2万人，同比增长6.3%。这所位于北京的大学表示，法学、金融学、会计学、工商管理和公共管理各吸引了1000多名考生。",
+    "它补充说，新的研究生专业包括教育学、数据科学、工程管理、文化产业研究、出版学和人口健康管理——全都旨在服务各自领域的国家战略。",
+    "据《上海观察》报道，在上海各高等院校，专业硕士学位项目正在扩招。跨学科方法、实践操作和人工智能融入已成为研究生项目设计的关键主题。",
+    "上海理工大学推出了集成电路工程、人工智能以及低空技术与工程等专业。其他学校推出了为期两年的工程硕士项目，融入企业实训，允许学生以工业项目成果替代传统学位论文。"
+   ],
+   "url": "https://www.chinadaily.com.cn/a/202612/19/WS6b25bd65e4b03ebf851a340f.html",
+   "vocab": [
+    {
+     "ipa": "ˌriːəˈdʒʌstmənt",
+     "main": "再调整，重新调整（文中指报考人数的自然回升）；n. 重新适应",
+     "syn": "rebalancing",
+     "tag": "超纲词",
+     "word": "readjustment"
+    },
+    {
+     "ipa": "daɪˈvɜːdʒənt",
+     "main": "分化的，不一致的（文中指各学科热度分化）；adj. 发散的",
+     "syn": "differing",
+     "tag": "超纲词",
+     "word": "divergent"
+    },
+    {
+     "ipa": "ˈsɔːtˌɑːftər",
+     "main": "受追捧的，热门的（文中指最热门的专业）",
+     "syn": "in-demand",
+     "tag": "超纲词",
+     "word": "sought-after"
+    },
+    {
+     "ipa": "ˌself səˈfɪʃənsi",
+     "main": "自立自强，自给自足（文中指科技自立自强）",
+     "syn": "independence",
+     "tag": "超纲词",
+     "word": "self-sufficiency"
+    },
+    {
+     "ipa": "ˈɔːriəntɪŋ",
+     "main": "使朝向，把……对准（文中指考生对准国家战略）；v. 确定方向",
+     "syn": "directing",
+     "tag": "超纲词",
+     "word": "orienting"
+    },
+    {
+     "ipa": "prəˈspektɪv",
+     "main": "未来的，准……的（文中指准考生）；adj. 预期的",
+     "syn": "potential",
+     "tag": "六级词汇",
+     "word": "prospective"
+    },
+    {
+     "ipa": "rɪˈspektɪv",
+     "main": "各自的，分别的（文中指各自领域）",
+     "syn": "own",
+     "tag": "六级词汇",
+     "word": "respective"
+    },
+    {
+     "ipa": "ɪmˈbedɪd",
+     "main": "嵌入的，融入的（文中指融入企业的实训）；adj. 植入的",
+     "syn": "integrated",
+     "tag": "超纲词",
+     "word": "embedded"
+    }
+   ],
+   "wc": 404
+  },
+  {
+   "en": [
+    "China is on a mission to promote sleep health, as a new survey shows that the average sleep duration for Chinese people has slightly increased to 6.97 hours per night over the past year.",
+    "According to the report by the China Sleep Research Society, sleep quality remains a pressing issue for many.",
+    "The 2026 China Sleep Health White Paper, released on Saturday as the country observed World Sleep Day, showed that although the average time it takes for people to fall asleep has improved by eight minutes, now at 00:10 am, and the average waking time has shifted to 7:27 am, four minutes earlier, nighttime disturbances — include waking up and total time spent awake — have increased.",
+    "Sleep regularity remains a significant concern, with only 26 percent of respondents reporting a consistent sleep schedule. College students, in particular, show markedly different patterns, with 90 percent going to bed after midnight and more than 70 percent waking up after 8 am. However, only 4 percent of them sleep less than six hours per night, far lower than the 23 percent observed in the general population.",
+    "The theme for World Sleep Day this year was \"Quality Sleep, Better Life\", highlighting the critical role sleep plays in achieving a healthier and more fulfilling life, the society said at a recent news conference.",
+    "\"Quality sleep is not merely a period of rest but a crucial physiological process that supports bodily repair, memory consolidation and cognitive health,\" said Ji Xunming, an academician at the Chinese Academy of Engineering and a neurosurgeon. \"Sleep is essential for children's growth, adults' brain detoxification and memory strengthening, and for the elderly to preserve cognitive function and slow the aging process.\"",
+    "The rapid development of modern society has introduced unprecedented sleep challenges. Epidemiological data shows that more than 300 million people in China suffer from various sleep disorders, including difficulty falling asleep, trouble staying asleep, early morning awakenings, breathing problems and excessive daytime sleepiness, Ji said.",
+    "\"These issues are closely linked to the occurrence and progression of chronic diseases such as hypertension, diabetes, cardiovascular disease and mood disorders,\" he said. \"They not only compromise physical and mental health but also significantly affect overall quality of life.\"",
+    "A healthy sleep pattern is multidimensional, encompassing sleep efficiency, duration, timing, regularity, alertness and satisfaction, said Zhang Bin, vice-president of the China Sleep Research Society.",
+    "He warned against common misconceptions. \"People often believe that as long as they get seven to eight hours of sleep, the timing does not matter. They think they can make up for lost sleep on weekends or through daytime naps. This is misleading,\" he said.",
+    "\"A disrupted sleep schedule, often referred to as 'social jetlag', can lead to chronic sleep issues, reducing both sleep quality and daytime performance.\"",
+    "Experts stressed the need to raise public awareness of sleep health.",
+    "\"Just as people monitor their blood pressure and blood sugar, they should also monitor their sleep,\" Ji said. \"Those experiencing chronic sleep problems, such as insomnia or excessive daytime sleepiness, should seek professional help promptly to prevent complications.\""
+   ],
+   "imit": {
+    "ans": "Those experiencing long-term anxiety should seek professional help promptly to prevent the problem from worsening.",
+    "q": "仿照第2条长难句 Those experiencing ..., should ... to ... 的句式，写一句英文：那些长期感到焦虑的人应该及时寻求专业帮助，以防问题加重。"
+   },
+   "long": [
+    {
+     "grammar": "主练点7：情态动词表推测。此处 can 不是表能力，而是表客观可能性——作息被打乱有可能导致慢性睡眠问题；表推测时 can 多用于肯定句表“可能”，may/might 语气更不确定，must 表肯定推测、can't 表否定推测，判断时要看说话人对可能性的把握程度。",
+     "sent": "A disrupted sleep schedule, often referred to as 'social jetlag', can lead to chronic sleep issues, reducing both sleep quality and daytime performance.",
+     "structure": "主干为 A disrupted sleep schedule can lead to chronic sleep issues；often referred to as 'social jetlag' 为过去分词短语作插入定语，修饰 schedule；reducing both sleep quality and daytime performance 为现在分词短语作结果状语。",
+     "trans": "被打乱的睡眠作息，常被称为“社交时差”，可能导致慢性睡眠问题，降低睡眠质量和白天表现。"
+    },
+    {
+     "grammar": "主练点8：情态动词表义务与建议。should 在此表建议、劝告——有慢性睡眠问题的人应该及时求助，语气弱于 must（必须）和 have to（不得不），强于 might as well；should 还可表推测或“竟然”，须结合语境区分，本句是专家给出的健康建议。",
+     "sent": "Those experiencing chronic sleep problems, such as insomnia or excessive daytime sleepiness, should seek professional help promptly to prevent complications.",
+     "structure": "主干为 Those should seek professional help promptly；experiencing chronic sleep problems 为现在分词短语作后置定语修饰 Those，such as insomnia or excessive daytime sleepiness 为插入举例，to prevent complications 为目的状语。",
+     "trans": "那些有慢性睡眠问题的人，如失眠或白天过度嗜睡，应该及时寻求专业帮助，以预防并发症。"
+    }
+   ],
+   "sdate": "2026-03-23",
+   "source": "China Daily",
+   "title": "Sleep health promoted to boost citizens' well-being",
+   "topic": "心理健康",
+   "trans": [
+    "中国正致力于促进睡眠健康，一项新调查显示，过去一年中国人的平均睡眠时长已略增至每晚6.97小时。",
+    "中国睡眠研究会报告称，睡眠质量对许多人来说仍是一个紧迫问题。",
+    "在全国迎来世界睡眠日之际于周六发布的《2026中国睡眠健康白皮书》显示，尽管人们平均入睡时间已改善8分钟，现为凌晨0时10分，平均起床时间也提前4分钟至上午7时27分，但夜间睡眠紊乱——包括醒来和清醒总时长——却有所增加。",
+    "睡眠规律性仍是一大担忧，只有26%的受访者表示作息规律。尤其是大学生，呈现出明显不同的模式：90%在午夜后上床，70%以上在上午8点后起床。然而，他们中只有4%每晚睡眠不足六小时，远低于普通人群中23%的比例。",
+    "该研究会在近日的新闻发布会上表示，今年世界睡眠日的主题是“优质睡眠，美好生活”，凸显了睡眠在实现更健康、更充实生活中的关键作用。",
+    "中国工程院院士、神经外科专家吉训明说：“优质睡眠不仅仅是一段休息时间，更是支持身体修复、记忆巩固和认知健康的关键生理过程。睡眠对儿童生长、成年人大脑排毒和记忆强化至关重要，对老年人保持认知功能、延缓衰老也至关重要。”",
+    "吉训明说，现代社会的快速发展带来了前所未有的睡眠挑战。流行病学数据显示，中国有3亿多人患有各种睡眠障碍，包括入睡困难、难以持续睡眠、早醒、呼吸问题和白天过度嗜睡。",
+    "他说：“这些问题与高血压、糖尿病、心血管疾病和情绪障碍等慢性病的发生和发展密切相关。它们不仅损害身心健康，还会显著影响整体生活质量。”",
+    "中国睡眠研究会副理事长张斌表示，健康的睡眠模式是多维的，涵盖睡眠效率、时长、时间、规律性、警觉性和满意度。",
+    "他提醒人们注意常见误解。他说：“人们常常认为，只要睡够七到八小时，时间就不重要。他们以为可以在周末或通过白天小睡补回失去的睡眠。这是一种误导。”",
+    "“被打乱的睡眠作息，常被称为‘社交时差’，可能导致慢性睡眠问题，降低睡眠质量和白天表现。”",
+    "专家强调，需要提高公众对睡眠健康的认识。",
+    "吉训明说：“正如人们监测血压和血糖一样，他们也应该监测自己的睡眠。那些有慢性睡眠问题的人，如失眠或白天过度嗜睡，应该及时寻求专业帮助，以预防并发症。”"
+   ],
+   "url": "https://www.chinadaily.com.cn/a/202603/23/WS69c09214a310d6866eb3f34d.html",
+   "vocab": [
+    {
+     "ipa": "ˌepɪˌdiːmiəˈlɒdʒɪkəl",
+     "main": "流行病学的（文中修饰数据）",
+     "syn": "disease-survey",
+     "tag": "超纲词",
+     "word": "epidemiological"
+    },
+    {
+     "ipa": "diːˌtɒksɪfɪˈkeɪʃən",
+     "main": "排毒，解毒（文中指大脑排毒）",
+     "syn": "detox",
+     "tag": "超纲词",
+     "word": "detoxification"
+    },
+    {
+     "ipa": "ˌmʌltidaɪˈmenʃənəl",
+     "main": "多维的，多方面的（文中指健康睡眠模式）",
+     "syn": "many-sided",
+     "tag": "超纲词",
+     "word": "multidimensional"
+    },
+    {
+     "ipa": "ˌfɪziəˈlɒdʒɪkəl",
+     "main": "生理的，生理学的（文中修饰过程）",
+     "syn": "bodily",
+     "tag": "超纲词",
+     "word": "physiological"
+    },
+    {
+     "ipa": "dɪsˈrʌptɪd",
+     "main": "被打乱的（文中修饰睡眠作息）；adj. 中断的",
+     "syn": "disturbed",
+     "tag": "超纲词",
+     "word": "disrupted"
+    },
+    {
+     "ipa": "ˌkɒmplɪˈkeɪʃənz",
+     "main": "并发症（文中指睡眠问题的并发症）；n. 复杂情况",
+     "syn": "side effects",
+     "tag": "超纲词",
+     "word": "complications"
+    },
+    {
+     "ipa": "ˈpresɪŋ",
+     "main": "紧迫的，迫切的（文中指睡眠质量问题）；adj. 紧急的",
+     "syn": "urgent",
+     "tag": "六级词汇",
+     "word": "pressing"
+    },
+    {
+     "ipa": "ˈmɑːkɪdli",
+     "main": "明显地，显著地（文中指大学生作息明显不同）",
+     "syn": "noticeably",
+     "tag": "超纲词",
+     "word": "markedly"
+    }
+   ],
+   "wc": 509
+  },
+  {
+   "en": [
+    "The Central Economic Work Conference held in Beijing in December stressed the integration of technological and industrial innovation. For 2027, the meeting called for developing new quality productive forces and further advancing the \"AI Plus\" initiative.",
+    "On the role of science, President Xi Jinping told the fifth plenary session of the 18th Central Committee of the Communist Party of China on Oct 29, 2015, that innovative development is the driver of growth, and that China's capacity to innovate was still inadequate. What followed in the next 10 years enabled China to make major strides in innovative industrial and economic development.",
+    "The Chinese model of development rests on two symbiotic foundations that naturally reinforce each other. One is the increased productivity of society. The other is the raising of people's living standards. The increased productivity means increased investment in infrastructure, education and healthcare, leading to higher living standards, which in turn feeds back into the industrial and technological base in the form of scientists, innovators, engineers and skilled workers. Thus, the Chinese model can be described as people-centered, science and technology-driven, and long-term mission-oriented. A cleaner and more beautiful environment is not simply a goal of this development paradigm, but a prerequisite for its existence, for the well-being and happiness of the people.",
+    "In the coming years, economic growth and progress in China will be measured through the number of scientific and technological breakthroughs achieved and incorporated in the productive processes of the economy as a whole. Cultural and aesthetic achievements will also be used as criteria for progress.",
+    "Creativity and innovation thrive when human spiritual capacity and imagination are nurtured to a high level.",
+    "In the Government Work Report delivered at the opening of the fourth session of the 14th National People's Congress on March 5, Premier Li Qiang reiterated China's push to strengthen its self-reliance in science and technology and deepen the integration of technological and industrial innovation. The government intends to incentivize this process across every sector of the economy, creating one consolidated productive force out of the many parts of the industrial system China has built so far.",
+    "To illustrate this transformation, imagine the world's finest violinists, cellists, brass and percussion players, each a master of their instruments. Guided by the most competent conductor and after weeks of rehearsal, they form an orchestra, integrating their individual technical qualities into a jointly performed sublime symphony. This is what we may expect for China's high-quality development during the implementation of the 15th Five-Year Plan (2026-30).",
+    "One of the main goals is to nurture new industries and industries of the future, such as new energy, quantum technology, embodied AI, brain-computer interfaces, 6G and satellite internet. State-owned enterprises are to take the lead in technological expansion, especially in aerospace, aviation, biomedicine and the low-altitude economy. Yet these developments and the technologies associated with them will not act separately, but like an orchestra, within a unified national market and integrated productive supply chains and clusters."
+   ],
+   "imit": {
+    "ans": "One of the main goals is to develop students' ability to innovate.",
+    "q": "用“One of the main goals is to ...”句式仿写：我们的主要目标之一是培养学生的创新能力。"
+   },
+   "long": [
+    {
+     "grammar": "主练点9：不定式作主语/宾语/表语。本句练不定式作表语：be 动词后用 to do 说明主语（目标、计划、任务等）的内容，相当于“是去做……/是培育……”。同类结构还有 The aim is to...、What we need is to...；不定式作表语时不能换成 doing，因为它强调将要实现的目标而非正在进行的活动。文中另有 intends to incentivize，不定式作宾语，可对照体会。",
+     "sent": "One of the main goals is to nurture new industries and industries of the future, such as new energy, quantum technology, embodied AI, brain-computer interfaces, 6G and satellite internet.",
+     "structure": "主干是 One of the main goals is to nurture ...，系动词 is 后接不定式短语 to nurture new industries and industries of the future 作表语，说明目标的内容。such as 后并列列举六个例子，补充说明新兴产业和未来产业具体包括什么；注意 one of 后接复数名词 goals，谓语仍用单数 is。",
+     "trans": "主要目标之一是培育新兴产业和未来产业，如新能源、量子科技、具身智能、脑机接口、6G和卫星互联网。"
+    },
+    {
+     "grammar": "主练点10：不定式作定语（后置修饰名词）。capacity/ability/chance/way 等抽象名词后常用 to do 作定语，相当于 which/that 从句的简化，capacity to innovate 即 the capacity that enables innovation。判断方法是看不定式紧跟在哪个名词后面、修饰谁；它与作表语的 is to do 不同，这里 to innovate 不是谓语的一部分，删去后句子主干仍完整。",
+     "sent": "On the role of science, President Xi Jinping told the fifth plenary session of the 18th Central Committee of the Communist Party of China on Oct 29, 2015, that innovative development is the driver of growth, and that China's capacity to innovate was still inadequate.",
+     "structure": "主干是 President Xi Jinping told the fifth plenary session ... that ... and that ...，told 后接两个并列的 that 宾语从句。第二个从句中主语是 China's capacity，to innovate 紧跟在名词 capacity 后作后置定语，限定是哪一种能力；was still inadequate 是系表结构。句首 On the role of science 是介词短语作话题状语。",
+     "trans": "谈到科学的作用，习近平主席在2015年10月29日党的十八届五中全会上指出，创新发展是增长的驱动力，而中国的创新能力仍显不足。"
+    }
+   ],
+   "sdate": "2026-12-29",
+   "source": "China Daily",
+   "title": "Practical and promising",
+   "topic": "经济",
+   "trans": [
+    "12月在北京举行的中央经济工作会议强调了科技创新与产业创新的融合。会议提出，2027年要发展新质生产力，进一步推进“人工智能+”行动。",
+    "谈到科学的作用，习近平主席在2015年10月29日党的十八届五中全会上指出，创新发展是增长的驱动力，而中国的创新能力仍显不足。此后10年的发展使中国在创新型工业和经济发展方面取得了长足进步。",
+    "中国的发展模式建立在两个自然相互促进、共生共荣的基础之上。一个是社会生产力的提高，另一个是人民生活水平的提升。生产力提高意味着在基础设施、教育和医疗方面的投入增加，从而带来更高的生活水平，而这又以科学家、创新者、工程师和熟练工人的形式反哺工业和科技基础。因此，中国模式可以概括为以人民为中心、以科技为驱动、以长期使命为导向。更清洁、更美丽的环境不只是这一发展范式的一个目标，更是它得以存在的前提，关乎人民的福祉与幸福。",
+    "未来几年，中国的经济增长与进步将以所取得并融入整个经济生产过程的科技突破数量来衡量。文化与审美方面的成就也将被用作衡量进步的标准。",
+    "当人的精神能力和想象力被培育到较高水平时，创造力与创新便会蓬勃生长。",
+    "在3月5日第十四届全国人民代表大会第四次会议开幕时所作的政府工作报告中，李强总理重申，中国要加强科技自立自强，深化科技创新与产业创新融合。政府打算在经济各个领域激励这一进程，把中国迄今建成的工业体系的众多组成部分整合成一支统一的生产力量。",
+    "为了说明这种转变，不妨想象世界上最优秀的小提琴手、大提琴手、铜管和打击乐演奏者，他们个个都是各自乐器的大师。在最称职的指挥带领下，经过数周排练，他们组成一支管弦乐队，把各自的技术特长融入一曲共同演奏的、崇高优美的交响乐。这正是我们在“十五五”规划（2026—2030年）实施期间可以期待的中国高质量发展图景。",
+    "主要目标之一是培育新兴产业和未来产业，如新能源、量子科技、具身智能、脑机接口、6G和卫星互联网。国有企业要在技术扩张中发挥带头作用，尤其是在航天、航空、生物医药和低空经济领域。然而，这些发展及其相关技术不会各自为战，而会像一支管弦乐队一样，在统一的全国市场以及一体化的生产供应链和产业集群中协同运行。"
+   ],
+   "url": "https://www.chinadaily.com.cn/a/202612/29/WS6b330ee4e4b03ebf851a4ec6.html",
+   "vocab": [
+    {
+     "ipa": "ˌsɪmbaɪˈɒtɪk",
+     "main": "共生的，互利共存的",
+     "syn": "mutually beneficial",
+     "tag": "超纲词",
+     "word": "symbiotic"
+    },
+    {
+     "ipa": "ˈpærədaɪm",
+     "main": "范式，模式；n. 典范",
+     "syn": "model",
+     "tag": "超纲词",
+     "word": "paradigm"
+    },
+    {
+     "ipa": "ɪnˈsentɪvaɪz",
+     "main": "激励，鼓励（以奖励促进行动）",
+     "syn": "encourage",
+     "tag": "超纲词",
+     "word": "incentivize"
+    },
+    {
+     "ipa": "kənˈsɒlɪdeɪtɪd",
+     "main": "整合的，合并统一的；v. 巩固，加强",
+     "syn": "unified",
+     "tag": "超纲词",
+     "word": "consolidated"
+    },
+    {
+     "ipa": "səˈblaɪm",
+     "main": "崇高的，极其优美的",
+     "syn": "magnificent",
+     "tag": "超纲词",
+     "word": "sublime"
+    },
+    {
+     "ipa": "ˈpliːnəri",
+     "main": "全体参加的（会议）",
+     "syn": "full",
+     "tag": "超纲词",
+     "word": "plenary"
+    },
+    {
+     "ipa": "kraɪˈtɪəriə",
+     "main": "标准，准则（criterion 的复数）",
+     "syn": "standards",
+     "tag": "六级词汇",
+     "word": "criteria"
+    },
+    {
+     "ipa": "straɪdz",
+     "main": "大步进展（make strides 取得长足进步）；n. 大步，步幅",
+     "syn": "advances",
+     "tag": "六级词汇",
+     "word": "strides"
+    }
+   ],
+   "wc": 493
+  },
+  {
+   "en": [
+    "Artisans of Cantonese Opera costumes in Hong Kong and on the Chinese mainland are working hard to bring the ancient craftsmanship back to life by promoting the trade among the younger generation and preserving it as an intangible cultural heritage. Atlas Shao reports.",
+    "A dozen trainees sat quietly in a Hong Kong workshop, their eyes fixated on their hands churning out hair clips, some of which bear flower-shaped pearls. The clips aren’t the traditional ones sold in stores but are meant for Cantonese Opera headdresses.",
+    "The workshop, run by the city’s Leisure and Cultural Services Department (LCSD), is helmed by Chow Yin-wan — a skilled craftswoman who has been in the trade for decades. She is part of a push by the Hong Kong Special Administrative Region to bring back the ancient craftsmanship in Cantonese Opera costumes that has been threatened to slip into oblivion.",
+    "Traditional Cantonese Opera made it to the Representative List of the Intangible Cultural Heritage of Humanity of the United Nations Educational, Scientific, and Cultural Organization in 2009. But the opera headdress crafting and costume embroidery techniques that were included in Hong Kong’s first Intangible Cultural Heritage List in 2014 failed to click with the public.",
+    "By incorporating the style of the traditional opera headdresses into everyday wear accessories, the craftswoman says she hopes they will resonate with today’s younger generation. Chow, who went from being an opera performer to a craft artisan behind the scenes, says she worries about whether the skill can be passed down, adding that most people who try to pick it up are merely driven by hobbies rather than a desire to carry on the craft as a formal vocation or making a living from it.",
+    "Amateurs’ reluctance to enter the profession is compounded by a host of impediments, such as the unstable income of Cantonese Opera performers and the lack of financial support from troupes or organizations for acquiring headdresses and costumes. Thus, they have to purchase these items out of their own pocket, with a single piece costing thousands of Hong Kong dollars, though some performers choose to rent the outfits instead.",
+    "Another obstacle is that the raw materials used to make the headdresses — which could be easily obtained in Sham Shui Po district in the past — are now almost nowhere to be found following the COVID-19 pandemic, forcing Chow to source them online. “However, being unable to see the items firsthand, I encounter problems like the materials turning out to be unsuitable, ultimately leading to financial losses,” she laments.",
+    "“The headdress is the soul of Cantonese Opera,” says Chan Kwok-yuen, who has been a master of Cantonese Opera costumes for over six decades.",
+    "Chan, dubbed the “living dictionary” of Hong Kong’s Cantonese Opera costumes, had been behind the scenes of headdress crafting for more than two years after playing supporting roles in Cantonese Opera troupes and organizations — customarily referred to by Chinese people as the “Pear Garden”. His experience as a performer gave him a profound understanding of the distinct costuming requirements for various roles.",
+    "Based on traditional techniques, he has infused his own ingenuity into his work. He has experimented with lighter materials to replace heavy copper and iron, and designed a modular, adjustable headdress that allows performers to detach or assemble components based on the specific needs of a scene, enabling a single set of headdress to adapt to four or five different character looks.",
+    "“Insiders can immediately tell it’s my work,” says Chan, beaming with pride. Recalling the trade’s glorious years in the 1950s and 1960s, he says there were dozens of craftsmen as skilled as him at the time. “Now, even the Cantonese Opera audience is shrinking, not to mention the making of headdresses, which are merely an accessory to the opera,” he says. Many people have picked up the skill out of curiosity or as a passing whim. But since it’s hard to make a living in the profession, they eventually give up halfway.",
+    "“You put lots of efforts into creating something original, only for others to copy it instantly,” says Chan, adding that in today’s era of advanced internet, traditional craftsmanship is no longer cherished, and few people are willing to pay a premium for a handcrafted headdress.",
+    "But despite all the hurdles, artisans led by Chan are doing their bit to revive the industry through nonprofit ways to reintroduce the trade to the mainstream. For years, he has teamed up with cultural organizations and the HKSAR government through exhibitions, lectures and other activities to deepen public engagement with this intangible cultural heritage. These efforts have paid off. Chan has been praised for his deeds over the years, and has kept newsclips about his accomplishments.",
+    "In 2019, Chan’s stage costumes and headdresses went on show in Los Angeles. Although he didn’t show up personally, he believes his works have allowed foreigners to appreciate the charm of Cantonese Opera culture, filling him with gratification and pride. “Being able to contribute to promoting Cantonese Opera has brought me great satisfaction.”",
+    "In 2024, Hong Kong’s LCSD invited Chan to be a guest speaker on Fun Day of the Hong Kong Heritage Museum. He gave a thematic lecture, guiding the audience through the development history and characteristics of Cantonese Opera costumes in Hong Kong.",
+    "Also making a splash is Chow. Apart from government-organized workshops, she has also participated in projects teaching students at Hong Kong’s primary and secondary schools the simple headpiece-making techniques. Before the pandemic, she had cooperated with the LCSD to organize workshops, giving residents a chance to experience this traditional craft and deepen their impression of this intangible cultural heritage. Late last year, Chow went to Macao for an exhibition, where the Macao SAR government invited her to bring along some of her pieces for on-site sale.",
+    "Chow has exhibited her works in Beijing, where she organized hands-on workshops on simple headpieces-making, drawing an enthusiastic response.",
+    "A new generation of young artisans in the Chinese mainland cities of the Guangdong-Hong Kong-Macao Greater Bay Area is also looking at ways to breathe new life into the craft."
+   ],
+   "imit": {
+    "ans": "By incorporating traditional patterns into everyday items, she hopes these products will resonate with young people.",
+    "q": "用“By incorporating ... into ..., she hopes ...”句式仿写：通过把传统图案融入日常用品，她希望这些产品能引起年轻人的共鸣。"
+   },
+   "long": [
+    {
+     "grammar": "主练点11：不定式作目的/结果状语。to replace... 回答“为什么尝试轻材料”，是目的状语，可改写为 in order to replace...，且逻辑主语与主句主语 He 一致。注意与句中 allows performers to detach 的不定式区分：后者是 allow sb. to do 的宾语补足语，不是目的状语。结果状语常见 only to do（出乎意料的结果），本句结果由 enabling 分词短语承担。",
+     "sent": "He has experimented with lighter materials to replace heavy copper and iron, and designed a modular, adjustable headdress that allows performers to detach or assemble components based on the specific needs of a scene, enabling a single set of headdress to adapt to four or five different character looks.",
+     "structure": "主干是 He has experimented with lighter materials ... and designed a modular, adjustable headdress ...，两个谓语并列。to replace heavy copper and iron 紧跟在 experimented with lighter materials 后，说明尝试轻材料的目的。headdress 后接 that 定语从句，句末 enabling... 是现在分词短语作结果状语。",
+     "trans": "他尝试用更轻的材料替代沉重的铜和铁，并设计出一种模块化、可调节的头饰，演员可以根据一出戏的具体需要拆卸或组装部件，使一套头饰能适配四五种不同的角色造型。"
+    },
+    {
+     "grammar": "主练点12：动名词作主语/宾语及固定搭配。本句练动名词作介词宾语：介词 by 后不能接动词原形或不定式，必须用动名词 incorporating，by doing 表示“通过做……”。同类固定搭配有 be used to doing、look forward to doing、be worth doing；判断关键是先确认 to 是介词还是不定式符号，介词后一律接动名词。",
+     "sent": "By incorporating the style of the traditional opera headdresses into everyday wear accessories, the craftswoman says she hopes they will resonate with today’s younger generation.",
+     "structure": "句首 By incorporating the style ... into everyday wear accessories 是介词 by 加动名词短语作方式状语，说明实现希望的途径。主干是 the craftswoman says (that) she hopes (that) they will resonate with today’s younger generation，says 与 hopes 后各省略一个 that，层层嵌套宾语从句。",
+     "trans": "这位女工匠说，通过把传统戏曲头饰的风格融入日常佩戴的饰品，她希望这些饰品能引起当今年轻一代的共鸣。"
+    },
+    {
+     "grammar": "主练点13：现在分词作定语与状语（主动/进行）。本句练现在分词作状语：guiding 与主语 He 是主动关系，所以用现在分词而非过去分词；若改成被动关系则须用过去分词。分词状语没有时态，其时间由主句谓语 gave 决定。文中 enabling...、drawing an enthusiastic response 都是同类用法，可对照练习。",
+     "sent": "He gave a thematic lecture, guiding the audience through the development history and characteristics of Cantonese Opera costumes in Hong Kong.",
+     "structure": "主干是 He gave a thematic lecture。逗号后的 guiding the audience through ... 是现在分词短语作伴随/方式状语，逻辑主语是 He，与主句动作同时发生，相当于 and guided the audience... 或 while guiding...。through 后并列 development history 与 characteristics 两个宾语。",
+     "trans": "他作了一场主题讲座，带领观众了解香港粤剧戏服的发展历史和特点。"
+    }
+   ],
+   "sdate": "2026-07-03",
+   "source": "China Daily Hong Kong",
+   "title": "Torchbearers of the ‘Pear Garden’",
+   "topic": "传统文化",
+   "trans": [
+    "香港和中国内地的粤剧戏服工匠正努力让这门古老技艺重焕生机，他们在年轻一代中推广这一行当，并将其作为非物质文化遗产加以保护。Atlas Shao 报道。",
+    "十几名学员安静地坐在一间香港作坊里，目光专注于双手，赶制着发夹，其中一些缀有花形珍珠。这些发夹不是商店里卖的普通发夹，而是为粤剧头饰准备的。",
+    "这间作坊由香港康乐及文化事务署（LCSD）运营，由周燕云掌舵——她是一位技艺娴熟的女工匠，在这一行已干了几十年。她参与了香港特别行政区的一项推动工作，旨在让粤剧戏服这门濒临被遗忘的古老技艺重现生机。",
+    "粤剧于2009年列入联合国教科文组织人类非物质文化遗产代表作名录。但2014年列入香港首份非物质文化遗产清单的戏曲头饰制作与戏服刺绣技艺，却未能赢得公众的青睐。",
+    "这位女工匠说，通过把传统戏曲头饰的风格融入日常佩戴的饰品，她希望这些饰品能引起当今年轻一代的共鸣。周燕云从粤剧演员转到幕后工匠，她说自己担心这门技艺能否传承下去，并补充说，大多数尝试学习它的人只是出于爱好，而不是想把这门手艺作为正式职业传承下去或靠它谋生。",
+    "业余爱好者不愿入行，又叠加了诸多阻碍，如粤剧演员收入不稳定，以及剧团或机构缺乏购置头饰和戏服的资金支持。因此，他们不得不自掏腰包购买这些物品，一件就要数千港元，尽管有些演员选择租用戏服。",
+    "另一个障碍是，制作头饰的原材料——过去在深水埗区很容易买到——在新冠疫情之后几乎无处可寻，迫使周燕云只能上网采购。“然而，看不到实物，我就会遇到材料不合用之类的问题，最终造成经济损失，”她感叹道。",
+    "“头饰是粤剧的灵魂，”陈国源说，他从事粤剧戏服制作已六十多年，是一位大师。",
+    "陈国源被誉为香港粤剧戏服的“活字典”。在粤剧剧团和机构中担任配角两年多后，他转到幕后从事头饰制作——中国人习惯把戏曲界称为“梨园”。演员的经历让他对不同角色各自的服装要求有了深刻理解。",
+    "在传统技艺的基础上，他把自己的巧思融入作品。他尝试用更轻的材料替代沉重的铜和铁，并设计出一种模块化、可调节的头饰，演员可以根据一出戏的具体需要拆卸或组装部件，使一套头饰能适配四五种不同的角色造型。",
+    "“行内人一眼就能看出这是我的作品，”陈国源满脸自豪地说。回忆起这一行在20世纪50、60年代的辉煌岁月，他说当时像他这样手艺精湛的工匠有几十位。“现在，连粤剧观众都在萎缩，更不用说头饰制作了，它不过是戏曲的一个配饰，”他说。许多人出于好奇或一时兴起学过这门手艺。但由于靠这一行谋生不易，他们最终半途而废。",
+    "“你费尽心力做出原创的东西，别人却转眼就抄走了，”陈国源说，并补充道，在当今互联网发达的时代，传统手工艺已不再受珍视，很少有人愿意为手工头饰支付溢价。",
+    "但尽管困难重重，以陈国源为首的工匠们正尽自己的一份力，通过非营利方式让这一行重回主流。多年来，他与文化机构和香港特区政府合作，通过展览、讲座和其他活动，加深公众对这项非物质文化遗产的参与。这些努力有了回报。陈国源多年来因其所作所为受到称赞，他还保存了有关自己成就的新闻剪报。",
+    "2019年，陈国源的舞台戏服和头饰在洛杉矶展出。尽管他本人没有到场，但他相信自己的作品让外国人领略了粤剧文化的魅力，这让他满怀欣慰与自豪。“能够为推广粤剧贡献力量，给我带来了极大的满足感。”",
+    "2024年，香港康乐及文化事务署邀请陈国源担任香港文化博物馆“同乐日”的嘉宾讲者。他作了一场主题讲座，带领观众了解香港粤剧戏服的发展历史和特点。",
+    "周燕云也颇有建树。除了政府组织的作坊，她还参与了在香港中小学教授简单头饰制作技巧的项目。疫情之前，她曾与康乐及文化事务署合作组织作坊，让居民有机会体验这门传统手艺，加深对这项非物质文化遗产的印象。去年年底，周燕云前往澳门参加展览，澳门特区政府邀请她带去一些作品现场销售。",
+    "周燕云曾在北京展出作品，并在那里组织了简单头饰制作的动手作坊，反响热烈。",
+    "粤港澳大湾区内地城市的新一代年轻工匠，也在寻找为这门手艺注入新活力的方法。"
+   ],
+   "url": "https://www.chinadailyhk.com/hk/article/635844",
+   "vocab": [
+    {
+     "ipa": "əˈblɪviən",
+     "main": "被遗忘，湮没（slip into oblivion 陷入被遗忘的境地）",
+     "syn": "being forgotten",
+     "tag": "超纲词",
+     "word": "oblivion"
+    },
+    {
+     "ipa": "ˈrezəneɪt",
+     "main": "引起共鸣；v. 回响，共振",
+     "syn": "strike a chord",
+     "tag": "超纲词",
+     "word": "resonate"
+    },
+    {
+     "ipa": "ɪmˈpedɪmənts",
+     "main": "阻碍，障碍",
+     "syn": "obstacles",
+     "tag": "超纲词",
+     "word": "impediments"
+    },
+    {
+     "ipa": "ˌɪndʒəˈnjuːəti",
+     "main": "巧思，独创性",
+     "syn": "inventiveness",
+     "tag": "超纲词",
+     "word": "ingenuity"
+    },
+    {
+     "ipa": "ˈmɒdjələ",
+     "main": "模块化的，可组合拆卸的",
+     "syn": "made of separate parts",
+     "tag": "超纲词",
+     "word": "modular"
+    },
+    {
+     "ipa": "ˈtʃerɪʃt",
+     "main": "受珍视的；v. 珍爱，怀有（希望等）",
+     "syn": "treasured",
+     "tag": "超纲词",
+     "word": "cherished"
+    },
+    {
+     "ipa": "ˈhɜːdlz",
+     "main": "困难，障碍；n. 跨栏",
+     "syn": "difficulties",
+     "tag": "超纲词",
+     "word": "hurdles"
+    },
+    {
+     "ipa": "ˌgrætɪfɪˈkeɪʃn",
+     "main": "欣慰，满足感",
+     "syn": "satisfaction",
+     "tag": "超纲词",
+     "word": "gratification"
+    }
+   ],
+   "wc": 1016
+  }
+ ]
+}

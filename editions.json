@@ -1,5 +1,70 @@
 [
  {
+  "date": "2027-01-02",
+  "n": 6,
+  "total_vocab": 48,
+  "pages": 15,
+  "pdf": "2027-01-02.pdf",
+  "trial": false,
+  "articles": [
+   {
+    "topic": "科技",
+    "title": "Improved standards eyed for humanoid robots",
+    "wc": 445,
+    "source": "China Daily",
+    "sdate": "2026-12-19",
+    "vocab": 8,
+    "url": "https://www.chinadaily.com.cn/a/202612/19/WS6b25c1a2e4b03ebf851a342c.html"
+   },
+   {
+    "topic": "环境",
+    "title": "A restored Qilihai is teeming with life",
+    "wc": 447,
+    "source": "China Daily",
+    "sdate": "2026-12-07",
+    "vocab": 8,
+    "url": "https://www.chinadailyhk.com/hk/article/643850"
+   },
+   {
+    "topic": "教育",
+    "title": "Postgraduate entry exam sign-ups rise",
+    "wc": 404,
+    "source": "China Daily",
+    "sdate": "2026-12-19",
+    "vocab": 8,
+    "url": "https://www.chinadaily.com.cn/a/202612/19/WS6b25bd65e4b03ebf851a340f.html"
+   },
+   {
+    "topic": "心理健康",
+    "title": "Sleep health promoted to boost citizens' well-being",
+    "wc": 509,
+    "source": "China Daily",
+    "sdate": "2026-03-23",
+    "vocab": 8,
+    "url": "https://www.chinadaily.com.cn/a/202603/23/WS69c09214a310d6866eb3f34d.html"
+   },
+   {
+    "topic": "经济",
+    "title": "Practical and promising",
+    "wc": 493,
+    "source": "China Daily",
+    "sdate": "2026-12-29",
+    "vocab": 8,
+    "url": "https://www.chinadaily.com.cn/a/202612/29/WS6b330ee4e4b03ebf851a4ec6.html"
+   },
+   {
+    "topic": "传统文化",
+    "title": "Torchbearers of the ‘Pear Garden’",
+    "wc": 1016,
+    "source": "China Daily Hong Kong",
+    "sdate": "2026-07-03",
+    "vocab": 8,
+    "url": "https://www.chinadailyhk.com/hk/article/635844"
+   }
+  ],
+  "series": "A"
+ },
+ {
   "date": "2027-01-01",
   "n": 6,
   "total_vocab": 48,
